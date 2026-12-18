@@ -92,6 +92,17 @@ def test_authority_batch_idempotent_version_update_and_full_provenance(store):
     third = store.save_authority_batch(batch)
     assert third["updated"] == 1 and third["created"] == 0 and store.get_authority_record("rhea:10000")["name"] == "fixture updated"
     assert store.authority_counts()["by_source"]["rhea"] == 1
+    cid = _candidate(store, evidence=["rhea:10000"])
+    assert store.review_candidate(cid, visibility="public", note="fixture review", reviewer="tester", checks=CHECKS)
+    store.upsert_knowledge_item({"id": "AX-PRED-" + cid, "layer": "biological_predictions", "name": "fixture", "statement": "fixture", "status": "approved_illustrative_formalization"})
+    revised = {**changed, "source_version": "145", "payload_hash": "hash-c", "name": "fixture revised"}
+    batch.records = [revised]; batch.version = "145"
+    fourth = store.save_authority_batch(batch)
+    assert fourth["updated"] == 1
+    stale = store.get_candidate(cid)
+    assert stale["visibility"] == "private" and stale["review_status"] == "needs_recheck"
+    with store.connect() as con:
+        assert con.execute("SELECT 1 FROM knowledge_items WHERE id=?", ("AX-PRED-" + cid,)).fetchone() is None
 
 
 def test_deterministic_parsers_cover_all_four_authoritative_schemas():

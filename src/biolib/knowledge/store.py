@@ -1449,6 +1449,7 @@ class KnowledgeStore:
         records = list(batch.records)
         checksum = _canonical_hash([(r["id"], r["payload_hash"]) for r in records])
         created = updated = unchanged = 0
+        changed_record_ids: list[str] = []
         with self.transaction(immediate=True) as conn:
             previous = conn.execute(
                 "SELECT id, checksum, version, status FROM source_imports WHERE source = ? ORDER BY id DESC LIMIT 1",
@@ -1471,6 +1472,15 @@ class KnowledgeStore:
                         (record["source_version"], record["record_type"], record["name"], record.get("species"), record["evidence_type"], record["license_name"], record["license_url"], record["source_url"], _dumps(record.get("original_literature") or []), record["retrieved_at"], record["payload_hash"], _dumps(record["payload"]), _dumps(record["normalized"]), utc_now(), record["id"]),
                     )
                     updated += 1
+                    changed_record_ids.append(record["id"])
+            if changed_record_ids:
+                # A changed authoritative payload/release is a knowledge revision: old
+                # conclusions derived from it are withdrawn for re-derivation/review.
+                self.invalidate_dependents(
+                    claim_ids=changed_record_ids,
+                    reason="authoritative record payload or release changed",
+                    conn=conn,
+                )
             status = "unchanged" if previous is not None and previous["checksum"] == checksum and previous["version"] == batch.version and previous["status"] == "completed" else "completed"
             cur = conn.execute(
                 "INSERT INTO source_imports(source, version, started_at, finished_at, status, source_urls_json, checksum, record_count, created_count, updated_count, unchanged_count, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
