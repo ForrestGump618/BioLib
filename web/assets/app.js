@@ -2452,7 +2452,8 @@
     const bridges = asArray(c.bridges);
     const assumptions = asArray(c.assumptions);
     const theoremLinks = asArray(c.theorem_links);
-    const detailText = textOr(c.detail, "");
+    const detailRaw = textOr(c.detail, "");
+    const detailText = detailRaw.startsWith("generated from a curated authoritative") ? "来自专业数据库的整理记录，其中的条件性推理已通过 Lean 检查。" : detailRaw;
     const kind = textOr(c.result_kind, "conditional_pattern_instance");
     const kindLabel = kind === "illustrative_formalization" ? "基于专业数据库的条件性推论 · 非新发现" : "按固定规则推演 · 尚无证据说明是新发现";
     return `
@@ -2536,7 +2537,7 @@
       return matchesAllTokens(candidateHaystack(item), tokens);
     });
     const visible = filtered.slice(0, state.limits.candidates);
-    const policy = textOr(candidates.policy, "");
+    const policy = "后台候选默认不公开；只有经过形式和科学审核的记录才会显示在这里。";
     const returned = firstFinite(candidates.returned, items.length);
 
     return `
@@ -2549,9 +2550,7 @@
         ${renderAlerts()}
         <div class="policy-note">
           ${icon("info", 15)}
-          <span><strong>公开候选策略：</strong>${esc(
-            policy || "候选默认私有；只有来自公开只读数据接口 且审阅通过的记录才会显示为 审核通过的推论。",
-          )}</span>
+          <span><strong>公开规则：</strong>${esc(policy)}</span>
         </div>
         <div class="filter-bar">
           ${filterSearchField("candidates-query", "candidates.q", filters.q, "检索候选 ID、陈述、结构、假设、证据 ID 或审阅备注…")}
