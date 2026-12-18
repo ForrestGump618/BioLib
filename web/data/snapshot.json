@@ -4,14 +4,14 @@
   "overview": {
     "service": "BioLib Phase II",
     "version": "0.1.0",
-    "generated_at": "2026-12-18T07:23:26+00:00",
+    "generated_at": "2026-12-18T07:49:23+00:00",
     "status": "ok",
     "counts": {
-      "papers": 32,
-      "paper_versions": 0,
-      "claims": 21,
+      "papers": 39,
+      "paper_versions": 1,
+      "claims": 22,
       "public_claims": 19,
-      "candidates": 6,
+      "candidates": 7,
       "public_candidates": 4,
       "theorems_total": 96,
       "theorems_source": 93,
@@ -19,25 +19,25 @@
       "theorems_verified": 96,
       "axioms": 41,
       "proof_runs": 3,
-      "events": 54,
-      "jobs": 42
+      "events": 72,
+      "jobs": 57
     },
     "jobs": {
       "pending": 0,
       "running": 0,
-      "done": 42,
+      "done": 57,
       "failed": 0
     },
     "worker": {
-      "worker_id": "ubuntu-System-Product-Name-3351309",
-      "started_at": "2026-12-18T07:17:46+00:00",
-      "last_seen": "2026-12-18T07:23:24+00:00",
+      "worker_id": "ubuntu-System-Product-Name-3386403",
+      "started_at": "2026-12-18T07:34:59+00:00",
+      "last_seen": "2026-12-18T07:49:22+00:00",
       "status": "idle",
-      "pid": 3351309,
+      "pid": 3386403,
       "host": "ubuntu-System-Product-Name",
       "info": {
         "jobs": {
-          "done": 42,
+          "done": 57,
           "failed": 0,
           "pending": 0,
           "running": 0
@@ -45,12 +45,12 @@
         "stop_signal": null,
         "summary": {
           "axioms": 41,
-          "candidates": 6,
-          "claims": 21,
-          "events": 54,
-          "jobs": 42,
-          "paper_versions": 0,
-          "papers": 32,
+          "candidates": 7,
+          "claims": 22,
+          "events": 72,
+          "jobs": 57,
+          "paper_versions": 1,
+          "papers": 39,
           "proof_runs": 3,
           "public_candidates": 4,
           "public_claims": 19,
@@ -60,20 +60,20 @@
           "theorems_verified": 96
         }
       },
-      "age_seconds": 2.8,
+      "age_seconds": 1.3,
       "alive": true
     },
     "workers": [
       {
-        "worker_id": "ubuntu-System-Product-Name-3351309",
-        "started_at": "2026-12-18T07:17:46+00:00",
-        "last_seen": "2026-12-18T07:23:24+00:00",
+        "worker_id": "ubuntu-System-Product-Name-3386403",
+        "started_at": "2026-12-18T07:34:59+00:00",
+        "last_seen": "2026-12-18T07:49:22+00:00",
         "status": "idle",
-        "pid": 3351309,
+        "pid": 3386403,
         "host": "ubuntu-System-Product-Name",
         "info": {
           "jobs": {
-            "done": 42,
+            "done": 57,
             "failed": 0,
             "pending": 0,
             "running": 0
@@ -81,12 +81,12 @@
           "stop_signal": null,
           "summary": {
             "axioms": 41,
-            "candidates": 6,
-            "claims": 21,
-            "events": 54,
-            "jobs": 42,
-            "paper_versions": 0,
-            "papers": 32,
+            "candidates": 7,
+            "claims": 22,
+            "events": 72,
+            "jobs": 57,
+            "paper_versions": 1,
+            "papers": 39,
             "proof_runs": 3,
             "public_candidates": 4,
             "public_claims": 19,
@@ -96,8 +96,22 @@
             "theorems_verified": 96
           }
         },
-        "age_seconds": 2.8,
+        "age_seconds": 1.3,
         "alive": true
+      },
+      {
+        "worker_id": "ubuntu-System-Product-Name-3351309",
+        "started_at": "2026-12-18T07:17:46+00:00",
+        "last_seen": "2026-12-18T07:34:49+00:00",
+        "status": "stopped",
+        "pid": 3351309,
+        "host": "ubuntu-System-Product-Name",
+        "info": {
+          "current_job": null,
+          "stop_signal": "SIGTERM"
+        },
+        "age_seconds": 874.3,
+        "alive": false
       },
       {
         "worker_id": "ubuntu-System-Product-Name-3326740",
@@ -110,7 +124,7 @@
           "current_job": null,
           "stop_signal": "SIGTERM"
         },
-        "age_seconds": 2275.8,
+        "age_seconds": 3832.3,
         "alive": false
       }
     ],
@@ -144,46 +158,46 @@
         "query": "p53[Title/Abstract] AND MDM2[Title/Abstract] AND (feedback OR degradation OR inhibition) AND (human[Title/Abstract] OR mouse[Title/Abstract] OR mice[Title/Abstract])",
         "cursor": {
           "count": 3236,
-          "page_retstart": 8,
+          "page_retstart": 16,
           "page_size": 8,
-          "retstart": 16
+          "retstart": 24
         },
-        "total_seen": 16,
+        "total_seen": 23,
         "last_status": "ok",
         "last_error": null,
-        "last_run_at": "2026-12-18T07:17:55+00:00",
-        "next_run_at": "2026-12-18T07:47:55+00:00"
+        "last_run_at": "2026-12-18T07:47:58+00:00",
+        "next_run_at": "2026-12-18T08:17:58+00:00"
       }
     ],
     "last_event": {
-      "id": 54,
-      "ts": "2026-12-18T07:21:37+00:00",
-      "kind": "review.approved",
-      "message": "4 conditional candidates approved for public display after source and axiom review",
+      "id": 72,
+      "ts": "2026-12-18T07:48:16+00:00",
+      "kind": "theory.completed",
+      "message": "discovery cycle evaluated 7 candidate(s); 1 new",
       "data": {
-        "candidate_ids": [
-          "cand-7660a0314538a170",
-          "cand-f6c2c334a54e3d32",
-          "cand-0e21f55649a9f132",
-          "cand-7f282d8e7d614d0d"
-        ]
+        "generated": 7,
+        "new_candidates": 1,
+        "status_counts": {
+          "Conditional": 7
+        }
       }
     },
-    "last_theory_tick": "2026-12-18T07:20:03+00:00",
+    "last_theory_tick": "2026-12-18T07:48:16+00:00",
     "last_theory_summary": {
       "candidate_ids": [
         "cand-7660a0314538a170",
         "cand-f6c2c334a54e3d32",
         "cand-87f0b01cd920406d",
         "cand-6e084772bc823149",
+        "cand-11d59647df01ccc9",
         "cand-7f282d8e7d614d0d",
         "cand-0e21f55649a9f132"
       ],
       "derived_attempted": [],
-      "generated": 6,
-      "new_candidates": 0,
+      "generated": 7,
+      "new_candidates": 1,
       "status_counts": {
-        "Conditional": 6
+        "Conditional": 7
       }
     },
     "disclaimer": "Kernel verification concerns formal statements under encoded assumptions, not empirical validation of a biological model.",
@@ -5443,7 +5457,7 @@
     ],
     "returned": 4,
     "approved_public": 4,
-    "private_held": 2,
+    "private_held": 3,
     "policy": "Workspace candidates are private by default. Only separately reviewed candidates appear here; proof status and empirical status remain independent."
   },
   "conjectures": {
@@ -6518,8 +6532,336 @@
     "count": 4
   },
   "papers": {
-    "total": 32,
+    "total": 39,
     "items": [
+      {
+        "id": 39,
+        "source": "pubmed",
+        "source_id": "42735475",
+        "pmid": "42735475",
+        "doi": "10.1016/j.ecoenv.2026.120795",
+        "pmcid": null,
+        "title": "Chronic PPDs/6PPDQ exposure triggers lung injury via MDM2 binding-mediated p53 accumulation and PI3K-AKT signaling repression.",
+        "abstract": "P-phenylenediamines (PPDs) and their quinone derivatives (PPDQs) are widely employed as antioxidants in the manufacturing of rubber products. Their pervasive environmental distribution has led to widespread human exposure, raising concerns about respiratory health. While pulmonary toxicity has been reported, the molecular mechanisms underlying lung injury induced by chronic low-dose co-exposure to multiple PPDs/PPDQs congeners remain unclear. Here, we selected five environmentally prevalent PPDs (6PPD, 77PD, CPPD, DPPD, and IPPD) alongside 6PPDQ, and integrated network toxicology, molecular docking, in vivo and in vitro experiments, and transcriptomic profiling to investigate the common molecular targets and signaling pathways. Our findings demonstrated that PPDs/6PPDQ bound to the p53-binding domain of MDM2, thereby blocking MDM2-mediated p53 degradation and resulting in persistent p53 protein accumulation. Under chronic stress, sustained p53 elevation was functionally associated with downregulation of the PI3K-AKT signaling pathway, which drove cellular senescence and senescence-associated secretory phenotype (SASP), promoted a pro-inflammatory microenvironment, and ultimately disrupted pulmonary epithelial barrier integrity. Despite limited overlap at the gene level, both network toxicology and transcriptomic analyses converged on the PI3K-AKT pathway as the key signaling axis. This study revealed the core regulatory role of the MDM2-p53 axis and its crosstalk with the PI3K-AKT signaling pathway in PPDs/6PPDQ-induced lung injury, providing new mechanistic insights for the prevention and intervention of respiratory diseases associated with environmental pollutants.",
+        "authors": [
+          "Zhao C",
+          "Zhang J",
+          "Wang X",
+          "Dong R",
+          "Xu X",
+          "Sun S",
+          "Guo Z",
+          "Cai Z",
+          "Yin D",
+          "Wang Q",
+          "Zhang H"
+        ],
+        "journal": "Ecotoxicol Environ Saf",
+        "publication_date": "2026 Sep 15",
+        "year": 2026,
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42735475/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 1,
+        "content_hash": "58b8f909545bb61849cda60046be00e05763b1c3d35704ec2b5d2b62c57fccc9",
+        "status": "fetched",
+        "classification": {
+          "area": "general_biology",
+          "experimental_hits": [
+            "experiment",
+            "in vivo",
+            "in vitro"
+          ],
+          "mechanism_hits": [
+            "mechanism",
+            "mechanistic",
+            "signaling",
+            "pathway",
+            "regulation",
+            "binding",
+            "degradation"
+          ],
+          "mechanism_score": 0.99,
+          "mechanistic_candidate": true,
+          "method": "transparent keyword screening; not a scientific quality judgement",
+          "review_or_commentary": false
+        },
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
+      },
+      {
+        "id": 38,
+        "source": "pubmed",
+        "source_id": "42812154",
+        "pmid": "42812154",
+        "doi": "10.3389/fonc.2026.1867524",
+        "pmcid": "PMC13619370",
+        "title": "Synergistic antitumor effect of HMGB2 targeting combined with MDM2 inhibitor in diffuse intrinsic pontine glioma therapy.",
+        "abstract": "Diffuse intrinsic pontine glioma (DIPG) is a brain malignancy in children with a dismal prognosis. The high mobility group box 2 (HMGB2) is a member of the HMGB family of chromatin-associated proteins, and is identified as a potential oncogene in various cancers. However, the effects of HMGB2 in DIPG remains unclear. In this study, we observed aberrant expression of HMGB2 in multiple cancer types, with its expression level being negatively correlated with clinical outcomes across pan-cancers. High expression of HMGB2 was determined in DIPG cells, but not in primary brainstem neural progenitor cells (PPCs). Knockdown of HMGB2 significantly inhibited the DIPG cell proliferation and induced cell apoptosis. Intriguingly, bulk RNA sequencing revealed that inhibition of HMGB2 upregulated p53 protein expression and enhanced the activity of p53-p21 axis. Combining HMGB2 inhibitor with a p53-MDM2 inhibitor RG7388 resulted in a synergistic suppression of DIPG cell growth and promoted cell apoptosis by activating the tumor suppressor p53 and p21 expressions in vitro. The animal studies demonstrated that the combination treatment significantly inhibited tumor growth and prolonged the survival of mice bearing orthotopic DIPG tumors. These findings demonstrate that HMGB2 acts as an oncogene in DIPG tumorigenesis, and targeting HMGB2 combined with MDM2 inhibitor provides a novel preclinical basis for the development of DIPG therapeutic strategies.",
+        "authors": [
+          "Zhang B",
+          "Deng Y",
+          "Xie L",
+          "Mai Y",
+          "Zhou H",
+          "Zhang L"
+        ],
+        "journal": "Front Oncol",
+        "publication_date": "2026",
+        "year": 2026,
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42812154/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 1,
+        "content_hash": "a87d3d8ff1dc215c80f72ecb7411b9a7c816d872603b93adfdbc7b3da7bc4ef6",
+        "status": "fetched",
+        "classification": {
+          "area": "oncology",
+          "experimental_hits": [
+            "knockdown",
+            "in vitro",
+            "mice"
+          ],
+          "mechanism_hits": [
+            "inhibition"
+          ],
+          "mechanism_score": 0.27,
+          "mechanistic_candidate": true,
+          "method": "transparent keyword screening; not a scientific quality judgement",
+          "review_or_commentary": false
+        },
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
+      },
+      {
+        "id": 37,
+        "source": "pubmed",
+        "source_id": "42857263",
+        "pmid": "42857263",
+        "doi": "10.3389/fphar.2026.1983201",
+        "pmcid": "PMC13650185",
+        "title": "Correction: Resveratrol targeting MDM2/P53/PUMA axis to inhibit colonocyte apoptosis in DSS-induced ulcerative colitis mice.",
+        "abstract": "[This corrects the article DOI: 10.3389/fphar.2025.1572906.].",
+        "authors": [
+          "Tang R",
+          "Jiang L",
+          "Ji Q",
+          "Kang P",
+          "Liu Y",
+          "Miao P",
+          "Xu X",
+          "Tang M"
+        ],
+        "journal": "Front Pharmacol",
+        "publication_date": "2026",
+        "year": 2026,
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42857263/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 1,
+        "content_hash": "cba5d877cb216116fae19106304ca163c7c227abe12f607277742a029f012202",
+        "status": "fetched",
+        "classification": {
+          "area": "general_biology",
+          "experimental_hits": [
+            "mice"
+          ],
+          "mechanism_hits": [],
+          "mechanism_score": 0.05,
+          "mechanistic_candidate": false,
+          "method": "transparent keyword screening; not a scientific quality judgement",
+          "review_or_commentary": false
+        },
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
+      },
+      {
+        "id": 36,
+        "source": "pubmed",
+        "source_id": "42781876",
+        "pmid": "42781876",
+        "doi": "10.1002/cbin.70213",
+        "pmcid": null,
+        "title": "IGK Suppresses Keloid Fibroblast Activation Through Modulation of MDM2 Expression and p53 Signaling.",
+        "abstract": "Keloids are intricate fibroproliferative disorders characterized by sustained fibroblast activation, excessive deposition of extracellular matrix, and dysregulated wound-healing responses. This study explored the therapeutic effects and underlying mechanisms of Isoginkgetin (IGK) in keloid fibroblasts (KFbs) and a human keloid xenograft model. Our findings indicated that MDM2 expression was elevated in clinical keloid specimens, and IGK treatment inhibited KFbs proliferation and migration while inducing cell cycle arrest and apoptosis. Mechanistically, IGK downregulated MDM2 expression at the transcriptional level and was associated with the modulation of the MDM2/p53 signaling axis. LiP-MS and molecular docking analyses identified eukaryotic translation elongation factor 1 alpha 1 (EEF1A1) as a potential IGK-associated protein, suggesting that EEF1A1 may play a role in IGK-mediated regulation of MDM2 expression. Moreover, transcriptomic analysis of xenograft tissues combined with serum multicytokine profiling demonstrated that IGK treatment modulated inflammation-associated signatures, including those related to TNF signaling pathways, within the xenograft model. In vivo, administration of IGK resulted in a reduction in volume, collagen deposition, and α-SMA expression in established human keloid xenografts. Taken together, these findings indicate that IGK exerts anti-keloid effects by modulating the MDM2/p53 signaling axis and inflammation-associated pathways, underscoring its potential as a therapeutic candidate for keloid treatment.",
+        "authors": [
+          "Ye Z",
+          "Liu F",
+          "Tang H",
+          "Wang X",
+          "Liu S",
+          "Ruan Q",
+          "Xu J",
+          "Dong M",
+          "Xie W",
+          "Zhang S"
+        ],
+        "journal": "Cell Biol Int",
+        "publication_date": "2026 Oct",
+        "year": 2026,
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42781876/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 1,
+        "content_hash": "ab1bb131ebb17100445c94890af5a1b9246260ef83c5c370235689bca299f27e",
+        "status": "fetched",
+        "classification": {
+          "area": "general_biology",
+          "experimental_hits": [
+            "in vivo"
+          ],
+          "mechanism_hits": [
+            "mechanism",
+            "mechanistic",
+            "signaling",
+            "pathway",
+            "activation",
+            "regulation"
+          ],
+          "mechanism_score": 0.77,
+          "mechanistic_candidate": true,
+          "method": "transparent keyword screening; not a scientific quality judgement",
+          "review_or_commentary": false
+        },
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
+      },
+      {
+        "id": 35,
+        "source": "pubmed",
+        "source_id": "42855468",
+        "pmid": "42855468",
+        "doi": "10.1038/s12276-026-01867-0",
+        "pmcid": "PMC13737185",
+        "title": "SLC4A9 deficiency is involved in Sjögren's syndrome and enamel defects through RPS27-triggered ribosomal stress.",
+        "abstract": "Xerostomia, a salivary gland disorder affecting up to 30% of adults, compromises oral homeostasis by reducing salivary flow and buffering capacity. Amelogenesis imperfecta is a hereditary condition characterized by defective enamel formation and mineralization, with a prevalence ranging from 1 in 700 to 1 in 14,000 children worldwide. Although xerostomia has been associated with increased susceptibility to dental caries and subsequent enamel damage, its relationship with amelogenesis imperfecta remains unclear, and no shared molecular pathway has been causally linked to both hyposalivation and enamel malformation. Notably, several Cl-/HCO3- exchangers regulate ion transport and pH homeostasis, thereby influencing salivary secretion as well as enamel maturation and mineralization, raising the possibility that these transporters may serve as a common molecular link between xerostomia and amelogenesis imperfecta. Here, we report the identification of SLC4A9, a Na+-dependent Cl-/HCO3- exchanger whose dysfunction simultaneously disrupts salivary secretion and enamel mineralization. Genetic analyses identified variations in the SLC4A9 gene, including missense mutations in three cases of amelogenesis imperfecta and copy number variations with reduced SLC4A9 expression in a patient with Sjögren's syndrome. Slc4a9 knockout mice exhibited dual pathological phenotypes, including salivary impairment with reduced secretion, female-predominant glandular inflammation and autoantibody production, as well as enamel malformation with delayed ameloblast differentiation. Mechanistically, SLC4A9 deficiency disrupted Cl-/pH homeostasis, leading to RPS27 upregulation and ribosomal stress, which in turn activated p53-dependent cell-cycle arrest and apoptosis in both glandular and enamel lineages. Treatment with the MDM2 antagonist Nutlin-3a reduced salivary inflammation, supporting the therapeutic potential of this pathway. Collectively, these findings suggest that xerostomia and amelogenesis imperfecta represent overlapping phenotypes driven by variations in the same gene and a shared mechanism of ribosomal stress-associated apoptosis, despite occurring in distinct tissues. This work highlights a unified diagnostic target and potential therapeutic strategy for restoring both salivary function and enamel integrity.",
+        "authors": [
+          "Ruan W",
+          "Dong J",
+          "Xu Y",
+          "Zhang Y",
+          "Zhu Y",
+          "Mao S",
+          "Liu Y",
+          "Duan X"
+        ],
+        "journal": "Exp Mol Med",
+        "publication_date": "2026 Oct",
+        "year": 2026,
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42855468/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 1,
+        "content_hash": "6fd6a88c4d4c03ca0d985f1ad51638c77bd1ad2bf868de726ca2ddd93311a6b5",
+        "status": "fetched",
+        "classification": {
+          "area": "immunology",
+          "experimental_hits": [
+            "knockout",
+            "mutation",
+            "mice"
+          ],
+          "mechanism_hits": [
+            "mechanism",
+            "mechanistic",
+            "pathway",
+            "regulation",
+            "homeostasis"
+          ],
+          "mechanism_score": 0.75,
+          "mechanistic_candidate": true,
+          "method": "transparent keyword screening; not a scientific quality judgement",
+          "review_or_commentary": false
+        },
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
+      },
+      {
+        "id": 34,
+        "source": "pubmed",
+        "source_id": "42839074",
+        "pmid": "42839074",
+        "doi": "10.1038/s41375-026-03163-2",
+        "pmcid": null,
+        "title": "KT-253, a highly potent and selective MDM2 protein degrader, eliminates malignant myelofibrosis stem/progenitor cells.",
+        "abstract": "Approximately 96% of myelofibrosis (MF) patients express wild-type (WT) p53. MF hematopoietic stem/progenitor cells (HSPCs) overexpress MDM2 that degrades WTp53, thereby supporting MF HSPC survival. Although MDM2 small-molecule inhibitors (SMIs) are clinically effective, their benefit is compromised by an inability to sufficiently deplete MF HSPCs. KT-253 degrades MDM2 and overcomes the p53-dependent feedback loop that restores MDM2 levels observed with the use of MDM2 SMIs such as AMG-232. We evaluated the effects of KT-253 using MPN cell lines, primary MF CD34+ cells, and a mouse xenograft model. KT-253 activity was correlated with activation of the p53 pathway and upregulation of p53 downstream genes, including p21, NOXA, and PUMA in WTp53 UKE-1 cells but not p53 mutant cells. KT-253 treatment induced apoptosis of primary MF CD34+ cells at a tenfold lower concentration than AMG-232 and prevented the upregulation of MDM2 seen with AMG-232. Low doses of KT-253 reduced total MF colony and JAK2V617F+ colony numbers to a far greater extent than log-higher doses of AMG-232 (60% and 71% versus 20% and 10%, respectively). Mouse xenograft studies indicated that KT-253 more effectively depleted JAK2V617F+ MF marrow-repopulating cells. These findings support the further clinical evaluation of MDM2 degraders for the treatment of MF patients.",
+        "authors": [
+          "Lu M",
+          "Xia L",
+          "Chutake Y",
+          "Dey J",
+          "Hoffman R"
+        ],
+        "journal": "Leukemia",
+        "publication_date": "2026 Oct 06",
+        "year": 2026,
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42839074/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 1,
+        "content_hash": "cee0046bbf22693b6ed8d906e128a329b615c6d02c792b51741ab80ba4b5ff13",
+        "status": "fetched",
+        "classification": {
+          "area": "immunology",
+          "experimental_hits": [
+            "cell line",
+            "mouse",
+            "patients"
+          ],
+          "mechanism_hits": [
+            "pathway",
+            "activation",
+            "feedback",
+            "regulation"
+          ],
+          "mechanism_score": 0.63,
+          "mechanistic_candidate": true,
+          "method": "transparent keyword screening; not a scientific quality judgement",
+          "review_or_commentary": false
+        },
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
+      },
+      {
+        "id": 33,
+        "source": "pubmed",
+        "source_id": "42844336",
+        "pmid": "42844336",
+        "doi": "10.1038/s41417-026-01089-6",
+        "pmcid": null,
+        "title": "RSL24D1 links ribosome biogenesis to p53 activation in melanoma.",
+        "abstract": "Melanoma cells exhibit elevated translation activity and rely on intact ribosomes to sustain their high protein synthesis demand. To support this process, efficient ribosome biogenesis is essential. RSL24D1 is a ribosome biogenesis factor required for late-stage maturation of the 60S ribosomal subunit. By ensuring correct ribosomal assembly, RSL24D1 supports global protein translation and maintains cellular homeostasis. Transcript and protein analyses revealed that RSL24D1 is upregulated in melanoma cells compared to normal human epidermal melanocytes. This overexpression correlates with reduced patient survival, suggesting an oncogenic role. Reduction of RSL24D1 expression impaired protein synthesis, decreased cell growth and resulted in the accumulation of unincorporated ribosomal proteins RPL5 and RPL11, which form the 5S RNP complex and inhibit the binding of MDM2 to p53. This inhibition stabilised p53 and activated downstream targets, including CDKN1A, resulting in G1 phase arrest and a senescence-like phenotype. These findings identify RSL24D1 as a critical component linking ribosome biogenesis to the p53 stress response. Targeting RSL24D1 creates a translational bottleneck, suppressing cell growth in p53 wild-type and p53-mutant cancer cells, highlighting it as a potential therapeutic target.",
+        "authors": [
+          "Stahl L",
+          "Staebler S",
+          "Bosserhoff AK"
+        ],
+        "journal": "Cancer Gene Ther",
+        "publication_date": "2026 Oct 07",
+        "year": 2026,
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42844336/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 1,
+        "content_hash": "23a9bf7956e52ef956b7a013a326b46379cf27fc75d52b5b6ccc17ec9b3098ac",
+        "status": "fetched",
+        "classification": {
+          "area": "oncology",
+          "experimental_hits": [],
+          "mechanism_hits": [
+            "activation",
+            "inhibition",
+            "binding",
+            "homeostasis"
+          ],
+          "mechanism_score": 0.48,
+          "mechanistic_candidate": true,
+          "method": "transparent keyword screening; not a scientific quality judgement",
+          "review_or_commentary": false
+        },
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
+      },
       {
         "id": 32,
         "source": "europepmc",
@@ -7185,14 +7527,14 @@
           "Rodrigues OA",
           "Strauss BE"
         ],
-        "journal": null,
-        "publication_date": "2026-09-21",
+        "journal": "Mol Cell Biochem",
+        "publication_date": "2026 Oct",
         "year": 2026,
-        "license": "cc by",
-        "url": "https://europepmc.org/article/MED/42766263",
-        "query_key": "p53_mdm2_europepmc",
-        "version": 1,
-        "content_hash": "88e87b562a84137d79091d4ac6cbeed31302880d60678fc287283987d1222d66",
+        "license": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42766263/",
+        "query_key": "p53_mdm2_feedback",
+        "version": 2,
+        "content_hash": "f4f8bffe28bce11790f94a3c270f17ec34a92c2054b0129d4c3b7a03c631c37e",
         "status": "fetched",
         "classification": {
           "area": "oncology",
@@ -7207,8 +7549,8 @@
           "method": "transparent keyword screening; not a scientific quality judgement",
           "review_or_commentary": true
         },
-        "fetched_at": "2026-12-18T07:18:18+00:00",
-        "updated_at": "2026-12-18T07:18:18+00:00"
+        "fetched_at": "2026-12-18T07:47:58+00:00",
+        "updated_at": "2026-12-18T07:47:58+00:00"
       },
       {
         "id": 18,
@@ -9276,6 +9618,248 @@
   "activity": {
     "items": [
       {
+        "id": 72,
+        "ts": "2026-12-18T07:48:16+00:00",
+        "kind": "theory.completed",
+        "message": "discovery cycle evaluated 7 candidate(s); 1 new",
+        "data": {
+          "generated": 7,
+          "new_candidates": 1,
+          "status_counts": {
+            "Conditional": 7
+          }
+        }
+      },
+      {
+        "id": 71,
+        "ts": "2026-12-18T07:48:16+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 39: extracted 0 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 0,
+          "claims_matched": 0,
+          "paper_id": 39,
+          "reason": "no unambiguous active-voice relation matched",
+          "sentences_scanned": 8,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 70,
+        "ts": "2026-12-18T07:48:15+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 38: extracted 0 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 0,
+          "claims_matched": 0,
+          "paper_id": 38,
+          "reason": "no unambiguous active-voice relation matched",
+          "sentences_scanned": 10,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 69,
+        "ts": "2026-12-18T07:48:14+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 37: extracted 0 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 0,
+          "claims_matched": 0,
+          "paper_id": 37,
+          "reason": "no unambiguous active-voice relation matched",
+          "sentences_scanned": 1,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 68,
+        "ts": "2026-12-18T07:48:14+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 19: extracted 0 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 0,
+          "claims_matched": 0,
+          "paper_id": 19,
+          "reason": "no unambiguous active-voice relation matched",
+          "sentences_scanned": 7,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 67,
+        "ts": "2026-12-18T07:48:13+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 36: extracted 1 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 1,
+          "claims_matched": 1,
+          "paper_id": 36,
+          "reason": "completed",
+          "sentences_scanned": 8,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 66,
+        "ts": "2026-12-18T07:48:13+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 35: extracted 0 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 0,
+          "claims_matched": 0,
+          "paper_id": 35,
+          "reason": "no unambiguous active-voice relation matched",
+          "sentences_scanned": 11,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 65,
+        "ts": "2026-12-18T07:48:12+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 34: extracted 0 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 0,
+          "claims_matched": 0,
+          "paper_id": 34,
+          "reason": "no unambiguous active-voice relation matched",
+          "sentences_scanned": 10,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 64,
+        "ts": "2026-12-18T07:48:12+00:00",
+        "kind": "extraction.completed",
+        "message": "paper 33: extracted 0 new traceable abstract-level claim(s)",
+        "data": {
+          "claims_created": 0,
+          "claims_matched": 0,
+          "paper_id": 33,
+          "reason": "no unambiguous active-voice relation matched",
+          "sentences_scanned": 10,
+          "skipped_ambiguous_context": 0
+        }
+      },
+      {
+        "id": 63,
+        "ts": "2026-12-18T07:48:11+00:00",
+        "kind": "crawl.completed",
+        "message": "p53_mdm2_feedback: fetched 8, new 7",
+        "data": {
+          "created": 7,
+          "cursor": {
+            "count": 3236,
+            "page_retstart": 16,
+            "page_size": 8,
+            "retstart": 24
+          },
+          "duplicates": 0,
+          "fetched": 8,
+          "mechanistic_candidates": 6,
+          "query_key": "p53_mdm2_feedback",
+          "source": "pubmed",
+          "total_available": 3236,
+          "updated": 1
+        }
+      },
+      {
+        "id": 62,
+        "ts": "2026-12-18T07:45:02+00:00",
+        "kind": "theory.completed",
+        "message": "discovery cycle evaluated 6 candidate(s); 0 new",
+        "data": {
+          "generated": 6,
+          "new_candidates": 0,
+          "status_counts": {
+            "Conditional": 6
+          }
+        }
+      },
+      {
+        "id": 61,
+        "ts": "2026-12-18T07:40:05+00:00",
+        "kind": "theory.completed",
+        "message": "discovery cycle evaluated 6 candidate(s); 0 new",
+        "data": {
+          "generated": 6,
+          "new_candidates": 0,
+          "status_counts": {
+            "Conditional": 6
+          }
+        }
+      },
+      {
+        "id": 60,
+        "ts": "2026-12-18T07:35:35+00:00",
+        "kind": "theory.completed",
+        "message": "discovery cycle evaluated 6 candidate(s); 0 new",
+        "data": {
+          "generated": 6,
+          "new_candidates": 0,
+          "status_counts": {
+            "Conditional": 6
+          }
+        }
+      },
+      {
+        "id": 59,
+        "ts": "2026-12-18T07:35:29+00:00",
+        "kind": "worker.started",
+        "message": "continuous discovery worker started",
+        "data": {
+          "worker_id": "ubuntu-System-Product-Name-3386403"
+        }
+      },
+      {
+        "id": 58,
+        "ts": "2026-12-18T07:35:29+00:00",
+        "kind": "service.bootstrap",
+        "message": "workspace initialised from public sources",
+        "data": {
+          "curated_axioms_added": 0,
+          "recovered_jobs": 0,
+          "source_theorems_registered": 93
+        }
+      },
+      {
+        "id": 57,
+        "ts": "2026-12-18T07:34:50+00:00",
+        "kind": "worker.stopped",
+        "message": "continuous discovery worker stopped",
+        "data": {
+          "signal": "SIGTERM",
+          "worker_id": "ubuntu-System-Product-Name-3351309"
+        }
+      },
+      {
+        "id": 56,
+        "ts": "2026-12-18T07:30:02+00:00",
+        "kind": "theory.completed",
+        "message": "discovery cycle evaluated 6 candidate(s); 0 new",
+        "data": {
+          "generated": 6,
+          "new_candidates": 0,
+          "status_counts": {
+            "Conditional": 6
+          }
+        }
+      },
+      {
+        "id": 55,
+        "ts": "2026-12-18T07:25:01+00:00",
+        "kind": "theory.completed",
+        "message": "discovery cycle evaluated 6 candidate(s); 0 new",
+        "data": {
+          "generated": 6,
+          "new_candidates": 0,
+          "status_counts": {
+            "Conditional": 6
+          }
+        }
+      },
+      {
         "id": 54,
         "ts": "2026-12-18T07:21:37+00:00",
         "kind": "review.approved",
@@ -10040,5 +10624,5 @@
       }
     ]
   },
-  "fetched_at": "2026-12-18T07:23:26+00:00"
+  "fetched_at": "2026-12-18T07:49:23+00:00"
 }
