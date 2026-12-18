@@ -1,6 +1,6 @@
 """Reasoning layer: Lean verification, constraint search, and the two independent statuses."""
 
-from .lean import STANDARD_AXIOMS, LeanResult, LeanRunner, try_tactics
+from .lean import STANDARD_AXIOMS, LeanResult, LeanRunner, parse_axiom_report, try_tactics
 from .smt import (
     CounterModel,
     GateFamily,
@@ -40,6 +40,7 @@ __all__ = [
     "gate_variables",
     "mediation_variables",
     "parallel_variables",
+    "parse_axiom_report",
     "solve",
     "threshold_gate_variables",
     "try_tactics",

@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import urllib.request
 from pathlib import Path
 from typing import Optional, Sequence
 
@@ -496,6 +497,134 @@ def cmd_export(args: argparse.Namespace) -> int:
     return 0
 
 
+# ---------------------------------------------------------------------- continuous service
+
+
+def cmd_worker(args: argparse.Namespace) -> int:
+    from .knowledge.crawler import DEFAULT_QUERIES
+    from .knowledge.store import KnowledgeStore
+    from .knowledge.worker import KnowledgeWorker, WorkerConfig
+
+    store = KnowledgeStore(args.db)
+    config = WorkerConfig(
+        project_dir=args.project,
+        evidence_dir=args.evidence,
+        queries=() if args.disable_crawler else DEFAULT_QUERIES,
+        lean_host=args.host,
+        remote_project_dir=args.remote_project,
+        lean_timeout=args.timeout,
+        poll_seconds=args.poll,
+        theory_interval_seconds=args.theory_interval,
+    )
+    worker = KnowledgeWorker(store, config)
+    if args.once:
+        bootstrap = worker.bootstrap()
+        processed = worker.run_until_idle(max_jobs=args.max_jobs)
+        print(json.dumps({"bootstrap": bootstrap, "processed": processed}, indent=2, ensure_ascii=False, default=str))
+        return 0
+    worker.run_forever()
+    return 0
+
+
+def cmd_api(args: argparse.Namespace) -> int:
+    try:
+        import uvicorn
+    except ImportError as exc:  # pragma: no cover - depends on optional install
+        print("error: install the 'server' extra to run the read-only API", file=sys.stderr)
+        return 2
+    from .knowledge.store import KnowledgeStore
+    from .server import create_app
+
+    app = create_app(KnowledgeStore(args.db))
+    uvicorn.run(app, host=args.host, port=args.port, log_level="info")
+    return 0
+
+
+def cmd_status(args: argparse.Namespace) -> int:
+    from .knowledge.store import KnowledgeStore
+
+    store = KnowledgeStore(args.db)
+    payload = {
+        "counts": store.counts(),
+        "jobs": store.job_counts(),
+        "workers": store.list_workers(),
+        "crawl": store.crawl_states(),
+        "last_events": store.recent_events(limit=args.limit, public_only=True),
+    }
+    if args.json:
+        print(json.dumps(payload, indent=2, ensure_ascii=False))
+        return 0
+    print(f"database: {args.db}")
+    for key, value in payload["counts"].items():
+        print(f"  {key}: {value}")
+    print("jobs: " + ", ".join(f"{key}={value}" for key, value in payload["jobs"].items()))
+    for worker in payload["workers"]:
+        print(f"worker {worker['worker_id']}: {worker['status']} last_seen={worker['last_seen']}")
+    return 0
+
+
+def cmd_review(args: argparse.Namespace) -> int:
+    from .knowledge.store import KnowledgeStore
+
+    store = KnowledgeStore(args.db)
+    candidate = store.get_candidate(args.candidate)
+    if candidate is None:
+        print(f"error: candidate {args.candidate!r} not found", file=sys.stderr)
+        return 2
+    visibility = "public" if args.public else "private"
+    store.review_candidate(args.candidate, visibility=visibility, note=args.note, review_status=args.status)
+    if visibility == "public":
+        store.upsert_knowledge_item(
+            {
+                "id": "AX-PRED-" + candidate["id"],
+                "layer": "biological_predictions",
+                "name": candidate["statement"],
+                "statement": candidate["statement"],
+                "scope": {"pattern": candidate["pattern_id"], "evidence": candidate["evidence"], "bridges": candidate["bridges"]},
+                "assumptions": candidate["assumptions"],
+                "evidence": candidate["evidence"],
+                "uncertainty": f"Empirical status: {candidate['empirical_status']}. Formal status: {candidate['proof_status']}. {args.note}",
+                "status": "approved_candidate",
+                "origin": "workspace_candidate",
+                "visibility": "public",
+                "details": {"candidate_id": candidate["id"], "formal_statement": candidate["formal_statement"], "lean_theorem": candidate["lean_theorem"], "reviewed_note": args.note},
+            }
+        )
+    store.log_event("review.completed", f"candidate {args.candidate} visibility set to {visibility}", {"candidate_id": args.candidate, "visibility": visibility}, visibility="private")
+    print(f"{args.candidate}: visibility={visibility}, review_status={args.status}")
+    return 0
+
+
+def cmd_snapshot(args: argparse.Namespace) -> int:
+    """Fetch a read-only snapshot from a genuinely running API (never fabricate data)."""
+
+    base = args.api_url.rstrip("/")
+    endpoints = {
+        "overview": "/api/overview",
+        "theorems": "/api/theorems?limit=500",
+        "axioms": "/api/axioms",
+        "candidates": "/api/candidates?limit=200",
+        "conjectures": "/api/conjectures?limit=200",
+        "papers": "/api/papers?limit=50",
+        "claims": "/api/claims?limit=200",
+        "graph": "/api/graph",
+        "activity": "/api/activity?limit=80",
+    }
+    snapshot: dict[str, object] = {"snapshot_format": 1, "source_api": base}
+    for key, endpoint in endpoints.items():
+        try:
+            with urllib.request.urlopen(base + endpoint, timeout=20) as response:
+                snapshot[key] = json.loads(response.read().decode("utf-8"))
+        except Exception as exc:
+            print(f"error: failed to fetch {endpoint}: {exc}", file=sys.stderr)
+            return 2
+    snapshot["fetched_at"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(timespec="seconds")
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"wrote {args.out} from live API {base}")
+    return 0
+
+
 # ---------------------------------------------------------------------- parser
 
 
@@ -562,6 +691,47 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--top", type=int, default=0, help="export only the first N results")
     p.add_argument("--out", type=Path, default=None, help="write to this path")
     p.set_defaults(func=cmd_export)
+
+    p = sub.add_parser("worker", help="run the persistent crawling/discovery worker")
+    p.add_argument("--db", type=Path, required=True, help="durable workspace SQLite path")
+    p.add_argument("--evidence", type=Path, default=Path("evidence"))
+    p.add_argument("--project", type=Path, default=Path("."))
+    p.add_argument("--host", default=None, help="run Lean over ssh instead of locally")
+    p.add_argument("--remote-project", default=None)
+    p.add_argument("--timeout", type=int, default=900)
+    p.add_argument("--poll", type=float, default=3.0)
+    p.add_argument("--theory-interval", type=int, default=300)
+    p.add_argument("--disable-crawler", action="store_true")
+    p.add_argument("--once", action="store_true", help="bootstrap and drain due jobs, then exit")
+    p.add_argument("--max-jobs", type=int, default=100)
+    p.set_defaults(func=cmd_worker)
+
+    p = sub.add_parser("api", help="serve the read-only FastAPI surface")
+    p.add_argument("--db", type=Path, required=True)
+    p.add_argument("--host", default="127.0.0.1")
+    p.add_argument("--port", type=int, default=8787)
+    p.set_defaults(func=cmd_api)
+
+    p = sub.add_parser("status", help="inspect workspace counts and worker heartbeat")
+    p.add_argument("--db", type=Path, required=True)
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--limit", type=int, default=10)
+    p.set_defaults(func=cmd_status)
+
+    p = sub.add_parser("review", help="explicitly publish or hold a workspace candidate")
+    p.add_argument("--db", type=Path, required=True)
+    p.add_argument("--candidate", required=True)
+    visibility = p.add_mutually_exclusive_group(required=True)
+    visibility.add_argument("--public", action="store_true")
+    visibility.add_argument("--private", action="store_true")
+    p.add_argument("--status", default="reviewed")
+    p.add_argument("--note", required=True)
+    p.set_defaults(func=cmd_review)
+
+    p = sub.add_parser("snapshot", help="capture read-only JSON from a running API")
+    p.add_argument("--api-url", default="http://127.0.0.1:8787")
+    p.add_argument("--out", type=Path, required=True)
+    p.set_defaults(func=cmd_snapshot)
 
     return parser
 

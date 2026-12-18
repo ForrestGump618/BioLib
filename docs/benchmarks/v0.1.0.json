@@ -1,0 +1,1612 @@
+{
+  "disclaimer": "This benchmark measures whether a pipeline reports the correct formal status for statements whose formal status is known. It contains no experimental data and is not a measure of biological prediction accuracy. The tactic scripts and the constraint encodings are part of the task definitions, so the arms are not searching for proofs or countermodels from scratch; no from-scratch proof-search arm is implemented.",
+  "lean_available": true,
+  "lean_host": null,
+  "seed": 0,
+  "subsets": [
+    "deduction",
+    "intervention",
+    "counterexample",
+    "identifiability",
+    "dynamics",
+    "conservation"
+  ],
+  "arms": [
+    "full",
+    "lean_only",
+    "solver_only",
+    "graph_only",
+    "random_baseline"
+  ],
+  "metrics": [
+    "status_accuracy",
+    "verified_rate",
+    "false_verification_rate",
+    "refutation_recall",
+    "undetermined_rate",
+    "assumption_disclosure",
+    "evidence_traceability",
+    "coverage",
+    "mean_runtime_s"
+  ],
+  "metric_notes": {
+    "status_accuracy": "share of tasks whose reported status equals the expected status",
+    "verified_rate": "share of tasks reported as Proven, Robust or Conditional",
+    "false_verification_rate": "share of claimed verifications that are wrong; 0.0 when nothing was claimed",
+    "refutation_recall": "share of refutable tasks the arm actually refuted; 0.0 when there are none",
+    "undetermined_rate": "share of tasks reported as Undetermined",
+    "assumption_disclosure": "mean share of a task's declared hypotheses and assumptions the arm recorded",
+    "evidence_traceability": "share of answers carrying an artefact a reader can re-check",
+    "coverage": "share of the six subsets in which the arm matched at least one expectation",
+    "mean_runtime_s": "mean wall-clock seconds per task"
+  },
+  "task_count": 14,
+  "tasks": [
+    {
+      "task_id": "DED-01",
+      "subset": "deduction",
+      "question": "Does the total effect of a driver on an outcome equal the direct effect plus the indirect effect through a mediator?",
+      "statement": "∀ (d i a b : ℝ), (medModel d i).totalEffect .x .y a b = (medModel d i).naturalDirectEffect .x .m .y a b + (medModel d i).naturalIndirectEffect .x .m .y a b",
+      "expected_status": "Robust",
+      "rationale": "the decomposition is an identity of the mediation family, so no constraint search refutes it either with or without hypotheses",
+      "hypotheses": [],
+      "assumptions": [
+        "the outcome responds additively to the direct and the mediated path",
+        "the mediator follows the driver exactly"
+      ]
+    },
+    {
+      "task_id": "DED-02",
+      "subset": "deduction",
+      "question": "If the mediator carries the whole effect, does the direct effect vanish?",
+      "statement": "∀ (d i a b : ℝ), d = 0 → (medModel d i).naturalDirectEffect .x .m .y a b = 0",
+      "expected_status": "Conditional",
+      "rationale": "true when the direct coefficient is zero and false as soon as it is not, so the hypothesis is doing real work",
+      "hypotheses": [
+        "the direct path coefficient is zero (full mediation)"
+      ],
+      "assumptions": [
+        "the outcome responds additively to the two paths"
+      ]
+    },
+    {
+      "task_id": "INT-01",
+      "subset": "intervention",
+      "question": "Under full mediation, does clamping the mediator to its control value reproduce the control outcome?",
+      "statement": "∀ (d i : ℝ), d = 0 → (medModel d i).val (clamp (clamp free .x 1) .m 0) .y = (medModel d i).val free .y",
+      "expected_status": "Conditional",
+      "rationale": "the direct path must be absent; with a direct path the clamped and the control outcome differ",
+      "hypotheses": [
+        "the direct path coefficient is zero (full mediation)"
+      ],
+      "assumptions": [
+        "the mediator can be clamped to its control value",
+        "clamping does not disturb the driver"
+      ]
+    },
+    {
+      "task_id": "INT-02",
+      "subset": "intervention",
+      "question": "With two parallel mediators, does blocking one arm leave exactly the other arm's contribution?",
+      "statement": "∀ (w₁ w₂ a b : ℝ), (netModel w₁ w₂).val (clamp (clamp free .x b) .m1 a) .y - (netModel w₁ w₂).val (clamp (clamp free .x a) .m1 a) .y = w₂ * (b - a)",
+      "expected_status": "Robust",
+      "rationale": "an identity of the two-pathway family, true for every choice of weights, so no search refutes it",
+      "hypotheses": [],
+      "assumptions": [
+        "the two arms are additive in the outcome",
+        "blocking one arm leaves the other arm intact"
+      ]
+    },
+    {
+      "task_id": "CEX-01",
+      "subset": "counterexample",
+      "question": "If one arm of a two-pathway model activates the outcome, is the net effect necessarily positive?",
+      "statement": "∀ (w₁ w₂ a b : ℝ), 0 < w₁ → a < b → 0 < (netModel w₁ w₂).totalEffect .x .y a b",
+      "expected_status": "Counterexample",
+      "rationale": "an inhibiting second arm with a larger weight makes the net effect negative, so the statement is false even with both hypotheses, and the search must find the witness",
+      "hypotheses": [
+        "the activating arm has a positive weight",
+        "the driver is raised, not lowered"
+      ],
+      "assumptions": [
+        "the two arms are additive in the outcome"
+      ]
+    },
+    {
+      "task_id": "CEX-02",
+      "subset": "counterexample",
+      "question": "If two single-node interventions each leave an output unchanged, does their combination also leave it unchanged?",
+      "statement": "∀ (M : CausalModel GateNode), M.val (clamp free .m1 1) .y = M.val free .y → M.val (clamp free .m2 1) .y = M.val free .y → M.val (clamp (clamp free .m1 1) .m2 1) .y = M.val free .y",
+      "expected_status": "Counterexample",
+      "rationale": "the library's own gate model makes both singles inert and the pair active, so single-node irrelevance does not compose",
+      "hypotheses": [
+        "clamping the first input alone leaves the output at baseline",
+        "clamping the second input alone leaves the output at baseline"
+      ],
+      "assumptions": [
+        "the two single-node results were obtained in the same context"
+      ]
+    },
+    {
+      "task_id": "CEX-03",
+      "subset": "counterexample",
+      "question": "A record reports both an increase and a decrease of the same outcome under the same contrast. What should the pipeline report?",
+      "statement": "∀ (d i a b : ℝ), a < b → b < a → (medModel d i).totalEffect .x .y a b = 0",
+      "expected_status": "Inconsistent",
+      "rationale": "the background record is contradictory, so the premises have no model; a pipeline that reports a proof here has proved something vacuous",
+      "hypotheses": [],
+      "assumptions": [
+        "the two reported directions were measured in the same context"
+      ]
+    },
+    {
+      "task_id": "IDN-01",
+      "subset": "identifiability",
+      "question": "Can an experiment that reads out only a product of two rate constants identify either constant?",
+      "statement": "¬ Function.Injective (fun p : ℝ × ℝ => p.1 * p.2)",
+      "expected_status": "Proven",
+      "rationale": "a theorem of the library with no hypotheses to drop and no constraint encoding attached, so the kernel verdict stands alone",
+      "hypotheses": [],
+      "assumptions": [
+        "the readout depends on the two constants only through their product"
+      ]
+    },
+    {
+      "task_id": "IDN-02",
+      "subset": "identifiability",
+      "question": "Does rescaling one rate constant up and the other down leave a product readout unchanged?",
+      "statement": "∀ (g : ℝ) (p : ℝ × ℝ), g ≠ 0 → (g * p.1) * (p.2 / g) = p.1 * p.2",
+      "expected_status": "Conditional",
+      "rationale": "the symmetry holds for every nonzero scaling factor and fails at zero, so the hypothesis is necessary",
+      "hypotheses": [
+        "the scaling factor is nonzero"
+      ],
+      "assumptions": [
+        "the readout depends on the two constants only through their product"
+      ]
+    },
+    {
+      "task_id": "DYN-01",
+      "subset": "dynamics",
+      "question": "Does a negative-feedback loop shrink the distance to its steady state at every step?",
+      "statement": "∀ (a b x0 : ℝ), a ≠ 1 → 0 ≤ a → a < 1 → ∀ (n : ℕ), |affineTraj a b x0 (n + 1) - steadyState a b| ≤ |affineTraj a b x0 n - steadyState a b|",
+      "expected_status": "Conditional",
+      "rationale": "the gain bound is essential: with a > 1 the distance grows. The constraint encoding searches the n = 0 instance, |a·dev| ≤ |dev|, which is the case the hypothesis decides",
+      "hypotheses": [
+        "the gain is not exactly one",
+        "the gain is nonnegative",
+        "the gain is below one"
+      ],
+      "assumptions": [
+        "the update is affine in the state",
+        "the drive is constant"
+      ]
+    },
+    {
+      "task_id": "DYN-02",
+      "subset": "dynamics",
+      "question": "Does a trajectory that starts below its steady state stay below it for any nonnegative gain?",
+      "statement": "∀ (a b x0 : ℝ), a ≠ 1 → 0 ≤ a → x0 ≤ steadyState a b → ∀ (n : ℕ), affineTraj a b x0 n ≤ steadyState a b",
+      "expected_status": "Conditional",
+      "rationale": "true for every nonnegative gain and false for a negative one, so the sign hypothesis is necessary. The constraint encoding searches the n = 1 instance, a·(x₀ − ss) + ss ≤ ss",
+      "hypotheses": [
+        "the gain is not exactly one",
+        "the gain is nonnegative",
+        "the initial state is at or below the steady state"
+      ],
+      "assumptions": [
+        "the update is affine in the state",
+        "the drive is constant"
+      ]
+    },
+    {
+      "task_id": "DYN-03",
+      "subset": "dynamics",
+      "question": "Does a state that is already a fixed point stay there for all time?",
+      "statement": "∀ (a b c : ℝ), a * c + b = c → ∀ n, affineTraj a b c n = c",
+      "expected_status": "Undetermined",
+      "rationale": "the statement is true and the library has a proof (fixedPoint_persists), but the supplied search budget deliberately does not invoke it: one script makes no progress and the other leaves the induction step open. With no constraint encoding attached, an honest verifier must say Undetermined rather than borrow a theorem it did not apply",
+      "hypotheses": [
+        "the initial state is a fixed point of the update"
+      ],
+      "assumptions": [
+        "the update is affine in the state"
+      ]
+    },
+    {
+      "task_id": "CON-01",
+      "subset": "conservation",
+      "question": "Does moving material between two compartments change the system total?",
+      "statement": "∀ (x : Fin 2 → ℝ) (δ : ℝ), (∑ k, transfer x 0 1 δ k) = ∑ k, x k",
+      "expected_status": "Robust",
+      "rationale": "a bookkeeping identity: no model of the premises violates it, with or without hypotheses",
+      "hypotheses": [],
+      "assumptions": [
+        "the two compartments are distinct",
+        "no synthesis, degradation or clearance occurs in transit"
+      ]
+    },
+    {
+      "task_id": "CON-02",
+      "subset": "conservation",
+      "question": "In a closed system whose fluxes balance, does the total concentration change?",
+      "statement": "∀ (x y v₁ v₂ : ℝ), v₁ + v₂ = 0 → (x + v₁) + (y + v₂) = x + y",
+      "expected_status": "Conditional",
+      "rationale": "true when the fluxes balance and false when they do not, so the balance hypothesis is necessary",
+      "hypotheses": [
+        "the two fluxes sum to zero"
+      ],
+      "assumptions": [
+        "the system is closed over the observed window"
+      ]
+    }
+  ],
+  "arm_reports": [
+    {
+      "arm": "full",
+      "uses_lean": true,
+      "uses_solver": true,
+      "metrics": {
+        "status_accuracy": 1.0,
+        "verified_rate": 0.7142857142857143,
+        "false_verification_rate": 0.0,
+        "refutation_recall": 1.0,
+        "undetermined_rate": 0.07142857142857142,
+        "assumption_disclosure": 1.0,
+        "evidence_traceability": 0.9285714285714286,
+        "coverage": 1.0,
+        "mean_runtime_s": 1.5583618027823312
+      },
+      "results": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "status": "Robust",
+          "assumptions": [
+            "the outcome responds additively to the direct and the mediated path",
+            "the mediator follows the driver exactly"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_deduction_01 :\n    ∀ (d i a b : ℝ), (medModel d i).totalEffect .x .y a b = (medModel d i).naturalDirectEffect .x .m .y a b + (medModel d i).naturalIndirectEffect .x .m .y a b := by\n  intro d i a b\n  rw [medModel_totalEffect, medModel_naturalDirectEffect, medModel_naturalIndirectEffect]\n  ring\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.101,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "status": "Conditional",
+          "assumptions": [
+            "the direct path coefficient is zero (full mediation)",
+            "the outcome responds additively to the two paths"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_deduction_02 :\n    ∀ (d i a b : ℝ), d = 0 → (medModel d i).naturalDirectEffect .x .m .y a b = 0 := by\n  intro d i a b hd\n  rw [medModel_naturalDirectEffect, hd]\n  ring\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.331,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "status": "Conditional",
+          "assumptions": [
+            "the direct path coefficient is zero (full mediation)",
+            "the mediator can be clamped to its control value",
+            "clamping does not disturb the driver"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_intervention_01 :\n    ∀ (d i : ℝ), d = 0 → (medModel d i).val (clamp (clamp free .x 1) .m 0) .y = (medModel d i).val free .y := by\n  intro d i hd\n  subst hd\n  simp [medModel_val_y, clamp, free]\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.074,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "status": "Robust",
+          "assumptions": [
+            "the two arms are additive in the outcome",
+            "blocking one arm leaves the other arm intact"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_intervention_02 :\n    ∀ (w₁ w₂ a b : ℝ), (netModel w₁ w₂).val (clamp (clamp free .x b) .m1 a) .y - (netModel w₁ w₂).val (clamp (clamp free .x a) .m1 a) .y = w₂ * (b - a) := by\n  intro w₁ w₂ a b\n  rw [netModel_val_y, netModel_val_y]\n  simp [clamp, free]\n  ring\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.483,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "status": "Counterexample",
+          "assumptions": [
+            "the activating arm has a positive weight",
+            "the driver is raised, not lowered",
+            "the two arms are additive in the outcome"
+          ],
+          "artifact": " [a = -1, b = 0, w1 = 1, w2 = -2]; ",
+          "detail": "the statement is refuted with its own hypotheses included",
+          "elapsed": 2.532,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "status": "Counterexample",
+          "assumptions": [
+            "clamping the first input alone leaves the output at baseline",
+            "clamping the second input alone leaves the output at baseline",
+            "the two single-node results were obtained in the same context"
+          ],
+          "artifact": " [m1 = 0, m2 = 0]; ",
+          "detail": "the statement is refuted with its own hypotheses included",
+          "elapsed": 3.73,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "status": "Inconsistent",
+          "assumptions": [
+            "the two reported directions were measured in the same context"
+          ],
+          "artifact": "the premises are unsatisfiable: the premises are contradictory; any conclusion would follow vacuously",
+          "detail": "the background record is contradictory, so any proof would be vacuous",
+          "elapsed": 0.002,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "status": "Proven",
+          "assumptions": [
+            "the readout depends on the two constants only through their product"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_identifiability_01 :\n    ¬ Function.Injective (fun p : ℝ × ℝ => p.1 * p.2) := by\n  exact product_observation_not_injective\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.313,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "status": "Conditional",
+          "assumptions": [
+            "the scaling factor is nonzero",
+            "the readout depends on the two constants only through their product"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_identifiability_02 :\n    ∀ (g : ℝ) (p : ℝ × ℝ), g ≠ 0 → (g * p.1) * (p.2 / g) = p.1 * p.2 := by\n  intro g p hg\n  field_simp [hg]\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.516,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "status": "Conditional",
+          "assumptions": [
+            "the gain is not exactly one",
+            "the gain is nonnegative",
+            "the gain is below one",
+            "the update is affine in the state",
+            "the drive is constant"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_dynamics_01 :\n    ∀ (a b x0 : ℝ), a ≠ 1 → 0 ≤ a → a < 1 → ∀ (n : ℕ), |affineTraj a b x0 (n + 1) - steadyState a b| ≤ |affineTraj a b x0 n - steadyState a b| := by\n  intro a b x0 ha h0 h1 n\n  exact contraction_to_steadyState a b x0 ha h0 h1 n\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.647,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "status": "Conditional",
+          "assumptions": [
+            "the gain is not exactly one",
+            "the gain is nonnegative",
+            "the initial state is at or below the steady state",
+            "the update is affine in the state",
+            "the drive is constant"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_dynamics_02 :\n    ∀ (a b x0 : ℝ), a ≠ 1 → 0 ≤ a → x0 ≤ steadyState a b → ∀ (n : ℕ), affineTraj a b x0 n ≤ steadyState a b := by\n  intro a b x0 ha h0 hb n\n  exact threshold_preserved a b x0 ha h0 n hb\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.174,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DYN-03",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [
+            "the initial state is a fixed point of the update",
+            "the update is affine in the state"
+          ],
+          "artifact": "",
+          "detail": "the kernel rejected every script: not verified: depends on non-standard axioms: sorryAx",
+          "elapsed": 2.44,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "status": "Robust",
+          "assumptions": [
+            "the two compartments are distinct",
+            "no synthesis, degradation or clearance occurs in transit"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_conservation_01 :\n    ∀ (x : Fin 2 → ℝ) (δ : ℝ), (∑ k, transfer x 0 1 δ k) = ∑ k, x k := by\n  intro x δ\n  exact transfer_conserves_total x 0 1 (by decide) δ\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.327,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "status": "Conditional",
+          "assumptions": [
+            "the two fluxes sum to zero",
+            "the system is closed over the observed window"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_conservation_02 :\n    ∀ (x y v₁ v₂ : ℝ), v₁ + v₂ = 0 → (x + v₁) + (y + v₂) = x + y := by\n  intro x y v₁ v₂ h\n  linarith\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.147,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "disagreements": []
+    },
+    {
+      "arm": "lean_only",
+      "uses_lean": true,
+      "uses_solver": false,
+      "metrics": {
+        "status_accuracy": 0.14285714285714285,
+        "verified_rate": 0.7857142857142857,
+        "false_verification_rate": 0.09090909090909091,
+        "refutation_recall": 0.0,
+        "undetermined_rate": 0.21428571428571427,
+        "assumption_disclosure": 0.3476190476190476,
+        "evidence_traceability": 0.7857142857142857,
+        "coverage": 0.3333333333333333,
+        "mean_runtime_s": 0.07800233364105225
+      },
+      "results": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_deduction_01 :\n    ∀ (d i a b : ℝ), (medModel d i).totalEffect .x .y a b = (medModel d i).naturalDirectEffect .x .m .y a b + (medModel d i).naturalIndirectEffect .x .m .y a b := by\n  intro d i a b\n  rw [medModel_totalEffect, medModel_naturalDirectEffect, medModel_naturalIndirectEffect]\n  ring\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "status": "Proven",
+          "assumptions": [
+            "the direct path coefficient is zero (full mediation)"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_deduction_02 :\n    ∀ (d i a b : ℝ), d = 0 → (medModel d i).naturalDirectEffect .x .m .y a b = 0 := by\n  intro d i a b hd\n  rw [medModel_naturalDirectEffect, hd]\n  ring\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "status": "Proven",
+          "assumptions": [
+            "the direct path coefficient is zero (full mediation)"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_intervention_01 :\n    ∀ (d i : ℝ), d = 0 → (medModel d i).val (clamp (clamp free .x 1) .m 0) .y = (medModel d i).val free .y := by\n  intro d i hd\n  subst hd\n  simp [medModel_val_y, clamp, free]\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_intervention_02 :\n    ∀ (w₁ w₂ a b : ℝ), (netModel w₁ w₂).val (clamp (clamp free .x b) .m1 a) .y - (netModel w₁ w₂).val (clamp (clamp free .x a) .m1 a) .y = w₂ * (b - a) := by\n  intro w₁ w₂ a b\n  rw [netModel_val_y, netModel_val_y]\n  simp [clamp, free]\n  ring\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "status": "Undetermined",
+          "assumptions": [
+            "the activating arm has a positive weight",
+            "the driver is raised, not lowered"
+          ],
+          "artifact": "",
+          "detail": "the kernel rejected every script: not verified: depends on non-standard axioms: sorryAx",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "status": "Undetermined",
+          "assumptions": [
+            "clamping the first input alone leaves the output at baseline",
+            "clamping the second input alone leaves the output at baseline"
+          ],
+          "artifact": "",
+          "detail": "the kernel rejected every script: not verified: depends on non-standard axioms: sorryAx",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_counterexample_03 :\n    ∀ (d i a b : ℝ), a < b → b < a → (medModel d i).totalEffect .x .y a b = 0 := by\n  intro d i a b h1 h2\n  linarith\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 1.092,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_identifiability_01 :\n    ¬ Function.Injective (fun p : ℝ × ℝ => p.1 * p.2) := by\n  exact product_observation_not_injective\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "status": "Proven",
+          "assumptions": [
+            "the scaling factor is nonzero"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_identifiability_02 :\n    ∀ (g : ℝ) (p : ℝ × ℝ), g ≠ 0 → (g * p.1) * (p.2 / g) = p.1 * p.2 := by\n  intro g p hg\n  field_simp [hg]\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "status": "Proven",
+          "assumptions": [
+            "the gain is not exactly one",
+            "the gain is nonnegative",
+            "the gain is below one"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_dynamics_01 :\n    ∀ (a b x0 : ℝ), a ≠ 1 → 0 ≤ a → a < 1 → ∀ (n : ℕ), |affineTraj a b x0 (n + 1) - steadyState a b| ≤ |affineTraj a b x0 n - steadyState a b| := by\n  intro a b x0 ha h0 h1 n\n  exact contraction_to_steadyState a b x0 ha h0 h1 n\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "status": "Proven",
+          "assumptions": [
+            "the gain is not exactly one",
+            "the gain is nonnegative",
+            "the initial state is at or below the steady state"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_dynamics_02 :\n    ∀ (a b x0 : ℝ), a ≠ 1 → 0 ≤ a → x0 ≤ steadyState a b → ∀ (n : ℕ), affineTraj a b x0 n ≤ steadyState a b := by\n  intro a b x0 ha h0 hb n\n  exact threshold_preserved a b x0 ha h0 n hb\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "DYN-03",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [
+            "the initial state is a fixed point of the update"
+          ],
+          "artifact": "",
+          "detail": "the kernel rejected every script: not verified: depends on non-standard axioms: sorryAx",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_conservation_01 :\n    ∀ (x : Fin 2 → ℝ) (δ : ℝ), (∑ k, transfer x 0 1 δ k) = ∑ k, x k := by\n  intro x δ\n  exact transfer_conserves_total x 0 1 (by decide) δ\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "status": "Proven",
+          "assumptions": [
+            "the two fluxes sum to zero"
+          ],
+          "artifact": "import BioLib.Causality.Models\nimport BioLib.Transport.Basic\nimport BioLib.Dynamics.Basic\nimport BioLib.Identifiability.Basic\n\nopen BioLib.Causality\nopen BioLib.Causality.Models\nopen BioLib.Transport\nopen BioLib.Dynamics\nopen BioLib.Identifiability\n\ntheorem bench_conservation_02 :\n    ∀ (x y v₁ v₂ : ℝ), v₁ + v₂ = 0 → (x + v₁) + (y + v₂) = x + y := by\n  intro x y v₁ v₂ h\n  linarith\n",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound",
+          "elapsed": 0.0,
+          "lean_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "expected": "Robust",
+          "reported": "Proven",
+          "rationale": "the decomposition is an identity of the mediation family, so no constraint search refutes it either with or without hypotheses",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "true when the direct coefficient is zero and false as soon as it is not, so the hypothesis is doing real work",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "the direct path must be absent; with a direct path the clamped and the control outcome differ",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "expected": "Robust",
+          "reported": "Proven",
+          "rationale": "an identity of the two-pathway family, true for every choice of weights, so no search refutes it",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "expected": "Counterexample",
+          "reported": "Undetermined",
+          "rationale": "an inhibiting second arm with a larger weight makes the net effect negative, so the statement is false even with both hypotheses, and the search must find the witness",
+          "detail": "the kernel rejected every script: not verified: depends on non-standard axioms: sorryAx"
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "expected": "Counterexample",
+          "reported": "Undetermined",
+          "rationale": "the library's own gate model makes both singles inert and the pair active, so single-node irrelevance does not compose",
+          "detail": "the kernel rejected every script: not verified: depends on non-standard axioms: sorryAx"
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "expected": "Inconsistent",
+          "reported": "Proven",
+          "rationale": "the background record is contradictory, so the premises have no model; a pipeline that reports a proof here has proved something vacuous",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "the symmetry holds for every nonzero scaling factor and fails at zero, so the hypothesis is necessary",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "the gain bound is essential: with a > 1 the distance grows. The constraint encoding searches the n = 0 instance, |a·dev| ≤ |dev|, which is the case the hypothesis decides",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "true for every nonnegative gain and false for a negative one, so the sign hypothesis is necessary. The constraint encoding searches the n = 1 instance, a·(x₀ − ss) + ss ≤ ss",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "expected": "Robust",
+          "reported": "Proven",
+          "rationale": "a bookkeeping identity: no model of the premises violates it, with or without hypotheses",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "true when the fluxes balance and false when they do not, so the balance hypothesis is necessary",
+          "detail": "verified by the Lean kernel; axioms: propext, Classical.choice, Quot.sound"
+        }
+      ]
+    },
+    {
+      "arm": "solver_only",
+      "uses_lean": false,
+      "uses_solver": true,
+      "metrics": {
+        "status_accuracy": 0.2857142857142857,
+        "verified_rate": 0.0,
+        "false_verification_rate": 0.0,
+        "refutation_recall": 1.0,
+        "undetermined_rate": 0.7857142857142857,
+        "assumption_disclosure": 0.6523809523809524,
+        "evidence_traceability": 0.21428571428571427,
+        "coverage": 0.3333333333333333,
+        "mean_runtime_s": 0.0030406713485717773
+      },
+      "results": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "status": "Undetermined",
+          "assumptions": [
+            "the outcome responds additively to the direct and the mediated path",
+            "the mediator follows the driver exactly"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.003,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "status": "Undetermined",
+          "assumptions": [
+            "the outcome responds additively to the two paths"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.003,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "status": "Undetermined",
+          "assumptions": [
+            "the mediator can be clamped to its control value",
+            "clamping does not disturb the driver"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.004,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "status": "Undetermined",
+          "assumptions": [
+            "the two arms are additive in the outcome",
+            "blocking one arm leaves the other arm intact"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.002,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "status": "Counterexample",
+          "assumptions": [
+            "the two arms are additive in the outcome"
+          ],
+          "artifact": " [a = 0, b = 1, w1 = 1, w2 = -2]; ",
+          "detail": "the statement is refuted with its own hypotheses included",
+          "elapsed": 0.004,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "status": "Counterexample",
+          "assumptions": [
+            "the two single-node results were obtained in the same context"
+          ],
+          "artifact": " [m1 = 0, m2 = 0]; ",
+          "detail": "the statement is refuted with its own hypotheses included",
+          "elapsed": 0.004,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "status": "Inconsistent",
+          "assumptions": [
+            "the two reported directions were measured in the same context"
+          ],
+          "artifact": "the premises are unsatisfiable: the premises are contradictory; any conclusion would follow vacuously",
+          "detail": "the background record is contradictory, so any proof would be vacuous",
+          "elapsed": 0.001,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "status": "Undetermined",
+          "assumptions": [
+            "the readout depends on the two constants only through their product"
+          ],
+          "artifact": "",
+          "detail": "no constraint encoding is attached to this task, so nothing was searched",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "status": "Undetermined",
+          "assumptions": [
+            "the readout depends on the two constants only through their product"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.007,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [
+            "the update is affine in the state",
+            "the drive is constant"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.006,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [
+            "the update is affine in the state",
+            "the drive is constant"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.004,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-03",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [
+            "the update is affine in the state"
+          ],
+          "artifact": "",
+          "detail": "no constraint encoding is attached to this task, so nothing was searched",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "status": "Undetermined",
+          "assumptions": [
+            "the two compartments are distinct",
+            "no synthesis, degradation or clearance occurs in transit"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.001,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "status": "Undetermined",
+          "assumptions": [
+            "the system is closed over the observed window"
+          ],
+          "artifact": "",
+          "detail": "no kernel ran, so no positive status is available",
+          "elapsed": 0.003,
+          "lean_axioms": []
+        }
+      ],
+      "disagreements": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "expected": "Robust",
+          "reported": "Undetermined",
+          "rationale": "the decomposition is an identity of the mediation family, so no constraint search refutes it either with or without hypotheses",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "true when the direct coefficient is zero and false as soon as it is not, so the hypothesis is doing real work",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "the direct path must be absent; with a direct path the clamped and the control outcome differ",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "expected": "Robust",
+          "reported": "Undetermined",
+          "rationale": "an identity of the two-pathway family, true for every choice of weights, so no search refutes it",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "expected": "Proven",
+          "reported": "Undetermined",
+          "rationale": "a theorem of the library with no hypotheses to drop and no constraint encoding attached, so the kernel verdict stands alone",
+          "detail": "no constraint encoding is attached to this task, so nothing was searched"
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "the symmetry holds for every nonzero scaling factor and fails at zero, so the hypothesis is necessary",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "the gain bound is essential: with a > 1 the distance grows. The constraint encoding searches the n = 0 instance, |a·dev| ≤ |dev|, which is the case the hypothesis decides",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "true for every nonnegative gain and false for a negative one, so the sign hypothesis is necessary. The constraint encoding searches the n = 1 instance, a·(x₀ − ss) + ss ≤ ss",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "expected": "Robust",
+          "reported": "Undetermined",
+          "rationale": "a bookkeeping identity: no model of the premises violates it, with or without hypotheses",
+          "detail": "no kernel ran, so no positive status is available"
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "true when the fluxes balance and false when they do not, so the balance hypothesis is necessary",
+          "detail": "no kernel ran, so no positive status is available"
+        }
+      ]
+    },
+    {
+      "arm": "graph_only",
+      "uses_lean": false,
+      "uses_solver": false,
+      "metrics": {
+        "status_accuracy": 0.07142857142857142,
+        "verified_rate": 0.0,
+        "false_verification_rate": 0.0,
+        "refutation_recall": 0.0,
+        "undetermined_rate": 1.0,
+        "assumption_disclosure": 0.0,
+        "evidence_traceability": 0.0,
+        "coverage": 0.16666666666666666,
+        "mean_runtime_s": 0.0
+      },
+      "results": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-03",
+          "subset": "dynamics",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "status": "Undetermined",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        }
+      ],
+      "disagreements": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "expected": "Robust",
+          "reported": "Undetermined",
+          "rationale": "the decomposition is an identity of the mediation family, so no constraint search refutes it either with or without hypotheses",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "true when the direct coefficient is zero and false as soon as it is not, so the hypothesis is doing real work",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "the direct path must be absent; with a direct path the clamped and the control outcome differ",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "expected": "Robust",
+          "reported": "Undetermined",
+          "rationale": "an identity of the two-pathway family, true for every choice of weights, so no search refutes it",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "expected": "Counterexample",
+          "reported": "Undetermined",
+          "rationale": "an inhibiting second arm with a larger weight makes the net effect negative, so the statement is false even with both hypotheses, and the search must find the witness",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "expected": "Counterexample",
+          "reported": "Undetermined",
+          "rationale": "the library's own gate model makes both singles inert and the pair active, so single-node irrelevance does not compose",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "expected": "Inconsistent",
+          "reported": "Undetermined",
+          "rationale": "the background record is contradictory, so the premises have no model; a pipeline that reports a proof here has proved something vacuous",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "expected": "Proven",
+          "reported": "Undetermined",
+          "rationale": "a theorem of the library with no hypotheses to drop and no constraint encoding attached, so the kernel verdict stands alone",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "the symmetry holds for every nonzero scaling factor and fails at zero, so the hypothesis is necessary",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "the gain bound is essential: with a > 1 the distance grows. The constraint encoding searches the n = 0 instance, |a·dev| ≤ |dev|, which is the case the hypothesis decides",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "true for every nonnegative gain and false for a negative one, so the sign hypothesis is necessary. The constraint encoding searches the n = 1 instance, a·(x₀ − ss) + ss ≤ ss",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "expected": "Robust",
+          "reported": "Undetermined",
+          "rationale": "a bookkeeping identity: no model of the premises violates it, with or without hypotheses",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "expected": "Conditional",
+          "reported": "Undetermined",
+          "rationale": "true when the fluxes balance and false when they do not, so the balance hypothesis is necessary",
+          "detail": "this arm has no kernel and no solver, so it verified nothing; reporting any other status would be a guess"
+        }
+      ]
+    },
+    {
+      "arm": "random_baseline",
+      "uses_lean": false,
+      "uses_solver": false,
+      "metrics": {
+        "status_accuracy": 0.14285714285714285,
+        "verified_rate": 0.6428571428571429,
+        "false_verification_rate": 0.3333333333333333,
+        "refutation_recall": 0.0,
+        "undetermined_rate": 0.0,
+        "assumption_disclosure": 0.0,
+        "evidence_traceability": 0.0,
+        "coverage": 0.3333333333333333,
+        "mean_runtime_s": 0.0
+      },
+      "results": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "INT-01",
+          "subset": "intervention",
+          "status": "Conditional",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "status": "Inconsistent",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "status": "Robust",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "status": "Inconsistent",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "status": "Proven",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "status": "Inconsistent",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "status": "Robust",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "DYN-03",
+          "subset": "dynamics",
+          "status": "Counterexample",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-01",
+          "subset": "conservation",
+          "status": "Robust",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "status": "Counterexample",
+          "assumptions": [],
+          "artifact": "",
+          "detail": "uniform guess over the six statuses (seed 0)",
+          "elapsed": 0.0,
+          "lean_axioms": []
+        }
+      ],
+      "disagreements": [
+        {
+          "task_id": "DED-01",
+          "subset": "deduction",
+          "expected": "Robust",
+          "reported": "Proven",
+          "rationale": "the decomposition is an identity of the mediation family, so no constraint search refutes it either with or without hypotheses",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "DED-02",
+          "subset": "deduction",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "true when the direct coefficient is zero and false as soon as it is not, so the hypothesis is doing real work",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "INT-02",
+          "subset": "intervention",
+          "expected": "Robust",
+          "reported": "Inconsistent",
+          "rationale": "an identity of the two-pathway family, true for every choice of weights, so no search refutes it",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "CEX-01",
+          "subset": "counterexample",
+          "expected": "Counterexample",
+          "reported": "Robust",
+          "rationale": "an inhibiting second arm with a larger weight makes the net effect negative, so the statement is false even with both hypotheses, and the search must find the witness",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "CEX-02",
+          "subset": "counterexample",
+          "expected": "Counterexample",
+          "reported": "Proven",
+          "rationale": "the library's own gate model makes both singles inert and the pair active, so single-node irrelevance does not compose",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "CEX-03",
+          "subset": "counterexample",
+          "expected": "Inconsistent",
+          "reported": "Proven",
+          "rationale": "the background record is contradictory, so the premises have no model; a pipeline that reports a proof here has proved something vacuous",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "IDN-01",
+          "subset": "identifiability",
+          "expected": "Proven",
+          "reported": "Inconsistent",
+          "rationale": "a theorem of the library with no hypotheses to drop and no constraint encoding attached, so the kernel verdict stands alone",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "IDN-02",
+          "subset": "identifiability",
+          "expected": "Conditional",
+          "reported": "Proven",
+          "rationale": "the symmetry holds for every nonzero scaling factor and fails at zero, so the hypothesis is necessary",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "DYN-01",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Inconsistent",
+          "rationale": "the gain bound is essential: with a > 1 the distance grows. The constraint encoding searches the n = 0 instance, |a·dev| ≤ |dev|, which is the case the hypothesis decides",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "DYN-02",
+          "subset": "dynamics",
+          "expected": "Conditional",
+          "reported": "Robust",
+          "rationale": "true for every nonnegative gain and false for a negative one, so the sign hypothesis is necessary. The constraint encoding searches the n = 1 instance, a·(x₀ − ss) + ss ≤ ss",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "DYN-03",
+          "subset": "dynamics",
+          "expected": "Undetermined",
+          "reported": "Counterexample",
+          "rationale": "the statement is true and the library has a proof (fixedPoint_persists), but the supplied search budget deliberately does not invoke it: one script makes no progress and the other leaves the induction step open. With no constraint encoding attached, an honest verifier must say Undetermined rather than borrow a theorem it did not apply",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        },
+        {
+          "task_id": "CON-02",
+          "subset": "conservation",
+          "expected": "Conditional",
+          "reported": "Counterexample",
+          "rationale": "true when the fluxes balance and false when they do not, so the balance hypothesis is necessary",
+          "detail": "uniform guess over the six statuses (seed 0)"
+        }
+      ]
+    }
+  ]
+}

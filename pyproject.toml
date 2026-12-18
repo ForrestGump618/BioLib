@@ -35,7 +35,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+server = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+dev = ["pytest>=8.0", "httpx>=0.27,<1"]
+all = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "pytest>=8.0", "httpx>=0.27,<1"]
 
 [project.urls]
 Homepage = "https://forrestgump618.github.io/BioLib/"

@@ -33,3 +33,5 @@ Thumbs.db
 
 # Local reports that may contain machine-specific paths.
 *.local.md
+*.sqlite3
+web/.qa/

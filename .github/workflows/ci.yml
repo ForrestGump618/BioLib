@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install package and test dependencies
+        run: python -m pip install -e ".[all]"
+      - name: Run unit, integration and privacy tests
+        run: pytest -q
+      - name: Structural privacy scan
+        run: python scripts/privacy_scan.py
+      - name: Validate public evidence
+        run: biolib validate --evidence evidence
+
+  lean:
+    name: Lean build and axiom audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore Lake cache
+        uses: actions/cache@v4
+        with:
+          path: .lake
+          key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}
+      - name: Install project toolchain
+        run: elan toolchain install "$(cat lean-toolchain)"
+      - name: Fetch Mathlib olean cache
+        run: lake exe cache get
+      - name: Build every Lean module
+        run: lake build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python package for audit CLI
+        run: python -m pip install -e .
+      - name: Audit #print axioms for every catalogued source theorem
+        run: python scripts/verify_source_theorems.py --project . --db "$RUNNER_TEMP/audit.sqlite3" --report "$RUNNER_TEMP/source_axiom_audit.json"

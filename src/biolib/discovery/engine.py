@@ -292,7 +292,7 @@ class DiscoveryEngine:
                 candidate.formal.theorem if candidate.formal is not None else None
             ),
             lean_source=lean_source,
-            lean_axioms=list(lean_result.axioms) if lean_result is not None else [],
+            lean_axioms=list(lean_result.axioms) if lean_ok and lean_result is not None else [],
             countermodel=countermodel_text,
             countermodel_parameters=countermodel_params,
             failure_condition=candidate.failure_condition or None,

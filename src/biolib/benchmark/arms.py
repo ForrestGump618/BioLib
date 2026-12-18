@@ -191,7 +191,7 @@ class FullArm(Arm):
             artifact=artifact,
             detail=detail,
             elapsed=time.time() - started,
-            lean_axioms=list(lean_result.axioms) if lean_result is not None else [],
+            lean_axioms=list(lean_result.axioms) if lean_ok and lean_result is not None else [],
         )
 
 
@@ -219,7 +219,7 @@ class LeanOnlyArm(Arm):
             artifact=source or "",
             detail=detail,
             elapsed=time.time() - started,
-            lean_axioms=list(lean_result.axioms) if lean_result is not None else [],
+            lean_axioms=list(lean_result.axioms) if lean_ok and lean_result is not None else [],
         )
 
 

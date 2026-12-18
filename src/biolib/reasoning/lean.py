@@ -34,6 +34,8 @@ STANDARD_AXIOMS = frozenset(
 
 _AXIOM_RE = re.compile(r"depends on axioms:\s*\[([^\]]*)\]")
 _NO_AXIOM_RE = re.compile(r"does not depend on any axioms")
+_AXIOM_LINE_RE = re.compile(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]")
+_NO_AXIOM_LINE_RE = re.compile(r"'([^']+)' does not depend on any axioms")
 
 
 @dataclass
@@ -214,6 +216,56 @@ class LeanRunner:
         )
         return self.verify(probe, "biolib_probe_ok").ok
 
+    def audit_axioms(self, theorem_names: Sequence[str]) -> dict[str, LeanResult]:
+        """Check many existing declarations in one kernel invocation.
+
+        This is used to register source-library metadata from an actual audit. A missing
+        report line, a compilation error, or any unapproved axiom makes that declaration
+        fail. Only identifier-shaped names are accepted because the footer is appended to a
+        Lean file.
+        """
+
+        names = list(dict.fromkeys(str(name) for name in theorem_names))
+        for name in names:
+            if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_'.]*", name):
+                raise ValueError(f"invalid Lean declaration name for audit: {name!r}")
+        if not names:
+            return {}
+        source = "import BioLib\n\n" + "\n".join(f"#print axioms {name}" for name in names) + "\n"
+        probe_name = f"audit_{uuid.uuid4().hex[:12]}.lean"
+        local = Path(tempfile.gettempdir()) / probe_name
+        local.write_text(source, encoding="utf-8")
+        started = time.time()
+        try:
+            if self.host:
+                code, stdout, stderr = self._run_remote(probe_name, str(local))
+            else:
+                code, stdout, stderr = self._run_local(probe_name, str(local))
+        except subprocess.TimeoutExpired:
+            elapsed = time.time() - started
+            return {name: LeanResult(ok=False, detail=f"Lean timed out after {self.timeout}s", elapsed=elapsed) for name in names}
+        except OSError as exc:
+            elapsed = time.time() - started
+            tool = "ssh" if self.host else "lake"
+            return {name: LeanResult(ok=False, detail=f"could not run {tool}: {exc}", elapsed=elapsed) for name in names}
+        finally:
+            local.unlink(missing_ok=True)
+        elapsed = time.time() - started
+        combined = "\n".join(part for part in (stdout, stderr) if part)
+        reports = parse_axiom_report(combined)
+        results: dict[str, LeanResult] = {}
+        compile_errors = [line.strip() for line in combined.splitlines() if line.strip().startswith("error")]
+        for name in names:
+            axioms = reports.get(name)
+            if axioms is None:
+                results[name] = LeanResult(ok=False, stdout=stdout, stderr=stderr, errors=compile_errors or ["no #print axioms report"], elapsed=elapsed, detail="the kernel emitted no axiom report for this declaration")
+                continue
+            unapproved = sorted(item for item in axioms if item not in STANDARD_AXIOMS)
+            errors = list(compile_errors) + ([f"depends on non-standard axioms: {', '.join(unapproved)}"] if unapproved else [])
+            ok = code == 0 and not errors
+            results[name] = LeanResult(ok=ok, stdout=stdout, stderr=stderr, errors=errors, axioms=axioms, elapsed=elapsed, detail="" if ok else (errors[0] if errors else f"exit code {code}"))
+        return results
+
 
 def _extract_axioms(output: str) -> list[str]:
     match = _AXIOM_RE.search(output)
@@ -222,6 +274,17 @@ def _extract_axioms(output: str) -> list[str]:
     if _NO_AXIOM_RE.search(output):
         return []
     return []
+
+
+def parse_axiom_report(output: str) -> dict[str, list[str]]:
+    """Parse one or more ``#print axioms`` reports into declaration -> axioms."""
+
+    reports: dict[str, list[str]] = {}
+    for match in _AXIOM_LINE_RE.finditer(output):
+        reports[match.group(1)] = [item.strip() for item in match.group(2).split(",") if item.strip()]
+    for match in _NO_AXIOM_LINE_RE.finditer(output):
+        reports[match.group(1)] = []
+    return reports
 
 
 def _render_script(script: "str | Sequence[str]") -> str:
@@ -250,7 +313,15 @@ def try_tactics(
         body = _render_script(script)
         source = f"{header}\n\ntheorem {theorem} :\n    {statement} := by\n{body}\n"
         result = runner.verify(source, theorem)
-        if result.ok:
+        unapproved = sorted(set(result.axioms) - STANDARD_AXIOMS)
+        if result.ok and not unapproved:
             return body, result
+        if result.ok and unapproved:
+            result = LeanResult(
+                ok=False, stdout=result.stdout, stderr=result.stderr,
+                errors=list(result.errors) + [f"depends on non-standard axioms: {', '.join(unapproved)}"],
+                axioms=list(result.axioms), elapsed=result.elapsed,
+                detail=f"depends on non-standard axioms: {', '.join(unapproved)}",
+            )
         last = result
     return None, last

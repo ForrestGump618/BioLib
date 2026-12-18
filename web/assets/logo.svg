@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">BioExplorer</title>
+  <desc id="desc">A blue and teal rounded emblem with a helix-like network mark.</desc>
+  <defs>
+    <linearGradient id="be-bg" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B2C59"/>
+      <stop offset=".52" stop-color="#0C4F7F"/>
+      <stop offset="1" stop-color="#0D9B98"/>
+    </linearGradient>
+    <radialGradient id="be-glow" cx="0" cy="0" r="1" gradientTransform="translate(47 14) rotate(132) scale(31)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A6FFF3" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#A6FFF3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="be-ribbon" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#A9FFF5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#be-bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="17.25" fill="url(#be-glow)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="17.25" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#be-ribbon)" stroke-linecap="round" stroke-width="4.1">
+    <path d="M22.5 15.5C37 22 37 27 23 32c-13.5 5-13 10 0.5 16.5"/>
+    <path d="M41.5 15.5C27 22 27 27 41 32c13.5 5 13 10-0.5 16.5"/>
+  </g>
+  <g stroke="#D7FFFA" stroke-opacity=".76" stroke-width="2.1" stroke-linecap="round">
+    <path d="M26.5 19.2h11"/>
+    <path d="M27.2 32h9.6"/>
+    <path d="M26.5 44.8h11"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="32" cy="19.2" r="2.25"/>
+    <circle cx="32" cy="32" r="2.55"/>
+    <circle cx="32" cy="44.8" r="2.25"/>
+  </g>
+  <circle cx="32" cy="32" r="1.1" fill="#0D9B98"/>
+</svg>

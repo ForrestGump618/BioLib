@@ -18,7 +18,9 @@ from typing import Optional
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-CLAIM_ID_PATTERN = re.compile(r"^CLM-\d{4}$")
+# Curated literature claims use CLM-0001-style ids. Statements extracted by the automated
+# baseline use a deterministic content hash and can never collide with the curated namespace.
+CLAIM_ID_PATTERN = re.compile(r"^(?:CLM-\d{4}|EXT-[0-9a-f]{12})$")
 BRIDGE_ID_PATTERN = re.compile(r"^BRG-\d{4}$")
 DOI_PATTERN = re.compile(r"^10\.\d{4,9}/\S+$")
 PMID_PATTERN = re.compile(r"^\d{4,9}$")

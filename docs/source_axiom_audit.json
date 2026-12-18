@@ -1,0 +1,467 @@
+{
+  "generated_at": "2026-12-18T06:35:08+00:00",
+  "project": "/home/zqy/BioLib",
+  "lean_host": "local",
+  "catalogued": 93,
+  "audited": 93,
+  "verified": 93,
+  "marked_in_registry": 93,
+  "failed": {},
+  "axioms_by_theorem": {
+    "BioLib.Amount.add_val": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Amount.val_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Amount.zero_val": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.CausalModel.full_mediation_direct_effect_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.CausalModel.full_mediation_total_eq_indirect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.CausalModel.mediator_clamp_blocks_effect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.CausalModel.no_effect_on_mediator_indirect_effect_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.CausalModel.totalEffect_eq_direct_add_indirect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.CausalModel.val_clamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.CausalModel.val_clamp_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.competing_pathway_sign_indeterminacy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.conditional_synthetic_dependency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.discriminating_intervention_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.full_mediation_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.gateFree_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.gateFree_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.gateFree_m2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.gateFree_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.gateModel_val_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medFree_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medFree_m": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medFree_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medFree_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medModel_naturalDirectEffect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medModel_naturalIndirectEffect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medModel_totalEffect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medModel_val_m": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medModel_val_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.medModel_val_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.mkVal_gateFree_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.mkVal_gateFree_m2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.mkVal_medFree_m": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.mkVal_medFree_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.mkVal_netFree_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.mkVal_netFree_m2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.mkVal_netFree_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netFree_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netFree_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netFree_m2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netFree_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netFree_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netModel_totalEffect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netModel_val_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netModel_val_m2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netModel_val_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.netModel_val_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.no_mediation_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.partial_mediation_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.Models.redundant_pathway_intervention": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.clamp_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.clamp_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.free_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.getD_update_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.getD_update_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.mkVal_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.mkVal_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Causality.mkVal_hard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Conservation.StoichNetwork.total_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Conservation.closed_system_mass_conservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Conservation.openBalance_const_of_balanced_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Conservation.openBalance_eq_initial_add_net": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Conservation.openBalance_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Conservation.weighted_total_conserved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.affineTraj_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.amplification_away_from_steadyState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.constant_trajectory_is_fixedPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.contraction_to_steadyState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.fixedPoint_persists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.monotone_in_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.steadyState_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.steadyState_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.steadyState_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.threshold_preserved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Dynamics.threshold_preserved_above": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Foundations.sum_update_of_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Identifiability.identifiable_projection": [],
+    "BioLib.Identifiability.intervention_necessary_for_identifiability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Identifiability.not_identifiable_of_witness": [],
+    "BioLib.Identifiability.product_observation_not_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Identifiability.scaling_leaves_product_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Identifiability.scaling_moves_parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Identifiability.symmetry_implies_not_identifiable": [],
+    "BioLib.Metabolism.blocked_demand_unreachable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Metabolism.blocking_reduces_total_flux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Metabolism.capacity_block_reduces_total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Metabolism.competition_caps_uptake": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Metabolism.demand_above_capacity_unreachable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Metabolism.proportional_sharing_is_exhaustive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Metabolism.total_flux_le_total_capacity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Transport.effect_sign_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Transport.foldl_transfer_conserve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.Transport.transfer_conserves_total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.effect_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "elapsed_seconds": 1.13,
+  "command": "Audit every catalogued source declaration in one Lean invocation with #print axioms; whitelist propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.ofReduceNat, Lean.trustCompiler."
+}

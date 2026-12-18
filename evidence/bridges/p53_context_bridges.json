@@ -1,0 +1,112 @@
+[
+  {
+    "bridge_id": "BRG-0001",
+    "source_context": {
+      "species": "Homo sapiens",
+      "disease": "Merkel cell carcinoma",
+      "experimental_model": "Merkel cell carcinoma cell lines"
+    },
+    "target_context": {
+      "species": "Homo sapiens",
+      "disease": "Merkel cell carcinoma",
+      "experimental_model": "patient-derived xenograft"
+    },
+    "statement": "As a reviewed modelling assumption, p53-MDM2 pathway evidence obtained in Merkel cell carcinoma cell lines may be translated to patient-derived xenograft models of Merkel cell carcinoma; this licenses a change of experimental model within the same named disease, not equivalence of the biological systems.",
+    "justification": "The same published abstract, PMID 42383359, reports p53 activation inducing MDM2 transcription in Merkel cell carcinoma cells and reports activity of MDM2-targeting degraders across Merkel cell carcinoma cell lines and patient-derived xenografts. The co-occurrence of cell-line and patient-derived xenograft evidence on this pathway motivates an explicit within-human translation assumption. The public claims record the cell-line context as CLM-0008 and the patient-derived-xenograft context as CLM-0009 and CLM-0010.",
+    "supporting_claims": [
+      "CLM-0008",
+      "CLM-0009",
+      "CLM-0010"
+    ],
+    "review_status": "reviewed",
+    "limitations": [
+      "This is a modelling assumption, not an empirical finding that the cell lines and patient-derived xenografts have identical p53-MDM2 biology or drug responses.",
+      "Cultured cell lines lack patient tumour architecture, stromal and immune interactions, and systemic pharmacokinetics; patient-derived xenografts retain some patient tumour features but are passaged in mice with mouse stroma, usually in an immunodeficient host.",
+      "The abstract does not establish that the cell lines were derived from the same tumours or patients as the xenografts, and it does not report a paired validation of pathway behaviour across the two models.",
+      "The motivating cell-line evidence is in virus-positive Merkel cell carcinoma with wild-type p53; the bridge does not assert comparability in virus-negative or TP53-mutant disease.",
+      "Only PubMed abstracts were reviewed; this bridge received a within-human modelling review, whereas the underlying claims remain pending_verification because their full texts were not read."
+    ]
+  },
+  {
+    "bridge_id": "BRG-0002",
+    "source_context": {
+      "species": "Homo sapiens",
+      "experimental_model": "cell culture"
+    },
+    "target_context": {
+      "species": "Homo sapiens",
+      "experimental_model": "human tumour xenograft in nude mouse"
+    },
+    "statement": "As a reviewed modelling assumption, evidence about p53-MDM2 pathway regulation or intervention in cultured human tumour cells may be translated to human tumour xenografts in nude mice; the assumption spans the experimental-model axis only and does not make the cultured and xenografted tumours the same disease.",
+    "justification": "Published abstracts in the public human evidence include cell-culture experiments on wild-type p53-dependent WAF1/CDKN1A induction and WAF1 growth suppression (PMID 8242752; CLM-0001 and CLM-0002) and human tumour xenograft evidence on MDM2 inhibition of p53 and on MDM2 antagonists activating p53 and inhibiting xenograft growth (PMID 14704432; CLM-0003 and CLM-0004). The xenograft-focused abstract explicitly links cancer-cell p53-pathway activation to growth inhibition of human tumour xenografts, motivating a reviewable culture-to-xenograft assumption for this library.",
+    "supporting_claims": [
+      "CLM-0001",
+      "CLM-0002",
+      "CLM-0003",
+      "CLM-0004"
+    ],
+    "review_status": "reviewed",
+    "limitations": [
+      "This is a modelling assumption, not evidence that any particular cultured tumour line reproduces the biology of any particular xenograft.",
+      "Cell culture omits tumour vasculature, extracellular-matrix architecture, stromal interactions, immune selection and systemic delivery; human tumour xenografts in nude mice lack an intact adaptive immune system and are not spontaneous human tumours.",
+      "The motivating claims come from different publications, tumour types and interventions, and the cell-culture claims leave the xenograft tumour type open. The bridge does not equate tumour histologies or drug exposures.",
+      "CLM-0003 records binding and modulation stated as general properties while assigning the in vivo experimental model of the same paper; translation to that xenograft arm is an explicit assumption.",
+      "Only PubMed abstracts were reviewed; the reviewed status applies to the translation assumption, while all underlying claims remain pending_verification."
+    ]
+  },
+  {
+    "bridge_id": "BRG-0003",
+    "source_context": {
+      "species": "Homo sapiens",
+      "experimental_model": "human tumour xenograft in nude mouse"
+    },
+    "target_context": {
+      "species": "Homo sapiens",
+      "experimental_model": "patient-derived xenograft"
+    },
+    "statement": "As a reviewed modelling assumption, human tumour xenograft evidence may be translated to patient-derived xenograft evidence within Homo sapiens; this spans the named xenograft-model distinction only and does not assert that a generic xenograft is itself patient-derived.",
+    "justification": "The public evidence contains human tumour xenograft claims about MDM2 restraint of p53 and pharmacological MDM2 antagonism (PMID 14704432; CLM-0003 and CLM-0004) and human Merkel cell carcinoma patient-derived xenograft claims about MDM2 degraders and acquired resistance (PMID 42383359; CLM-0009 and CLM-0010). Both are in vivo human tumour models in immunodeficient mice, motivating an explicit and limited xenograft-to-patient-derived-xenograft translation assumption rather than silent merging.",
+    "supporting_claims": [
+      "CLM-0003",
+      "CLM-0004",
+      "CLM-0009",
+      "CLM-0010"
+    ],
+    "review_status": "reviewed",
+    "limitations": [
+      "This is a modelling assumption, not an empirical demonstration that patient-derived xenografts and other human tumour xenografts are interchangeable.",
+      "The generic xenograft claims do not state that their tumours were patient-derived; they may derive from established cell lines. Patient-derived xenografts are generated from patient tumour tissue and can differ in architecture, heterogeneity, stromal composition and clonal evolution.",
+      "The motivating evidence comes from different studies and interventions: small-molecule MDM2 antagonists in the generic xenograft claims versus MDM2 degraders and acquired resistance in Merkel cell carcinoma patient-derived xenografts. The bridge does not equate these drugs, doses or responses.",
+      "The generic xenograft claims leave disease unspecified while the patient-derived xenograft claims are in Merkel cell carcinoma; because open fields do not create a context mismatch, this bridge does not establish a shared tumour type or histology.",
+      "Both model classes use immunodeficient mouse hosts and do not represent an intact human immune microenvironment, and systemic mouse pharmacology differs from human exposure.",
+      "Only PubMed abstracts were reviewed; the reviewed status applies to the translation assumption, while all underlying claims remain pending_verification."
+    ]
+  },
+  {
+    "bridge_id": "BRG-0004",
+    "source_context": {
+      "species": "Homo sapiens",
+      "disease": "Merkel cell carcinoma",
+      "experimental_model": "Merkel cell carcinoma cell lines"
+    },
+    "target_context": {
+      "species": "Mus musculus",
+      "experimental_model": "wild-type and p53-null mouse embryos"
+    },
+    "statement": "A Homo sapiens to Mus musculus extrapolation from Merkel cell carcinoma cell-line evidence to wild-type and p53-null mouse embryo evidence is recorded only as a pending, unapproved modelling assumption; it must not license any inference unless reviewed explicitly.",
+    "justification": "This bridge is motivated by a real cross-species contrast in the public library: CLM-0008 records p53-dependent MDM2 induction in a human Merkel cell carcinoma cell-line context, whereas CLM-0014 and CLM-0015 record MDM2 and p21WAF1/CIP1 expression in mouse nasal respiratory epithelium as independent of p53 during embryogenesis. Recording the potential comparison as an explicit bridge exposes the species and model differences instead of merging them. The bridge is deliberately left pending_review and the evidence store therefore never uses it.",
+    "supporting_claims": [
+      "CLM-0008",
+      "CLM-0014",
+      "CLM-0015"
+    ],
+    "review_status": "pending_review",
+    "limitations": [
+      "Deliberately pending_review: the evidence store includes only reviewed bridges in combination checks, so this record licenses no claim pair and no derivation.",
+      "The contexts differ in species (Homo sapiens to Mus musculus) and experimental model (Merkel cell carcinoma cell lines to wild-type and p53-null mouse embryos). The human evidence is from a virus-positive Merkel cell carcinoma cell-line setting, whereas the mouse evidence concerns nasal respiratory epithelium during embryogenesis; the bridge does not assume conservation across those contexts.",
+      "The motivating abstracts report apparently different relationships: p53 activation induces MDM2 transcription in the human cell-line context, while MDM2 and p21WAF1/CIP1 expression in the mouse nasal respiratory epithelium is reported independent of p53. A bridge would only permit a comparison or combination; it would not resolve the discordance.",
+      "Only PubMed abstracts were reviewed, and no cross-species orthologue validation, quantitative comparison or full-text review is recorded.",
+      "This pending record is intentionally not a general human-mouse axiom and does not apply to other human or mouse claims in the library."
+    ]
+  }
+]

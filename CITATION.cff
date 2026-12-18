@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use BioLib in academic work, please cite this software release and the primary literature linked from each evidence record."
+title: "BioLib: a formal foundation for biological discovery"
+type: software
+version: 0.1.0
+date-released: 2026-12-18
+license: Apache-2.0
+repository-code: "https://github.com/ForrestGump618/BioLib"
+url: "https://forrestgump618.github.io/BioLib/"
+abstract: "A Lean 4 and Python system for composable biological knowledge, machine-checked conditional reasoning, explicit context bridges, and persistent literature-to-theorem discovery. Formal proofs are conditional on encoded assumptions and are not empirical validation."
+authors:
+  - family-names: "BioLib contributors"
+keywords:
+  - lean4
+  - mathlib
+  - formal-methods
+  - computational-biology
+  - systems-biology
+  - automated-reasoning
+  - scientific-discovery
+  - causal-inference
+  - ai4science

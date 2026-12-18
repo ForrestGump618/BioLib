@@ -1,0 +1,22 @@
+[Unit]
+Description=BioLib persistent literature and theorem discovery worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/BioLib
+Environment=PATH=%h/.elan/bin:%h/BioLib/.venv-server/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONPATH=%h/BioLib/src
+Environment=PYTHONIOENCODING=utf-8
+ExecStart=%h/BioLib/.venv-server/bin/python -m biolib.cli worker --db %h/BioLib-state/biolib.sqlite3 --project %h/BioLib --evidence %h/BioLib/evidence --timeout 900
+Restart=always
+RestartSec=8
+TimeoutStopSec=35
+KillSignal=SIGTERM
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=default.target

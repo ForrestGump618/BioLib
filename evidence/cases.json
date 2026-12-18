@@ -15,6 +15,37 @@
         "CDKN1A",
         "tumour cell growth"
       ]
+    },
+    {
+      "case_id": "p53-mouse",
+      "title": "p53–MDM2 in mouse development and respiratory epithelium",
+      "question": "Which mouse-context statements about p53, MDM2 and CDKN1A are recorded at abstract level, and which directional or developmental conclusions are not warranted by those abstracts?",
+      "claim_files": [
+        "p53_mouse.json"
+      ],
+      "source": "Nine mouse-context claims curated from three PubMed abstracts (1995, 1998, 2012); each record states its verification limits",
+      "focus": [
+        "p53",
+        "MDM2",
+        "CDKN1A",
+        "mouse development"
+      ]
+    },
+    {
+      "case_id": "p53-cross-context",
+      "title": "p53–MDM2: explicit human and mouse contexts",
+      "question": "What can be inferred separately in human and mouse contexts, and which human statements remain blocked from crossing into mouse contexts while the cross-species bridge is pending review?",
+      "claim_files": [
+        "p53_human.json",
+        "p53_mouse.json"
+      ],
+      "source": "Nineteen public abstract-level claims: ten human and nine mouse; four bridges, three reviewed within-human modelling assumptions and one deliberately pending cross-species bridge",
+      "focus": [
+        "p53",
+        "MDM2",
+        "CDKN1A",
+        "context bridge"
+      ]
     }
   ]
 }
