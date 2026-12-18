@@ -2454,7 +2454,7 @@
     const theoremLinks = asArray(c.theorem_links);
     const detailText = textOr(c.detail, "");
     const kind = textOr(c.result_kind, "conditional_pattern_instance");
-    const kindLabel = kind === "illustrative_formalization" ? "只是把模型后果写清楚 · 不算新发现" : "按固定套路推演 · 尚无证据说明是新发现";
+    const kindLabel = kind === "illustrative_formalization" ? "基于专业数据库的条件性推论 · 非新发现" : "按固定规则推演 · 尚无证据说明是新发现";
     return `
       <article class="glass-card candidate-card">
         <div class="card-topline">

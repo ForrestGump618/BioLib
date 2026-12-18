@@ -65,7 +65,7 @@ class AuthorityBatch:
 
 def _record(source: str, source_record_id: str, version: str, record_type: str, name: str, payload: dict[str, Any], normalized: dict[str, Any], literature: Optional[list[str]] = None, species: Optional[str] = None, evidence_type: str = "database_curated", license_name: str = "", license_url: str = "", source_url: str = "") -> dict[str, Any]:
     base = {"source": source, "source_record_id": source_record_id, "source_version": version, "record_type": record_type, "name": name, "species": species, "evidence_type": evidence_type, "license_name": license_name, "license_url": license_url, "source_url": source_url, "original_literature": literature or [], "retrieved_at": _now(), "payload": payload, "normalized": normalized}
-    return {**base, "id": f"{source}:{source_record_id}", "payload_hash": _hash(payload)}
+    return {**base, "id": f"{source}:{source_record_id}", "payload_hash": _hash({"payload": payload, "normalized": normalized})}
 
 
 def parse_reactome_event(payload: dict[str, Any], version: str) -> dict[str, Any]:
@@ -177,6 +177,7 @@ def parse_gocam(payload: dict[str, Any], version: str = GOCAM_VERSION) -> dict[s
     model_id = raw_id.removeprefix("gomodel:")
     activities = []
     edges = []
+    labels = {obj.get("id"): obj.get("label") for obj in payload.get("objects") or [] if isinstance(obj, dict) and obj.get("id") and obj.get("label")}
     for activity in payload.get("activities") or []:
         enabled = activity.get("enabled_by") or {}
         function = activity.get("molecular_function") or {}
@@ -184,12 +185,18 @@ def parse_gocam(payload: dict[str, Any], version: str = GOCAM_VERSION) -> dict[s
         occurs = activity.get("occurs_in") or {}
         causes = []
         for causal in activity.get("causal_associations") or []:
-            edge = {"source": activity.get("id"), "target": causal.get("downstream_activity"), "predicate": causal.get("predicate"), "evidence_refs": _evidence_refs(causal.get("evidence") or [])}
+            target_activity = next((candidate for candidate in payload.get("activities") or [] if candidate.get("id") == causal.get("downstream_activity")), {})
+            target_enabled = target_activity.get("enabled_by") or {}
+            target_function = target_activity.get("molecular_function") or {}
+            edge = {"source": activity.get("id"), "target": causal.get("downstream_activity"), "predicate": causal.get("predicate"), "source_label": labels.get(enabled.get("term"), enabled.get("term")), "target_label": labels.get(target_enabled.get("term"), target_enabled.get("term")), "target_function_label": labels.get(target_function.get("term"), target_function.get("term")), "evidence_refs": _evidence_refs(causal.get("evidence") or [])}
             causes.append(edge)
             edges.append(edge)
         activities.append({
             "id": activity.get("id"), "enabled_by_term": enabled.get("term"), "enabled_by_members": enabled.get("members") or [],
             "molecular_function": function.get("term"), "part_of": part.get("term"), "occurs_in": occurs.get("term"),
+            "enabled_by_label": labels.get(enabled.get("term"), enabled.get("term")),
+            "molecular_function_label": labels.get(function.get("term"), function.get("term")),
+            "part_of_label": labels.get(part.get("term"), part.get("term")),
             "evidence_refs": _evidence_refs(activity), "causal_associations": causes,
         })
     refs = sorted(set(_evidence_refs(payload)))

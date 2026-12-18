@@ -42,6 +42,8 @@ Six generated declarations from authoritative records were actually sent to Lean
 
 Four representative candidates were published only after structured review: one SIGNOR, one GO-CAM, one Rhea and one Reactome. All have `result_kind=illustrative_formalization`, `proof_status=Conditional`, `empirical_status=Untested`, reviewer and four recorded checks. They are **not counted as novel discoveries**.
 
+**Biological expression review:** The primary conclusion text is written in biological language, with the formal formula confined to proof details. Examples from the live reviewed candidates: “在人类细胞中，MDM2 通过泛素化作用使 TP53 的蛋白稳定性（丰度）降低…若把这种负向调控近似为单调响应，那么增强 MDM2 的作用时，TP53 的蛋白稳定性（丰度）应进一步降低”；“在人类 IL-1 信号通路中，GO-CAM 模型记录：IL1R1 直接正向促进 IL1RAP 的共受体活性”；“对 Rhea 记录的反应 RHEA:10000（戊酰胺 + 水 ⇌ 戊酸根 + 铵离子）…正向反应通量为正”；以及以 Reactome 细胞周期为锚点的可收缩负反馈条件性稳态推论。GO-CAM 英文基因/功能标签在展示前做中文短语映射，原始术语、UniProt/GO 标识与原始句子仍保留在 provenance 中。所有生物语境外推均明确列出模型假设、响应强度未知和证据边界。
+
 ## 4. Final code/runtime verification
 
 - Local tests: 64 passed before final integration; CI runs Python 3.11/3.12 plus Lean build/audit after push.
@@ -51,6 +53,7 @@ Four representative candidates were published only after structured review: one 
 - Real formalization: 6/6 generated templates accepted by kernel with standard axioms.
 - Real public review records: 4 approved illustrative formalizations, bound to candidate hashes and structured checks; legacy 7 pattern candidates withdrawn/private.
 - Live worker continues on ub with `--authority` scheduled refresh; API snapshot is refreshed from loopback only after deployment.
+- Public snapshot after biological-expression revision: fetched `2026-12-18T10:08:43+00:00`, 69 public papers, all **380/380** authority records carried, 101 verified theorem records, 4 structured-reviewed conditionally worded conclusions.
 
 ## 5. Honest scope
 

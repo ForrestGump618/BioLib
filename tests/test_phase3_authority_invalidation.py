@@ -114,3 +114,6 @@ def test_deterministic_parsers_cover_all_four_authoritative_schemas():
     models = model_candidates([rhea, signor, gc, reactome_dyn])
     assert {"signal_transduction", "metabolism", "dynamics"} <= {item.domain for item in models}
     assert all("BioLib.PhaseIII" in item.source for item in models)
+    assert all(not item.statement.startswith("Conditional model consequence") for item in models)
+    signal = next(item for item in models if item.domain == "signal_transduction" and "SIGNOR" in item.title)
+    assert "A" in signal.statement and "B" in signal.statement and ("活性" in signal.statement or "功能" in signal.statement)
