@@ -6183,3 +6183,192 @@ dialog.modal[open] {
     padding-left: 2px;
   }
 }
+
+/* --------------------------------------------------------------------------
+ * Light glass refinement: keep blur and gradients, reduce saturated blue mass.
+ * -------------------------------------------------------------------------- */
+:root {
+  --bg-page: #f3f7fb;
+  --shadow-frame: 0 22px 58px -38px rgba(39, 82, 120, 0.28), 0 4px 14px rgba(48, 89, 125, 0.035), inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  --shadow-card: 0 14px 34px -28px rgba(41, 88, 126, 0.28), 0 2px 6px rgba(48, 89, 125, 0.025), inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  --shadow-card-hover: 0 18px 38px -28px rgba(41, 88, 126, 0.34), 0 3px 8px rgba(48, 89, 125, 0.035), inset 0 1px 0 rgba(255, 255, 255, 0.94);
+}
+
+body {
+  background:
+    radial-gradient(900px 680px at 93% -10%, rgba(84, 177, 180, 0.10), transparent 62%),
+    radial-gradient(840px 660px at 25% 2%, rgba(94, 140, 217, 0.11), transparent 64%),
+    radial-gradient(760px 560px at 88% 76%, rgba(125, 122, 198, 0.06), transparent 72%),
+    var(--bg-page);
+}
+
+.hero {
+  padding: 25px 30px 19px;
+  color: #193b57;
+  border: 1px solid rgba(112, 155, 184, 0.24);
+  border-radius: 26px;
+  background:
+    radial-gradient(72% 120% at 96% 0%, rgba(131, 215, 206, 0.26), transparent 56%),
+    radial-gradient(72% 120% at 0% 100%, rgba(129, 171, 232, 0.27), transparent 58%),
+    linear-gradient(120deg, rgba(250, 253, 255, 0.93), rgba(237, 246, 252, 0.86) 50%, rgba(235, 248, 244, 0.82));
+  box-shadow: 0 24px 56px -36px rgba(46, 96, 128, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(18px) saturate(125%);
+  backdrop-filter: blur(18px) saturate(125%);
+}
+
+.hero::before {
+  opacity: 0.32;
+  background-image:
+    linear-gradient(rgba(59, 112, 143, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 112, 143, 0.07) 1px, transparent 1px);
+}
+
+.hero::after {
+  top: -260px;
+  right: -180px;
+  border-color: rgba(82, 156, 177, 0.14);
+  box-shadow: 0 0 0 44px rgba(111, 180, 191, 0.03), 0 0 0 88px rgba(111, 180, 191, 0.025);
+}
+
+.hero-inner {
+  grid-template-columns: minmax(0, 1.7fr) minmax(220px, 0.3fr);
+  gap: 22px;
+  align-items: center;
+}
+
+.hero-kicker {
+  color: #4f7b93;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+}
+
+.hero-kicker::before {
+  background: linear-gradient(90deg, #4c9aa0, transparent);
+}
+
+.hero-title {
+  max-width: 760px;
+  margin: 9px 0 8px;
+  color: #173651;
+  font-size: clamp(28px, 3.15vw, 43px);
+  font-weight: 740;
+  letter-spacing: -0.035em;
+  line-height: 1.16;
+}
+
+.hero-title em {
+  color: #245b9c;
+  background: none;
+  -webkit-text-fill-color: #245b9c;
+}
+
+.hero-lead {
+  max-width: 620px;
+  color: #536c82;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.hero-source {
+  margin-top: 12px;
+  color: #60788d;
+  font-size: 11px;
+}
+
+.hero-mode-chip {
+  color: #345c76;
+  border-color: rgba(87, 142, 168, 0.24);
+  background: rgba(255, 255, 255, 0.48);
+}
+
+.hero-proof-card {
+  width: min(100%, 262px);
+  padding: 13px 14px;
+  color: #284e68;
+  border: 1px solid rgba(99, 151, 177, 0.22);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.52);
+  box-shadow: 0 14px 30px -22px rgba(49, 92, 122, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.truth-equation {
+  color: #214b68;
+}
+
+.truth-symbol {
+  color: #47818d;
+}
+
+.truth-note {
+  margin-top: 8px;
+  color: #587286;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.hero-constellation {
+  display: none;
+}
+
+.hero-stats {
+  margin-top: 16px;
+  padding: 6px;
+  border-color: rgba(98, 151, 178, 0.20);
+  background: rgba(255, 255, 255, 0.50);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.hero-stat {
+  padding: 10px;
+  border-radius: 14px;
+}
+
+.hero-stat:hover {
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.hero-stat-icon {
+  width: 32px;
+  height: 32px;
+  color: #467a9e;
+  background: #e6f0f9;
+  box-shadow: inset 0 0 0 1px rgba(106, 155, 184, 0.16);
+}
+
+.hero-stat-label {
+  color: #58778f;
+}
+
+.hero-stat-value {
+  color: #173651;
+}
+
+.hero-stat-value small {
+  color: #6d8497;
+}
+
+.hero-stat-sub {
+  color: #748b9d;
+}
+
+@media (max-width: 900px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-proof-card {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 21px 20px 16px;
+    border-radius: 22px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+}

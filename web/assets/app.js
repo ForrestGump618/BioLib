@@ -8,15 +8,15 @@
  * By default the page fetches ./data/snapshot.json (captured from the real,
  * running public BioLib API). When a read-only API base is configured through
  * `?api=https://...` or localStorage["biolib_api_url"], the same nine GET
- * endpoints used by the snapshot command are requested. The "实时只读 API"
+ * endpoints used by the snapshot command are requested. The "实时数据（只读）"
  * label is only shown after every request succeeds; otherwise the UI falls
- * back to the static snapshot and keeps the "后端快照" label.
+ * back to the static snapshot and keeps the "后台数据快照" label.
  *
  * Important interpretation rules
  * ------------------------------
  * - Formal proof status and empirical status are independent. The UI never
  *   upgrades one from the other.
- * - "Approved candidate" is only rendered for public candidate records whose
+ * - "审核通过的推论" is only rendered for public candidate records whose
  *   public API review_status is `reviewed` (or `approved`).
  * - A missing proof status renders a Pending / Unverified badge; a theorem is
  *   marked verified only when `kernel_verified === true`.
@@ -39,58 +39,58 @@
     overview: {
       label: "总览",
       docTitle: "总览",
-      topbarSubtitle: "只读知识工作台",
+      topbarSubtitle: "只读知识库",
       eyebrow: "RESEARCH OVERVIEW",
       lead: "",
     },
     axioms: {
-      label: "公理体系",
-      docTitle: "公理体系",
-      topbarSubtitle: "定义 · 规律 · 原理 · 假设 · 预测",
-      eyebrow: "AXIOMATIC KNOWLEDGE MAP",
-      lead: "按七层结构阅读 BioAxioms：从定义、物理规律到机制假设与生物预测。这里展示的是分层知识目录，并不把每条记录都当作 Lean 全局公理。",
+      label: "基础原理",
+      docTitle: "基础原理",
+      topbarSubtitle: "基本概念 · 通用规律 · 条件假设 · 推论",
+      eyebrow: "BASIC CONCEPTS & RULES",
+      lead: "按知识类型浏览：概念、规律、观察、假设、已证定理和待检验推论。",
     },
     theorems: {
       label: "定理库",
       docTitle: "定理库",
-      topbarSubtitle: "机器核验记录与证明档案",
-      eyebrow: "VERIFIED FORMAL LIBRARY",
-      lead: "逐条查看形式陈述、生物学解释、适用假设、失效条件与证明溯源。是否核验以只读 API 返回的 kernel_verified 字段为准；形式核验不等于经验验证。",
+      topbarSubtitle: "通过 Lean 检查的定理和证明",
+      eyebrow: "LEAN-CHECKED THEOREMS",
+      lead: "看数学结论、适用前提、失效条件和证明源码。Lean 检查推理，不代替实验。",
     },
     candidates: {
       label: "推论与猜想",
       docTitle: "推论与猜想",
-      topbarSubtitle: "形式证明 × 经验验证的双轨视图",
+      topbarSubtitle: "哪些已经证明？哪些只是猜想？",
       eyebrow: "DISCOVERY CANDIDATES",
-      lead: "区分形式化推论、条件性预测与尚未证明的猜想。候选同时携带证明状态与经验状态；只有经结构化形式与科学审核的公开记录才显示通过徽章。模板实例化、说明性形式化与同义反复不计作新科学发现。",
+      lead: "区分「数学上已证明」和「实验上已验证」。套路推演只帮助理清模型，不算新发现。",
     },
     evidence: {
-      label: "文献证据",
-      docTitle: "文献证据",
-      topbarSubtitle: "公开文献与可追溯经验断言",
+      label: "文献与观察记录",
+      docTitle: "文献与观察记录",
+      topbarSubtitle: "公开论文和能查到出处的观察",
       eyebrow: "LITERATURE & CLAIMS",
-      lead: "在文献记录与结构化经验断言之间切换，查看来源、研究背景、效应测量、审核状态和局限。待审核与待核验记录会保留明确的 Pending 标记。",
+      lead: "公开论文与观察记录。每条带来源；只读摘要的会标明「待全文核验」。",
     },
     authority: {
-      label: "权威知识",
-      docTitle: "权威知识",
-      topbarSubtitle: "外部策展数据库 · 版本 · 原始记录 · 许可",
-      eyebrow: "CURATED AUTHORITATIVE SOURCES",
-      lead: "独立展示 Reactome、SIGNOR、GO-CAM、Rhea 等外部数据库的策展记录。外部知识、BioLib 自主形式化成果、BioLib 自主发现成果分栏标识；外部记录数量不计作科学发现数量。",
+      label: "专业数据库",
+      docTitle: "专业数据库",
+      topbarSubtitle: "资料来自哪里 · 哪个版本 · 怎么引用",
+      eyebrow: "CURATED DATABASES",
+      lead: "来自 Reactome、SIGNOR、GO-CAM、Rhea 的人工整理资料，可查原始编号、版本、论文和许可。",
     },
     graph: {
-      label: "依赖图",
-      docTitle: "依赖图",
-      topbarSubtitle: "从经验证据到形式结论的可审计关联",
-      eyebrow: "AUDITABLE DEPENDENCY GRAPH",
-      lead: "观察公开候选、经验断言与核验定理之间的有向关系。交互式 SVG 概览之外，每条关系同时以可键盘操作的依赖卡片列出。",
+      label: "关系图",
+      docTitle: "关系图",
+      topbarSubtitle: "结论用了哪些资料和定理",
+      eyebrow: "HOW CONCLUSIONS ARE CONNECTED",
+      lead: "看每条结论引用了哪些资料和定理。",
     },
     activity: {
       label: "运行日志",
       docTitle: "运行日志",
-      topbarSubtitle: "采集、发现、核验与审阅事件",
-      eyebrow: "READ-ONLY ACTIVITY LOG",
-      lead: "浏览公开 API 返回的活动事件，了解采集、候选发现、形式核验与审阅流程留下的记录。事件时间和数据载荷均来自当前快照。",
+      topbarSubtitle: "后台做了什么，都记在这里",
+      eyebrow: "ACTIVITY LOG",
+      lead: "后台抓取、整理、证明和审核的记录。当前显示数据快照。",
     },
   };
   const ROUTE_NAMES = Object.keys(ROUTES);
@@ -98,49 +98,49 @@
   const LAYERS = {
     definitions: {
       label: "定义",
-      desc: "概念、对象与可计算表示",
+      desc: "概念、对象和符号怎么规定",
       color: "#2c5fe0",
       soft: "#e3edff",
       icon: "layers",
     },
     physical_laws: {
       label: "物理规律",
-      desc: "守恒、平衡等约束模型",
+      desc: "物质守恒、平衡等基本约束",
       color: "#3576d8",
       soft: "#e3f0ff",
       icon: "atom",
     },
     biological_principles: {
       label: "生物学原理",
-      desc: "带明确适用域的原理",
+      desc: "有明确适用条件的通用规律",
       color: "#0f8f9a",
       soft: "#dcf6f3",
       icon: "dna",
     },
     empirical_observations: {
-      label: "经验观察",
-      desc: "公开经验记录，不等同公理",
+      label: "实验观察",
+      desc: "论文里的观察，不等于永远成立",
       color: "#b47729",
       soft: "#fff0da",
       icon: "flask",
     },
     mechanistic_assumptions: {
       label: "机制假设",
-      desc: "显式建模假设与桥接",
+      desc: "为建模先采用的假设",
       color: "#7160d9",
       soft: "#eceaff",
       icon: "puzzle",
     },
     formal_theorems: {
-      label: "形式定理",
-      desc: "已核验的形式结论",
+      label: "已证定理",
+      desc: "Lean 已检查过推理",
       color: "#1d70bd",
       soft: "#e2f1ff",
       icon: "shieldCheck",
     },
     biological_predictions: {
-      label: "生物学预测",
-      desc: "可由实验检验的预测",
+      label: "推论与预测",
+      desc: "还需要实验检验的条件性结论",
       color: "#15876c",
       soft: "#dff6ed",
       icon: "spark",
@@ -154,25 +154,25 @@
       zh: "已证",
       raw: "Proven",
       tone: "proof",
-      note: "形式陈述经 Lean kernel 接受；仅表示在编码假设下成立。",
+      note: "Lean 已检查通过；意思是「在这些假设下推理成立」，不是说现实生物系统一定如此。",
     },
     robust: {
       zh: "稳健成立",
       raw: "Robust",
       tone: "proof",
-      note: "形式陈述获核验，且在编码模型族的两项精确搜索中均未发现反例；仍不等于经验验证。",
+      note: "数学命题获核验，且在编码模型族的两项精确搜索中均未发现反例；仍不等于实验验证。",
     },
     conditional: {
       zh: "条件成立",
       raw: "Conditional",
       tone: "conditional",
-      note: "形式陈述获核验，且约束搜索显示显式假设不可省略；去掉假设可能失效。",
+      note: "数学推理已通过 Lean 检查，但结论依赖列出的前提；去掉这些前提，结论可能不成立。",
     },
     undetermined: {
       zh: "待定",
       raw: "Undetermined",
       tone: "pending",
-      note: "尚未建立确定的形式证明状态，不应作为已证结论引用。",
+      note: "尚未建立确定的数学证明状态，不应作为已证结论引用。",
     },
     counterexample: {
       zh: "存在反例",
@@ -205,7 +205,7 @@
       zh: "未测试",
       raw: "Untested",
       tone: "pending",
-      note: "尚无实验验证；形式证明本身不会改变这一状态。",
+      note: "尚无实验验证；数学证明本身不会改变这一状态。",
     },
     "retrospectively supported": {
       zh: "回顾性支持",
@@ -229,7 +229,7 @@
       zh: "待验证",
       raw: "Pending",
       tone: "pending",
-      note: "经验验证状态尚未确定。",
+      note: "实验验证状态尚未确定。",
     },
     unverified: {
       zh: "未核验",
@@ -615,7 +615,7 @@
       zh: raw,
       raw,
       tone: "neutral",
-      note: "状态以只读 API 原始值为准。",
+      note: "状态以只读数据接口 原始值为准。",
     };
   }
 
@@ -632,7 +632,7 @@
         zh: "未报告",
         raw: "Not reported",
         tone: "neutral",
-        note: "当前数据源未提供经验验证状态。",
+        note: "当前数据源未提供实验验证状态。",
       };
     }
     return {
@@ -640,7 +640,7 @@
       zh: raw,
       raw,
       tone: "neutral",
-      note: "状态以只读 API 原始值为准。",
+      note: "状态以只读数据接口 原始值为准。",
     };
   }
 
@@ -698,7 +698,7 @@
   function candidateReviewBadge(candidate) {
     const item = asObject(candidate);
     if (isApprovedCandidate(item)) {
-      return badge("approved", "Approved candidate", "check", "公开只读 API 审阅通过的候选");
+      return badge("approved", "审核通过的推论", "check", "公开只读数据接口 审阅通过的候选");
     }
     const raw = textOr(item.review_status, "pending_review");
     const key = raw.toLowerCase();
@@ -707,7 +707,7 @@
     }
     if (key === "reviewed" || key === "approved") {
       // Defensive branch: isApprovedCandidate would have caught these.
-      return badge("approved", "Approved candidate", "check");
+      return badge("approved", "审核通过的推论", "check");
     }
     const label =
       key === "pending_verification" || key === "unverified"
@@ -752,7 +752,7 @@
     return {
       key,
       label: key || "未分层",
-      desc: "来自只读 API 的扩展知识层",
+      desc: "来自只读数据接口 的扩展知识层",
       color: LAYER_FALLBACK_COLORS[hash % LAYER_FALLBACK_COLORS.length],
       soft: "#e7effb",
       icon: "layers",
@@ -865,7 +865,7 @@
   async function fetchLocalSnapshot() {
     try {
       const raw = await fetchJson(SNAPSHOT_URL, { timeoutMs: 15000 });
-      return validateSnapshot(raw, "后端快照");
+      return validateSnapshot(raw, "后台数据快照");
     } catch (error) {
       if (error && error.status === 404) {
         throw new Error("未找到 data/snapshot.json（HTTP 404）");
@@ -917,7 +917,7 @@
   function normalizeApiBase(raw) {
     const value = String(raw ?? "").trim();
     if (!value) {
-      return { base: null, error: "请输入只读 API 基址，例如 https://api.example.org。" };
+      return { base: null, error: "请输入只读数据接口 基址，例如 https://api.example.org。" };
     }
     let url;
     try {
@@ -1236,7 +1236,7 @@
         typeLabel: "定理",
         icon: "bookCheck",
         title: textOr(item.lean_name, "未命名定理"),
-        subtitle: `${theoremOriginLabel(item.origin)} · ${textOr(item.statement, "无形式陈述")}`,
+        subtitle: `${theoremOriginLabel(item.origin)} · ${textOr(item.statement, "无数学命题")}`,
         search: [
           item.lean_name,
           item.module,
@@ -1257,7 +1257,7 @@
       entries.push({
         type: "axiom",
         id: String(item.id || ""),
-        typeLabel: "公理层",
+        typeLabel: "知识类别",
         icon: "layers",
         title: `${layerMeta(item.layer).label} · ${textOr(item.name, item.id || "未命名条目")}`,
         subtitle: textOr(item.statement, "无陈述"),
@@ -1339,7 +1339,7 @@
       entries.push({
         type: "claim",
         id: String(item.claim_id || ""),
-        typeLabel: "经验断言",
+        typeLabel: "观察记录",
         icon: "flask",
         title: `${textOr(item.subject, "—")} ${textOr(item.relation, "—")} ${textOr(item.object, "—")}`,
         subtitle: `${item.claim_id || "断言"} · ${textOr(item.species, "物种未提供")}`,
@@ -1413,11 +1413,11 @@
         updateShell();
         renderView();
         updateSourceDialogIfOpen();
-        if (manual) toast("已从只读 API 同步最新数据", "success");
-        announce("已从实时只读 API 加载数据");
+        if (manual) toast("已从只读数据接口 同步最新数据", "success");
+        announce("已从实时数据（只读） 加载数据");
         return;
       } catch (error) {
-        liveError = `实时只读 API 未连接（${friendlyError(error)}），当前显示后端快照。`;
+        liveError = `实时数据（只读） 未连接（${friendlyError(error)}），当前显示后台数据快照。`;
       }
     }
 
@@ -1435,12 +1435,12 @@
       renderView();
       updateSourceDialogIfOpen();
       if (manual) {
-        toast(liveError ? "实时 API 不可用，已重新载入后端快照" : "后端快照已刷新", liveError ? "warning" : "success");
+        toast(liveError ? "实时 API 不可用，已重新载入后台数据快照" : "后台数据快照已刷新", liveError ? "warning" : "success");
       }
-      announce("已加载后端快照");
+      announce("已加载后台数据快照");
     } catch (error) {
       if (seq !== state.loadSeq) return;
-      const snapshotError = `读取后端快照失败（${friendlyError(error)}）`;
+      const snapshotError = `读取后台数据快照失败（${friendlyError(error)}）`;
       if (state.data) {
         // Preserve the last good view and its mode label; surface the failure as a warning.
         state.refreshError = snapshotError + (liveError ? `；${liveError}` : "");
@@ -1474,7 +1474,7 @@
 
   function updateModeLabels() {
     const full =
-      state.mode === "live" ? "实时只读 API" : state.mode === "error" ? "后端快照" : "后端快照";
+      state.mode === "live" ? "实时数据（只读）" : state.mode === "error" ? "后台数据快照" : "后台数据快照";
     const short = state.mode === "live" ? "实时 API" : "快照";
     qsa(".js-mode-full").forEach((node) => {
       node.textContent = full;
@@ -1499,7 +1499,7 @@
     } else if (state.mode === "error") {
       node.textContent = state.loadError && state.loadError.snapshot ? "快照不可用，点击查看详情" : "快照不可用";
     } else {
-      node.textContent = "正在读取后端快照…";
+      node.textContent = "正在读取后台数据快照…";
     }
   }
 
@@ -1576,7 +1576,7 @@
     if (subtitleNode) subtitleNode.textContent = route.topbarSubtitle;
     document.title =
       state.route === "overview"
-        ? "BioExplorer · BioLib 形式生物发现台"
+        ? "BioLib · 生物知识验证与发现"
         : `${route.docTitle} · BioExplorer`;
     updateActiveNav();
   }
@@ -1631,7 +1631,7 @@
   }
 
   function modeDisplayLabel() {
-    return state.mode === "live" ? "实时只读 API" : "后端快照";
+    return state.mode === "live" ? "实时数据（只读）" : "后台数据快照";
   }
 
   function fetchedTimeAttrs() {
@@ -1653,7 +1653,7 @@
     const verifiedExtra = registered === null ? "" : `<small>/ ${esc(formatCount(registered))}</small>`;
     const approvedMain = c.approvedPublic === null ? "—" : formatCount(c.approvedPublic);
     const approvedSub =
-      c.privateHeld !== null ? `公开审阅通过 · 私有保留 ${formatCount(c.privateHeld)}` : "公开只读 API 审阅通过";
+      c.privateHeld !== null ? `已审核公开 · 私有保留 ${formatCount(c.privateHeld)}` : "公开只读数据接口 审阅通过";
     const claimsMain = c.claims === null ? "—" : formatCount(c.claims);
     const papersMain = c.papers === null ? "—" : formatCount(c.papers);
 
@@ -1661,9 +1661,9 @@
       <section class="hero" aria-labelledby="overview-hero-title">
         <div class="hero-inner">
           <div class="hero-copy">
-            <p class="hero-kicker">BIOLIB · FORMAL BIOLOGY DISCOVERY</p>
-            <h1 class="hero-title" id="overview-hero-title">从证据出发，<br><em>抵达可检验的形式结论。</em></h1>
-            <p class="hero-lead">BioExplorer 把 BioLib 的分层知识、机器核验定理、公开候选与文献证据汇聚为一张只读研究地图。每条结论保留假设边界，形式状态与经验状态独立呈现。</p>
+            <p class="hero-kicker">BIOLIB · 生物知识库</p>
+            <h1 class="hero-title" id="overview-hero-title">查资料，看证明，<br><em>分清已确认和待检验。</em></h1>
+            <p class="hero-lead">把专业数据库、公开论文和经过 Lean 检查的定理放在一起。每条结论都分开标注：数学上是否证明、实验上是否验证。</p>
             <div class="hero-source">
               <span class="hero-mode-chip">${esc(mode)}</span>
               <time${fetchedTimeAttrs()}>${esc(fetchedText)}</time>
@@ -1671,10 +1671,10 @@
           </div>
           <div class="hero-side">
             <div class="hero-proof-card">
-              <div class="truth-equation" aria-label="形式证明不等于经验验证">
-                <span>形式证明</span><span class="truth-symbol" aria-hidden="true">≠</span><span>经验验证</span>
+              <div class="truth-equation" aria-label="数学证明不等于实验验证">
+                <span>数学证明</span><span class="truth-symbol" aria-hidden="true">≠</span><span>实验验证</span>
               </div>
-              <p class="truth-note">Lean kernel 接受的是「在编码假设下成立」，它不为现实生物模型背书；真实系统的适用性仍需独立实验与同行审阅。</p>
+              <p class="truth-note">Lean 只检查推理在这些前提下是否成立；真实生物系统仍需实验验证。</p>
             </div>
             <svg class="hero-constellation" viewBox="0 0 268 188" fill="none" aria-hidden="true">
               <g stroke="#B5FFF7" stroke-opacity=".28" stroke-width="1">
@@ -1695,7 +1695,7 @@
           <div class="hero-stat">
             <span class="hero-stat-icon" aria-hidden="true">${icon("shieldCheck", 18)}</span>
             <div class="hero-stat-body">
-              <span class="hero-stat-label">机器核验定理</span>
+              <span class="hero-stat-label">通过 Lean 检查的定理</span>
               <div class="hero-stat-value">${esc(verifiedMain)}${verifiedExtra}</div>
               <span class="hero-stat-sub">${proofCoverage.ratio === null ? "核验覆盖：—" : `登记覆盖 ${formatPercent(proofCoverage.ratio)}`}</span>
             </div>
@@ -1703,7 +1703,7 @@
           <div class="hero-stat">
             <span class="hero-stat-icon" aria-hidden="true">${icon("sparkles", 18)}</span>
             <div class="hero-stat-body">
-              <span class="hero-stat-label">Approved candidate</span>
+              <span class="hero-stat-label">审核通过的推论</span>
               <div class="hero-stat-value">${esc(approvedMain)}</div>
               <span class="hero-stat-sub">${esc(approvedSub)}</span>
             </div>
@@ -1711,9 +1711,9 @@
           <div class="hero-stat">
             <span class="hero-stat-icon" aria-hidden="true">${icon("flask", 18)}</span>
             <div class="hero-stat-body">
-              <span class="hero-stat-label">经验断言</span>
+              <span class="hero-stat-label">观察记录</span>
               <div class="hero-stat-value">${esc(claimsMain)}</div>
-              <span class="hero-stat-sub">总览 counts.claims · 公开返回见证据页</span>
+              <span class="hero-stat-sub">后台观察记录总数</span>
             </div>
           </div>
           <div class="hero-stat">
@@ -1721,7 +1721,7 @@
             <div class="hero-stat-body">
               <span class="hero-stat-label">文献记录</span>
               <div class="hero-stat-value">${esc(papersMain)}</div>
-              <span class="hero-stat-sub">总览 counts.papers 去重文献计数</span>
+              <span class="hero-stat-sub">已去重的公开论文</span>
             </div>
           </div>
         </div>
@@ -1863,7 +1863,7 @@
                 ? "empirical is-untested"
                 : "empirical is-neutral";
         const stateBadge = isApprovedCandidate(candidate)
-          ? badge("approved", "Approved candidate", "check")
+          ? badge("approved", "审核通过的推论", "check")
           : badge("pending", "Pending", "clock");
         return `
           <button class="recent-candidate" type="button" data-action="open-detail" data-type="candidate" data-id="${esc(candidate.id)}">
@@ -1942,22 +1942,22 @@
           <section class="panel span-7" aria-labelledby="panel-layers-title">
             <div class="panel-head">
               <div class="panel-title-group">
-                <p class="panel-kicker">KNOWLEDGE LAYERS</p>
-                <h2 class="panel-title" id="panel-layers-title">从定义到预测的知识层</h2>
-                <p class="panel-sub">点击任一层，查看相对应的公理体系条目。</p>
+              <p class="panel-kicker">知识分类</p>
+              <h2 class="panel-title" id="panel-layers-title">从基本概念到待检验推论</h2>
+                <p class="panel-sub">点击任一层，查看相对应的基础原理条目。</p>
               </div>
-              <a class="panel-link" href="#/axioms">查看公理体系 <span aria-hidden="true">→</span></a>
+              <a class="panel-link" href="#/axioms">查看基础原理 <span aria-hidden="true">→</span></a>
             </div>
             <div class="layer-list">${layerRowsHtml()}</div>
-            <p class="panel-footnote">数量来自知识层计数；分层知识条目不等同于 Lean 全局公理。</p>
+            <p class="panel-footnote">分类统计，每条知识的适用范围见详情。</p>
           </section>
 
           <section class="panel span-5" aria-labelledby="panel-pulse-title">
             <div class="panel-head">
               <div class="panel-title-group">
-                <p class="panel-kicker">SYSTEM PULSE</p>
-                <h2 class="panel-title" id="panel-pulse-title">快照里的系统脉搏</h2>
-                <p class="panel-sub">心跳与作业均为快照记录，不代表此刻的实时状态。</p>
+              <p class="panel-kicker">后台状态</p>
+              <h2 class="panel-title" id="panel-pulse-title">后台运行情况</h2>
+              <p class="panel-sub">以下为保存快照时的后台状态。</p>
               </div>
               <a class="panel-link" href="#/activity">运行日志 <span aria-hidden="true">→</span></a>
             </div>
@@ -1987,9 +1987,9 @@
           <section class="panel span-7" aria-labelledby="panel-candidates-title">
             <div class="panel-head">
               <div class="panel-title-group">
-                <p class="panel-kicker">DISCOVERY QUEUE</p>
+              <p class="panel-kicker">任务队列</p>
                 <h2 class="panel-title" id="panel-candidates-title">最近公开候选</h2>
-                <p class="panel-sub">双轨状态：形式证明与经验验证互不替代。</p>
+                <p class="panel-sub">两件事分开看：数学证明和实验验证不能互相替代。</p>
               </div>
               <a class="panel-link" href="#/candidates">全部候选 <span aria-hidden="true">→</span></a>
             </div>
@@ -1999,7 +1999,7 @@
           <section class="panel span-5" aria-labelledby="panel-events-title">
             <div class="panel-head">
               <div class="panel-title-group">
-                <p class="panel-kicker">ACTIVITY FEED</p>
+              <p class="panel-kicker">最近动态</p>
                 <h2 class="panel-title" id="panel-events-title">最近运行事件</h2>
                 <p class="panel-sub">来自公开活动记录，时间按浏览器本地时区显示。</p>
               </div>
@@ -2019,7 +2019,7 @@
                 <h2 class="panel-title" id="panel-papers-title">最新文献信号</h2>
                 <p class="panel-sub">来自快照中的公开文献记录，保留来源、刊名与分类字段。</p>
               </div>
-              <a class="panel-link" href="#/evidence">文献证据 <span aria-hidden="true">→</span></a>
+              <a class="panel-link" href="#/evidence">文献与观察记录 <span aria-hidden="true">→</span></a>
             </div>
             ${recentPapersHtml(papers)}
           </section>
@@ -2196,7 +2196,7 @@
           <span>${esc(textOr(a.origin, "来源未标明"))}</span>
           <span class="dot-sep">假设 ${assumptions.length}</span>
           <span class="dot-sep">依据 ${evidence.length}</span>
-          ${a.details && a.details.is_lean_axiom === false ? '<span class="dot-sep">非 Lean 公理条目</span>' : ""}
+          ${a.details && a.details.is_lean_axiom === false ? '<span class="dot-sep">不是 Lean 强制假设</span>' : ""}
         </div>
         <footer class="card-footer">
           <span class="card-footer-note">${esc(meta.label)} · 查看范围与原始细节</span>
@@ -2245,7 +2245,7 @@
         ${renderAlerts()}
         <div class="policy-note">
           ${icon("info", 15)}
-          <span>BioAxioms 是分层知识目录：定义、规律、观察、机制假设与生物预测不会自动成为 Lean 全局公理；请以每条记录的范围、假设和不确定性为准。</span>
+          <span>按类型整理知识。每条都有适用范围和不确定性，详情里会写清楚。</span>
         </div>
         <div class="layer-cards" role="group" aria-label="按知识层筛选">${layerCardsHtml(filters.layer)}</div>
         <div class="filter-bar">
@@ -2262,7 +2262,7 @@
             : items.length === 0
               ? emptyStateHtml({
                   iconName: "layers",
-                  title: "公理体系暂无条目",
+                  title: "基础原理暂无条目",
                   description: "当前只读数据源没有返回任何公开知识层条目。",
                 })
               : emptyStateHtml({
@@ -2293,7 +2293,7 @@
           ${tags.slice(0, 2).map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}
         </div>
         <h2 class="card-title code-title">${esc(textOr(t.lean_name, "未命名定理"))}</h2>
-        <p class="card-statement">${esc(textOr(t.statement, "当前记录未提供形式陈述。"))}</p>
+        <p class="card-statement">${esc(textOr(t.statement, "当前记录未提供数学命题。"))}</p>
         ${
           interpretation
             ? `<div class="interpretation-box"><span class="micro-label">生物学解释</span><p>${esc(interpretation)}</p></div>`
@@ -2303,7 +2303,7 @@
           <span class="mono">${esc(textOr(t.module, "module 未提供"))}</span>
           <span class="dot-sep">假设 ${asArray(t.assumptions).length}</span>
           <span class="dot-sep">依赖定理 ${deps.length}</span>
-          <span class="dot-sep">公理/基础 ${asArray(t.axioms).length}</span>
+          <span class="dot-sep">依赖的基础假设 ${asArray(t.axioms).length}</span>
         </div>
         <footer class="card-footer">
           <span class="card-footer-note">${verified ? "来源：kernel_verified = true" : "未标记为已核验，请勿视为已证"}</span>
@@ -2414,7 +2414,7 @@
     return `
       <div class="track-box track-proof${toneClass}">
         <div class="track-head">
-          <span class="track-label">${icon("shield", 13)}形式证明</span>
+          <span class="track-label">${icon("shield", 13)}数学证明</span>
           <span class="track-help">Proof status</span>
         </div>
         <div class="track-value"><span>${esc(info.zh)}</span><span class="status-raw">${esc(info.raw)}</span></div>
@@ -2429,7 +2429,7 @@
     return `
       <div class="track-box track-empirical${untestedClass}">
         <div class="track-head">
-          <span class="track-label">${icon("flask", 13)}经验验证</span>
+          <span class="track-label">${icon("flask", 13)}实验验证</span>
           <span class="track-help">Empirical status</span>
         </div>
         <div class="track-value"><span>${esc(info.zh)}</span><span class="status-raw">${esc(info.raw)}</span></div>
@@ -2439,7 +2439,7 @@
 
   function dualTrackHtml(candidate) {
     return `
-      <div class="dual-track" role="group" aria-label="形式证明与经验验证双轨状态">
+      <div class="dual-track" role="group" aria-label="数学证明与实验验证证明与实验分开看">
         ${trackProofHtml(candidate)}
         <div class="track-divider" aria-hidden="true"><span>≠</span></div>
         ${trackEmpiricalHtml(candidate)}
@@ -2454,7 +2454,7 @@
     const theoremLinks = asArray(c.theorem_links);
     const detailText = textOr(c.detail, "");
     const kind = textOr(c.result_kind, "conditional_pattern_instance");
-    const kindLabel = kind === "illustrative_formalization" ? "说明性形式化 · 非新发现" : "条件模式实例 · 新颖性未确立";
+    const kindLabel = kind === "illustrative_formalization" ? "只是把模型后果写清楚 · 不算新发现" : "按固定套路推演 · 尚无证据说明是新发现";
     return `
       <article class="glass-card candidate-card">
         <div class="card-topline">
@@ -2475,8 +2475,8 @@
           ${c.updated_at ? `<span class="dot-sep">更新 ${timeTag(c.updated_at)}</span>` : ""}
         </div>
         <footer class="card-footer">
-          <span class="card-footer-note">Proof status 与 Empirical status 独立解释</span>
-          <button class="btn btn-secondary btn-sm card-open" type="button" data-action="open-detail" data-type="candidate" data-id="${esc(c.id)}">查看双轨详情 ${icon("arrowRight", 13)}</button>
+          <span class="card-footer-note">证明和实验分开看</span>
+          <button class="btn btn-secondary btn-sm card-open" type="button" data-action="open-detail" data-type="candidate" data-id="${esc(c.id)}">查看详情 ${icon("arrowRight", 13)}</button>
         </footer>
       </article>`;
   }
@@ -2542,7 +2542,7 @@
     return `
       <div class="view-page">
         ${pageHead("candidates", [
-          { label: "Approved candidate", value: formatCount(counts.approvedPublic) },
+          { label: "审核通过的推论", value: formatCount(counts.approvedPublic) },
           { label: "公开返回", value: formatCount(returned) },
           { label: "私有保留", value: formatCount(counts.privateHeld) },
         ])}
@@ -2550,18 +2550,18 @@
         <div class="policy-note">
           ${icon("info", 15)}
           <span><strong>公开候选策略：</strong>${esc(
-            policy || "候选默认私有；只有来自公开只读 API 且审阅通过的记录才会显示为 Approved candidate。",
+            policy || "候选默认私有；只有来自公开只读数据接口 且审阅通过的记录才会显示为 审核通过的推论。",
           )}</span>
         </div>
         <div class="filter-bar">
           ${filterSearchField("candidates-query", "candidates.q", filters.q, "检索候选 ID、陈述、结构、假设、证据 ID 或审阅备注…")}
-          ${filterSelect("candidates-proof", "candidates.proof", filters.proof, "形式证明状态", proofSelectOptions)}
-          ${filterSelect("candidates-empirical", "candidates.empirical", filters.empirical, "经验验证状态", empiricalSelectOptions)}
+          ${filterSelect("candidates-proof", "candidates.proof", filters.proof, "数学证明状态", proofSelectOptions)}
+          ${filterSelect("candidates-empirical", "candidates.empirical", filters.empirical, "实验验证状态", empiricalSelectOptions)}
           ${resetFiltersButton("candidates")}
         </div>
         <div class="result-summary">
           <span>匹配 <strong>${esc(formatCount(filtered.length))}</strong> 条 · 公开 API 返回 <strong>${esc(formatCount(items.length))}</strong> 条</span>
-          <span class="result-summary-right">${badge("approved", "Approved candidate", "check")}<span>仅用于已公开审阅通过的候选</span></span>
+          <span class="result-summary-right">${badge("approved", "审核通过的推论", "check")}<span>仅用于已公开审阅通过的候选</span></span>
         </div>
         ${
           filtered.length
@@ -2576,7 +2576,7 @@
               : emptyStateHtml({
                   iconName: "search",
                   title: "没有匹配的候选",
-                  description: "当前关键词、形式证明状态或经验验证状态下没有公开候选。可分别调整两组状态筛选。",
+                  description: "当前关键词、数学证明状态或实验验证状态下没有公开候选。可分别调整两组状态筛选。",
                   resetScope: "candidates",
                 })
         }
@@ -2743,8 +2743,8 @@
           ${review === "pending_verification" ? '<span class="dot-sep">来源待核验</span>' : review === "pending_review" ? '<span class="dot-sep">待审核</span>' : ""}
         </div>
         <footer class="card-footer">
-          <span class="card-footer-note">经验观察记录 · 不等同于形式定理</span>
-          <button class="btn btn-secondary btn-sm card-open" type="button" data-action="open-detail" data-type="claim" data-id="${esc(c.claim_id)}">查看断言详情 ${icon("arrowRight", 13)}</button>
+          <span class="card-footer-note">经验观察记录 · 不等同于已证定理</span>
+          <button class="btn btn-secondary btn-sm card-open" type="button" data-action="open-detail" data-type="claim" data-id="${esc(c.claim_id)}">查看记录详情 ${icon("arrowRight", 13)}</button>
         </footer>
       </article>`;
   }
@@ -2793,8 +2793,8 @@
           ${resetFiltersButton("evidence")}
         </div>
         <div class="result-summary">
-          <span>匹配 <strong>${esc(formatCount(filtered.length))}</strong> 篇 · 快照携带 <strong>${esc(formatCount(items.length))}</strong> 篇 · API 文献计数 <strong>${esc(formatCount(total))}</strong></span>
-          <span class="result-summary-right">分类与机制评分来自只读 API 的 classification 字段</span>
+          <span>匹配 <strong>${esc(formatCount(filtered.length))}</strong> 篇 · 快照携带 <strong>${esc(formatCount(items.length))}</strong> 篇 · 后台文献总数 <strong>${esc(formatCount(total))}</strong></span>
+          <span class="result-summary-right">分类与机制评分来自只读数据接口 的 classification 字段</span>
         </div>
         ${
           filtered.length
@@ -2847,12 +2847,12 @@
       <div id="evidence-panel" role="tabpanel" aria-labelledby="evidence-tab-claims">
         <div class="filter-bar">
           ${filterSearchField("claim-query", "evidence.claimQ", filters.claimQ, "检索主体、关系、对象、物种、测量、局限或来源…")}
-          ${filterSelect("claim-review", "evidence.claimReview", filters.claimReview, "经验断言审核状态", reviewOptions)}
+          ${filterSelect("claim-review", "evidence.claimReview", filters.claimReview, "观察记录审核状态", reviewOptions)}
           ${resetFiltersButton("evidence")}
         </div>
         <div class="result-summary">
           <span>匹配 <strong>${esc(formatCount(filtered.length))}</strong> 条 · 公开返回 <strong>${esc(formatCount(items.length))}</strong> 条 · API 计数 <strong>${esc(formatCount(total))}</strong></span>
-          <span class="result-summary-right">经验断言是观察记录，不等同于公理或定理</span>
+          <span class="result-summary-right">观察记录是观察记录，不等同于公理或定理</span>
         </div>
         ${
           filtered.length
@@ -2860,12 +2860,12 @@
             : items.length === 0
               ? emptyStateHtml({
                   iconName: "flask",
-                  title: "暂无公开经验断言",
-                  description: "公开只读 API 当前没有返回审核可见或公开整理的结构化断言。",
+                  title: "暂无公开观察记录",
+                  description: "公开只读数据接口 当前没有返回审核可见或公开整理的结构化断言。",
                 })
               : emptyStateHtml({
                   iconName: "search",
-                  title: "没有匹配的经验断言",
+                  title: "没有匹配的观察记录",
                   description: "当前关键词或审核状态下没有结果。可尝试物种、测量指标或切换审核状态。",
                   resetScope: "evidence",
                 })
@@ -2889,17 +2889,17 @@
       <div class="view-page">
         ${pageHead("evidence", [
           { label: "文献计数", value: formatCount(paperTotal) },
-          { label: "公开断言", value: formatCount(claimTotal) },
+          { label: "公开观察记录", value: formatCount(claimTotal) },
           { label: "已审核（载入）", value: formatCount(reviewedClaimCount) },
         ])}
         ${renderAlerts()}
         <div class="evidence-tabs-row">
-          <div class="segmented" role="tablist" aria-label="文献证据类型">
+          <div class="segmented" role="tablist" aria-label="文献与观察记录类型">
             <button class="seg-btn${tab === "papers" ? " is-active" : ""}" type="button" role="tab" id="evidence-tab-papers" aria-selected="${tab === "papers" ? "true" : "false"}" aria-controls="evidence-panel" data-action="evidence-tab" data-tab="papers">
               ${icon("book", 15)}文献记录 <span class="seg-count">${esc(formatCount(paperItems.length))}</span>
             </button>
             <button class="seg-btn${tab === "claims" ? " is-active" : ""}" type="button" role="tab" id="evidence-tab-claims" aria-selected="${tab === "claims" ? "true" : "false"}" aria-controls="evidence-panel" data-action="evidence-tab" data-tab="claims">
-              ${icon("flask", 15)}经验断言 <span class="seg-count">${esc(formatCount(claimItems.length))}</span>
+              ${icon("flask", 15)}观察记录 <span class="seg-count">${esc(formatCount(claimItems.length))}</span>
             </button>
           </div>
           <span class="evidence-tabs-note">两项内容均来自同一只读数据源</span>
@@ -2992,7 +2992,7 @@
         ${filterSelect("authority-type", "authority.type", filters.type, "记录类型", typeOptions)}
         ${resetFiltersButton("authority")}
       </div>
-      <div class="result-summary"><span>匹配 <strong>${esc(formatCount(filtered.length))}</strong> 条 · 快照携带 <strong>${esc(formatCount(items.length))}</strong> 条</span><span class="result-summary-right">来源、版本和许可以只读 API 返回值为准</span></div>
+      <div class="result-summary"><span>匹配 <strong>${esc(formatCount(filtered.length))}</strong> 条 · 快照携带 <strong>${esc(formatCount(items.length))}</strong> 条</span><span class="result-summary-right">来源、版本和许可以只读数据接口 返回值为准</span></div>
       ${filtered.length ? `<div class="card-grid single">${cards}</div>${loadMoreHtml("authority", visible.length, filtered.length)}` : emptyStateHtml({ iconName: "search", title: "没有匹配的权威记录", description: "当前关键词、数据库或记录类型下没有外部策展记录。", resetScope: "authority" })}
     </section>`;
   }
@@ -3026,7 +3026,7 @@
         ${renderAlerts()}
         <div class="policy-note">
           ${icon("terminal", 15)}
-          <span>日志按只读 API 返回顺序展示；时间按浏览器本地时区换算，原始 ISO 时间保留在时间元素的 title 中。事件数据默认折叠。</span>
+          <span>日志按只读数据接口 返回顺序展示；时间按浏览器本地时区换算，原始 ISO 时间保留在时间元素的 title 中。事件数据默认折叠。</span>
         </div>
         <div class="filter-bar">
           ${filterSearchField("activity-query", "activity.q", filters.q, "检索事件类型、消息或 JSON 数据载荷…")}
@@ -3130,7 +3130,7 @@
   function nodeTypeLabel(type) {
     if (type === "theorem") return "定理";
     if (type === "candidate") return "候选";
-    if (type === "claim") return "经验断言";
+    if (type === "claim") return "观察记录";
     return textOr(type, "节点");
   }
 
@@ -3246,7 +3246,7 @@
     const cards = [
       { type: "theorem", label: "定理节点", value: countType("theorem"), iconName: "bookCheck" },
       { type: "candidate", label: "候选节点", value: countType("candidate"), iconName: "sparkles" },
-      { type: "claim", label: "经验断言节点", value: countType("claim"), iconName: "flask" },
+      { type: "claim", label: "观察记录节点", value: countType("claim"), iconName: "flask" },
       { type: "edge", label: "有向关系", value: model.edges.length, iconName: "network" },
     ];
     return `<div class="graph-summary">${cards
@@ -3564,7 +3564,7 @@
       { value: "all", label: "全部节点类型" },
       { value: "theorem", label: "定理" },
       { value: "candidate", label: "候选" },
-      { value: "claim", label: "经验断言" },
+      { value: "claim", label: "观察记录" },
     ];
     const sortedNodes = [...filtered.nodes].sort((a, b) => {
       const typeDiff = nodeTypeRank(a.type) - nodeTypeRank(b.type);
@@ -3581,8 +3581,8 @@
     if (!hasData) {
       mainContent = emptyStateHtml({
         iconName: "network",
-        title: "公开依赖图暂无节点",
-        description: "公开只读 API 当前没有返回可展示的候选、经验断言或定理节点。下方不会以推测内容填充图谱。",
+        title: "公开关系图暂无节点",
+        description: "公开只读数据接口 当前没有返回可展示的候选、观察记录或定理节点。下方不会以推测内容填充图谱。",
       });
     } else if (!filtered.nodes.length) {
       mainContent = emptyStateHtml({
@@ -3606,7 +3606,7 @@
             <div class="graph-legend">
               <span class="legend-item"><i class="legend-dot"></i>定理节点</span>
               <span class="legend-item"><i class="legend-dot candidate"></i>候选节点</span>
-              <span class="legend-item"><i class="legend-dot claim"></i>经验断言</span>
+              <span class="legend-item"><i class="legend-dot claim"></i>观察记录</span>
               <span class="legend-item"><i class="legend-dot edge"></i>有向关系</span>
               <span class="legend-item"><i class="legend-dot dashed"></i>证据支持</span>
               <span class="graph-legend-note">Tab 聚焦节点 · Enter / Space 选中 · 详细关系见右侧检查器与下方卡片</span>
@@ -3706,7 +3706,7 @@
 
   function locateGraphButtonHtml(nodeId) {
     if (!graphNodeExists(nodeId)) return "";
-    return `<button class="btn btn-secondary btn-sm" type="button" data-action="locate-graph" data-node-id="${esc(nodeId)}">${icon("network", 14)}在依赖图中定位</button>`;
+    return `<button class="btn btn-secondary btn-sm" type="button" data-action="locate-graph" data-node-id="${esc(nodeId)}">${icon("network", 14)}在关系图中定位</button>`;
   }
 
   function theoremDetailHtml(t) {
@@ -3742,10 +3742,10 @@
         ].join(""),
       )}
       <h2 class="detail-title code" id="detail-title">${esc(textOr(theorem.lean_name, "未命名定理"))}</h2>
-      <p class="detail-lead">${esc(textOr(theorem.statement, "当前记录未提供形式陈述。"))}</p>
+      <p class="detail-lead">${esc(textOr(theorem.statement, "当前记录未提供数学命题。"))}</p>
       ${detailSectionHtml("生物学解释", interpretation ? `<p>${esc(interpretation)}</p>` : "")}
       ${detailSectionHtml(
-        "形式陈述",
+        "数学命题",
         `<pre class="code-block">${esc(textOr(theorem.statement, "未提供"))}</pre>`,
       )}
       ${detailSectionHtml("假设条件", bulletListHtml(assumptions) || `<p class="muted">当前记录未列出假设条件。</p>`)}
@@ -3835,7 +3835,7 @@
         </dl>`,
       )}
       ${detailSectionHtml("原始 details", detailsHtml ? `<dl class="kv-grid">${detailsHtml}</dl>` : "")}
-      <div class="detail-footnote">公理体系条目带有各自的适用范围与不确定性；分层标签、定理证据引用或经验观察引用都不自动构成 Lean 全局公理。</div>`;
+      <div class="detail-footnote">基础原理条目带有各自的适用范围与不确定性；分层标签、定理证据引用或经验观察引用都不自动构成 Lean 全局公理。</div>`;
   }
 
   function candidateDetailHtml(c) {
@@ -3895,12 +3895,12 @@
         ].join(""),
       )}
       <h2 class="detail-title" id="detail-title">${esc(textOr(candidate.statement, "当前候选没有陈述字段"))}</h2>
-      <div class="detail-dual-track" role="group" aria-label="形式证明与经验验证双轨状态">
+      <div class="detail-dual-track" role="group" aria-label="数学证明与实验验证证明与实验分开看">
         ${trackProofHtml(candidate)}
         <div class="track-divider" aria-hidden="true"><span>≠</span></div>
         ${trackEmpiricalHtml(candidate)}
       </div>
-      ${detailSectionHtml("形式陈述", formal ? `<pre class="code-block">${esc(formal)}</pre>` : "")}
+      ${detailSectionHtml("数学命题", formal ? `<pre class="code-block">${esc(formal)}</pre>` : "")}
       ${detailSectionHtml(
         "候选说明与审阅记录",
         `${detailText ? `<p>${esc(detailText)}</p>` : ""}
@@ -3937,7 +3937,7 @@
         <div class="ref-list">${theoremLinksHtml}</div>`,
       )}
       ${detailSectionHtml("产物与 IR", `${artifact ? `<pre class="code-block">${esc(artifact)}</pre>` : ""}${isObjectWithKeys(ir) ? `<details class="paper-details detail-spacer"><summary>展开 IR JSON</summary><pre class="json-pre">${esc(prettyJson(ir))}</pre></details>` : ""}${!artifact && !isObjectWithKeys(ir) ? `<p class="muted">当前记录未提供 artifact 或 IR。</p>` : ""}`)}
-      <div class="detail-footnote">Approved candidate 仅由公开只读 API 的审阅状态推出；形式证明与经验验证独立解释，任一状态都不会自动升级另一状态。</div>
+      <div class="detail-footnote">审核通过的推论 仅由公开只读数据接口 的审阅状态推出；数学证明与实验验证独立解释，任一状态都不会自动升级另一状态。</div>
       ${graphButton ? `<div class="inspector-actions">${graphButton}</div>` : ""}`;
   }
 
@@ -3995,7 +3995,7 @@
           ${kvText("记录 ID", paper.id ?? "未提供", { mono: true })}
         </dl>`,
       )}
-      <div class="detail-footnote">文献记录与分类信号来自只读 API；机制候选与评分是检索/分类字段，不构成对研究结论的独立验证。</div>`;
+      <div class="detail-footnote">文献记录与分类信号来自只读数据接口；机制候选与评分是检索/分类字段，不构成对研究结论的独立验证。</div>`;
   }
 
   function claimDetailHtml(c) {
@@ -4079,7 +4079,7 @@
          ${assumptions.length ? `<span class="micro-label detail-spacer">假设</span>${bulletListHtml(assumptions)}` : ""}`,
       )}
       ${textOr(claim.review_status, "").toLowerCase() === "pending_verification" || textOr(claim.review_status, "").toLowerCase() === "pending_review" ? `<div class="callout-warning detail-spacer">该断言仍处于待审核 / 待核验状态，引用前请回到原始论文与全文图表核对。</div>` : ""}
-      <div class="detail-footnote">经验断言记录观察到的关系与背景，不等同于公理或形式定理；只有一个公开候选的经验证据清单也并不意味着该候选已被实验验证。</div>`;
+      <div class="detail-footnote">观察记录记录观察到的关系与背景，不等同于公理或已证定理；只有一个公开候选的经验证据清单也并不意味着该候选已被实验验证。</div>`;
   }
 
   // ---------------------------------------------------------------------------
@@ -4367,7 +4367,7 @@
     if (!state.data) return;
     const model = getGraphModel();
     if (!model.nodeById.has(nodeId)) {
-      toast("该条目未出现在当前公开依赖图中", "warning");
+      toast("该条目未出现在当前公开关系图中", "warning");
       return;
     }
     state.filters.graph.type = "all";
@@ -4413,12 +4413,12 @@
     const localRaw = readLocalApiValue();
     const modeText =
       state.mode === "live"
-        ? "实时只读 API"
+        ? "实时数据（只读）"
         : state.mode === "snapshot"
-          ? "后端快照"
+          ? "后台数据快照"
           : state.mode === "error"
-            ? "后端快照（不可用）"
-            : "正在读取后端快照…";
+            ? "后台数据快照（不可用）"
+            : "正在读取后台数据快照…";
     const modeNote =
       state.mode === "live"
         ? "所有只读端点请求成功"
@@ -4504,7 +4504,7 @@
     const queryActive = new URLSearchParams(window.location.search).has("api");
     closeSourceDialog();
     toast(
-      queryActive ? "已保存本机 API 地址；地址栏 ?api 仍优先" : "已保存只读 API 基址，正在连接并验证所有只读端点…",
+      queryActive ? "已保存本机 API 地址；地址栏 ?api 仍优先" : "已保存只读数据接口 基址，正在连接并验证所有只读端点…",
       "info",
     );
     loadData({ manual: true });
@@ -4527,7 +4527,7 @@
       return;
     }
     closeSourceDialog();
-    toast("已清除本机 API 地址，恢复为后端快照数据源", "info");
+    toast("已清除本机 API 地址，恢复为后台数据快照数据源", "info");
     loadData({ manual: true });
   }
 
@@ -4641,7 +4641,7 @@
     renderView();
     const activeTab = qs(`.seg-btn[data-action="evidence-tab"][data-tab="${tab}"]`);
     if (activeTab) activeTab.focus({ preventScroll: true });
-    announce(tab === "papers" ? "已切换到文献记录" : "已切换到经验断言");
+    announce(tab === "papers" ? "已切换到文献记录" : "已切换到观察记录");
   }
 
   function loadMore(scope) {
@@ -4716,20 +4716,20 @@
           <div class="error-card">
             <div class="error-icon" aria-hidden="true">!</div>
             <h1>数据暂时没有抵达</h1>
-            <p>BioExplorer 只展示真实的只读数据。当前未能读取默认快照或已配置的只读 API，因此不会以示例内容填充页面。</p>
+            <p>BioExplorer 只展示真实的只读数据。当前未能读取默认快照或已配置的只读数据接口，因此不会以示例内容填充页面。</p>
             ${lines.length ? `<div class="error-detail">${lines.map((line) => `<div>${esc(line)}</div>`).join("")}</div>` : ""}
             <div class="inspector-actions center-actions">
               <button class="btn btn-primary" type="button" data-action="refresh">${icon("refresh", 15)}重新读取数据源</button>
               <button class="btn btn-secondary" type="button" data-action="open-source">${icon("server", 15)}检查数据源配置</button>
             </div>
             <ul class="error-hints">
-              <li>默认读取同目录下的 <code>data/snapshot.json</code>；请确认该文件由公开只读 API 的真实快照生成。</li>
+              <li>默认读取同目录下的 <code>data/snapshot.json</code>；请确认该文件由公开只读数据接口 的真实快照生成。</li>
               ${
                 isFile
                   ? "<li>当前以本地文件方式打开。请改用 HTTP(S) 静态服务器访问，例如在仓库根目录运行静态文件服务后打开对应路径。</li>"
-                  : "<li>若使用可选只读 API，请检查地址栏 <code>?api=</code> 或本机保存的 <code>biolib_api_url</code>，并确认 API 允许当前页面的只读 CORS 请求。</li>"
+                  : "<li>若使用可选只读数据接口，请检查地址栏 <code>?api=</code> 或本机保存的 <code>biolib_api_url</code>，并确认 API 允许当前页面的只读 CORS 请求。</li>"
               }
-              <li>API 模式需要全部只读端点请求成功才会标记为「实时只读 API」；任何失败都会回退到后端快照。</li>
+              <li>API 模式需要全部只读端点请求成功才会标记为「实时数据（只读）」；任何失败都会回退到后台数据快照。</li>
             </ul>
           </div>
         </div>
