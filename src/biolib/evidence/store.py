@@ -17,6 +17,7 @@ from .schema import (
     ReviewStatus,
     context_mismatches,
     contexts_compatible,
+    unresolved_context_fields,
 )
 
 
@@ -161,6 +162,15 @@ class EvidenceStore:
         and the refusal names the field that blocks it.
         """
 
+        unresolved = unresolved_context_fields(a.context(), b.context())
+        if unresolved:
+            return Combination(
+                allowed=False,
+                reason=(
+                    "refused: unknown context is not evidence of equality; "
+                    f"unspecified field(s): {', '.join(unresolved)}"
+                ),
+            )
         mismatches = context_mismatches(a.context(), b.context())
         if not mismatches:
             return Combination(allowed=True, reason="contexts agree on every shared field")

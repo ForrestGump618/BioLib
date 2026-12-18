@@ -86,8 +86,12 @@ def test_claim_and_candidate_dedupe_and_private_by_default(store):
     assert created and store.list_candidates(public_only=True) == []
     assert store.save_candidate(candidate) == (cand_id, False)
     assert store.counts()["candidates"] == 1 and store.counts()["public_candidates"] == 0
-    assert store.review_candidate(cand_id, visibility="public", note="reviewed test fixture")
-    assert [item["id"] for item in store.list_candidates(public_only=True)] == [cand_id]
+    with pytest.raises(ValueError, match="reviewer"):
+        store.review_candidate(cand_id, visibility="public", note="x")
+    # Unit-only store fixture has no kernel proof source; direct public promotion is refused.
+    with pytest.raises(ValueError, match="proof_source_checked|kernel proof"):
+        store.review_candidate(cand_id, visibility="public", note="fixture", reviewer="tester", checks={"proof_source_checked": True})
+    assert store.list_candidates(public_only=True) == []
     assert not store.review_candidate("missing", visibility="public", note="x")
 
 

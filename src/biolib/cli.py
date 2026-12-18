@@ -515,6 +515,7 @@ def cmd_worker(args: argparse.Namespace) -> int:
         lean_timeout=args.timeout,
         poll_seconds=args.poll,
         theory_interval_seconds=args.theory_interval,
+        enable_authority=args.authority,
     )
     worker = KnowledgeWorker(store, config)
     if args.once:
@@ -572,7 +573,16 @@ def cmd_review(args: argparse.Namespace) -> int:
         print(f"error: candidate {args.candidate!r} not found", file=sys.stderr)
         return 2
     visibility = "public" if args.public else "private"
-    store.review_candidate(args.candidate, visibility=visibility, note=args.note, review_status=args.status)
+    checks = {
+        "proof_source_checked": bool(args.check_proof),
+        "axioms_checked": bool(args.check_axioms),
+        "evidence_traceable": bool(args.check_evidence),
+        "scope_and_wording_checked": bool(args.check_wording),
+    }
+    store.review_candidate(
+        args.candidate, visibility=visibility, note=args.note, review_status=args.status,
+        reviewer=args.reviewer, checks=checks if visibility == "public" else None,
+    )
     if visibility == "public":
         store.upsert_knowledge_item(
             {
@@ -587,7 +597,7 @@ def cmd_review(args: argparse.Namespace) -> int:
                 "status": "approved_candidate",
                 "origin": "workspace_candidate",
                 "visibility": "public",
-                "details": {"candidate_id": candidate["id"], "formal_statement": candidate["formal_statement"], "lean_theorem": candidate["lean_theorem"], "reviewed_note": args.note},
+                "details": {"candidate_id": candidate["id"], "formal_statement": candidate["formal_statement"], "lean_theorem": candidate["lean_theorem"], "reviewed_note": args.note, "reviewer": args.reviewer, "result_kind": candidate.get("result_kind", "conditional_pattern_instance")},
             }
         )
     store.log_event("review.completed", f"candidate {args.candidate} visibility set to {visibility}", {"candidate_id": args.candidate, "visibility": visibility}, visibility="private")
@@ -609,6 +619,7 @@ def cmd_snapshot(args: argparse.Namespace) -> int:
         "claims": "/api/claims?limit=200",
         "graph": "/api/graph",
         "activity": "/api/activity?limit=80",
+        "authority": "/api/authority?limit=200",
     }
     snapshot: dict[str, object] = {"snapshot_format": 1, "source_api": base}
     for key, endpoint in endpoints.items():
@@ -622,6 +633,41 @@ def cmd_snapshot(args: argparse.Namespace) -> int:
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote {args.out} from live API {base}")
+    return 0
+
+
+def cmd_authority_import(args: argparse.Namespace) -> int:
+    from .authority.connectors import fetch_gocam, fetch_reactome, fetch_rhea, fetch_signor
+    from .knowledge.store import KnowledgeStore
+
+    store = KnowledgeStore(args.db)
+    batches = []
+    if args.source in ("all", "reactome"):
+        batches.append(fetch_reactome(["R-HSA-70171", "R-HSA-109582", "R-HSA-1640170"]))
+    if args.source in ("all", "signor"):
+        batches.append(fetch_signor("P04637"))
+    if args.source in ("all", "go_cam"):
+        batches.append(fetch_gocam(["59cc772c00000000"]))
+    if args.source in ("all", "rhea"):
+        batches.append(fetch_rhea(args.rhea_limit))
+    results = [store.save_authority_batch(batch) for batch in batches]
+    print(json.dumps({"imports": results}, indent=2, ensure_ascii=False))
+    return 0
+
+
+def cmd_llm_preview(args: argparse.Namespace) -> int:
+    from .knowledge.llm import LLMBudget, advise
+
+    snapshot = json.loads(args.snapshot.read_text(encoding="utf-8"))
+    papers = ((snapshot.get("papers") or {}).get("items") or [])
+    result = advise(
+        papers, key_file=args.key_file, model=args.model,
+        budget=LLMBudget(max_calls=1, max_input_chars=args.max_input_chars, max_tokens=args.max_tokens),
+        cache_path=args.cache,
+    )
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({key: result.get(key) for key in ("status", "model_calls", "cache_hit", "usage", "reason") if key in result}, ensure_ascii=False))
     return 0
 
 
@@ -702,6 +748,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--poll", type=float, default=3.0)
     p.add_argument("--theory-interval", type=int, default=300)
     p.add_argument("--disable-crawler", action="store_true")
+    p.add_argument("--authority", action="store_true", help="periodically refresh curated authoritative databases")
     p.add_argument("--once", action="store_true", help="bootstrap and drain due jobs, then exit")
     p.add_argument("--max-jobs", type=int, default=100)
     p.set_defaults(func=cmd_worker)
@@ -726,12 +773,33 @@ def build_parser() -> argparse.ArgumentParser:
     visibility.add_argument("--private", action="store_true")
     p.add_argument("--status", default="reviewed")
     p.add_argument("--note", required=True)
+    p.add_argument("--reviewer", default="BioLib curator")
+    p.add_argument("--check-proof", action="store_true")
+    p.add_argument("--check-axioms", action="store_true")
+    p.add_argument("--check-evidence", action="store_true")
+    p.add_argument("--check-wording", action="store_true")
     p.set_defaults(func=cmd_review)
 
     p = sub.add_parser("snapshot", help="capture read-only JSON from a running API")
     p.add_argument("--api-url", default="http://127.0.0.1:8787")
     p.add_argument("--out", type=Path, required=True)
     p.set_defaults(func=cmd_snapshot)
+
+    p = sub.add_parser("authority-import", help="import versioned authoritative database records")
+    p.add_argument("--db", type=Path, required=True)
+    p.add_argument("--source", choices=["all", "reactome", "signor", "go_cam", "rhea"], default="all")
+    p.add_argument("--rhea-limit", type=int, default=40)
+    p.set_defaults(func=cmd_authority_import)
+
+    p = sub.add_parser("llm-preview", help="one bounded opt-in LLM review of public excerpts (private output)")
+    p.add_argument("--snapshot", type=Path, required=True)
+    p.add_argument("--key-file", type=Path, default=None)
+    p.add_argument("--out", type=Path, default=Path("llm-preview.local.json"))
+    p.add_argument("--cache", type=Path, default=Path("llm-cache.local.json"))
+    p.add_argument("--model", default="deepseek-chat")
+    p.add_argument("--max-input-chars", type=int, default=3600)
+    p.add_argument("--max-tokens", type=int, default=260)
+    p.set_defaults(func=cmd_llm_preview)
 
     return parser
 

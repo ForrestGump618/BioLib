@@ -19,4 +19,4 @@ means "this is true of a real cell". The two are tracked separately, in
 ``biolib.reasoning.status``.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"

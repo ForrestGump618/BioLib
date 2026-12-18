@@ -35,17 +35,20 @@ def test_context_mismatch_requires_both_sides_to_state_a_value():
     human_open = Context(species="Homo sapiens")
     mouse = Context(species="Mus musculus", tissue="liver")
     assert context_mismatches(human, human_open) == []
-    assert contexts_compatible(human, human_open)
+    assert not contexts_compatible(human, human_open)
     assert [m.field for m in context_mismatches(human, mouse)] == ["species"]
 
 
+CONTEXT = {"tissue": "liver", "cell_type": "hepatocyte", "cell_state": "basal", "disease": "none", "experimental_model": "cell culture", "time_window": "24h"}
+
+
 def test_exact_pending_bridge_is_not_used_and_reviewed_bridge_is():
-    first = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9001", species="Homo sapiens"))
-    second = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9002", species="Mus musculus", pmid="22345678"))
+    first = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9001", species="Homo sapiens", **CONTEXT))
+    second = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9002", species="Mus musculus", pmid="22345678", **CONTEXT))
     payload = {
         "bridge_id": "BRG-9001",
-        "source_context": {"species": "Homo sapiens"},
-        "target_context": {"species": "Mus musculus"},
+        "source_context": {"species": "Homo sapiens", **CONTEXT},
+        "target_context": {"species": "Mus musculus", **CONTEXT},
         "statement": "test-only translation assumption",
         "justification": "unit-test fixture",
         "supporting_claims": ["CLM-9001", "CLM-9002"],
@@ -62,11 +65,11 @@ def test_exact_pending_bridge_is_not_used_and_reviewed_bridge_is():
 
 
 def test_bridge_does_not_cover_unmentioned_tissue_mismatch():
-    first = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9001", tissue="liver"))
-    second = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9002", species="Mus musculus", tissue="brain", pmid="22345678"))
+    first = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9001", species="Homo sapiens", **CONTEXT))
+    second = Claim.model_validate(minimal_claim_dict(claim_id="CLM-9002", species="Mus musculus", pmid="22345678", **{**CONTEXT, "tissue": "brain"}))
     bridge = BridgeAssumption.model_validate({
-        "bridge_id": "BRG-9001", "source_context": {"species": "Homo sapiens"},
-        "target_context": {"species": "Mus musculus"}, "statement": "species only",
+        "bridge_id": "BRG-9001", "source_context": {"species": "Homo sapiens", **CONTEXT},
+        "target_context": {"species": "Mus musculus", **CONTEXT}, "statement": "species only",
         "justification": "fixture", "supporting_claims": ["CLM-9001", "CLM-9002"],
         "review_status": "reviewed", "limitations": ["does not license tissue substitution"],
     })

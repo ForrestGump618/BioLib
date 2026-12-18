@@ -200,6 +200,11 @@ def sync_source_theorems(
         item = _normalise_catalog_item(raw)
         if item is None:
             continue
+        source_path = Path(project_dir) / item["source_path"]
+        if item["source_path"] and source_path.is_file():
+            item["source_hash"] = __import__("hashlib").sha256(source_path.read_bytes()).hexdigest()
+        else:
+            item["source_hash"] = __import__("hashlib").sha256((item["lean_name"] + "\n" + item["statement"]).encode("utf-8")).hexdigest()
         store.upsert_theorem(item, verified=verified)
         count += 1
     return count
@@ -213,7 +218,7 @@ def mark_source_theorems_verified(store: KnowledgeStore, axioms_by_name: dict[st
     with store.transaction(immediate=True) as conn:
         for name, axioms in axioms_by_name.items():
             cur = conn.execute(
-                "UPDATE theorem_registry SET kernel_verified = 1, axioms_json = ?, verified_at = ?, updated_at = ? "
+                "UPDATE theorem_registry SET kernel_verified = 1, axioms_json = ?, verified_at = ?, verified_hash = source_hash, updated_at = ? "
                 "WHERE lean_name = ? AND origin = 'source'",
                 (json.dumps(sorted(axioms), ensure_ascii=False), now, now, name),
             )
@@ -242,8 +247,11 @@ def ensure_derived_theorems(
         return results
     for spec in DERIVED_THEOREMS:
         existing = store.get_theorem(spec.name)
-        if existing and existing["kernel_verified"]:
+        source_hash = __import__("hashlib").sha256(spec.source.encode("utf-8")).hexdigest()
+        if existing and existing["kernel_verified"] and existing.get("verified_hash") == source_hash:
             continue
+        if existing and existing["kernel_verified"]:
+            store.invalidate_dependents(theorem_names=[spec.name], reason="derived theorem source changed; kernel re-verification required")
         outcome = runner.verify(spec.source, spec.name)
         results[spec.name] = outcome
         store.record_proof_run(subject_kind="derived_theorem", subject_id=spec.name, theorem_name=spec.name, result=outcome)
@@ -265,6 +273,7 @@ def ensure_derived_theorems(
                 "proof_source": spec.source,
                 "axioms": list(outcome.axioms),
                 "dependencies": list(spec.dependencies),
+                "source_hash": source_hash,
             },
             verified=True,
         )
@@ -322,6 +331,7 @@ def candidate_payload(candidate: Any, ranked: Any, ir_model: ir.BioModelIR) -> d
     return {
         "id": KnowledgeStore.candidate_id(result, candidate.pattern_id),
         "pattern_id": candidate.pattern_id,
+        "result_kind": "conditional_pattern_instance",
         "statement": result.statement,
         "formal_statement": result.formal_statement,
         "proof_status": result.proof_status.value,

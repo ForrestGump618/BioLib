@@ -29,11 +29,11 @@ Nine modules under `BioLib/` define:
 - affine discrete dynamics, fixed points, contraction, amplification and thresholds (`Dynamics`);
 - deterministic observation and parameter symmetries (`Identifiability`).
 
-There are **93 real theorem declarations: 79 standalone + 14 simp-attributed**. The catalogue at `docs/theorem_catalog.json` stores every declaration with source location and seven documentation aspects. `docs/source_axiom_audit.json` records an actual `#print axioms` audit of all 93.
+There are **98 real theorem declarations: 84 standalone + 14 simp-attributed** (v0.1.0 had 93 before five Phase III templates). The catalogue at `docs/theorem_catalog.json` stores every declaration with source location and seven documentation aspects. `docs/source_axiom_audit.json` records an actual `#print axioms` audit of all 93.
 
 ## Evidence and statuses
 
-`Claim` follows a strict Pydantic schema. `EvidenceStore.combine` computes mismatches only on fields both contexts state. A bridge applies only when its declared mismatch set equals the claims' actual mismatches, in either direction. Only `reviewed` bridges are used. This makes omission safer than an unstated universal transfer assumption.
+`Claim` follows a strict Pydantic schema. **Phase III rule:** `EvidenceStore.combine` first refuses any context field left unspecified by either claim; unknown is not evidence of equality. Only when both records state every axis does it compute mismatches and consider reviewed bridges. A bridge applies only when its declared mismatch set equals the claims' actual mismatches, in either direction. Only `reviewed` bridges are used. Legacy abstract-level candidates relying on open fields were withdrawn for re-audit.
 
 `reasoning/verdict.py` is the single status chooser:
 

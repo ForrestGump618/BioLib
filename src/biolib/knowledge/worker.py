@@ -56,6 +56,8 @@ class WorkerConfig:
     lease_seconds: int = 1200
     poll_seconds: float = 3.0
     theory_interval_seconds: int = 300
+    enable_authority: bool = False
+    authority_refresh_seconds: int = 21600
 
 
 class KnowledgeWorker:
@@ -129,6 +131,13 @@ class KnowledgeWorker:
             "theory_tick", {}, dedupe_key=f"theory_tick:{theory_bucket}", priority=-5, now=_iso(now),
         )
         queued += int(created)
+        if self.config.enable_authority:
+            authority_bucket = int(now.timestamp()) // max(1, int(self.config.authority_refresh_seconds))
+            _job_id, created = self.store.enqueue(
+                "authority_import", {}, dedupe_key=f"authority_import:{authority_bucket}",
+                priority=1, max_attempts=2, now=_iso(now),
+            )
+            queued += int(created)
         return queued
 
     # ------------------------------------------------------------------ handlers
@@ -204,6 +213,9 @@ class KnowledgeWorker:
             "status_counts": status_counts, "derived_attempted": sorted(derived),
             "candidate_ids": results,
         }
+        from ..authority.reasoning import formalize_authority_candidates
+        authority_summary = formalize_authority_candidates(self.store, self.runner)
+        summary["authority"] = authority_summary
         self.store.set_meta("last_theory_tick", utc_now())
         self.store.set_meta("last_theory_summary", summary)
         self.store.log_event(
@@ -213,6 +225,20 @@ class KnowledgeWorker:
         )
         return summary
 
+    def _handle_authority_import(self, payload: dict[str, Any]) -> dict[str, Any]:
+        from ..authority.connectors import fetch_gocam, fetch_reactome, fetch_rhea, fetch_signor
+
+        batches = [
+            fetch_reactome(["R-HSA-70171", "R-HSA-109582", "R-HSA-1640170"]),
+            fetch_signor("P04637"),
+            fetch_gocam(["59cc772c00000000"]),
+            fetch_rhea(40),
+        ]
+        results = [self.store.save_authority_batch(batch) for batch in batches]
+        self.store.set_meta("last_authority_import", utc_now())
+        self.store.log_event("authority.refreshed", "authoritative source versions checked/imported", {"imports": results})
+        return {"imports": results}
+
     def _dispatch(self, job: dict[str, Any]) -> dict[str, Any]:
         kind = job["kind"]
         if kind == "crawl":
@@ -221,6 +247,8 @@ class KnowledgeWorker:
             return self._handle_extract(job["payload"])
         if kind == "theory_tick":
             return self._handle_theory(job["payload"])
+        if kind == "authority_import":
+            return self._handle_authority_import(job["payload"])
         raise ValueError(f"unknown job kind {kind!r}")
 
     # ------------------------------------------------------------------ processing

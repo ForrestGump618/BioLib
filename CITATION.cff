@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use BioLib in academic work, please cite this software release and the primary literature linked from each evidence record."
 title: "BioLib: a formal foundation for biological discovery"
 type: software
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-18
 license: Apache-2.0
 repository-code: "https://github.com/ForrestGump618/BioLib"

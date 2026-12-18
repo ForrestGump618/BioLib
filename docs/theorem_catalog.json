@@ -3,21 +3,82 @@
   "title": "BioLib theorem catalog",
   "notice": "Every proof is a conditional result about explicit Lean definitions and encoded assumptions. The proofs are not empirical validation of any organism, pathway, intervention, or clinical claim.",
   "counts": {
-    "total_theorems": 93,
-    "column_leading_theorem": 79,
+    "total_theorems": 98,
+    "column_leading_theorem": 84,
     "simp_attributed_theorems": 14
   },
-  "count_reconciliation": "A column-leading `theorem` scan finds 79 declarations. Adding the 14 top-level `@[simp] theorem` declarations gives all 93 real theorem declarations catalogued here.",
+  "count_reconciliation": "A column-leading `theorem` scan finds 84 declarations. Adding the 14 top-level `@[simp] theorem` declarations gives all 98 real theorem declarations catalogued here. Phase III added five reusable sign/kinetics/dynamics templates.",
   "modules": [
-    {"module": "BioLib.Foundations.Basic", "source_file": "BioLib/Foundations/Basic.lean", "theorems": 4, "column_leading_theorem": 2, "simp_attributed_theorems": 2},
-    {"module": "BioLib.Foundations.Sum", "source_file": "BioLib/Foundations/Sum.lean", "theorems": 1, "column_leading_theorem": 1, "simp_attributed_theorems": 0},
-    {"module": "BioLib.Conservation.Basic", "source_file": "BioLib/Conservation/Basic.lean", "theorems": 6, "column_leading_theorem": 6, "simp_attributed_theorems": 0},
-    {"module": "BioLib.Metabolism.Basic", "source_file": "BioLib/Metabolism/Basic.lean", "theorems": 7, "column_leading_theorem": 7, "simp_attributed_theorems": 0},
-    {"module": "BioLib.Transport.Basic", "source_file": "BioLib/Transport/Basic.lean", "theorems": 3, "column_leading_theorem": 3, "simp_attributed_theorems": 0},
-    {"module": "BioLib.Dynamics.Basic", "source_file": "BioLib/Dynamics/Basic.lean", "theorems": 11, "column_leading_theorem": 11, "simp_attributed_theorems": 0},
-    {"module": "BioLib.Causality.Basic", "source_file": "BioLib/Causality/Basic.lean", "theorems": 15, "column_leading_theorem": 13, "simp_attributed_theorems": 2},
-    {"module": "BioLib.Causality.Models", "source_file": "BioLib/Causality/Models.lean", "theorems": 39, "column_leading_theorem": 29, "simp_attributed_theorems": 10},
-    {"module": "BioLib.Identifiability.Basic", "source_file": "BioLib/Identifiability/Basic.lean", "theorems": 7, "column_leading_theorem": 7, "simp_attributed_theorems": 0}
+    {
+      "module": "BioLib.Foundations.Basic",
+      "source_file": "BioLib/Foundations/Basic.lean",
+      "theorems": 4,
+      "column_leading_theorem": 2,
+      "simp_attributed_theorems": 2
+    },
+    {
+      "module": "BioLib.Foundations.Sum",
+      "source_file": "BioLib/Foundations/Sum.lean",
+      "theorems": 1,
+      "column_leading_theorem": 1,
+      "simp_attributed_theorems": 0
+    },
+    {
+      "module": "BioLib.Conservation.Basic",
+      "source_file": "BioLib/Conservation/Basic.lean",
+      "theorems": 6,
+      "column_leading_theorem": 6,
+      "simp_attributed_theorems": 0
+    },
+    {
+      "module": "BioLib.Metabolism.Basic",
+      "source_file": "BioLib/Metabolism/Basic.lean",
+      "theorems": 7,
+      "column_leading_theorem": 7,
+      "simp_attributed_theorems": 0
+    },
+    {
+      "module": "BioLib.Transport.Basic",
+      "source_file": "BioLib/Transport/Basic.lean",
+      "theorems": 3,
+      "column_leading_theorem": 3,
+      "simp_attributed_theorems": 0
+    },
+    {
+      "module": "BioLib.Dynamics.Basic",
+      "source_file": "BioLib/Dynamics/Basic.lean",
+      "theorems": 11,
+      "column_leading_theorem": 11,
+      "simp_attributed_theorems": 0
+    },
+    {
+      "module": "BioLib.Causality.Basic",
+      "source_file": "BioLib/Causality/Basic.lean",
+      "theorems": 15,
+      "column_leading_theorem": 13,
+      "simp_attributed_theorems": 2
+    },
+    {
+      "module": "BioLib.Causality.Models",
+      "source_file": "BioLib/Causality/Models.lean",
+      "theorems": 39,
+      "column_leading_theorem": 29,
+      "simp_attributed_theorems": 10
+    },
+    {
+      "module": "BioLib.Identifiability.Basic",
+      "source_file": "BioLib/Identifiability/Basic.lean",
+      "theorems": 7,
+      "column_leading_theorem": 7,
+      "simp_attributed_theorems": 0
+    },
+    {
+      "module": "BioLib.PhaseIII.Basic",
+      "source_file": "BioLib/PhaseIII/Basic.lean",
+      "theorems": 5,
+      "column_leading_theorem": 5,
+      "simp_attributed_theorems": 0
+    }
   ],
   "theorems": [
     {
@@ -27,10 +88,18 @@
       "source_line": 94,
       "statement": "(a + b).val = a.val + b.val for Amount values a and b.",
       "biological_interpretation": "Componentwise addition for nonnegative amounts; a representation-level bookkeeping identity, not an empirical claim.",
-      "assumptions": ["a and b are valid Amount values, so each already carries a proof that its value is nonnegative."],
+      "assumptions": [
+        "a and b are valid Amount values, so each already carries a proof that its value is nonnegative."
+      ],
       "example": "For Amount values with values 2 and 3, the sum has value 5.",
       "failure_condition": "No standalone biological claim. A negative real value does not inhabit Amount, and subtraction is outside this additive operation.",
-      "tags": ["foundations", "amount", "arithmetic", "helper", "simp"]
+      "tags": [
+        "foundations",
+        "amount",
+        "arithmetic",
+        "helper",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Amount.zero_val",
@@ -39,10 +108,18 @@
       "source_line": 96,
       "statement": "(0 : Amount).val = 0.",
       "biological_interpretation": "The zero amount is represented by numerical zero; formal initialization bookkeeping only.",
-      "assumptions": ["The library Zero instance for Amount is in scope."],
+      "assumptions": [
+        "The library Zero instance for Amount is in scope."
+      ],
       "example": "The value of the zero Amount is 0.",
       "failure_condition": "No standalone biological claim. This says nothing about whether an unmeasured biological quantity is empirically zero.",
-      "tags": ["foundations", "amount", "arithmetic", "helper", "simp"]
+      "tags": [
+        "foundations",
+        "amount",
+        "arithmetic",
+        "helper",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Amount.val_nonneg",
@@ -51,10 +128,17 @@
       "source_line": 99,
       "statement": "For every a : Amount, 0 ≤ a.val.",
       "biological_interpretation": "Nonnegativity is built into the Amount type; this is a modelling convention for modeled amounts, not evidence that every measured quantity is nonnegative.",
-      "assumptions": ["a is a constructed Amount, which includes a proof of 0 ≤ a.val."],
+      "assumptions": [
+        "a is a constructed Amount, which includes a proof of 0 ≤ a.val."
+      ],
       "example": "An Amount constructed with val = 2.5 and a proof that 0 ≤ 2.5 satisfies 0 ≤ a.val.",
       "failure_condition": "No standalone biological claim. The real number -1 has no valid Amount construction, so a negative value belongs to a different type or an explicitly signed model.",
-      "tags": ["foundations", "amount", "nonnegativity", "typing"]
+      "tags": [
+        "foundations",
+        "amount",
+        "nonnegativity",
+        "typing"
+      ]
     },
     {
       "lean_name": "BioLib.effect_transfer",
@@ -63,10 +147,19 @@
       "source_line": 179,
       "statement": "For a ContextBridge B : ContextBridge M₁ M₂, M₂.effect i (B.map e) t = M₁.effect i e t.",
       "biological_interpretation": "An intervention effect transfers from one biological context to another only when an explicit bridge preserves responses for every intervention, time, and entity; the bridge is a hypothesis, not an empirical finding.",
-      "assumptions": ["B.preserves holds: M₂.response i t (B.map e) = M₁.response i t e for all i, t, e.", "effect is defined as treated response minus response under the common baselineIntervention."],
+      "assumptions": [
+        "B.preserves holds: M₂.response i t (B.map e) = M₁.response i t e for all i, t, e.",
+        "effect is defined as treated response minus response under the common baselineIntervention."
+      ],
       "example": "Take source responses 2 at baseline and 5 under treatment (effect 3), and target responses 7 at baseline and 10 under treatment, with B.map identifying the entity. The target effect is 10 - 7 = 3, equal to the source effect.",
       "failure_condition": "If the target has responses 2 at baseline and 4 under treatment, its effect is 2 rather than 3; the required response-preservation hypothesis fails. A bridge proved only for the treated condition need not preserve differences from baseline.",
-      "tags": ["foundations", "context-transfer", "bridge", "intervention-effect", "substantive"]
+      "tags": [
+        "foundations",
+        "context-transfer",
+        "bridge",
+        "intervention-effect",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Foundations.sum_update_of_eq",
@@ -75,10 +168,18 @@
       "source_line": 21,
       "statement": "For a finite type C, ∑ k, Function.update x c v k = (∑ k, x k) + (v - x c).",
       "biological_interpretation": "A single-compartment replacement changes a finite system total by exactly the local difference; this is reusable finite-sum bookkeeping, not a biological mechanism.",
-      "assumptions": ["C has Fintype and DecidableEq instances", "x : C → ℝ and c : C, v : ℝ"],
+      "assumptions": [
+        "C has Fintype and DecidableEq instances",
+        "x : C → ℝ and c : C, v : ℝ"
+      ],
       "example": "On two compartments with values 1 and 4, replacing the first value by 10 changes the total from 5 to 14, which equals 5 + (10 - 1).",
       "failure_condition": "No standalone biological claim. If two coordinates are changed, the one-coordinate formula does not apply directly; for example, replacing both 1 and 4 by 10 gives a total change of 15 rather than either single-coordinate difference.",
-      "tags": ["foundations", "finite-sum", "bookkeeping", "helper"]
+      "tags": [
+        "foundations",
+        "finite-sum",
+        "bookkeeping",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Conservation.StoichNetwork.total_change",
@@ -87,10 +188,19 @@
       "source_line": 37,
       "statement": "∑ s, ∑ r, ν(r,s) v(r) = ∑ r, (∑ s, ν(r,s)) v(r).",
       "biological_interpretation": "Aggregates a stoichiometric network's per-species flux contributions by reaction; it is an accounting rearrangement, conditional on the declared ν matrix.",
-      "assumptions": ["S and R are finite types", "N : StoichNetwork S R supplies real coefficients", "v : R → ℝ is an arbitrary real flux assignment"],
+      "assumptions": [
+        "S and R are finite types",
+        "N : StoichNetwork S R supplies real coefficients",
+        "v : R → ℝ is an arbitrary real flux assignment"
+      ],
       "example": "For species A,B and reaction A → B with ν(A) = -1, ν(B) = 1 at flux 2, the left sum is (-1·2) + (1·2) = 0 and the right sum is (-1 + 1)·2 = 0.",
       "failure_condition": "No standalone empirical claim. With ν(A) = -1, ν(B) = 2 at flux 1, the identity still holds and yields 1; interpreting this as a change of zero would miss the unbalanced stoichiometry.",
-      "tags": ["conservation", "stoichiometry", "finite-sum", "accounting"]
+      "tags": [
+        "conservation",
+        "stoichiometry",
+        "finite-sum",
+        "accounting"
+      ]
     },
     {
       "lean_name": "BioLib.Conservation.closed_system_mass_conservation",
@@ -99,10 +209,20 @@
       "source_line": 50,
       "statement": "If ∑ s, ν(r,s) = 0 for every reaction r, then ∑ s, ∑ r, ν(r,s) v(r) = 0 for every flux vector v.",
       "biological_interpretation": "In a modeled network where every reaction column is balanced, reaction flux produces zero net change in the unweighted total; closure and mass balance are encoded assumptions, not claims about a real organism.",
-      "assumptions": ["S and R are finite types", "∀ r, ∑ s, N.nu r s = 0", "v : R → ℝ is arbitrary; no nonnegativity or kinetic assumption is used"],
+      "assumptions": [
+        "S and R are finite types",
+        "∀ r, ∑ s, N.nu r s = 0",
+        "v : R → ℝ is arbitrary; no nonnegativity or kinetic assumption is used"
+      ],
       "example": "If A → B has ν(A) = -1 and ν(B) = 1, the column sums to zero, so at any flux v the total change is -v + v = 0.",
       "failure_condition": "If one reaction has ν(A) = -1 and ν(B) = 2, its column sums to 1; at flux 1 the claimed total change is 1, not 0. Omitting an exchange reaction from the modeled network also leaves the encoded closure assumption unjustified.",
-      "tags": ["conservation", "mass-balance", "closed-system", "stoichiometry", "substantive"]
+      "tags": [
+        "conservation",
+        "mass-balance",
+        "closed-system",
+        "stoichiometry",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Conservation.weighted_total_conserved",
@@ -111,10 +231,21 @@
       "source_line": 62,
       "statement": "If ∑ s, w(s) ν(r,s) = 0 for every reaction r, then ∑ s, w(s) (∑ r, ν(r,s) v(r)) = 0 for every flux vector v.",
       "biological_interpretation": "A weighted moiety is conserved exactly when every modeled reaction preserves that weighted combination; the theorem derives invariance from that explicit stoichiometric condition.",
-      "assumptions": ["S and R are finite types", "w : S → ℝ", "∀ r, ∑ s, w(s) N.nu r s = 0", "v : R → ℝ is arbitrary"],
+      "assumptions": [
+        "S and R are finite types",
+        "w : S → ℝ",
+        "∀ r, ∑ s, w(s) N.nu r s = 0",
+        "v : R → ℝ is arbitrary"
+      ],
       "example": "For a reaction X → Y with ν(X) = -1, ν(Y) = 1 and weights w(X) = w(Y) = 2, each reaction's weighted sum is -2 + 2 = 0, so the weighted total change is zero at every flux.",
       "failure_condition": "For the same reaction, choosing w(X) = 1 and w(Y) = 0 gives a reaction weight sum of -1; at flux 1 the weighted change is -1, not zero.",
-      "tags": ["conservation", "moiety", "weighted-total", "stoichiometry", "substantive"]
+      "tags": [
+        "conservation",
+        "moiety",
+        "weighted-total",
+        "stoichiometry",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Conservation.openBalance_eq_initial_add_net",
@@ -123,10 +254,20 @@
       "source_line": 91,
       "statement": "For every n, openBalance x0 inflow outflow n = x0 + ∑ k in range n, (inflow k - outflow k).",
       "biological_interpretation": "The discrete-time balance of an open compartment is its initial amount plus accumulated net inflow; this is an accounting identity for the defined recurrence.",
-      "assumptions": ["inflow and outflow are real sequences indexed by natural steps", "openBalance is defined by x₀ = x0 and xₙ₊₁ = xₙ + inflow n - outflow n", "The theorem uses real arithmetic and does not impose nonnegativity"],
+      "assumptions": [
+        "inflow and outflow are real sequences indexed by natural steps",
+        "openBalance is defined by x₀ = x0 and xₙ₊₁ = xₙ + inflow n - outflow n",
+        "The theorem uses real arithmetic and does not impose nonnegativity"
+      ],
       "example": "With x0 = 3, constant inflow 2, and constant outflow 1, after two steps the recurrence gives 5, equal to 3 + ((2 - 1) + (2 - 1)).",
       "failure_condition": "No independent empirical claim: hidden loss or an unmodeled reservoir breaks the modeled balance, not the theorem's arithmetic. For comparison, forgetting the outflow would compute 7 rather than the recurrence's 5 after two steps.",
-      "tags": ["conservation", "open-system", "compartment-balance", "discrete-time", "substantive"]
+      "tags": [
+        "conservation",
+        "open-system",
+        "compartment-balance",
+        "discrete-time",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Conservation.openBalance_const_of_balanced_flux",
@@ -135,10 +276,19 @@
       "source_line": 104,
       "statement": "If inflow n = outflow n for every n, then openBalance x0 inflow outflow n = x0 for every n.",
       "biological_interpretation": "An open compartment with equal modeled influx and efflux at every step remains at its initial amount; being open alone does not force change.",
-      "assumptions": ["∀ n, inflow n = outflow n", "The same openBalance recurrence and real-valued sequences are used"],
+      "assumptions": [
+        "∀ n, inflow n = outflow n",
+        "The same openBalance recurrence and real-valued sequences are used"
+      ],
       "example": "With x0 = 5 and inflow n = outflow n = 2 at every step, openBalance stays 5 at every step.",
       "failure_condition": "Take x0 = 5, inflow 0 = 0, and outflow 0 = 1. In the next step the amount is 4, not 5, because the stepwise balance condition fails.",
-      "tags": ["conservation", "open-system", "steady-state", "compartment-balance", "substantive"]
+      "tags": [
+        "conservation",
+        "open-system",
+        "steady-state",
+        "compartment-balance",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Conservation.openBalance_nonneg",
@@ -147,10 +297,20 @@
       "source_line": 118,
       "statement": "If 0 ≤ x0 and outflow n ≤ inflow n for every n, then 0 ≤ openBalance x0 inflow outflow n for every n.",
       "biological_interpretation": "Within the open-compartment recurrence, nonnegativity persists when every step's efflux is covered by that step's influx; the hypothesis is part of the model.",
-      "assumptions": ["0 ≤ x0", "∀ n, outflow n ≤ inflow n", "openBalance uses the stated discrete-time recurrence"],
+      "assumptions": [
+        "0 ≤ x0",
+        "∀ n, outflow n ≤ inflow n",
+        "openBalance uses the stated discrete-time recurrence"
+      ],
       "example": "Starting from x0 = 1 with inflow 1 and outflow 0.5 at each step, every state is at least 1 and hence nonnegative.",
       "failure_condition": "Take x0 = 1, inflow 0 = 0, and outflow 0 = 2. Then openBalance at step 1 is -1, so nonnegativity fails when the stepwise covering assumption fails.",
-      "tags": ["conservation", "open-system", "nonnegativity", "compartment-balance", "substantive"]
+      "tags": [
+        "conservation",
+        "open-system",
+        "nonnegativity",
+        "compartment-balance",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Metabolism.proportional_sharing_is_exhaustive",
@@ -159,10 +319,21 @@
       "source_line": 40,
       "statement": "If total = ∑ c, demand(c) and total ≠ 0, then ∑ c, demand(c) · (pool / total) = pool.",
       "biological_interpretation": "Under proportional allocation, the modeled shares exhaust exactly the finite declared pool; the result is a budget identity of the allocation rule, not evidence about a real metabolic pool.",
-      "assumptions": ["C is a finite type", "total = ∑ c, demand c", "total ≠ 0", "share pool total demand = demand · (pool / total)"],
+      "assumptions": [
+        "C is a finite type",
+        "total = ∑ c, demand c",
+        "total ≠ 0",
+        "share pool total demand = demand · (pool / total)"
+      ],
       "example": "Let pool = 12 and demands on two competitors be 1 and 3. Then total = 4 and shares are 1·(12/4) = 3 and 3·(12/4) = 9, summing to 12.",
       "failure_condition": "With demands 1 and -1, total = 0 and the division hypothesis fails; in Lean's totalized real division the computed shares sum to 0, which differs from pool = 12. Without the identity total = sum of demands the exhaustion conclusion can also fail.",
-      "tags": ["metabolism", "competition", "proportional-sharing", "budget", "substantive"]
+      "tags": [
+        "metabolism",
+        "competition",
+        "proportional-sharing",
+        "budget",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Metabolism.competition_caps_uptake",
@@ -171,10 +342,20 @@
       "source_line": 53,
       "statement": "If 0 < total, pool ≤ total, and 0 ≤ demand, then demand · (pool / total) ≤ demand.",
       "biological_interpretation": "In an oversubscribed proportional-allocation budget, each nonnegative demand receives at most what it requests; surplus allocation is not produced by this rule.",
-      "assumptions": ["0 < total", "pool ≤ total", "0 ≤ demand"],
+      "assumptions": [
+        "0 < total",
+        "pool ≤ total",
+        "0 ≤ demand"
+      ],
       "example": "For pool = 6, total = 12, and demand = 4, the allocated share is 4·(6/12) = 2 ≤ 4.",
       "failure_condition": "With pool = 15, total = 10, and demand = 10, the premise pool ≤ total fails and the share is 15 > 10. With demand = -1 and pool = 5, total = 10, the nonnegativity premise fails and the share is -0.5 > -1.",
-      "tags": ["metabolism", "competition", "uptake-cap", "proportional-sharing", "substantive"]
+      "tags": [
+        "metabolism",
+        "competition",
+        "uptake-cap",
+        "proportional-sharing",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Metabolism.total_flux_le_total_capacity",
@@ -183,10 +364,18 @@
       "source_line": 78,
       "statement": "For every FluxModel M, ∑ r, M.flux r ≤ ∑ r, M.capacity r.",
       "biological_interpretation": "If a declared network flux assignment obeys each reaction's capacity bound, its summed flux is bounded by summed capacity; feasibility is an explicit field of FluxModel.",
-      "assumptions": ["R is a finite type with DecidableEq", "M.feasible : ∀ r, M.flux r ≤ M.capacity r"],
+      "assumptions": [
+        "R is a finite type with DecidableEq",
+        "M.feasible : ∀ r, M.flux r ≤ M.capacity r"
+      ],
       "example": "Capacities (2, 3) and feasible fluxes (1, 2) give 1 + 2 = 3 ≤ 5 = 2 + 3.",
       "failure_condition": "Assigning flux 4 to a reaction of capacity 3 violates M.feasible and therefore is not an instance of the structure. The theorem does not derive capacity bounds from kinetics or data.",
-      "tags": ["metabolism", "flux-capacity", "network-bound", "substantive"]
+      "tags": [
+        "metabolism",
+        "flux-capacity",
+        "network-bound",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Metabolism.demand_above_capacity_unreachable",
@@ -195,10 +384,19 @@
       "source_line": 87,
       "statement": "If ∑ r, M.capacity r < demand, then every feasible M satisfies ∑ r, M.flux r < demand.",
       "biological_interpretation": "A demand strictly above the summed modeled capacity is unattainable by any feasible flux in that network model.",
-      "assumptions": ["M : FluxModel R", "R is finite with DecidableEq", "∑ r, M.capacity r < demand"],
+      "assumptions": [
+        "M : FluxModel R",
+        "R is finite with DecidableEq",
+        "∑ r, M.capacity r < demand"
+      ],
       "example": "Capacities (2, 3) sum to 5; for demand = 6 every feasible flux has sum at most 5 < 6.",
       "failure_condition": "With capacities (2, 3) and demand = 4, the strict gap premise fails and fluxes (2, 2) reach 4. Capacity or flux can in principle be negative in the structure; the strict inequality alone drives the conclusion.",
-      "tags": ["metabolism", "flux-capacity", "unreachable-demand", "substantive"]
+      "tags": [
+        "metabolism",
+        "flux-capacity",
+        "unreachable-demand",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Metabolism.capacity_block_reduces_total",
@@ -207,10 +405,19 @@
       "source_line": 105,
       "statement": "For any cap : R → ℝ and r : R, ∑ k, Function.update cap r 0 k = (∑ k, cap k) - cap r.",
       "biological_interpretation": "Setting one reaction's capacity to zero changes total declared capacity by subtracting that reaction's previous value; this is accounting, not a kinetic prediction.",
-      "assumptions": ["R is finite with DecidableEq", "cap : R → ℝ and r : R"],
+      "assumptions": [
+        "R is finite with DecidableEq",
+        "cap : R → ℝ and r : R"
+      ],
       "example": "With capacities 2 and 3, blocking the first yields 3 = (2 + 3) - 2.",
       "failure_condition": "If cap r = -2 in capacities (-2, 3), zeroing r changes the total from 1 to 3, so it raises rather than lowers capacity despite the subtraction identity. If cap r = 0, the value is unchanged.",
-      "tags": ["metabolism", "flux-capacity", "blocking", "finite-sum", "helper"]
+      "tags": [
+        "metabolism",
+        "flux-capacity",
+        "blocking",
+        "finite-sum",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Metabolism.blocking_reduces_total_flux",
@@ -219,10 +426,21 @@
       "source_line": 116,
       "statement": "If 0 < M.flux r, then ∑ k, (M.blocked r).flux k < ∑ k, M.flux k.",
       "biological_interpretation": "In this accounting, zeroing a reaction that carries positive flux strictly lowers summed flux; other reactions are carried unchanged by M.blocked, so the statement does not model upregulation or rerouting.",
-      "assumptions": ["M : FluxModel R", "r : R", "0 < M.flux r", "M.blocked r sets both flux and capacity at r to zero and leaves other coordinates unchanged"],
+      "assumptions": [
+        "M : FluxModel R",
+        "r : R",
+        "0 < M.flux r",
+        "M.blocked r sets both flux and capacity at r to zero and leaves other coordinates unchanged"
+      ],
       "example": "With fluxes (2, 1), blocking the first leaves total flux 1, which is strictly less than 3.",
       "failure_condition": "If M.flux r = 0, blocking leaves the total equal rather than strictly lower. If M.flux r = -1, blocking increases the total because the zeroed entry replaces a negative value; positive flux is essential for the strict decrease.",
-      "tags": ["metabolism", "flux-capacity", "blocking", "compensation-limit", "substantive"]
+      "tags": [
+        "metabolism",
+        "flux-capacity",
+        "blocking",
+        "compensation-limit",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Metabolism.blocked_demand_unreachable",
@@ -231,10 +449,21 @@
       "source_line": 129,
       "statement": "If ∑ k, (M.blocked r).capacity k < demand, then ∑ k, (M.blocked r).flux k < demand.",
       "biological_interpretation": "After a reaction is blocked, any demand above the remaining declared capacity is unattainable by feasible flux in the blocked model; compensation is bounded by remaining capacity.",
-      "assumptions": ["M : FluxModel R", "r : R", "∑ k, (M.blocked r).capacity k < demand", "M.blocked r preserves feasibility by zeroing r"],
+      "assumptions": [
+        "M : FluxModel R",
+        "r : R",
+        "∑ k, (M.blocked r).capacity k < demand",
+        "M.blocked r preserves feasibility by zeroing r"
+      ],
       "example": "With capacities (2, 3), blocking the first leaves capacity 3. A demand of 4 is then unattainable since every blocked feasible flux sums to at most 3 < 4.",
       "failure_condition": "With the same capacities and demand = 3, the remaining-capacity gap is absent and a feasible blocked flux totaling 3 can meet the demand. The conclusion also does not say surviving reactions actually reroute; it only bounds the blocked model.",
-      "tags": ["metabolism", "flux-capacity", "blocking", "compensation-limit", "substantive"]
+      "tags": [
+        "metabolism",
+        "flux-capacity",
+        "blocking",
+        "compensation-limit",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Transport.transfer_conserves_total",
@@ -243,10 +472,20 @@
       "source_line": 36,
       "statement": "If c₁ ≠ c₂, then ∑ k, transfer x c₁ c₂ δ k = ∑ k, x k.",
       "biological_interpretation": "Moving real-valued material from one distinct compartment to another is bookkeeping that leaves the system total unchanged; no nonnegativity or physical transportation mechanism is asserted.",
-      "assumptions": ["C is finite with DecidableEq", "c₁ ≠ c₂", "δ : ℝ is an arbitrary real transfer amount"],
+      "assumptions": [
+        "C is finite with DecidableEq",
+        "c₁ ≠ c₂",
+        "δ : ℝ is an arbitrary real transfer amount"
+      ],
       "example": "From compartment values (5, 2, 1), transferring δ = 3 from the first to the second gives (2, 5, 1); both totals are 8.",
       "failure_condition": "If c₁ = c₂ = first compartment, transfer with δ = 3 maps (5, 2, 1) to (8, 2, 1), increasing the total from 8 to 11. Also, δ = 2 from a donor with amount 1 yields a negative donor, so conservation alone does not enforce nonnegativity.",
-      "tags": ["transport", "transfer", "mass-conservation", "compartments", "substantive"]
+      "tags": [
+        "transport",
+        "transfer",
+        "mass-conservation",
+        "compartments",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Transport.foldl_transfer_conserve",
@@ -255,10 +494,20 @@
       "source_line": 51,
       "statement": "If every triple (source, target, amount) in a finite list has source ≠ target, folding transfer over the list preserves the sum of the compartment vector.",
       "biological_interpretation": "Any finite sequence of modeled transfers between distinct compartments preserves the system total, regardless of order or transfer amounts.",
-      "assumptions": ["C is finite with DecidableEq", "ts : List (C × C × ℝ)", "∀ p ∈ ts, p.1 ≠ p.2.1"],
+      "assumptions": [
+        "C is finite with DecidableEq",
+        "ts : List (C × C × ℝ)",
+        "∀ p ∈ ts, p.1 ≠ p.2.1"
+      ],
       "example": "Start from (5, 2, 1). Transfer 2 from A to B to get (3, 4, 1), then transfer 1 from B to C to get (3, 3, 2); every total is 8.",
       "failure_condition": "A list containing a self-transfer A → A by δ = 1 raises the total by 1 and violates the distinctness side condition. Large transfers can also make donors negative while preserving the algebraic sum.",
-      "tags": ["transport", "transfer", "mass-conservation", "multi-step", "substantive"]
+      "tags": [
+        "transport",
+        "transfer",
+        "mass-conservation",
+        "multi-step",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Transport.effect_sign_transfer",
@@ -267,10 +516,19 @@
       "source_line": 70,
       "statement": "If B : ContextBridge M₁ M₂ and 0 < M₁.effect i e t, then 0 < M₂.effect i (B.map e) t.",
       "biological_interpretation": "A positive modeled effect transfers to the bridged context in the same direction only under an explicit response-preserving context bridge.",
-      "assumptions": ["B : ContextBridge M₁ M₂, including preservation for every intervention, time, and entity", "0 < M₁.effect i e t"],
+      "assumptions": [
+        "B : ContextBridge M₁ M₂, including preservation for every intervention, time, and entity",
+        "0 < M₁.effect i e t"
+      ],
       "example": "If the source effect is 5 and a bridge preserves the response, the target effect for B.map e is also 5, hence positive.",
       "failure_condition": "If the target effect for the mapped entity is 0 or -2, the positive sign fails and B.preserves cannot hold for that source effect. A bridge that preserves only absolute treated responses, not baseline-relative effects, need not preserve the sign.",
-      "tags": ["transport", "context-transfer", "effect-sign", "bridge", "substantive"]
+      "tags": [
+        "transport",
+        "context-transfer",
+        "effect-sign",
+        "bridge",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.steadyState_fixed",
@@ -279,10 +537,19 @@
       "source_line": 44,
       "statement": "If a ≠ 1, then a · (b / (1 - a)) + b = b / (1 - a).",
       "biological_interpretation": "For the scalar affine recursion xₙ₊₁ = a xₙ + b, the candidate b/(1-a) is an algebraic fixed point whenever the gain is not one.",
-      "assumptions": ["a, b : ℝ", "a ≠ 1"],
+      "assumptions": [
+        "a, b : ℝ",
+        "a ≠ 1"
+      ],
       "example": "For a = 0.5 and b = 2, steadyState = 2/0.5 = 4, and 0.5·4 + 2 = 4.",
       "failure_condition": "At a = 1 the denominator is zero and the candidate formula degenerates. With a = 1 and b = 2, the update is x ↦ x + 2, which has no fixed point since 1·x + 2 = x is impossible.",
-      "tags": ["dynamics", "affine", "steady-state", "fixed-point", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "steady-state",
+        "fixed-point",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.steadyState_exists",
@@ -291,10 +558,19 @@
       "source_line": 56,
       "statement": "If a ≠ 1, then there exists x : ℝ with a x + b = x.",
       "biological_interpretation": "A scalar affine feedback model with gain different from one has an equilibrium in the real numbers; this is a property of the encoded recursion only.",
-      "assumptions": ["a, b : ℝ", "a ≠ 1"],
+      "assumptions": [
+        "a, b : ℝ",
+        "a ≠ 1"
+      ],
       "example": "For a = 0.5, b = 2, the witness x = 4 satisfies 0.5·4 + 2 = 4.",
       "failure_condition": "At a = 1, b = 2, no real fixed point exists. The boundary a = 1, b = 0 is excluded by the hypothesis although every real x is then fixed, so a ≠ 1 is sufficient for the witness construction rather than necessary in that degenerate case.",
-      "tags": ["dynamics", "affine", "steady-state", "existence", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "steady-state",
+        "existence",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.steadyState_unique",
@@ -303,10 +579,21 @@
       "source_line": 63,
       "statement": "If a ≠ 1, a x + b = x, and a y + b = y, then x = y.",
       "biological_interpretation": "For gain different from one, the affine model has at most one real equilibrium.",
-      "assumptions": ["a, b, x, y : ℝ", "a ≠ 1", "a x + b = x", "a y + b = y"],
+      "assumptions": [
+        "a, b, x, y : ℝ",
+        "a ≠ 1",
+        "a x + b = x",
+        "a y + b = y"
+      ],
       "example": "With a = 0.5, b = 2, any solution of 0.5z + 2 = z must equal 4.",
       "failure_condition": "At a = 1 and b = 0, every real number is fixed; for example x = 0 and y = 1 are distinct fixed points, so the gain hypothesis is needed for uniqueness.",
-      "tags": ["dynamics", "affine", "steady-state", "uniqueness", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "steady-state",
+        "uniqueness",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.affineTraj_eq",
@@ -315,10 +602,21 @@
       "source_line": 75,
       "statement": "If a ≠ 1, affineTraj a b x0 n = a^n · (x0 - b/(1-a)) + b/(1-a) for every n.",
       "biological_interpretation": "The exact time-n state is equilibrium plus the initial deviation multiplied by gain^n; all stability and threshold claims in this module follow from this formula.",
-      "assumptions": ["a, b, x0 : ℝ", "a ≠ 1", "n : ℕ", "affineTraj is defined by x₀ = x0 and xₙ₊₁ = a xₙ + b"],
+      "assumptions": [
+        "a, b, x0 : ℝ",
+        "a ≠ 1",
+        "n : ℕ",
+        "affineTraj is defined by x₀ = x0 and xₙ₊₁ = a xₙ + b"
+      ],
       "example": "For a = 0.5, b = 2, x0 = 2, the equilibrium is 4 and n = 2 gives 0.5²·(2 - 4) + 4 = 3.5, matching the recurrence 2 → 3 → 3.5.",
       "failure_condition": "At a = 1 the formula divides by zero. With a = 1, b = 1, x0 = 0, n = 1, the recurrence gives 1 while the formula's totalized-division candidate gives 0; the hypothesis a ≠ 1 is essential.",
-      "tags": ["dynamics", "affine", "trajectory", "closed-form", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "trajectory",
+        "closed-form",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.fixedPoint_persists",
@@ -327,10 +625,19 @@
       "source_line": 94,
       "statement": "If a c + b = c, then affineTraj a b c n = c for every n.",
       "biological_interpretation": "A modelled state started exactly at an affine fixed point stays there for all discrete times; this holds without assuming a ≠ 1.",
-      "assumptions": ["a, b, c : ℝ", "a c + b = c"],
+      "assumptions": [
+        "a, b, c : ℝ",
+        "a c + b = c"
+      ],
       "example": "With a = 0.5, b = 2, c = 4, the trajectory started at 4 remains 4 forever.",
       "failure_condition": "Starting at a non-fixed value breaks persistence. For a = 0.5, b = 2, c = 0, the state after one step is 2, not 0.",
-      "tags": ["dynamics", "affine", "fixed-point", "persistence", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "fixed-point",
+        "persistence",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.constant_trajectory_is_fixedPoint",
@@ -339,10 +646,19 @@
       "source_line": 103,
       "statement": "If affineTraj a b x0 n = x0 for every n, then a x0 + b = x0.",
       "biological_interpretation": "A trajectory that is constant at all times must start at a fixed point; the n = 1 instance exposes the update equation.",
-      "assumptions": ["a, b, x0 : ℝ", "∀ n : ℕ, affineTraj a b x0 n = x0"],
+      "assumptions": [
+        "a, b, x0 : ℝ",
+        "∀ n : ℕ, affineTraj a b x0 n = x0"
+      ],
       "example": "For a = 0.5, b = 2, x0 = 4, the trajectory is constantly 4 and indeed 0.5·4 + 2 = 4.",
       "failure_condition": "Observing equality only at n = 0 does not establish persistence. With a = 1, b = 1, x0 = 0, the state equals x0 at time 0 but is 1 at time 1, so the all-n hypothesis fails.",
-      "tags": ["dynamics", "affine", "fixed-point", "persistence", "converse"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "fixed-point",
+        "persistence",
+        "converse"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.contraction_to_steadyState",
@@ -351,10 +667,22 @@
       "source_line": 113,
       "statement": "If a ≠ 1, 0 ≤ a, and a < 1, then |xₙ₊₁ - s| ≤ |xₙ - s| for all n, where s = b/(1-a).",
       "biological_interpretation": "In this scalar affine model, a nonnegative gain below one never increases distance to equilibrium; it is a conditional contraction statement, not a general law that negative feedback stabilizes real systems.",
-      "assumptions": ["a, b, x0 : ℝ", "a ≠ 1", "0 ≤ a", "a < 1", "s = steadyState a b = b/(1-a)"],
+      "assumptions": [
+        "a, b, x0 : ℝ",
+        "a ≠ 1",
+        "0 ≤ a",
+        "a < 1",
+        "s = steadyState a b = b/(1-a)"
+      ],
       "example": "With a = 0.5, b = 2, s = 4, x0 = 0, distances to 4 go from 4 to 2 to 1 and never increase.",
       "failure_condition": "With a = 2, b = 0, x0 = 1, s = 0, the distance goes from 1 to 2, violating the inequality because a < 1 fails. With a = -2, b = 0, x0 = 1, s = 0, the distance also grows to 2 because 0 ≤ a fails.",
-      "tags": ["dynamics", "affine", "stability", "contraction", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "stability",
+        "contraction",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.amplification_away_from_steadyState",
@@ -363,10 +691,21 @@
       "source_line": 136,
       "statement": "If a ≠ 1 and 1 < a, then |xₙ - s| ≤ |xₙ₊₁ - s| for all n, where s = b/(1-a).",
       "biological_interpretation": "A scalar affine gain above one moves deviations away from its fixed point monotonically in magnitude in this model; the equilibrium still exists but is repelling.",
-      "assumptions": ["a, b, x0 : ℝ", "a ≠ 1", "1 < a", "s = steadyState a b"],
+      "assumptions": [
+        "a, b, x0 : ℝ",
+        "a ≠ 1",
+        "1 < a",
+        "s = steadyState a b"
+      ],
       "example": "With a = 2, b = 0, x0 = 1, s = 0, absolute deviations are 1, 2, 4, ... and never decrease.",
       "failure_condition": "With a = 0.5, b = 0, x0 = 1, s = 0, deviations are 1, 0.5, 0.25, ... and decrease, contradicting the inequality if 1 < a is dropped. At a = 1, b = 2 there is no equilibrium point from which to measure deviation.",
-      "tags": ["dynamics", "affine", "amplification", "instability", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "amplification",
+        "instability",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.threshold_preserved",
@@ -375,10 +714,21 @@
       "source_line": 165,
       "statement": "If a ≠ 1, 0 ≤ a, and x0 ≤ s, then xₙ ≤ s for every n, where s = b/(1-a).",
       "biological_interpretation": "Within a fixed scalar affine recursion with nonnegative gain, a state at or below equilibrium never crosses above it, whether it approaches or diverges; changing the drive lies outside the theorem.",
-      "assumptions": ["a, b, x0 : ℝ", "a ≠ 1", "0 ≤ a", "x0 ≤ steadyState a b"],
+      "assumptions": [
+        "a, b, x0 : ℝ",
+        "a ≠ 1",
+        "0 ≤ a",
+        "x0 ≤ steadyState a b"
+      ],
       "example": "With a = 2, b = 0, s = 0, x0 = -1, the states are -1, -2, -4, ... and remain at or below 0 even while diverging.",
       "failure_condition": "With a = -1, b = 0, s = 0, x0 = -1, the next state is 1 > 0, so the nonnegative-gain hypothesis fails. A time-varying change in b can also invalidate use of a single fixed threshold.",
-      "tags": ["dynamics", "affine", "threshold", "one-sided-persistence", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "threshold",
+        "one-sided-persistence",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.threshold_preserved_above",
@@ -387,10 +737,21 @@
       "source_line": 178,
       "statement": "If a ≠ 1, 0 ≤ a, and s ≤ x0, then s ≤ xₙ for every n, where s = b/(1-a).",
       "biological_interpretation": "The symmetric threshold enclosure holds above equilibrium for a fixed affine recursion with nonnegative gain.",
-      "assumptions": ["a, b, x0 : ℝ", "a ≠ 1", "0 ≤ a", "steadyState a b ≤ x0"],
+      "assumptions": [
+        "a, b, x0 : ℝ",
+        "a ≠ 1",
+        "0 ≤ a",
+        "steadyState a b ≤ x0"
+      ],
       "example": "With a = 2, b = 0, s = 0, x0 = 1, the states are 1, 2, 4, ... and stay at or above 0.",
       "failure_condition": "With a = -1, b = 0, s = 0, x0 = 1, the next state is -1 < 0, so the nonnegative-gain hypothesis fails; a changed drive can also move the threshold.",
-      "tags": ["dynamics", "affine", "threshold", "one-sided-persistence", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "threshold",
+        "one-sided-persistence",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Dynamics.monotone_in_input",
@@ -399,10 +760,21 @@
       "source_line": 192,
       "statement": "If 0 ≤ a and b₁ ≤ b₂, then affineTraj a b₁ x0 n ≤ affineTraj a b₂ x0 n for every n, with the same x0.",
       "biological_interpretation": "For a nonnegative affine gain, a larger constant drive yields a state at least as large at every time from the same initial state.",
-      "assumptions": ["a : ℝ", "0 ≤ a", "b₁ ≤ b₂", "The initial state x0 is identical in the two compared trajectories"],
+      "assumptions": [
+        "a : ℝ",
+        "0 ≤ a",
+        "b₁ ≤ b₂",
+        "The initial state x0 is identical in the two compared trajectories"
+      ],
       "example": "With a = 0.5, x0 = 0, b₁ = 2, and b₂ = 4, the time-1 states are 2 ≤ 4 and time-2 states are 3 ≤ 6.",
       "failure_condition": "With a = -1, x0 = 0, b₁ = 0, b₂ = 1, the time-1 states are 0 and -1, so 0 ≤ -1 fails. The nonnegative-gain hypothesis is essential to the comparison.",
-      "tags": ["dynamics", "affine", "monotonicity", "dose-response", "substantive"]
+      "tags": [
+        "dynamics",
+        "affine",
+        "monotonicity",
+        "dose-response",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.clamp_self",
@@ -411,10 +783,19 @@
       "source_line": 34,
       "statement": "clamp ρ x a x = some a for every intervention map ρ, node x, and real a.",
       "biological_interpretation": "Formal semantics of assigning a hard intervention to node x; no standalone empirical claim.",
-      "assumptions": ["V has DecidableEq", "clamp is Function.update ρ x (some a)"],
+      "assumptions": [
+        "V has DecidableEq",
+        "clamp is Function.update ρ x (some a)"
+      ],
       "example": "Starting from the free map where node x maps to none, clamping x to 3 makes its entry some 3.",
       "failure_condition": "No standalone biological claim. The statement concerns only x; for y ≠ x the entry remains ρ y and need not equal some a.",
-      "tags": ["causality", "intervention", "clamp", "helper", "simp"]
+      "tags": [
+        "causality",
+        "intervention",
+        "clamp",
+        "helper",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.clamp_of_ne",
@@ -423,10 +804,18 @@
       "source_line": 38,
       "statement": "If y ≠ x, then clamp ρ x a y = ρ y.",
       "biological_interpretation": "Clamping one node changes the intervention assignment only at that node; formal helper semantics, not a biological no-off-target-effect assertion.",
-      "assumptions": ["V has DecidableEq", "y ≠ x"],
+      "assumptions": [
+        "V has DecidableEq",
+        "y ≠ x"
+      ],
       "example": "Clamping node x to 3 leaves the free entry at y unchanged: none → none.",
       "failure_condition": "No standalone biological claim. If y = x, clamp returns some a instead of ρ x; intervening on x can still change model values at other nodes through downstream laws.",
-      "tags": ["causality", "intervention", "clamp", "helper"]
+      "tags": [
+        "causality",
+        "intervention",
+        "clamp",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.free_apply",
@@ -435,10 +824,18 @@
       "source_line": 45,
       "statement": "free v = none for every node v.",
       "biological_interpretation": "Defines the observational intervention map as leaving every node unclamped; it does not imply that baseline biological values are zero.",
-      "assumptions": ["free is defined as the constant function returning none"],
+      "assumptions": [
+        "free is defined as the constant function returning none"
+      ],
       "example": "For node .y of MedNode, free .y = none.",
       "failure_condition": "No standalone biological claim. A nonzero baseline comes from a model's free-value/default rules, not from this map; assigning some a at any node produces a different intervention map.",
-      "tags": ["causality", "intervention", "baseline", "helper", "simp"]
+      "tags": [
+        "causality",
+        "intervention",
+        "baseline",
+        "helper",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.CausalModel.val_clamp_self",
@@ -447,10 +844,19 @@
       "source_line": 59,
       "statement": "M.val (clamp ρ x (M.val ρ x)) v = M.val ρ v for every node v.",
       "biological_interpretation": "The composition axiom built into CausalModel says re-clamping a node to its current value leaves all model values unchanged; this is a structural assumption, not evidence that real interventions have no side effects.",
-      "assumptions": ["M : CausalModel V", "M.cons, the composition axiom, supplies the identity", "V has DecidableEq"],
+      "assumptions": [
+        "M : CausalModel V",
+        "M.cons, the composition axiom, supplies the identity",
+        "V has DecidableEq"
+      ],
       "example": "In medModel 1 2, start from free, where all three node values are 0. Clamping x to its current value 0 leaves every node value at 0; equivalently, for the clamped world x = 3, re-clamping x to 3 leaves the world unchanged.",
       "failure_condition": "No standalone empirical claim. A context-dependent mechanism in which restating a node's value alters its downstream law would violate the composition field and would not be a CausalModel in this formal sense.",
-      "tags": ["causality", "intervention", "composition", "axiom-derived"]
+      "tags": [
+        "causality",
+        "intervention",
+        "composition",
+        "axiom-derived"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.CausalModel.val_clamp",
@@ -459,10 +865,19 @@
       "source_line": 65,
       "statement": "M.val (clamp ρ x a) x = a.",
       "biological_interpretation": "A hard-clamped node takes its assigned value in the model; this is the encoded hard-intervention axiom, not an empirical claim about every biological perturbation.",
-      "assumptions": ["M : CausalModel V", "M.hard, the hard-intervention axiom", "V has DecidableEq"],
+      "assumptions": [
+        "M : CausalModel V",
+        "M.hard, the hard-intervention axiom",
+        "V has DecidableEq"
+      ],
       "example": "Clamping node m to 5 yields value 5 at m in every CausalModel.",
       "failure_condition": "No standalone empirical claim. A partial or leaky perturbation that does not set the target to the assigned value is not represented by this hard clamp; effects on other nodes are unrestricted by this particular law.",
-      "tags": ["causality", "intervention", "hard-clamp", "axiom-derived"]
+      "tags": [
+        "causality",
+        "intervention",
+        "hard-clamp",
+        "axiom-derived"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.CausalModel.totalEffect_eq_direct_add_indirect",
@@ -471,10 +886,19 @@
       "source_line": 93,
       "statement": "M.totalEffect x y a b = M.naturalDirectEffect x m y a b + M.naturalIndirectEffect x m y a b.",
       "biological_interpretation": "For the library's interventional definitions, the total effect telescopes exactly into natural direct and natural indirect components; this is definition-level decomposition, not empirical proof that a chosen mediator is real or complete.",
-      "assumptions": ["M : CausalModel V, hence hard and composition laws hold", "Any nodes x, m, y : V and reals a, b; distinctness and linearity are not assumed"],
+      "assumptions": [
+        "M : CausalModel V, hence hard and composition laws hold",
+        "Any nodes x, m, y : V and reals a, b; distinctness and linearity are not assumed"
+      ],
       "example": "In medModel d=1, i=2 with a=0, b=3, the total effect is (1+2)·3 = 9, the direct effect is 1·3 = 3, and the indirect effect is 2·3 = 6; 3 + 6 = 9.",
       "failure_condition": "No counterexample exists for these defined estimands inside CausalModel. The decomposition ceases to match a proposed alternative estimand if one changes the definitions or uses a response function violating composition; it also does not establish biological mediation by itself.",
-      "tags": ["causality", "mediation", "effect-decomposition", "intervention", "substantive"]
+      "tags": [
+        "causality",
+        "mediation",
+        "effect-decomposition",
+        "intervention",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.CausalModel.full_mediation_direct_effect_zero",
@@ -483,10 +907,20 @@
       "source_line": 112,
       "statement": "If M.FullyMediates x m y, then M.naturalDirectEffect x m y a b = 0 for all a and b.",
       "biological_interpretation": "If the encoded model satisfies the explicit full-mediation condition — fixing the mediator to a common value removes all dependence of y on x — then its natural direct effect is zero.",
-      "assumptions": ["M : CausalModel V", "M.FullyMediates x m y holds for all interventions that agree outside x and set m to the same value", "a, b : ℝ"],
+      "assumptions": [
+        "M : CausalModel V",
+        "M.FullyMediates x m y holds for all interventions that agree outside x and set m to the same value",
+        "a, b : ℝ"
+      ],
       "example": "For medModel 0 i, the direct coefficient is d = 0, so the model FullyMediates .x .m .y and its natural direct effect is 0 for every a and b.",
       "failure_condition": "With medModel 1 2, a = 0, b = 1, the natural direct effect is 1 ≠ 0. Full mediation fails there because the outcome retains the direct x term.",
-      "tags": ["causality", "mediation", "full-mediation", "direct-effect", "substantive"]
+      "tags": [
+        "causality",
+        "mediation",
+        "full-mediation",
+        "direct-effect",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.CausalModel.mediator_clamp_blocks_effect",
@@ -495,10 +929,20 @@
       "source_line": 137,
       "statement": "If M.FullyMediates x m y, then for every c, a, b, M.val (clamp (clamp free x b) m c) y = M.val (clamp (clamp free x a) m c) y.",
       "biological_interpretation": "Under the model's full-mediation assumption, holding the mediator at the same value c makes the outcome independent of changing x from a to b.",
-      "assumptions": ["M : CausalModel V", "M.FullyMediates x m y", "c, a, b : ℝ"],
+      "assumptions": [
+        "M : CausalModel V",
+        "M.FullyMediates x m y",
+        "c, a, b : ℝ"
+      ],
       "example": "For medModel 0 2, holding m at c = 5 gives outcome 10 under both x = 0 and x = 1.",
       "failure_condition": "For medModel 1 2 at c = 5, x = 0 gives outcome 10 and x = 1 gives 11; the equality fails because the model has a nonzero direct coefficient and is not fully mediated.",
-      "tags": ["causality", "mediation", "mediator-clamp", "intervention", "substantive"]
+      "tags": [
+        "causality",
+        "mediation",
+        "mediator-clamp",
+        "intervention",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.CausalModel.full_mediation_total_eq_indirect",
@@ -507,10 +951,20 @@
       "source_line": 152,
       "statement": "If M.FullyMediates x m y, then M.totalEffect x y a b = M.naturalIndirectEffect x m y a b for all a, b.",
       "biological_interpretation": "When the encoded full-mediation hypothesis holds and the direct component is zero, the total modeled effect equals the indirect component.",
-      "assumptions": ["M : CausalModel V", "M.FullyMediates x m y", "a, b : ℝ"],
+      "assumptions": [
+        "M : CausalModel V",
+        "M.FullyMediates x m y",
+        "a, b : ℝ"
+      ],
       "example": "For medModel 0 2 with a = 0, b = 3, total and indirect effects both equal 2·3 = 6.",
       "failure_condition": "For medModel 1 2 with a = 0, b = 1, total effect 3 differs from indirect effect 2; full mediation fails due to the direct path.",
-      "tags": ["causality", "mediation", "full-mediation", "indirect-effect", "substantive"]
+      "tags": [
+        "causality",
+        "mediation",
+        "full-mediation",
+        "indirect-effect",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.CausalModel.no_effect_on_mediator_indirect_effect_zero",
@@ -519,10 +973,20 @@
       "source_line": 166,
       "statement": "If M.NoEffectOn x m, then M.naturalIndirectEffect x m y a b = 0 for all a, b.",
       "biological_interpretation": "If changing x leaves m unchanged across all interventions that agree outside x, then the defined natural indirect path through m carries zero effect in this model.",
-      "assumptions": ["M : CausalModel V", "M.NoEffectOn x m holds", "a, b : ℝ"],
+      "assumptions": [
+        "M : CausalModel V",
+        "M.NoEffectOn x m holds",
+        "a, b : ℝ"
+      ],
       "example": "In gateModel, taking x = .m2 and m = .m1, m1's value is independent of m2, so naturalIndirectEffect .m2 .m1 .y a b = 0 for every a and b; its gate output only uses m1 and m2 through an interaction, and under this definition the m1-held comparison cancels.",
       "failure_condition": "In medModel 1 2, x does affect m and m affects y; with a = 0, b = 1 the natural indirect effect is 2 ≠ 0 and NoEffectOn fails.",
-      "tags": ["causality", "mediation", "zero-indirect-effect", "intervention", "substantive"]
+      "tags": [
+        "causality",
+        "mediation",
+        "zero-indirect-effect",
+        "intervention",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.mkVal_hard",
@@ -531,10 +995,19 @@
       "source_line": 194,
       "statement": "mkVal f (Function.update ρ x (some a)) x = a.",
       "biological_interpretation": "Hard-clamp semantics for the helper constructor mkVal; no standalone biological claim.",
-      "assumptions": ["V has DecidableEq", "f is any free-value function", "ρ is any intervention, a : ℝ"],
+      "assumptions": [
+        "V has DecidableEq",
+        "f is any free-value function",
+        "ρ is any intervention, a : ℝ"
+      ],
       "example": "For any f, clamping x to 3 makes mkVal f return 3 at x because the updated entry is some 3.",
       "failure_condition": "No standalone biological claim. At another node v ≠ x the result uses either its own clamp or f; it need not equal a.",
-      "tags": ["causality", "model-builder", "mkVal", "helper"]
+      "tags": [
+        "causality",
+        "model-builder",
+        "mkVal",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.mkVal_congr",
@@ -543,10 +1016,19 @@
       "source_line": 199,
       "statement": "If ρ v = ρ' v and f ρ v = f ρ' v, then mkVal f ρ v = mkVal f ρ' v.",
       "biological_interpretation": "The helper model constructor depends only on the local intervention entry and the corresponding free value; formal congruence, not a biological claim.",
-      "assumptions": ["ρ v = ρ' v", "f ρ v = f ρ' v"],
+      "assumptions": [
+        "ρ v = ρ' v",
+        "f ρ v = f ρ' v"
+      ],
       "example": "If both interventions give none at v and f returns 0 in both worlds, both mkVal values equal 0.",
       "failure_condition": "No standalone biological claim. If f is the constant 0 and ρ v = none while ρ' v = some 1, then mkVal f ρ v = 0 but mkVal f ρ' v = 1, so the value-entry premise fails.",
-      "tags": ["causality", "model-builder", "mkVal", "congruence", "helper"]
+      "tags": [
+        "causality",
+        "model-builder",
+        "mkVal",
+        "congruence",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.mkVal_cons",
@@ -555,10 +1037,19 @@
       "source_line": 206,
       "statement": "If f is invariant under self-clamping every node at its current mkVal value on all other nodes, then mkVal f after that self-clamp equals mkVal f before it at every v.",
       "biological_interpretation": "Formal composition condition needed to assemble a CausalModel from a free-value rule; it is not an empirical intervention claim.",
-      "assumptions": ["V has DecidableEq", "∀ ρ' x' v', v' ≠ x' → f (Function.update ρ' x' (some (mkVal f ρ' x'))) v' = f ρ' v'"],
+      "assumptions": [
+        "V has DecidableEq",
+        "∀ ρ' x' v', v' ≠ x' → f (Function.update ρ' x' (some (mkVal f ρ' x'))) v' = f ρ' v'"
+      ],
       "example": "For a free-value rule that ignores clamp-to-current updates, such as the mediation family, mkVal is unchanged after self-clamping.",
       "failure_condition": "Let V have nodes x and y. Let f return 0 at x, and at y return 1 if x is clamped and 0 otherwise. Starting from free, mkVal f free x = 0. After clamping x to some 0, the free rule at y evaluates to 1 rather than the earlier 0, violating the required invariance and changing mkVal at y.",
-      "tags": ["causality", "model-builder", "mkVal", "composition", "helper"]
+      "tags": [
+        "causality",
+        "model-builder",
+        "mkVal",
+        "composition",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.getD_update_ne",
@@ -567,10 +1058,20 @@
       "source_line": 228,
       "statement": "If u ≠ x, then (Function.update ρ x (some a) u).getD d = (ρ u).getD d.",
       "biological_interpretation": "Default lookup at a non-target node is unchanged by a hard clamp elsewhere; formal helper for the concrete models.",
-      "assumptions": ["V has DecidableEq", "u ≠ x", "ρ : V → Option ℝ", "a, d : ℝ"],
+      "assumptions": [
+        "V has DecidableEq",
+        "u ≠ x",
+        "ρ : V → Option ℝ",
+        "a, d : ℝ"
+      ],
       "example": "From free with default d = 7, clamping x to 3 leaves lookup at u at 7.",
       "failure_condition": "No standalone biological claim. If u = x, the left getD is a = 3 and the right is 7, so distinctness is essential.",
-      "tags": ["causality", "option-lookup", "clamp", "helper"]
+      "tags": [
+        "causality",
+        "option-lookup",
+        "clamp",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.getD_update_self",
@@ -579,10 +1080,19 @@
       "source_line": 233,
       "statement": "(Function.update ρ x (some a) x).getD d = a.",
       "biological_interpretation": "A clamped node reads back its assigned value rather than the supplied default; formal helper semantics.",
-      "assumptions": ["V has DecidableEq", "ρ : V → Option ℝ", "a, d : ℝ"],
+      "assumptions": [
+        "V has DecidableEq",
+        "ρ : V → Option ℝ",
+        "a, d : ℝ"
+      ],
       "example": "Clamping x to some -2 and reading with default 7 returns -2.",
       "failure_condition": "No standalone biological claim. At u ≠ x the lookup keeps the old entry or default d, so the value a is specific to the updated node.",
-      "tags": ["causality", "option-lookup", "clamp", "helper"]
+      "tags": [
+        "causality",
+        "option-lookup",
+        "clamp",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medFree_x",
@@ -591,10 +1101,20 @@
       "source_line": 43,
       "statement": "medFree d i ρ .x = (ρ .x).getD 0.",
       "biological_interpretation": "Defines the free value of the treatment node as its intervention entry or default 0; a model-specification helper, not an empirical claim.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode", "The equation holds by the definition of medFree"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode",
+        "The equation holds by the definition of medFree"
+      ],
       "example": "Under free, lookup at .x returns 0; under a clamp .x ↦ some 4 it returns 4.",
       "failure_condition": "No standalone biological claim. This equation by itself does not handle the downstream mediator or outcome; those are given by medFree_m and medFree_y.",
-      "tags": ["causality", "models", "mediation-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medFree_m",
@@ -603,10 +1123,19 @@
       "source_line": 46,
       "statement": "medFree d i ρ .m = (ρ .m).getD ((ρ .x).getD 0).",
       "biological_interpretation": "In the free-value rule of the mediation family, the modeled mediator follows x unless directly clamped; this is a specification choice.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode"
+      ],
       "example": "With x clamped to some 3 and m unclamped, lookup at m defaults to 3.",
       "failure_condition": "No standalone biological claim. With m clamped to some 5, the result is 5 rather than the x-default 3.",
-      "tags": ["causality", "models", "mediation-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medFree_y",
@@ -615,10 +1144,19 @@
       "source_line": 49,
       "statement": "medFree d i ρ .y = d · (ρ .x).getD 0 + i · (ρ .m).getD ((ρ .x).getD 0).",
       "biological_interpretation": "Defines the unclamped outcome as a linear direct-x term plus a linear mediator term; the intended synthetic mediation model, not a fit to data.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode"
+      ],
       "example": "With d = 1, i = 2, and free entries, the free outcome is 1·0 + 2·0 = 0.",
       "failure_condition": "No standalone biological claim. If x is clamped to 1 while m stays unclamped, the value is 1·1 + 2·1 = 3. A nonlinear or saturated outcome lies outside this definition.",
-      "tags": ["causality", "models", "mediation-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.mkVal_medFree_x",
@@ -627,10 +1165,19 @@
       "source_line": 52,
       "statement": "mkVal (medFree d i) ρ .x = (ρ .x).getD 0.",
       "biological_interpretation": "Confirms that clamping x overrides its free value and unclamped x defaults to 0 in the helper construction.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode"
+      ],
       "example": "Under free, both sides are 0; under clamping x to 4, both sides are 4.",
       "failure_condition": "No standalone biological claim. This only identifies the x coordinate; no conclusion about m or y follows without the other model equations.",
-      "tags": ["causality", "models", "mediation-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.mkVal_medFree_m",
@@ -639,10 +1186,19 @@
       "source_line": 57,
       "statement": "mkVal (medFree d i) ρ .m = (ρ .m).getD ((ρ .x).getD 0).",
       "biological_interpretation": "Confirms the constructed mediation model lets m inherit x's value unless m is explicitly clamped.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode"
+      ],
       "example": "Clamping x to 3 with m unclamped gives mkVal at m equal to 3; clamping m to 5 gives 5.",
       "failure_condition": "No standalone biological claim. It says nothing about whether a biological mediator actually follows its regulator linearly or deterministically.",
-      "tags": ["causality", "models", "mediation-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medFree_inv",
@@ -651,10 +1207,21 @@
       "source_line": 63,
       "statement": "For v ≠ n, medFree d i after replacing the entry at n by some (mkVal (medFree d i) ρ n) agrees with medFree d i ρ at v.",
       "biological_interpretation": "Verifies the composition/invariance premise used to build the synthetic mediation CausalModel; a proof obligation, not an empirical hypothesis test.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode", "n, v : MedNode", "v ≠ n"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode",
+        "n, v : MedNode",
+        "v ≠ n"
+      ],
       "example": "Self-clamping .x to its current value leaves the free values at .m and .y unchanged; the proof checks all nine node pairs and excludes the diagonal.",
       "failure_condition": "No standalone biological claim. If the free-value rule depended discontinuously on whether a node was marked clamped, this invariance could fail and the model-builder would reject it.",
-      "tags": ["causality", "models", "mediation-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medModel_val_x",
@@ -663,10 +1230,18 @@
       "source_line": 81,
       "statement": "(medModel d i).val ρ .x = (ρ .x).getD 0.",
       "biological_interpretation": "In the synthetic linear mediation model, treatment x is its clamp or default 0.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode"
+      ],
       "example": "Under free x equals 0; with x clamped to 2 it equals 2.",
       "failure_condition": "No standalone biological claim. A real treatment with nonzero baseline or non-hard perturbation is outside this specific model.",
-      "tags": ["causality", "models", "mediation-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medModel_val_m",
@@ -675,10 +1250,18 @@
       "source_line": 84,
       "statement": "(medModel d i).val ρ .m = (ρ .m).getD ((ρ .x).getD 0).",
       "biological_interpretation": "The modeled mediator equals its own hard clamp if present, otherwise the treatment's intervention value or 0.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode"
+      ],
       "example": "With x clamped to 3 and m unclamped, m evaluates to 3; clamping m to 5 overrides it to 5.",
       "failure_condition": "No standalone biological claim. The synthetic relation is deterministic and slope one unless clamped; biological dose-response attenuation is not represented.",
-      "tags": ["causality", "models", "mediation-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medModel_val_y",
@@ -687,10 +1270,18 @@
       "source_line": 87,
       "statement": "(medModel d i).val ρ .y = (ρ .y).getD (d · (ρ .x).getD 0 + i · (ρ .m).getD ((ρ .x).getD 0)).",
       "biological_interpretation": "The modeled outcome is clamped if specified, otherwise a linear combination of the intervention values for x and m with default mediator inheriting x.",
-      "assumptions": ["d, i : ℝ", "ρ : NodeIntervention MedNode"],
+      "assumptions": [
+        "d, i : ℝ",
+        "ρ : NodeIntervention MedNode"
+      ],
       "example": "For d = 1, i = 2, and clamping x to 3 without clamping y or m, y evaluates to 1·3 + 2·3 = 9. Clamping y to 7 returns 7 regardless.",
       "failure_condition": "No standalone biological claim. For a nonlinear response, or when m's actual clamped downstream behavior cannot be read from the intervention entry alone, this formula is not the intended model.",
-      "tags": ["causality", "models", "mediation-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medModel_totalEffect",
@@ -699,10 +1290,19 @@
       "source_line": 95,
       "statement": "(medModel d i).totalEffect .x .y a b = (d + i) · (b - a).",
       "biological_interpretation": "In the synthetic linear mediation family, moving x from a to b changes y by the sum of direct and mediated coefficients times the treatment difference.",
-      "assumptions": ["d, i, a, b : ℝ", "The model is medModel d i with additive linear outcome"],
+      "assumptions": [
+        "d, i, a, b : ℝ",
+        "The model is medModel d i with additive linear outcome"
+      ],
       "example": "For d = 1, i = 2, a = 0, b = 1, the total effect is (1+2)·(1-0) = 3.",
       "failure_condition": "For a nonlinear or saturating outcome the linear formula does not apply. Within the family, d = 1, i = -1 gives zero total effect even though both paths have nonzero coefficients, a cancellation boundary.",
-      "tags": ["causality", "models", "mediation-family", "total-effect", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "total-effect",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medModel_naturalDirectEffect",
@@ -711,10 +1311,18 @@
       "source_line": 103,
       "statement": "(medModel d i).naturalDirectEffect .x .m .y a b = d · (b - a).",
       "biological_interpretation": "The direct component is the linear direct coefficient d times the shift in x while m is held at its x = a value.",
-      "assumptions": ["d, i, a, b : ℝ"],
+      "assumptions": [
+        "d, i, a, b : ℝ"
+      ],
       "example": "For d = 1, a = 0, b = 1, the natural direct effect is 1.",
       "failure_condition": "When d = 0 the direct effect is 0 (full mediation in this family). The formula has no interaction or nonlinear term; those would break applicability.",
-      "tags": ["causality", "models", "mediation-family", "direct-effect", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "direct-effect",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.medModel_naturalIndirectEffect",
@@ -723,10 +1331,18 @@
       "source_line": 111,
       "statement": "(medModel d i).naturalIndirectEffect .x .m .y a b = i · (b - a).",
       "biological_interpretation": "The indirect component is the linear mediated coefficient i times the shift in x while the direct x term is compared with the mediator changed along its response.",
-      "assumptions": ["d, i, a, b : ℝ"],
+      "assumptions": [
+        "d, i, a, b : ℝ"
+      ],
       "example": "For i = 2, a = 0, b = 1, the natural indirect effect is 2.",
       "failure_condition": "When i = 0 the indirect effect is 0 (no mediation through m in this family). Nonlinear or saturating propagation breaks this linear formula.",
-      "tags": ["causality", "models", "mediation-family", "indirect-effect", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "indirect-effect",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.partial_mediation_exists",
@@ -735,10 +1351,19 @@
       "source_line": 120,
       "statement": "There exist M : CausalModel MedNode and a, b : ℝ such that both naturalDirectEffect .x .m .y a b and naturalIndirectEffect .x .m .y a b are nonzero.",
       "biological_interpretation": "The formalism admits partial mediation: a synthetic model can have both direct and mediated components, so mediation need not be all-or-nothing by construction.",
-      "assumptions": ["Uses the library's medModel family and the stated natural-effect definitions"],
+      "assumptions": [
+        "Uses the library's medModel family and the stated natural-effect definitions"
+      ],
       "example": "The witness M = medModel 1 2 with a = 0, b = 1 has direct effect 1 ≠ 0 and indirect effect 2 ≠ 0.",
       "failure_condition": "An existential statement has no counterexample; it does not assert every model is partially mediated. For medModel 0 2, the direct effect is 0; for medModel 1 0, the indirect effect is 0.",
-      "tags": ["causality", "models", "mediation-family", "partial-mediation", "existence", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "partial-mediation",
+        "existence",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.full_mediation_instance",
@@ -747,10 +1372,18 @@
       "source_line": 130,
       "statement": "For every i : ℝ, (medModel 0 i).FullyMediates .x .m .y.",
       "biological_interpretation": "A synthetic fully mediated model exists: when the direct coefficient is zero, fixing the mediator at one value makes the outcome independent of x.",
-      "assumptions": ["i : ℝ"],
+      "assumptions": [
+        "i : ℝ"
+      ],
       "example": "medModel 0 2 is fully mediated; with m fixed to 5, both x = 0 and x = 1 yield y = 10.",
       "failure_condition": "If the direct coefficient is nonzero, e.g. medModel 1 2, fixing m to 5 yields y = 10 at x = 0 and 11 at x = 1, so FullyMediates fails.",
-      "tags": ["causality", "models", "mediation-family", "full-mediation", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "full-mediation",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.no_mediation_instance",
@@ -759,10 +1392,18 @@
       "source_line": 137,
       "statement": "For every d, a, b : ℝ, (medModel d 0).naturalIndirectEffect .x .m .y a b = 0.",
       "biological_interpretation": "In this synthetic family, setting the mediated coefficient i to zero makes the natural indirect path through m contribute zero.",
-      "assumptions": ["d, a, b : ℝ"],
+      "assumptions": [
+        "d, a, b : ℝ"
+      ],
       "example": "medModel 3 0 with a = 0, b = 2 has indirect effect 0 while the total and direct effects are both 6.",
       "failure_condition": "For medModel 1 2 with a = 0, b = 1, the indirect effect is 2 ≠ 0; the i = 0 condition fails.",
-      "tags": ["causality", "models", "mediation-family", "no-mediation", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "mediation-family",
+        "no-mediation",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.discriminating_intervention_exists",
@@ -771,10 +1412,21 @@
       "source_line": 146,
       "statement": "There exist causal models M₁, M₂ over MedNode and a real a such that M₁.val free v = M₂.val free v for every node v, while M₁.val (clamp free .x a) .y ≠ M₂.val (clamp free .x a) .y.",
       "biological_interpretation": "The formal models admit pairs with identical observational values at every node that are separated by clamping x; this is a model-level identifiability limitation, not an empirical claim that observation is generally insufficient.",
-      "assumptions": ["Uses medModel 1 0 and medModel 0 2 as the witness", "Observational comparison means all nodes evaluated under free", "Intervention comparison clamps x to a = 1 and evaluates y"],
+      "assumptions": [
+        "Uses medModel 1 0 and medModel 0 2 as the witness",
+        "Observational comparison means all nodes evaluated under free",
+        "Intervention comparison clamps x to a = 1 and evaluates y"
+      ],
       "example": "M₁ = medModel 1 0 and M₂ = medModel 0 2 agree at every free node (all 0 at baseline), but clamping x to 1 gives y = 1 in M₁ and y = 2 in M₂.",
       "failure_condition": "No counterexample to this existential. The boundary is methodological: if models also agree at every intervention being compared, that experiment does not separate them; for identical models no intervention can produce different outputs.",
-      "tags": ["causality", "models", "identifiability", "discriminating-intervention", "existence", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "identifiability",
+        "discriminating-intervention",
+        "existence",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netFree_x",
@@ -783,10 +1435,19 @@
       "source_line": 173,
       "statement": "netFree w₁ w₂ ρ .x = (ρ .x).getD 0.",
       "biological_interpretation": "Free-value rule for the driver node in the two-pathway synthetic model; a definition-level helper.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "Under free, x evaluates to 0; with a clamp to 4 it evaluates to 4.",
       "failure_condition": "No standalone biological claim. The equation specifies only x and says nothing about either mediator or y.",
-      "tags": ["causality", "models", "two-pathway-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netFree_m1",
@@ -795,10 +1456,19 @@
       "source_line": 176,
       "statement": "netFree w₁ w₂ ρ .m1 = (ρ .m1).getD ((ρ .x).getD 0).",
       "biological_interpretation": "The first modeled pathway node follows x unless directly clamped in this synthetic family.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "With x clamped to 2 and m1 unclamped, m1's free value is 2.",
       "failure_condition": "No standalone biological claim. If m1 is clamped to 5 its entry overrides the x-default.",
-      "tags": ["causality", "models", "two-pathway-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netFree_m2",
@@ -807,10 +1477,19 @@
       "source_line": 179,
       "statement": "netFree w₁ w₂ ρ .m2 = (ρ .m2).getD ((ρ .x).getD 0).",
       "biological_interpretation": "The second modeled pathway node follows x unless directly clamped in this synthetic family.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "With x clamped to 2 and m2 unclamped, m2's free value is 2.",
       "failure_condition": "No standalone biological claim. If m2 is clamped to 5 its entry overrides the x-default.",
-      "tags": ["causality", "models", "two-pathway-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netFree_y",
@@ -819,10 +1498,19 @@
       "source_line": 182,
       "statement": "netFree w₁ w₂ ρ .y = w₁ · (ρ .m1).getD ((ρ .x).getD 0) + w₂ · (ρ .m2).getD ((ρ .x).getD 0).",
       "biological_interpretation": "Defines the unclamped outcome as an additive weighted sum of the two modeled pathways, with each unclamped mediator defaulting to x.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "Under free with weights 3 and -1, both mediators default to 0 and y = 0. Clamping x to 2 without clamping mediators gives y = 3·2 + (-1)·2 = 4.",
       "failure_condition": "No standalone biological claim. Additivity is specific to this model; a nonlinear interaction between pathways would require a different rule.",
-      "tags": ["causality", "models", "two-pathway-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.mkVal_netFree_x",
@@ -831,10 +1519,19 @@
       "source_line": 186,
       "statement": "mkVal (netFree w₁ w₂) ρ .x = (ρ .x).getD 0.",
       "biological_interpretation": "Confirms hard-clamp/default evaluation of the driver x in the constructed two-pathway model.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "Under free the value is 0; with x clamped to 4 it is 4.",
       "failure_condition": "No standalone biological claim. Only the x coordinate is identified here.",
-      "tags": ["causality", "models", "two-pathway-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.mkVal_netFree_m1",
@@ -843,10 +1540,19 @@
       "source_line": 191,
       "statement": "mkVal (netFree w₁ w₂) ρ .m1 = (ρ .m1).getD ((ρ .x).getD 0).",
       "biological_interpretation": "Confirms clamp-or-inherit-x evaluation of the first mediator in the constructed two-pathway model.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "Clamping x to 2 with m1 unclamped yields 2; clamping m1 to 5 yields 5.",
       "failure_condition": "No standalone biological claim. It does not assert that a real pathway node equals its upstream driver.",
-      "tags": ["causality", "models", "two-pathway-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.mkVal_netFree_m2",
@@ -855,10 +1561,19 @@
       "source_line": 196,
       "statement": "mkVal (netFree w₁ w₂) ρ .m2 = (ρ .m2).getD ((ρ .x).getD 0).",
       "biological_interpretation": "Confirms clamp-or-inherit-x evaluation of the second mediator in the constructed two-pathway model.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "Clamping x to 2 with m2 unclamped yields 2; clamping m2 to 5 yields 5.",
       "failure_condition": "No standalone biological claim. It does not assert that a real pathway node equals its upstream driver.",
-      "tags": ["causality", "models", "two-pathway-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netFree_inv",
@@ -867,10 +1582,21 @@
       "source_line": 201,
       "statement": "For v ≠ n, netFree w₁ w₂ after replacing the entry at n by some (mkVal (netFree w₁ w₂) ρ n) agrees with netFree w₁ w₂ ρ at v.",
       "biological_interpretation": "Verifies the composition invariant needed to construct the synthetic two-pathway CausalModel.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode", "n, v : NetNode", "v ≠ n"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode",
+        "n, v : NetNode",
+        "v ≠ n"
+      ],
       "example": "Self-clamping the driver or either mediator at its current value leaves the other nodes' free values unchanged; the proof covers all sixteen ordered node pairs, excluding the diagonal.",
       "failure_condition": "No standalone biological claim. A free-value rule that changed regime when a node is self-clamped would fail this proof obligation.",
-      "tags": ["causality", "models", "two-pathway-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netModel_val_x",
@@ -879,10 +1605,18 @@
       "source_line": 227,
       "statement": "(netModel w₁ w₂).val ρ .x = (ρ .x).getD 0.",
       "biological_interpretation": "Driver value in the two-pathway synthetic model is its hard clamp or default 0.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "Under free x = 0; clamped to 4 it equals 4.",
       "failure_condition": "No standalone biological claim. Nonzero baseline or nonlinear drive is not supplied by this coordinate rule.",
-      "tags": ["causality", "models", "two-pathway-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netModel_val_m1",
@@ -891,10 +1625,18 @@
       "source_line": 230,
       "statement": "(netModel w₁ w₂).val ρ .m1 = (ρ .m1).getD ((ρ .x).getD 0).",
       "biological_interpretation": "First mediator value is its clamp or the driver's intervention value or 0.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "With x clamped to 2 and m1 unclamped, m1 evaluates to 2; clamping m1 to 5 overrides it.",
       "failure_condition": "No standalone biological claim. A biological pathway with its own regulation or basal synthesis is not modeled by this simple default.",
-      "tags": ["causality", "models", "two-pathway-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netModel_val_m2",
@@ -903,10 +1645,18 @@
       "source_line": 233,
       "statement": "(netModel w₁ w₂).val ρ .m2 = (ρ .m2).getD ((ρ .x).getD 0).",
       "biological_interpretation": "Second mediator value is its clamp or the driver's intervention value or 0.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "With x clamped to 2 and m2 unclamped, m2 evaluates to 2; clamping m2 to 5 overrides it.",
       "failure_condition": "No standalone biological claim. A biological pathway with its own regulation or basal synthesis is not modeled by this simple default.",
-      "tags": ["causality", "models", "two-pathway-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netModel_val_y",
@@ -915,10 +1665,18 @@
       "source_line": 236,
       "statement": "(netModel w₁ w₂).val ρ .y = (ρ .y).getD (w₁ · (ρ .m1).getD ((ρ .x).getD 0) + w₂ · (ρ .m2).getD ((ρ .x).getD 0)).",
       "biological_interpretation": "Outcome value is its hard clamp if present, otherwise the additive weighted contributions of the two modeled mediator entries.",
-      "assumptions": ["w₁, w₂ : ℝ", "ρ : NodeIntervention NetNode"],
+      "assumptions": [
+        "w₁, w₂ : ℝ",
+        "ρ : NodeIntervention NetNode"
+      ],
       "example": "With w₁ = 3, w₂ = -1, clamping x to 2 and leaving y,m1,m2 unclamped gives y = 3·2 + (-1)·2 = 4.",
       "failure_condition": "No standalone biological claim. The linear form omits saturation, interaction, and feedback; clamping y overrides the formula with the assigned value.",
-      "tags": ["causality", "models", "two-pathway-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.netModel_totalEffect",
@@ -927,10 +1685,18 @@
       "source_line": 244,
       "statement": "(netModel w₁ w₂).totalEffect .x .y a b = (w₁ + w₂) · (b - a).",
       "biological_interpretation": "In the additive two-pathway family, the total effect sums the two pathway weights times the driver shift; opposing weights can cancel.",
-      "assumptions": ["w₁, w₂, a, b : ℝ"],
+      "assumptions": [
+        "w₁, w₂, a, b : ℝ"
+      ],
       "example": "For w₁ = 3, w₂ = -1, a = 0, b = 1, the total effect is (3 - 1)·1 = 2.",
       "failure_condition": "For w₁ = 1, w₂ = -1, a = 0, b = 1, the total effect is 0 even though both weights are nonzero. The formula is specific to additive weighting and fails for nonlinear interactions.",
-      "tags": ["causality", "models", "two-pathway-family", "total-effect", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "total-effect",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.redundant_pathway_intervention",
@@ -939,10 +1705,20 @@
       "source_line": 256,
       "statement": "For the two-pathway model, (val after x = b and m1 = a at y) − (val after x = a and m1 = a at y) = w₂ · (b - a).",
       "biological_interpretation": "Holding the first mediator fixed removes its own linear contribution and leaves exactly the modeled second pathway's share; an intact parallel arm can still carry a response.",
-      "assumptions": ["w₁, w₂, a, b : ℝ", "netModel uses additive pathway weights"],
+      "assumptions": [
+        "w₁, w₂, a, b : ℝ",
+        "netModel uses additive pathway weights"
+      ],
       "example": "With w₁ = 2, w₂ = 3, a = 0, b = 1, clamping m1 to 0 while moving x from 0 to 1 changes y by 3·(1-0) = 3, the w₂ share.",
       "failure_condition": "If w₂ = 0, the residual response is 0 even though the formula holds; blocking the first arm then leaves no active response through the second. In a model with interactions rather than additive weights, this residual formula does not apply.",
-      "tags": ["causality", "models", "two-pathway-family", "redundancy", "intervention", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "redundancy",
+        "intervention",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.competing_pathway_sign_indeterminacy",
@@ -951,10 +1727,21 @@
       "source_line": 268,
       "statement": "There exist M₁, M₂ : CausalModel NetNode and a, b : ℝ such that M₁.totalEffect .x .y a b > 0 and M₂.totalEffect .x .y a b < 0.",
       "biological_interpretation": "The same two-parallel-pathway wiring can have opposite net-effect signs in this synthetic family when pathway weights differ; the graph alone does not determine the sign.",
-      "assumptions": ["Both witnesses use netModel with the same graph structure", "a = 0, b = 1", "Weights may be positive or negative"],
+      "assumptions": [
+        "Both witnesses use netModel with the same graph structure",
+        "a = 0, b = 1",
+        "Weights may be positive or negative"
+      ],
       "example": "M₁ = netModel 3 (-1) gives total effect 2 > 0; M₂ = netModel 1 (-3) gives total effect -2 < 0 at a = 0, b = 1.",
       "failure_condition": "No counterexample to this existential. If all pathway weights are constrained nonnegative and b > a, the total effect in this additive family is nonnegative; setting a = b gives zero in every model.",
-      "tags": ["causality", "models", "two-pathway-family", "sign-indeterminacy", "existence", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "two-pathway-family",
+        "sign-indeterminacy",
+        "existence",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.gateFree_m1",
@@ -963,10 +1750,19 @@
       "source_line": 291,
       "statement": "gateFree ρ .m1 = (ρ .m1).getD 0.",
       "biological_interpretation": "Free-value rule for the first input of the synthetic Boolean AND gate.",
-      "assumptions": ["ρ : NodeIntervention GateNode", "gateFree is defined by pattern matching on GateNode"],
+      "assumptions": [
+        "ρ : NodeIntervention GateNode",
+        "gateFree is defined by pattern matching on GateNode"
+      ],
       "example": "Under free m1 = 0; with m1 clamped to 1 it evaluates to 1.",
       "failure_condition": "No standalone biological claim. This coordinate equation alone does not describe the gate output.",
-      "tags": ["causality", "models", "gate-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.gateFree_m2",
@@ -975,10 +1771,19 @@
       "source_line": 294,
       "statement": "gateFree ρ .m2 = (ρ .m2).getD 0.",
       "biological_interpretation": "Free-value rule for the second input of the synthetic Boolean AND gate.",
-      "assumptions": ["ρ : NodeIntervention GateNode", "gateFree is defined by pattern matching on GateNode"],
+      "assumptions": [
+        "ρ : NodeIntervention GateNode",
+        "gateFree is defined by pattern matching on GateNode"
+      ],
       "example": "Under free m2 = 0; with m2 clamped to 1 it evaluates to 1.",
       "failure_condition": "No standalone biological claim. This coordinate equation alone does not describe the gate output.",
-      "tags": ["causality", "models", "gate-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.gateFree_y",
@@ -987,10 +1792,18 @@
       "source_line": 297,
       "statement": "gateFree ρ .y = if ((ρ .m1).getD 0 = 1 and (ρ .m2).getD 0 = 1) then 1 else 0.",
       "biological_interpretation": "The unclamped gate output is 1 exactly when both input intervention entries evaluate to 1, otherwise 0; an AND interaction toy model.",
-      "assumptions": ["ρ : NodeIntervention GateNode"],
+      "assumptions": [
+        "ρ : NodeIntervention GateNode"
+      ],
       "example": "With m1 and m2 clamped to 1, gateFree y = 1; with only m1 clamped to 1 and m2 free, it is 0.",
       "failure_condition": "No standalone biological claim. Any input value other than exactly 1, including 2 or a fractional level, produces output 0 under this rule.",
-      "tags": ["causality", "models", "gate-family", "definition", "simp"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "definition",
+        "simp"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.mkVal_gateFree_m1",
@@ -999,10 +1812,18 @@
       "source_line": 300,
       "statement": "mkVal gateFree ρ .m1 = (ρ .m1).getD 0.",
       "biological_interpretation": "Confirms first-input evaluation in the constructed gate CausalModel.",
-      "assumptions": ["ρ : NodeIntervention GateNode"],
+      "assumptions": [
+        "ρ : NodeIntervention GateNode"
+      ],
       "example": "Free gives 0; clamping m1 to 1 gives 1.",
       "failure_condition": "No standalone biological claim. Only the first input is identified.",
-      "tags": ["causality", "models", "gate-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.mkVal_gateFree_m2",
@@ -1011,10 +1832,18 @@
       "source_line": 305,
       "statement": "mkVal gateFree ρ .m2 = (ρ .m2).getD 0.",
       "biological_interpretation": "Confirms second-input evaluation in the constructed gate CausalModel.",
-      "assumptions": ["ρ : NodeIntervention GateNode"],
+      "assumptions": [
+        "ρ : NodeIntervention GateNode"
+      ],
       "example": "Free gives 0; clamping m2 to 1 gives 1.",
       "failure_condition": "No standalone biological claim. Only the second input is identified.",
-      "tags": ["causality", "models", "gate-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.gateFree_inv",
@@ -1023,10 +1852,20 @@
       "source_line": 310,
       "statement": "For v ≠ n, gateFree after replacing the entry at n by some (mkVal gateFree ρ n) agrees with gateFree ρ at v.",
       "biological_interpretation": "Verifies the composition invariant needed to construct the synthetic gate CausalModel.",
-      "assumptions": ["ρ : NodeIntervention GateNode", "n, v : GateNode", "v ≠ n"],
+      "assumptions": [
+        "ρ : NodeIntervention GateNode",
+        "n, v : GateNode",
+        "v ≠ n"
+      ],
       "example": "Self-clamping an input at its current value leaves the other input and the AND output's free rule unchanged; the proof checks all nine ordered pairs excluding the diagonal.",
       "failure_condition": "No standalone biological claim. A rule whose output changed merely because an input was re-identified as clamped would fail this obligation.",
-      "tags": ["causality", "models", "gate-family", "model-builder", "helper"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "model-builder",
+        "helper"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.gateModel_val_y",
@@ -1035,10 +1874,17 @@
       "source_line": 328,
       "statement": "gateModel.val ρ .y = (ρ .y).getD (if ((ρ .m1).getD 0 = 1 and (ρ .m2).getD 0 = 1) then 1 else 0).",
       "biological_interpretation": "Outcome of the gate model is its hard clamp if present, otherwise the Boolean AND of the two input entries.",
-      "assumptions": ["ρ : NodeIntervention GateNode"],
+      "assumptions": [
+        "ρ : NodeIntervention GateNode"
+      ],
       "example": "Free gives y = 0; clamping both inputs to 1 gives y = 1; clamping y itself to 7 returns 7.",
       "failure_condition": "No standalone biological claim. A real graded response or a different threshold is not this toy model, and a hard output clamp overrides the AND rule.",
-      "tags": ["causality", "models", "gate-family", "valuation"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "valuation"
+      ]
     },
     {
       "lean_name": "BioLib.Causality.Models.conditional_synthetic_dependency",
@@ -1047,10 +1893,21 @@
       "source_line": 343,
       "statement": "There exists a causal model M over GateNode such that clamping m1 to 1 alone leaves y at baseline, clamping m2 to 1 alone leaves y at baseline, but clamping both to 1 makes y differ from baseline.",
       "biological_interpretation": "The synthetic gate model exhibits a purely formal AND-like interaction: neither single-input perturbation changes the default output, while the joint perturbation does. It shows why separate single-node irrelevance results do not automatically compose without an interaction assumption.",
-      "assumptions": ["Uses gateModel with default inputs and output 0", "The intervention order clamps m1 then m2 and evaluates y", "Equality is with the free baseline"],
+      "assumptions": [
+        "Uses gateModel with default inputs and output 0",
+        "The intervention order clamps m1 then m2 and evaluates y",
+        "Equality is with the free baseline"
+      ],
       "example": "In gateModel, free y = 0; clamping only m1 to 1 gives y = 0; clamping only m2 to 1 gives y = 0; clamping both m1 and m2 to 1 gives y = 1 ≠ 0.",
       "failure_condition": "For an additive model y = m1 + m2 from zero baseline, clamping either input to 1 already changes y to 1, so the single-intervention equality premise fails. The theorem does not say each input is individually irrelevant under all contexts, only at the tested single-clamp settings.",
-      "tags": ["causality", "models", "gate-family", "synthetic-dependency", "counterexample", "substantive"]
+      "tags": [
+        "causality",
+        "models",
+        "gate-family",
+        "synthetic-dependency",
+        "counterexample",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Identifiability.not_identifiable_of_witness",
@@ -1059,10 +1916,20 @@
       "source_line": 37,
       "statement": "If obs p₁ = obs p₂ and p₁ ≠ p₂, then ¬ Function.Injective obs.",
       "biological_interpretation": "If two distinct parameter settings yield the same complete deterministic readout of an experiment, that readout does not identify which setting generated it.",
-      "assumptions": ["obs : ObsModel P O is a function from parameters to readouts", "obs p₁ = obs p₂", "p₁ ≠ p₂"],
+      "assumptions": [
+        "obs : ObsModel P O is a function from parameters to readouts",
+        "obs p₁ = obs p₂",
+        "p₁ ≠ p₂"
+      ],
       "example": "For obs(p₁,p₂) = p₁·p₂, the distinct parameter pairs (1,6) and (2,3) both yield readout 6, so obs is not injective.",
       "failure_condition": "If the readout map is injective, such as obs p = p on parameters indexed by reals, no distinct collision witness exists and the parameters are identifiable from that readout. A witness with p₁ = p₂ also provides no distinction.",
-      "tags": ["identifiability", "observation-model", "non-identifiability", "witness", "substantive"]
+      "tags": [
+        "identifiability",
+        "observation-model",
+        "non-identifiability",
+        "witness",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Identifiability.symmetry_implies_not_identifiable",
@@ -1071,10 +1938,21 @@
       "source_line": 47,
       "statement": "If obs(act g p) = obs p for every g and p, and act g p ≠ p for some g and p, then ¬ Function.Injective obs.",
       "biological_interpretation": "A parameter symmetry that preserves all readouts while moving at least one parameter makes those settings structurally indistinguishable in the observation model.",
-      "assumptions": ["obs : P → O", "act : G → P → P", "∀ g p, obs(act g p) = obs p", "There exist g,p with act g p ≠ p; no algebraic group laws are required by the Lean statement"],
+      "assumptions": [
+        "obs : P → O",
+        "act : G → P → P",
+        "∀ g p, obs(act g p) = obs p",
+        "There exist g,p with act g p ≠ p; no algebraic group laws are required by the Lean statement"
+      ],
       "example": "Let P = ℝ × ℝ, O = ℝ, obs(a,b) = a·b, and G be the subtype of nonzero real scales. Define act g (a,b) = (g·a, b/g). For g = 2 and p = (3,4), obs(6,2) = 12 = obs(3,4), while (6,2) ≠ (3,4).",
       "failure_condition": "If the only allowed action fixes every parameter, the moving-parameter premise fails. If the readout is not invariant, e.g. obs(a,b) = a under swapping coordinates, then act (1,2) = (2,1) changes the readout from 1 to 2, so the invariance hypothesis fails.",
-      "tags": ["identifiability", "symmetry", "non-identifiability", "invariance", "substantive"]
+      "tags": [
+        "identifiability",
+        "symmetry",
+        "non-identifiability",
+        "invariance",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Identifiability.product_observation_not_injective",
@@ -1083,10 +1961,19 @@
       "source_line": 57,
       "statement": "¬ Function.Injective (fun p : ℝ × ℝ => p.1 * p.2).",
       "biological_interpretation": "An experiment whose only deterministic readout is the product of two real rate parameters does not separate all parameter pairs; (1,6) and (2,3) are observationally equivalent under this readout.",
-      "assumptions": ["Both rate parameters range over all real pairs", "The only readout is their product"],
+      "assumptions": [
+        "Both rate parameters range over all real pairs",
+        "The only readout is their product"
+      ],
       "example": "The distinct pairs (1,6) and (2,3) both map to 6 under this observation.",
       "failure_condition": "This product map is not injective as proven. Adding another readout such as the first factor can separate these pairs; e.g. (p₁,p₂) ↦ (p₁,p₁p₂) is injective when p₁ is nonzero, so the limitation is relative to the chosen readout.",
-      "tags": ["identifiability", "rate-constants", "product-readout", "non-identifiability", "substantive"]
+      "tags": [
+        "identifiability",
+        "rate-constants",
+        "product-readout",
+        "non-identifiability",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Identifiability.scaling_leaves_product_invariant",
@@ -1095,10 +1982,19 @@
       "source_line": 69,
       "statement": "If g ≠ 0 and p = (p.1,p.2), then (g · p.1) · (p.2 / g) = p.1 · p.2.",
       "biological_interpretation": "Rescaling two factors in opposite directions leaves their product unchanged; this formal symmetry underlies the product-readout identifiability obstruction.",
-      "assumptions": ["g ≠ 0", "p : ℝ × ℝ"],
+      "assumptions": [
+        "g ≠ 0",
+        "p : ℝ × ℝ"
+      ],
       "example": "With g = 2 and p = (3,4), the rescaled product is (6)·(2) = 12, equal to 3·4.",
       "failure_condition": "At g = 0 the division is degenerate in Lean's totalized reals: with p = (1,2), the left side is (0·1)·(2/0) = 0 while the right side is 2. The nonzero-g hypothesis is essential to the algebraic cancellation.",
-      "tags": ["identifiability", "symmetry", "scaling", "product-readout", "substantive"]
+      "tags": [
+        "identifiability",
+        "symmetry",
+        "scaling",
+        "product-readout",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Identifiability.scaling_moves_parameters",
@@ -1107,10 +2003,19 @@
       "source_line": 77,
       "statement": "If g ≠ 1 and c ≠ 0, then (g · c, x / g) ≠ (c, x).",
       "biological_interpretation": "For a nonzero rate constant, a scaling factor different from one produces a genuinely different parameter pair, so the product-preserving symmetry is nontrivial on such parameters.",
-      "assumptions": ["g, c, x : ℝ", "g ≠ 1", "c ≠ 0"],
+      "assumptions": [
+        "g, c, x : ℝ",
+        "g ≠ 1",
+        "c ≠ 0"
+      ],
       "example": "With g = 2, c = 3, x = 6, the pair (6,3) differs from (3,6).",
       "failure_condition": "At g = 1 the transformed pair equals (c,x). At c = 0, g = 2, and x = 0, the transformed pair (0,0) equals the original (0,0), so the nonzero-rate-constant condition is needed for movement.",
-      "tags": ["identifiability", "symmetry", "scaling", "rate-constants"]
+      "tags": [
+        "identifiability",
+        "symmetry",
+        "scaling",
+        "rate-constants"
+      ]
     },
     {
       "lean_name": "BioLib.Identifiability.identifiable_projection",
@@ -1119,10 +2024,20 @@
       "source_line": 91,
       "statement": "If obs p = g (φ p) for all p, g is injective, and obs p₁ = obs p₂, then φ p₁ = φ p₂.",
       "biological_interpretation": "When an injective encoding g is applied to a summary φ, the observed equality identifies exactly the summary value φ(p); parameters within a fiber of φ need not be separated by this experiment.",
-      "assumptions": ["∀ p, obs p = g (φ p)", "g : Q → O is injective", "obs p₁ = obs p₂"],
+      "assumptions": [
+        "∀ p, obs p = g (φ p)",
+        "g : Q → O is injective",
+        "obs p₁ = obs p₂"
+      ],
       "example": "Let φ(p) = p₁·p₂, g be the identity on ℝ, and obs(p) = p₁·p₂. Equal products force equal φ-values; (1,6) and (2,3) have the same φ-value 6 even though the parameter pairs differ.",
       "failure_condition": "If g is not injective, the conclusion can fail: with g(y) = y² on ℝ, φ(p) = p, p₁ = -1 and p₂ = 1 both give obs = 1 but φ(p₁) ≠ φ(p₂). If obs does not factor through g and φ, the hypothesis itself fails.",
-      "tags": ["identifiability", "factorization", "projection", "observation-model", "substantive"]
+      "tags": [
+        "identifiability",
+        "factorization",
+        "projection",
+        "observation-model",
+        "substantive"
+      ]
     },
     {
       "lean_name": "BioLib.Identifiability.intervention_necessary_for_identifiability",
@@ -1131,10 +2046,116 @@
       "source_line": 103,
       "statement": "There exist causal models M₁, M₂ over MedNode such that M₁.val free v = M₂.val free v for all v, but M₁.val (clamp free n a) .y ≠ M₂.val (clamp free n a) .y for some node n and real a.",
       "biological_interpretation": "The model class contains pairs with identical observational node values that one hard intervention separates; observational equivalence alone is insufficient to identify the mechanism for these pairs, while the exhibited clamping experiment distinguishes them.",
-      "assumptions": ["Uses CausalModel MedNode and medModel from BioLib.Causality.Models", "Observation means every node under free", "The separating intervention from the witness clamps n = .x to a = 1"],
+      "assumptions": [
+        "Uses CausalModel MedNode and medModel from BioLib.Causality.Models",
+        "Observation means every node under free",
+        "The separating intervention from the witness clamps n = .x to a = 1"
+      ],
       "example": "M₁ = medModel 1 0 and M₂ = medModel 0 2 both yield (x,m,y) = (0,0,0) under free, but after clamping x to 1 their y-values are 1 and 2, respectively, so the intervention separates them.",
       "failure_condition": "No counterexample to this existential. It does not claim every observational-equivalence pair is separated by every intervention: identical models agree everywhere, and the pair may also agree under a clamp that is not discriminating. It also does not make the intervention’s output sufficient to identify all parameters of an arbitrary model.",
-      "tags": ["identifiability", "causality", "intervention", "observation-equivalence", "existence", "substantive"]
+      "tags": [
+        "identifiability",
+        "causality",
+        "intervention",
+        "observation-equivalence",
+        "existence",
+        "substantive"
+      ]
+    },
+    {
+      "lean_name": "BioLib.PhaseIII.negative_edge_decreases",
+      "module": "BioLib.PhaseIII.Basic",
+      "source_file": "BioLib/PhaseIII/Basic.lean",
+      "source_line": 18,
+      "statement": "For every real weight w<0, bias b and inputs x1<x2, affineResponse w b x2 < affineResponse w b x1.",
+      "biological_interpretation": "A monotone negative linear edge reverses the ordering of two input levels within the encoded regime.",
+      "assumptions": [
+        "w<0 and x1<x2; affineResponse w b x=a*w+b."
+      ],
+      "example": "With w=-1,b=0,x1=1,x2=3, responses -1 and -3 satisfy -3<-1.",
+      "failure_condition": "w>=0, x1>=x2, or a non-monotone/saturated response outside the linear model.",
+      "tags": [
+        "phase3",
+        "sign",
+        "directed",
+        "substantive"
+      ]
+    },
+    {
+      "lean_name": "BioLib.PhaseIII.positive_edge_increases",
+      "module": "BioLib.PhaseIII.Basic",
+      "source_file": "BioLib/PhaseIII/Basic.lean",
+      "source_line": 24,
+      "statement": "For w>0, real bias b and x1<x2, affineResponse w b x1 < affineResponse w b x2.",
+      "biological_interpretation": "A monotone positive linear edge preserves input ordering within the affine regime.",
+      "assumptions": [
+        "w>0 and x1<x2; affineResponse w b x=a*w+b."
+      ],
+      "example": "With w=2,b=1,x1=1,x2=2, responses 3<5.",
+      "failure_condition": "w<=0 or non-monotone response; sign encoding is not a dose-response measurement.",
+      "tags": [
+        "phase3",
+        "sign",
+        "directed",
+        "substantive"
+      ]
+    },
+    {
+      "lean_name": "BioLib.PhaseIII.two_negative_edges_compose_increasing",
+      "module": "BioLib.PhaseIII.Basic",
+      "source_file": "BioLib/PhaseIII/Basic.lean",
+      "source_line": 30,
+      "statement": "If w1<0, w2<0 and x1<x2, then affineResponse w2 b2 (affineResponse w1 b1 x1) < affineResponse w2 b2 (affineResponse w1 b1 x2).",
+      "biological_interpretation": "Two negative linear edges compose to an increasing two-step response.",
+      "assumptions": [
+        "w1<0, w2<0, x1<x2, constant biases b1,b2."
+      ],
+      "example": "w1=-1,w2=-2,b1=b2=0,x1=1,x2=3 gives inner -1>-3 and outer 2<6.",
+      "failure_condition": "Either edge positive/nonlinear, variable bias, or incompatible intermediate conditions.",
+      "tags": [
+        "phase3",
+        "sign",
+        "multi-hop",
+        "substantive"
+      ]
+    },
+    {
+      "lean_name": "BioLib.PhaseIII.mass_action_positive_two_reactants",
+      "module": "BioLib.PhaseIII.Basic",
+      "source_file": "BioLib/PhaseIII/Basic.lean",
+      "source_line": 41,
+      "statement": "For k>0 and c1>0, c2>0, massActionFlux k (c1*c2) is positive.",
+      "biological_interpretation": "A two-reactant mass-action forward flux is positive when kinetic constant and both reactant pools are positive.",
+      "assumptions": [
+        "massActionFlux k reactants=k*reactants; k>0,c1>0,c2>0."
+      ],
+      "example": "k=0.5,c1=2,c2=3 gives flux 3>0.",
+      "failure_condition": "Zero/depleted reactant, nonpositive k, reverse flux dominance, enzyme saturation or non-mass-action kinetics.",
+      "tags": [
+        "phase3",
+        "metabolism",
+        "kinetics",
+        "substantive"
+      ]
+    },
+    {
+      "lean_name": "BioLib.PhaseIII.steadyState_monotone_in_drive",
+      "module": "BioLib.PhaseIII.Basic",
+      "source_file": "BioLib/PhaseIII/Basic.lean",
+      "source_line": 48,
+      "statement": "For a<1 and b1<=b2, steadyState a b1 <= steadyState a b2.",
+      "biological_interpretation": "For scalar affine feedback with gain below one, raising the constant drive cannot lower the steady state.",
+      "assumptions": [
+        "a<1, b1<=b2, steadyState a b=b/(1-a)."
+      ],
+      "example": "a=0.5,b1=2,b2=4 gives steady states 4<=8.",
+      "failure_condition": "a>=1, varying/time-dependent drive, or multi-dimensional/oscillatory dynamics outside the model.",
+      "tags": [
+        "phase3",
+        "dynamics",
+        "steady-state",
+        "substantive"
+      ]
     }
   ]
 }

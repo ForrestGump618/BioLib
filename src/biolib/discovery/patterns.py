@@ -210,6 +210,7 @@ def _downstream_substitution(store: EvidenceStore) -> list[Candidate]:
                 evidence=[first.claim_id, second.claim_id],
                 bridges=bridges,
                 assumptions=[
+                    "the encoded mediation family is linear and additive",
                     f"the effect of {first.subject} on {second.object} has no path that "
                     f"bypasses {first.object} (full mediation)",
                     "the mediator can be clamped to its control value",
@@ -314,6 +315,7 @@ def _partial_mediation_residual(store: EvidenceStore) -> list[Candidate]:
                 assumptions=[
                     "the direct path is not abolished by blocking the mediator",
                     "the two paths are additive in the outcome",
+                    "the encoded mediation family is linear and additive",
                 ],
                 failure_condition=(
                     "if the direct path is an artefact of the measurement, blocking the "
@@ -416,10 +418,12 @@ def _net_effect_sign(store: EvidenceStore) -> list[Candidate]:
                     ),
                     pattern_id="net_effect_sign",
                     statement=(
-                        f"The net effect on {outcome} of the activating arm "
-                        f"({', '.join(sorted({c.subject for c in positive}))}) and the "
+                        f"Conditional model prediction: if the activating arm "
+                        f"({', '.join(sorted({c.subject for c in positive}))}) outweighs the "
                         f"inhibiting arm ({', '.join(sorted({c.subject for c in negative}))}) "
-                        f"is not determined by the wiring alone."
+                        f"in the additive model and the driver increases, the net modeled "
+                        f"effect on {outcome} is positive. The recorded evidence does not "
+                        f"measure these weights, so the net sign is not established empirically."
                     ),
                     entities={
                         "outcome": outcome,
@@ -431,14 +435,16 @@ def _net_effect_sign(store: EvidenceStore) -> list[Candidate]:
                     assumptions=[
                         "the two arms act on the same outcome node",
                         "the arms are additive in the outcome",
+                        "the activating arm dominates: w₁ + w₂ > 0",
                     ],
                     failure_condition=(
-                        "if one arm is measured to dominate, the sign becomes determined, "
-                        "which is exactly what the discriminating experiment would establish"
+                        "if the inhibiting arm equals or outweighs the activating arm "
+                        "(w₁ + w₂ ≤ 0), the predicted positive net effect fails; the weights "
+                        "require measurement in the stated context"
                     ),
                     interpretation=(
-                        "a signed prediction requires the relative weights of the arms, not "
-                        "just the graph"
+                        "a signed prediction is conditional on measured relative weights; "
+                        "the graph topology alone establishes neither sign nor dominance"
                     ),
                     formal=FormalGoal(
                         statement=(

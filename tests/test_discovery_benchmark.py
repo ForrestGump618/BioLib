@@ -10,37 +10,39 @@ from biolib.benchmark.metrics import compute_metrics
 from biolib.benchmark.tasks import SUBSETS, load_tasks
 from biolib.discovery import DiscoveryEngine, EngineConfig, RankingWeights
 from biolib.discovery.patterns import generate_candidates
-from biolib.evidence import EvidenceStore
+from biolib.evidence import Claim, EvidenceStore
 from biolib.reasoning.status import ProofStatus
-from conftest import ROOT
+from conftest import ROOT, minimal_claim_dict
 
 
-def test_public_candidates_are_generated_without_pending_bridge_use():
+def _complete_claim(claim_id: str, subject: str, obj: str):
+    return minimal_claim_dict(
+        claim_id=claim_id, subject=subject, object=obj, species="Homo sapiens", tissue="liver",
+        cell_type="hepatocyte", cell_state="basal", disease="none", experimental_model="cell culture", time_window="24h",
+    )
+
+
+def test_unknown_public_context_blocks_old_automatic_composition():
     store = EvidenceStore.from_dir(ROOT / "evidence")
     candidates = generate_candidates(store)
-    assert candidates
-    assert {"downstream_substitution", "net_effect_sign"} <= {c.pattern_id for c in candidates}
-    ids = {claim.claim_id for claim in store.claims}
-    for candidate in candidates:
-        assert set(candidate.evidence) <= ids
-        assert len(candidate.evidence) >= 2
-        assert candidate.statement and candidate.assumptions
-        for bridge_id in candidate.bridges:
-            assert store._bridges[bridge_id].review_status.value == "reviewed"
+    assert candidates == []
+    combo = store.combine(store.claim("CLM-0001"), store.claim("CLM-0002"))
+    assert not combo.allowed and "unknown context" in combo.reason and "tissue" in combo.reason
     assert any(bridge.review_status.value == "pending_review" for bridge in store.bridges)
     human = store.claim("CLM-0008")
     mouse = store.claim("CLM-0014")
     assert not store.combine(human, mouse).allowed
-    for candidate in candidates:
-        species = {store.claim(claim_id).species for claim_id in candidate.evidence}
-        assert not ({"Homo sapiens", "Mus musculus"} <= species)
 
 
 def test_discovery_without_lean_never_claims_verified_statuses():
-    store = EvidenceStore.from_dir(ROOT / "evidence")
+    claims = [
+        Claim.model_validate(_complete_claim("CLM-9001", "A", "B")),
+        Claim.model_validate(_complete_claim("CLM-9002", "B", "C")),
+    ]
+    store = EvidenceStore(claims, [])
     engine = DiscoveryEngine(store, runner=None, config=EngineConfig(use_lean=False, use_solver=True))
     results = engine.discover()
-    assert results
+    assert results and any(item.result.conclusion_id.startswith("CAND-downstream") for item in results)
     for item in results:
         assert item.result.proof_status in {ProofStatus.UNDETERMINED, ProofStatus.COUNTEREXAMPLE, ProofStatus.INCONSISTENT}
         assert item.result.lean_source is None

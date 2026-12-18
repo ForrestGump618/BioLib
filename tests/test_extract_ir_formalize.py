@@ -9,11 +9,11 @@ import z3
 from biolib import ir
 from biolib.axioms import AXIOM_LAYER_ORDER, AxiomLayer, seed_axioms, seed_axioms_into_store
 from biolib.discovery.patterns import generate_candidates
-from biolib.evidence import EvidenceStore
+from biolib.evidence import Claim, EvidenceStore
 from biolib.knowledge.extract import extract_claims
 from biolib.knowledge.formalize import DERIVED_THEOREMS, load_catalog
 from biolib.reasoning.smt import solve
-from conftest import ROOT
+from conftest import ROOT, minimal_claim_dict
 
 
 def paper(abstract: str, **overrides):
@@ -80,13 +80,13 @@ def test_axioms_have_all_layers_without_creating_lean_axioms(store):
     assert all(not item["details"]["is_lean_axiom"] for item in store.list_knowledge_items())
 
 
-def test_catalog_has_93_real_declarations_and_reconciles_79_plus_14():
+def test_catalog_has_98_real_declarations_and_reconciles_84_plus_14():
     payload = json.loads((ROOT / "docs" / "theorem_catalog.json").read_text(encoding="utf-8"))
     theorems = payload["theorems"]
-    assert len(theorems) == 93
-    assert len({item["lean_name"] for item in theorems}) == 93
+    assert len(theorems) == 98
+    assert len({item["lean_name"] for item in theorems}) == 98
     assert sum("simp" in item["tags"] for item in theorems) == 14
-    assert sum("substantive" in item["tags"] for item in theorems) == 47
+    assert sum("substantive" in item["tags"] for item in theorems) == 52
     required = ("lean_name", "module", "source_file", "source_line", "statement", "biological_interpretation", "assumptions", "example", "failure_condition", "tags")
     assert all(all(item.get(key) not in (None, "", []) for key in required) for item in theorems)
     # Reconcile against live source with both declaration patterns.
@@ -95,8 +95,8 @@ def test_catalog_has_93_real_declarations_and_reconciles_79_plus_14():
         lines = path.read_text(encoding="utf-8").splitlines()
         all_count += sum(bool(re.match(r"^\s*(?:@\[simp\]\s+)?theorem\s+", line)) for line in lines)
         unadorned += sum(bool(re.match(r"^\s*theorem\s+", line)) for line in lines)
-    assert all_count == 93 and unadorned == 79 and 93 - unadorned == 14
-    assert len(load_catalog(ROOT)) == 93
+    assert all_count == 98 and unadorned == 84 and 98 - unadorned == 14
+    assert len(load_catalog(ROOT)) == 98
 
 
 def test_derived_theorems_are_cross_theorem_compositions_with_kernel_whitelist_sources():
@@ -155,7 +155,11 @@ def test_explicit_ir_constraints_compile_through_whitelisted_ast_and_roundtrip_c
 
 
 def test_pattern_candidates_encode_ir_with_evidence_and_assumptions():
-    store = EvidenceStore.from_dir(ROOT / "evidence")
+    common = dict(species="Homo sapiens", tissue="liver", cell_type="hepatocyte", cell_state="basal", disease="none", experimental_model="cell culture", time_window="24h")
+    store = EvidenceStore([
+        Claim.model_validate(minimal_claim_dict(claim_id="CLM-9001", subject="A", object="B", **common)),
+        Claim.model_validate(minimal_claim_dict(claim_id="CLM-9002", subject="B", object="C", **common)),
+    ], [])
     candidate = next(item for item in generate_candidates(store) if item.pattern_id == "downstream_substitution")
     class Result:
         conclusion_id = "CAND-test"

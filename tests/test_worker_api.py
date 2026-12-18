@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 from datetime import datetime, timezone
+from types import SimpleNamespace
 
 from fastapi.testclient import TestClient
 
 from biolib.evidence import EvidenceStore
 from biolib.knowledge.crawler import CrawlQuery, HttpResponse, PubMedConnector
+from biolib.knowledge.formalize import mark_source_theorems_verified
 from biolib.knowledge.store import utc_now
 from biolib.knowledge.worker import KnowledgeWorker, WorkerConfig
 from biolib.server import create_app
@@ -41,12 +43,26 @@ def make_worker(store, fake_runner):
     )
 
 
+def seed_authority(store):
+    record = {
+        "id": "signor:SIGNOR-196116", "source": "signor", "source_record_id": "SIGNOR-196116", "source_version": "Oct2026",
+        "record_type": "causal_relation", "name": "MDM2 down-regulates TP53", "species": "Homo sapiens",
+        "evidence_type": "database_curated_causal_relation", "license_name": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/", "source_url": "https://signor.uniroma2.it/relation_result.php?id=SIGNOR-196116",
+        "original_literature": ["PMID:22337874"], "retrieved_at": "2026-12-18T08:00:00+00:00", "payload_hash": "fixture-hash",
+        "payload": {"row": ["fixture"]}, "normalized": {"signor_id": "SIGNOR-196116", "relation": "inhibits", "effect": "down-regulates quantity by destabilization", "mechanism": "ubiquitination", "pmid": "22337874", "score": 0.969, "sentence": "MDM2 suppresses p53.", "source_entity": {"name": "MDM2", "identifier": "Q00987"}, "target_entity": {"name": "TP53", "identifier": "P04637"}},
+    }
+    batch = SimpleNamespace(source="signor", version="Oct2026", records=[record], source_urls=["https://signor.uniroma2.it/"], license_name="CC BY 4.0", license_url="https://creativecommons.org/licenses/by/4.0/", retrieved_at="2026-12-18T08:00:00+00:00", notes="test fixture")
+    store.save_authority_batch(batch)
+
+
 def test_end_to_end_crawl_extract_formalize_persist_and_deduplicate(store, fake_runner):
     worker = make_worker(store, fake_runner)
     boot = worker.bootstrap()
-    assert boot["source_theorems"] == 93 and boot["axioms_added"] >= 15
-    assert store.counts()["theorems_source"] == 93 and store.counts()["theorems_verified"] == 0
+    assert boot["source_theorems"] == 98 and boot["axioms_added"] >= 15
+    assert store.counts()["theorems_source"] == 98 and store.counts()["theorems_verified"] == 0
     assert store.counts()["papers"] == 0
+    seed_authority(store)
     processed = worker.run_until_idle(max_jobs=30)
     kinds = [item["kind"] for item in processed]
     assert kinds[:2] == ["crawl", "extract_evidence"]
@@ -55,7 +71,7 @@ def test_end_to_end_crawl_extract_formalize_persist_and_deduplicate(store, fake_
     counts = store.counts()
     assert counts["papers"] == 1 and counts["claims"] == 21
     assert counts["theorems_derived"] == 3 and counts["theorems_verified"] == 3
-    assert counts["candidates"] > 0 and counts["public_candidates"] == 0
+    assert counts["candidates"] == 1 and counts["public_candidates"] == 0
     assert counts["proof_runs"] >= 3
     assert store.job_counts()["pending"] == 0 and store.job_counts()["failed"] == 0
     paper = store.get_paper(1)
@@ -75,6 +91,7 @@ def test_end_to_end_crawl_extract_formalize_persist_and_deduplicate(store, fake_
 def test_public_api_is_read_only_and_hides_unreviewed_candidates(store, fake_runner):
     worker = make_worker(store, fake_runner)
     worker.bootstrap()
+    seed_authority(store)
     worker.run_until_idle(max_jobs=30)
     store.heartbeat(worker.worker_id, status="idle", pid=1, host="test-host", started_at=worker.started_at, info={})
     app = create_app(store)
@@ -116,20 +133,29 @@ def test_public_api_is_read_only_and_hides_unreviewed_candidates(store, fake_run
     candidates = store.list_candidates(public_only=False)
     chosen = next(
         item for item in candidates
-        if set(item["evidence"]) <= curated_ids
-        and any(link["lean_name"].startswith("biolib_derived_") for link in item["theorem_links"])
+        if item["pattern_id"].startswith("authority_")
     )
-    assert store.review_candidate(chosen["id"], visibility="public", note="unit-test curation review")
+    mark_source_theorems_verified(store, {"BioLib.PhaseIII.negative_edge_decreases": ["propext"]})
+    with __import__("pytest").raises(ValueError, match="mandatory checks"):
+        store.review_candidate(chosen["id"], visibility="public", note="fixture", reviewer="tester", checks={"proof_source_checked": True})
+    checks = {"proof_source_checked": True, "axioms_checked": True, "evidence_traceable": True, "scope_and_wording_checked": True}
+    assert store.review_candidate(chosen["id"], visibility="public", note="unit-test structured curation review", reviewer="tester", checks=checks)
+    review = store.get_candidate_review(chosen["id"])
+    assert review and review["decision"] == "public" and review["checks"] == checks
     public = client.get("/api/candidates").json()
     assert [item["id"] for item in public["items"]] == [chosen["id"]]
     graph = client.get("/api/graph").json()
     assert graph["public_candidates"] == 1
     node_ids = {node["id"] for node in graph["nodes"]}
     assert "candidate:" + chosen["id"] in node_ids
-    assert any(node_id.startswith("claim:") for node_id in node_ids)
+    assert any(node_id.startswith("authority:") for node_id in node_ids)
     assert any(node_id.startswith("theorem:") for node_id in node_ids)
     assert graph["edges"] and all(edge["relation"] for edge in graph["edges"])
     assert "private_held" in public
+    authority = client.get("/api/authority").json()
+    assert authority["summary"]["by_source"]["signor"] == 1
+    assert authority["items"][0]["source_version"] == "Oct2026" and authority["items"][0]["license_name"] == "CC BY 4.0"
+    assert client.get("/api/authority/signor:SIGNOR-196116").status_code == 200
 
 
 def test_worker_failure_is_retried_not_marked_done(store, fake_runner):

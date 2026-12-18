@@ -1,8 +1,8 @@
 # BioLib Theorem Catalog
 
-**Scope and evidentiary status.** This catalog describes 93 top-level Lean `theorem` declarations across the nine existing modules of BioLib. Every proof is a conditional mathematical result about the library's explicit definitions and encoded hypotheses. The proofs come from the formal model and are **not empirical validation** of any organism, pathway, intervention, clinical effect, or other biological claim. Biological interpretations below are explanations of what a theorem says *inside that model*; the empirical question of whether a model's assumptions hold is separate.
+**Scope and evidentiary status.** This catalog describes 98 top-level Lean `theorem` declarations across ten modules of BioLib. Every proof is a conditional mathematical result about the library's explicit definitions and encoded hypotheses. The proofs come from the formal model and are **not empirical validation** of any organism, pathway, intervention, clinical effect, or other biological claim. Biological interpretations below are explanations of what a theorem says *inside that model*; the empirical question of whether a model's assumptions hold is separate.
 
-**Count reconciliation.** The live source is authoritative: **79 column-leading `theorem` declarations + 14 top-level `@[simp] theorem` declarations = 93 theorem declarations**. The frequently quoted count of 79 is the unadorned subset from a line-start `theorem` scan. The 14 simp-attributed declarations are real theorems and are included here, not hidden or reclassified. Both subsets appear throughout the catalog and in the machine-readable [theorem catalog JSON](theorem_catalog.json).
+**Count reconciliation.** The live source is authoritative: **84 column-leading `theorem` declarations + 14 top-level `@[simp] theorem` declarations = 98 theorem declarations**. The earlier v0.1.0 count of 79 was the unadorned subset; five Phase III templates now raise it to 84 from a line-start `theorem` scan. The 14 simp-attributed declarations are real theorems and are included here, not hidden or reclassified. Both subsets appear throughout the catalog and in the machine-readable [theorem catalog JSON](theorem_catalog.json).
 
 ## Module inventory
 
@@ -17,11 +17,12 @@
 | `BioLib.Causality.Basic` | [BioLib/Causality/Basic.lean](../BioLib/Causality/Basic.lean) | 15 | 13 | 2 |
 | `BioLib.Causality.Models` | [BioLib/Causality/Models.lean](../BioLib/Causality/Models.lean) | 39 | 29 | 10 |
 | `BioLib.Identifiability.Basic` | [BioLib/Identifiability/Basic.lean](../BioLib/Identifiability/Basic.lean) | 7 | 7 | 0 |
-| **Total** | **9 modules** | **93** | **79** | **14** |
+| `BioLib.PhaseIII.Basic` | [BioLib/PhaseIII/Basic.lean](../BioLib/PhaseIII/Basic.lean) | 5 | 5 | 0 |
+| **Total** | **10 modules** | **98** | **84** | **14** |
 
 ## Coverage and conventions
 
-- **Theorem metadata:** all **93/93** entries have a fully qualified Lean name, module, source file, declaration line, readable mathematical statement, biological interpretation, assumption list, concrete valid application example, explicit failure condition or counterexample, and tags.
+- **Theorem metadata:** all **98/98** entries have a fully qualified Lean name, module, source file, declaration line, readable mathematical statement, biological interpretation, assumption list, concrete valid application example, explicit failure condition or counterexample, and tags.
 - **Substantive coverage:** **47** entries carry the `substantive` tag. These cover the main conservation, allocation, transport, dynamics, causal/mediation, explicit model, and identifiability results with all seven requested aspects, exceeding the requested minimum of 24. Routine definition/congruence/model-construction results remain documented with the same schema and state honestly where they carry no standalone biological claim.
 - **`biological_interpretation`** states what the formal result means for the model; it does not assert biological truth beyond the encoded definitions and assumptions.
 - **`assumptions`** lists the Lean hypotheses, typeclass requirements, definitions, or model fields on which the theorem depends. Implicit hypotheses such as hard-intervention and composition laws are named for `CausalModel` results.
@@ -1410,3 +1411,8 @@ Source: [BioLib/Identifiability/Basic.lean](../BioLib/Identifiability/Basic.lean
 - **Valid application example:** M₁ = medModel 1 0 and M₂ = medModel 0 2 both yield (x,m,y) = (0,0,0) under free, but after clamping x to 1 their y-values are 1 and 2, respectively, so the intervention separates them.
 - **Failure condition / counterexample:** No counterexample to this existential. It does not claim every observational-equivalence pair is separated by every intervention: identical models agree everywhere, and the pair may also agree under a clamp that is not discriminating. It also does not make the intervention’s output sufficient to identify all parameters of an arbitrary model.
 - **Tags:** `identifiability`, `causality`, `intervention`, `observation-equivalence`, `existence`, `substantive`
+
+
+## Phase III additions
+
+Five reusable, scoped templates were added for deterministic authoritative-record encodings: `negative_edge_decreases`, `positive_edge_increases`, `two_negative_edges_compose_increasing`, `mass_action_positive_two_reactants`, and `steadyState_monotone_in_drive`. They formalize conditional sign, mass-action and steady-state behavior; none asserts that an empirical database relation or experimental mechanism is universally true.

@@ -2,11 +2,14 @@
 
 ## v0.1.0 — foundation and continuous baseline
 
-- [x] Lean library with explicit models and 93 real top-level theorem declarations
+- [x] Lean library with explicit models and 98 real top-level theorem declarations (Phase III adds five templates)
 - [x] Evidence schema and exact bridge mismatch semantics
 - [x] Public p53–MDM2 human and mouse abstract-level evidence
 - [x] DYN-03, CON-02, full benchmark report and soundness fixes
 - [x] BioAxioms seven layers and BioModelIR Lean/SMT translation
+- [x] Phase III real Reactome/SIGNOR/GO-CAM/Rhea imports with version/licence provenance
+- [x] Phase III strict unknown-context block, structured review and transitive invalidation
+- [x] Three-domain formalization: signal transduction, mass-action metabolism, contractive feedback dynamics
 - [x] SQLite workspace, persistent queue, retries and restart recovery
 - [x] Public incremental connectors for PubMed, Europe PMC and Crossref
 - [x] Transparent no-LLM extraction baseline and automated bounded formalizer

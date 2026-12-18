@@ -58,11 +58,11 @@
       lead: "逐条查看形式陈述、生物学解释、适用假设、失效条件与证明溯源。是否核验以只读 API 返回的 kernel_verified 字段为准；形式核验不等于经验验证。",
     },
     candidates: {
-      label: "发现候选",
-      docTitle: "发现候选",
+      label: "推论与猜想",
+      docTitle: "推论与猜想",
       topbarSubtitle: "形式证明 × 经验验证的双轨视图",
       eyebrow: "DISCOVERY CANDIDATES",
-      lead: "候选记录同时携带证明状态与经验状态，二者被明确分开呈现。只有来自公开只读 API 且经审阅的记录才会出现「Approved candidate」徽章。",
+      lead: "区分形式化推论、条件性预测与尚未证明的猜想。候选同时携带证明状态与经验状态；只有经结构化形式与科学审核的公开记录才显示通过徽章。模板实例化、说明性形式化与同义反复不计作新科学发现。",
     },
     evidence: {
       label: "文献证据",
@@ -70,6 +70,13 @@
       topbarSubtitle: "公开文献与可追溯经验断言",
       eyebrow: "LITERATURE & CLAIMS",
       lead: "在文献记录与结构化经验断言之间切换，查看来源、研究背景、效应测量、审核状态和局限。待审核与待核验记录会保留明确的 Pending 标记。",
+    },
+    authority: {
+      label: "权威知识",
+      docTitle: "权威知识",
+      topbarSubtitle: "外部策展数据库 · 版本 · 原始记录 · 许可",
+      eyebrow: "CURATED AUTHORITATIVE SOURCES",
+      lead: "独立展示 Reactome、SIGNOR、GO-CAM、Rhea 等外部数据库的策展记录。外部知识、BioLib 自主形式化成果、BioLib 自主发现成果分栏标识；外部记录数量不计作科学发现数量。",
     },
     graph: {
       label: "依赖图",
@@ -265,6 +272,7 @@
     claims: 24,
     activity: 30,
     graphCards: 18,
+    authority: 12,
   };
   const LIMIT_STEPS = {
     axioms: 24,
@@ -289,6 +297,7 @@
         claimReview: "all",
       },
       graph: { type: "all", q: "" },
+      authority: { source: "all", type: "all", q: "" },
       activity: { kind: "all", q: "" },
     };
   }
@@ -881,6 +890,7 @@
       ["claims", "/api/claims?limit=200"],
       ["graph", "/api/graph"],
       ["activity", "/api/activity?limit=80"],
+      ["authority", "/api/authority?limit=200"],
     ];
     const pairs = await Promise.all(
       endpoints.map(async ([key, path]) => [key, await fetchJson(base + path, { timeoutMs: 14000 })]),
@@ -2443,12 +2453,15 @@
     const assumptions = asArray(c.assumptions);
     const theoremLinks = asArray(c.theorem_links);
     const detailText = textOr(c.detail, "");
+    const kind = textOr(c.result_kind, "conditional_pattern_instance");
+    const kindLabel = kind === "illustrative_formalization" ? "说明性形式化 · 非新发现" : "条件模式实例 · 新颖性未确立";
     return `
       <article class="glass-card candidate-card">
         <div class="card-topline">
           ${candidateReviewBadge(c)}
           <span class="id-chip">${esc(textOr(c.id, "candidate"))}</span>
           ${c.pattern_id ? `<span class="tag">${esc(c.pattern_id)}</span>` : ""}
+          <span class="tag">${esc(kindLabel)}</span>
           ${c.lean_theorem ? `<span class="id-chip">${esc(c.lean_theorem)}</span>` : ""}
         </div>
         <h2 class="card-title">${esc(textOr(c.statement, "当前候选没有陈述字段"))}</h2>
@@ -2484,6 +2497,7 @@
       c.countermodel,
       c.review_status,
       c.review_note,
+      c.result_kind,
       asArray(c.evidence).join(" "),
       asArray(c.bridges).join(" "),
       asArray(c.assumptions).join(" "),
@@ -2927,6 +2941,60 @@
           }
         </div>
       </article>`;
+  }
+
+  function renderAuthorityView() {
+    const authority = asObject(state.data.authority);
+    const summary = asObject(authority.summary);
+    const items = asArray(authority.items);
+    const filters = state.filters.authority;
+    const tokens = normalizeTokens(filters.q);
+    const sources = [...new Set(items.map((item) => item && item.source).filter(Boolean))];
+    const types = [...new Set(items.map((item) => item && item.record_type).filter(Boolean))];
+    const sourceOptions = [{ value: "all", label: "全部数据库" }, ...sources.map((value) => ({ value, label: value }))];
+    const typeOptions = [{ value: "all", label: "全部记录类型" }, ...types.map((value) => ({ value, label: value }))];
+    const filtered = items.filter((item) => {
+      if (!item) return false;
+      if (filters.source !== "all" && item.source !== filters.source) return false;
+      if (filters.type !== "all" && item.record_type !== filters.type) return false;
+      const n = asObject(item.normalized);
+      return matchesAllTokens([item.name, item.id, item.source_record_id, item.source_version, item.evidence_type, item.license_name, item.species, asArray(item.original_literature).join(" "), JSON.stringify(n)].filter(Boolean).join(" "), tokens);
+    });
+    const visible = filtered.slice(0, state.limits.authority);
+    const sourceCounts = asObject(summary.by_source);
+    const imports = asArray(authority.imports);
+    const cards = visible.map((item) => {
+      const n = asObject(item.normalized);
+      const detail = textOr(n.summation || n.sentence || n.definition || n.effect || "", "");
+      const extra = item.record_type === "reaction" && n.equation ? n.equation : item.record_type === "causal_model" ? `${asArray(n.activities).length} activities · ${asArray(n.causal_edges).length} causal edges` : "";
+      const refs = asArray(item.original_literature);
+      return `<article class="glass-card paper-card">
+        <div class="card-topline"><span class="id-chip">${esc(item.source)}</span><span class="tag">${esc(item.record_type)}</span>${item.species ? `<span class="tag">${esc(item.species)}</span>` : ""}<span class="id-chip push">v${esc(item.source_version)}</span></div>
+        <h2 class="paper-card-title">${esc(textOr(item.name, item.source_record_id))}</h2>
+        <div class="card-meta-row"><span class="mono">${esc(item.id)}</span><span class="dot-sep">${esc(item.evidence_type)}</span><span class="dot-sep">许可 ${esc(item.license_name)}</span></div>
+        ${extra ? `<p class="card-text"><strong>${esc(extra)}</strong></p>` : ""}
+        ${detail ? `<p class="card-text clamp-3">${esc(detail)}</p>` : ""}
+        <div class="card-meta-row">${refs.length ? `<span>${esc(refs.join(" · "))}</span>` : `<span>该原始记录未提供直接文献标识</span>`}<span class="dot-sep">检索 ${esc(item.retrieved_at)}</span></div>
+        <footer class="card-footer"><a class="btn btn-secondary btn-sm" href="${esc(item.source_url)}" target="_blank" rel="noopener noreferrer">打开原始数据库记录 ${icon("arrowRight", 13)}</a><a class="card-footer-note" href="${esc(item.license_url)}" target="_blank" rel="noopener noreferrer">许可原文</a></footer>
+      </article>`;
+    }).join("");
+    return `<section class="view view--authority">
+      ${pageHead("authority", [
+        { label: "外部策展记录", value: formatCount(summary.total) },
+        { label: "已登记来源", value: formatCount(sources.length) },
+        { label: "外部记录不等同新发现", value: "0 计入" },
+      ])}
+      <div class="panel"><p class="panel-lead"><strong>来源边界：</strong>这些是外部权威数据库的策展知识，不是 BioLib 自主发现。每条保留原始记录 ID、数据库版本、证据类型、原始文献（如由数据库提供）、许可与直达链接。当前展示 bootstrap 的真实记录子集；未公开原始批量载荷。</p>
+        <div class="card-meta-row">${sources.map((s) => `<span class="class-chip">${esc(s)} · ${esc(sourceCounts[s] || 0)} 条</span>`).join("")}${imports.slice(0,4).map((x) => `<span class="tag">${esc(x.source)} v${esc(x.version)} ${esc(x.status)}</span>`).join("")}</div></div>
+      <div class="filter-bar">
+        ${filterSearchField("authority-query", "authority.q", filters.q, "检索原始 ID、名称、版本、证据或许可…")}
+        ${filterSelect("authority-source", "authority.source", filters.source, "数据库", sourceOptions)}
+        ${filterSelect("authority-type", "authority.type", filters.type, "记录类型", typeOptions)}
+        ${resetFiltersButton("authority")}
+      </div>
+      <div class="result-summary"><span>匹配 <strong>${esc(formatCount(filtered.length))}</strong> 条 · 快照携带 <strong>${esc(formatCount(items.length))}</strong> 条</span><span class="result-summary-right">来源、版本和许可以只读 API 返回值为准</span></div>
+      ${filtered.length ? `<div class="card-grid single">${cards}</div>${loadMoreHtml("authority", visible.length, filtered.length)}` : emptyStateHtml({ iconName: "search", title: "没有匹配的权威记录", description: "当前关键词、数据库或记录类型下没有外部策展记录。", resetScope: "authority" })}
+    </section>`;
   }
 
   function renderActivityView() {
@@ -4682,6 +4750,7 @@
     else if (state.route === "theorems") html = renderTheoremsView();
     else if (state.route === "candidates") html = renderCandidatesView();
     else if (state.route === "evidence") html = renderEvidenceView();
+    else if (state.route === "authority") html = renderAuthorityView();
     else if (state.route === "graph") html = renderGraphView();
     else if (state.route === "activity") html = renderActivityView();
     view.innerHTML = html;

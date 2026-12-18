@@ -248,7 +248,18 @@ def context_mismatches(a: Context, b: Context) -> list[ContextMismatch]:
     return out
 
 
-def contexts_compatible(a: Context, b: Context) -> bool:
-    """Whether two contexts may be combined without a bridge."""
+def unresolved_context_fields(a: Context, b: Context) -> list[str]:
+    """Fields for which either record leaves a condition unspecified.
 
-    return not context_mismatches(a, b)
+    Phase III rule: unknown is not evidence of equality. An unstated tissue, cell state,
+    dose window or model is an open risk, never silently treated as matching another record.
+    """
+
+    fa, fb = a.context_fields(), b.context_fields()
+    return [key for key in fa if fa[key] is None or fb.get(key) is None]
+
+
+def contexts_compatible(a: Context, b: Context) -> bool:
+    """Whether every declared context axis is known and equal on both records."""
+
+    return not context_mismatches(a, b) and not unresolved_context_fields(a, b)

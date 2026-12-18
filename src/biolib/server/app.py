@@ -96,6 +96,7 @@ def create_app(
             "worker": worker,
             "workers": workers,
             "knowledge_layers": store.count_knowledge_layers(),
+            "authority": store.authority_counts(),
             "crawl": store.crawl_states(),
             "last_event": (store.recent_events(limit=1) or [None])[0],
             "last_theory_tick": store.get_meta("last_theory_tick"),
@@ -159,6 +160,8 @@ def create_app(
     @app.get("/api/candidates")
     def candidates(limit: int = Query(100, ge=1, le=500)) -> dict[str, Any]:
         items = store.list_candidates(public_only=True, limit=limit)
+        for item in items:
+            item["structured_review"] = store.get_candidate_review(item["id"])
         counts = store.counts()
         return {
             "items": items,
@@ -206,11 +209,16 @@ def create_app(
             nodes[node_id] = {"id": node_id, "type": "candidate", "label": candidate["statement"], "status": candidate["proof_status"], "empirical_status": candidate["empirical_status"], "pattern": candidate["pattern_id"]}
             for claim_id in candidate.get("evidence") or []:
                 claim = claims.get(claim_id)
-                if claim is None:
+                if claim is not None:
+                    claim_node = "claim:" + claim_id
+                    nodes[claim_node] = {"id": claim_node, "type": "claim", "label": f"{claim['subject']} {claim['relation']} {claim['object']}", "claim_id": claim_id, "review_status": claim["review_status"], "source": claim.get("paper")}
+                    add_edge(node_id, claim_node, "supported_by")
                     continue
-                claim_node = "claim:" + claim_id
-                nodes[claim_node] = {"id": claim_node, "type": "claim", "label": f"{claim['subject']} {claim['relation']} {claim['object']}", "claim_id": claim_id, "review_status": claim["review_status"], "source": claim.get("paper")}
-                add_edge(node_id, claim_node, "supported_by")
+                authority_item = store.get_authority_record(claim_id, include_payload=False)
+                if authority_item is not None:
+                    authority_node = "authority:" + claim_id
+                    nodes[authority_node] = {"id": authority_node, "type": "authority", "label": authority_item["name"], "source": authority_item["source"], "source_record_id": authority_item["source_record_id"], "version": authority_item["source_version"], "license": authority_item["license_name"]}
+                    add_edge(node_id, authority_node, "encoded_from_authority")
             for link in candidate.get("theorem_links") or []:
                 name = link["lean_name"]
                 if name in theorems:
@@ -221,6 +229,28 @@ def create_app(
     @app.get("/api/activity")
     def activity(limit: int = Query(40, ge=1, le=200)) -> dict[str, Any]:
         return {"items": store.recent_events(limit=limit, public_only=True)}
+
+    @app.get("/api/authority")
+    def authority(
+        source: Optional[str] = Query(None),
+        record_type: Optional[str] = Query(None),
+        limit: int = Query(50, ge=1, le=500),
+        offset: int = Query(0, ge=0),
+    ) -> dict[str, Any]:
+        items = store.list_authority_records(source=source, record_type=record_type, limit=limit, offset=offset)
+        return {
+            "summary": store.authority_counts(),
+            "items": items,
+            "imports": store.list_source_imports(limit=30),
+            "policy": "External curated databases are labeled separately from BioLib formalizations and BioLib-derived candidates. Each record retains original ID, release, evidence type, literature identifiers when supplied, licence and source URL.",
+        }
+
+    @app.get("/api/authority/{record_id:path}")
+    def authority_record(record_id: str) -> dict[str, Any]:
+        item = store.get_authority_record(record_id, include_payload=False)
+        if item is None:
+            raise HTTPException(status_code=404, detail="authoritative record not found")
+        return item
 
     return app
 

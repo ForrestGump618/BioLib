@@ -7,6 +7,7 @@ import BioLib.Metabolism.Basic
 import BioLib.Dynamics.Basic
 import BioLib.Transport.Basic
 import BioLib.Identifiability.Basic
+import BioLib.PhaseIII.Basic
 
 /-!
 # BioLib

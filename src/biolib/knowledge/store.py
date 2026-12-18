@@ -149,6 +149,8 @@ CREATE TABLE IF NOT EXISTS theorem_registry (
     dependencies_json TEXT NOT NULL DEFAULT '[]',
     kernel_verified INTEGER NOT NULL DEFAULT 0,
     verified_at TEXT,
+    source_hash TEXT NOT NULL DEFAULT '',
+    verified_hash TEXT NOT NULL DEFAULT '',
     created_at TEXT NOT NULL,
     updated_at TEXT NOT NULL
 );
@@ -209,6 +211,7 @@ CREATE TABLE IF NOT EXISTS candidates (
     visibility TEXT NOT NULL DEFAULT 'private',
     review_status TEXT NOT NULL DEFAULT 'unreviewed',
     review_note TEXT NOT NULL DEFAULT '',
+    result_kind TEXT NOT NULL DEFAULT 'conditional_pattern_instance',
     created_at TEXT NOT NULL,
     updated_at TEXT NOT NULL
 );
@@ -251,6 +254,63 @@ CREATE TABLE IF NOT EXISTS meta (
     key TEXT PRIMARY KEY,
     value_json TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS claim_lifecycle (
+    claim_id TEXT PRIMARY KEY,
+    status TEXT NOT NULL DEFAULT 'active',
+    reason TEXT NOT NULL DEFAULT '',
+    updated_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS candidate_reviews (
+    candidate_id TEXT PRIMARY KEY REFERENCES candidates(id) ON DELETE CASCADE,
+    candidate_hash TEXT NOT NULL,
+    reviewer TEXT NOT NULL,
+    checks_json TEXT NOT NULL,
+    decision TEXT NOT NULL,
+    note TEXT NOT NULL,
+    reviewed_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS authoritative_records (
+    id TEXT PRIMARY KEY,
+    source TEXT NOT NULL,
+    source_record_id TEXT NOT NULL,
+    source_version TEXT NOT NULL,
+    record_type TEXT NOT NULL,
+    name TEXT NOT NULL,
+    species TEXT,
+    evidence_type TEXT NOT NULL,
+    license_name TEXT NOT NULL,
+    license_url TEXT NOT NULL,
+    source_url TEXT NOT NULL,
+    literature_json TEXT NOT NULL DEFAULT '[]',
+    retrieved_at TEXT NOT NULL,
+    payload_hash TEXT NOT NULL,
+    payload_json TEXT NOT NULL,
+    normalized_json TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'active',
+    updated_at TEXT NOT NULL,
+    UNIQUE(source, source_record_id)
+);
+CREATE INDEX IF NOT EXISTS idx_authority_source ON authoritative_records(source, status);
+
+CREATE TABLE IF NOT EXISTS source_imports (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    source TEXT NOT NULL,
+    version TEXT NOT NULL,
+    started_at TEXT NOT NULL,
+    finished_at TEXT,
+    status TEXT NOT NULL,
+    source_urls_json TEXT NOT NULL DEFAULT '[]',
+    checksum TEXT NOT NULL DEFAULT '',
+    record_count INTEGER NOT NULL DEFAULT 0,
+    created_count INTEGER NOT NULL DEFAULT 0,
+    updated_count INTEGER NOT NULL DEFAULT 0,
+    unchanged_count INTEGER NOT NULL DEFAULT 0,
+    error TEXT NOT NULL DEFAULT '',
+    notes TEXT NOT NULL DEFAULT ''
+);
 """
 
 
@@ -287,9 +347,23 @@ class KnowledgeStore:
         try:
             conn.execute("PRAGMA journal_mode = WAL")
             conn.executescript(_SCHEMA)
+            self._migrate(conn)
             conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
         finally:
             conn.close()
+
+    def _migrate(self, conn: sqlite3.Connection) -> None:
+        """Forward-only column additions for workspaces created by earlier releases."""
+
+        additions = {
+            "theorem_registry": {"source_hash": "TEXT NOT NULL DEFAULT ''", "verified_hash": "TEXT NOT NULL DEFAULT ''"},
+            "candidates": {"result_kind": "TEXT NOT NULL DEFAULT 'conditional_pattern_instance'"},
+        }
+        for table, columns in additions.items():
+            present = {row[1] for row in conn.execute(f"PRAGMA table_info({table})")}
+            for name, definition in columns.items():
+                if name not in present:
+                    conn.execute(f"ALTER TABLE {table} ADD COLUMN {name} {definition}")
 
     # ------------------------------------------------------------------ events
 
@@ -801,10 +875,13 @@ class KnowledgeStore:
             return model.claim_id, True
 
     def load_claims(self, *, public_only: bool = False) -> list[Claim]:
-        sql = "SELECT claim_json FROM claims"
+        sql = (
+            "SELECT c.claim_json FROM claims c LEFT JOIN claim_lifecycle l ON l.claim_id = c.id "
+            "WHERE COALESCE(l.status, 'active') = 'active'"
+        )
         if public_only:
-            sql += " WHERE visibility = 'public'"
-        sql += " ORDER BY created_at, id"
+            sql += " AND c.visibility = 'public'"
+        sql += " ORDER BY c.created_at, c.id"
         conn = self.connect()
         try:
             rows = conn.execute(sql).fetchall()
@@ -813,9 +890,13 @@ class KnowledgeStore:
         return [Claim.model_validate_json(row["claim_json"]) for row in rows]
 
     def list_claims(self, limit: int = 50, public_only: bool = True) -> list[dict[str, Any]]:
-        sql = "SELECT c.*, p.pmid, p.doi, p.title AS paper_title, p.url AS paper_url FROM claims c LEFT JOIN papers p ON p.id=c.paper_id"
+        sql = (
+            "SELECT c.*, p.pmid, p.doi, p.title AS paper_title, p.url AS paper_url "
+            "FROM claims c LEFT JOIN papers p ON p.id=c.paper_id "
+            "LEFT JOIN claim_lifecycle l ON l.claim_id=c.id WHERE COALESCE(l.status, 'active')='active'"
+        )
         if public_only:
-            sql += " WHERE c.visibility = 'public'"
+            sql += " AND c.visibility = 'public'"
         sql += " ORDER BY c.id DESC LIMIT ?"
         conn = self.connect()
         try:
@@ -917,20 +998,41 @@ class KnowledgeStore:
 
     def upsert_theorem(self, item: dict[str, Any], *, verified: Optional[bool] = None, now: Optional[str] = None) -> None:
         now = now or utc_now()
+        proof_material = (item.get("proof_source") or "") + "\n" + (item.get("statement") or "")
+        incoming_hash = item.get("source_hash") or hashlib.sha256(proof_material.encode("utf-8")).hexdigest()
+        incoming_verified = bool(verified if verified is not None else item.get("kernel_verified"))
         with self.transaction(immediate=True) as conn:
+            existing = conn.execute("SELECT * FROM theorem_registry WHERE lean_name = ?", (item["lean_name"],)).fetchone()
+            changed = bool(existing is not None and existing["source_hash"] and existing["source_hash"] != incoming_hash)
+            if changed:
+                self.invalidate_dependents(
+                    theorem_names=[item["lean_name"]],
+                    reason=f"proved declaration source changed: {item['lean_name']}",
+                    conn=conn,
+                )
+            keep_verified = bool(existing is not None and existing["kernel_verified"] and not changed)
+            verified_final = incoming_verified or keep_verified
+            if verified_final and not incoming_verified and existing is not None and existing["verified_hash"] and existing["verified_hash"] != incoming_hash:
+                verified_final = False
+            if existing is not None and existing["kernel_verified"] and not existing["source_hash"] and not existing["verified_hash"] and not changed:
+                # Migration from v0.1.0: bind the previously audited record to the hash seen now.
+                keep_verified = True
+                verified_final = True
+            verified_hash = incoming_hash if verified_final else ""
             conn.execute(
                 "INSERT INTO theorem_registry(lean_name, module, source_path, source_line, statement, "
                 "biological_interpretation, assumptions_json, example, failure_condition, tags_json, "
-                "origin, proof_source, axioms_json, dependencies_json, kernel_verified, verified_at, created_at, updated_at) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) "
+                "origin, proof_source, axioms_json, dependencies_json, kernel_verified, verified_at, source_hash, verified_hash, created_at, updated_at) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) "
                 "ON CONFLICT(lean_name) DO UPDATE SET module=excluded.module, source_path=excluded.source_path, "
                 "source_line=excluded.source_line, statement=excluded.statement, "
                 "biological_interpretation=excluded.biological_interpretation, assumptions_json=excluded.assumptions_json, "
                 "example=excluded.example, failure_condition=excluded.failure_condition, tags_json=excluded.tags_json, "
                 "origin=excluded.origin, proof_source=CASE WHEN excluded.proof_source <> '' THEN excluded.proof_source ELSE theorem_registry.proof_source END, "
                 "axioms_json=CASE WHEN excluded.axioms_json <> '[]' THEN excluded.axioms_json ELSE theorem_registry.axioms_json END, "
-                "dependencies_json=excluded.dependencies_json, kernel_verified=MAX(theorem_registry.kernel_verified, excluded.kernel_verified), "
-                "verified_at=COALESCE(excluded.verified_at, theorem_registry.verified_at), updated_at=excluded.updated_at",
+                "dependencies_json=excluded.dependencies_json, kernel_verified=excluded.kernel_verified, "
+                "verified_at=CASE WHEN excluded.kernel_verified = 1 THEN COALESCE(excluded.verified_at, theorem_registry.verified_at) ELSE NULL END, "
+                "source_hash=excluded.source_hash, verified_hash=excluded.verified_hash, updated_at=excluded.updated_at",
                 (
                     item["lean_name"],
                     item.get("module") or "",
@@ -946,8 +1048,10 @@ class KnowledgeStore:
                     item.get("proof_source") or "",
                     _dumps(item.get("axioms") or []),
                     _dumps(item.get("dependencies") or []),
-                    1 if (verified if verified is not None else item.get("kernel_verified")) else 0,
-                    now if (verified if verified is not None else item.get("kernel_verified")) else None,
+                    1 if verified_final else 0,
+                    now if verified_final else None,
+                    incoming_hash,
+                    verified_hash,
                     now,
                     now,
                 ),
@@ -980,6 +1084,8 @@ class KnowledgeStore:
             "dependencies": _loads(row["dependencies_json"], []),
             "kernel_verified": bool(row["kernel_verified"]),
             "verified_at": row["verified_at"],
+            "source_hash": row["source_hash"],
+            "verified_hash": row["verified_hash"],
         }
 
     def list_theorems(self, *, verified_only: bool = True, limit: int = 300, offset: int = 0) -> list[dict[str, Any]]:
@@ -1045,6 +1151,8 @@ class KnowledgeStore:
                 "formal_statement": candidate.get("formal_statement"),
                 "evidence": sorted(candidate.get("evidence") or []),
                 "bridges": sorted(candidate.get("bridges") or []),
+                "lean_theorem": candidate.get("lean_theorem"),
+                "proof_source_hash": hashlib.sha256((candidate.get("proof_source") or "").encode("utf-8")).hexdigest(),
             }
         )
         candidate_id = candidate.get("id") or ("cand-" + content_hash[:16])
@@ -1052,12 +1160,17 @@ class KnowledgeStore:
             existing = conn.execute("SELECT id FROM candidates WHERE content_hash = ?", (content_hash,)).fetchone()
             if existing is not None:
                 return str(existing["id"]), False
+            same_id = conn.execute("SELECT 1 FROM candidates WHERE id = ?", (candidate_id,)).fetchone()
+            if same_id is not None:
+                # Revised proof/status under the same stable conclusion id: retain the id,
+                # replace the candidate payload, cascade old links/reviews and require re-review.
+                conn.execute("DELETE FROM candidates WHERE id = ?", (candidate_id,))
             conn.execute(
                 "INSERT INTO candidates(id, content_hash, pattern_id, statement, formal_statement, proof_status, "
                 "empirical_status, proof_source, lean_theorem, lean_axioms_json, evidence_json, bridges_json, "
                 "assumptions_json, scores_json, ir_json, artifact, detail, countermodel, failure_condition, notes_json, "
-                "visibility, review_status, review_note, created_at, updated_at) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'private', 'unreviewed', '', ?, ?)",
+                "visibility, review_status, review_note, result_kind, created_at, updated_at) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'private', 'unreviewed', '', ?, ?, ?)",
                 (
                     candidate_id,
                     content_hash,
@@ -1079,6 +1192,7 @@ class KnowledgeStore:
                     candidate.get("countermodel"),
                     candidate.get("failure_condition"),
                     _dumps(candidate.get("notes") or []),
+                    candidate.get("result_kind") or "conditional_pattern_instance",
                     now,
                     now,
                 ),
@@ -1120,6 +1234,7 @@ class KnowledgeStore:
             "visibility": row["visibility"],
             "review_status": row["review_status"],
             "review_note": row["review_note"],
+            "result_kind": row["result_kind"],
             "created_at": row["created_at"],
             "updated_at": row["updated_at"],
         }
@@ -1165,15 +1280,266 @@ class KnowledgeStore:
         finally:
             conn.close()
 
-    def review_candidate(self, candidate_id: str, *, visibility: str, note: str = "", review_status: str = "reviewed") -> bool:
+    def invalidate_dependents(
+        self,
+        claim_ids: Optional[list[str]] = None,
+        theorem_names: Optional[list[str]] = None,
+        *,
+        reason: str,
+        conn: Optional[sqlite3.Connection] = None,
+    ) -> list[str]:
+        """Withdraw affected candidates and downstream theorem claims after a revision.
+
+        Claim revisions affect candidates linked through ``candidate_evidence``. Theorem
+        revisions propagate through theorem dependency entries until a fixed point.
+        Invalidated candidates are made private with ``needs_recheck`` and their public
+        prediction-layer copy is removed. The derivation rows are retained for audit.
+        """
+
+        now = utc_now()
+        own = conn is None
+        connection = conn or self.connect()
+        try:
+            if own:
+                connection.execute("BEGIN IMMEDIATE")
+            invalid_candidates: set[str] = set()
+            for claim_id in claim_ids or []:
+                invalid_candidates.update(row[0] for row in connection.execute("SELECT candidate_id FROM candidate_evidence WHERE claim_id = ?", (claim_id,)))
+            invalid_theorems: set[str] = set(theorem_names or [])
+            changed = True
+            while changed:
+                changed = False
+                for row in connection.execute("SELECT lean_name, dependencies_json FROM theorem_registry WHERE origin = 'derived'"):
+                    deps = set(_loads(row["dependencies_json"], []))
+                    if deps & invalid_theorems and row["lean_name"] not in invalid_theorems:
+                        invalid_theorems.add(row["lean_name"])
+                        changed = True
+            for name in invalid_theorems:
+                connection.execute("UPDATE theorem_registry SET kernel_verified = 0, verified_at = NULL, verified_hash = '', updated_at = ? WHERE lean_name = ?", (now, name))
+                for row in connection.execute("SELECT candidate_id FROM candidate_theorems WHERE lean_name = ?", (name,)):
+                    invalid_candidates.add(row["candidate_id"])
+                connection.execute("DELETE FROM knowledge_items WHERE id = ?", ("AX-THM-" + name,))
+            for cid in invalid_candidates:
+                connection.execute(
+                    "UPDATE candidates SET visibility='private', review_status='needs_recheck', updated_at=? WHERE id=?",
+                    (now, cid),
+                )
+                connection.execute("DELETE FROM knowledge_items WHERE id = ?", ("AX-PRED-" + cid,))
+            if invalid_theorems or invalid_candidates:
+                connection.execute(
+                    "INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, ?, ?, ?, 'public')",
+                    (now, "knowledge.invalidated", f"revision invalidated {len(invalid_theorems)} theorem(s) and {len(invalid_candidates)} candidate(s)", _dumps({"theorems": sorted(invalid_theorems), "candidate_ids": sorted(invalid_candidates), "reason": reason})),
+                )
+            if own:
+                connection.execute("COMMIT")
+            return sorted(invalid_candidates)
+        except BaseException:
+            if own:
+                connection.execute("ROLLBACK")
+            raise
+        finally:
+            if own:
+                connection.close()
+
+    def retract_claim(self, claim_id: str, *, reason: str, now: Optional[str] = None) -> list[str]:
+        if not reason.strip():
+            raise ValueError("retraction requires an explicit reason")
+        now = now or utc_now()
+        with self.transaction(immediate=True) as conn:
+            if conn.execute("SELECT 1 FROM claims WHERE id = ?", (claim_id,)).fetchone() is None:
+                raise KeyError(f"claim {claim_id} does not exist")
+            conn.execute(
+                "INSERT INTO claim_lifecycle(claim_id, status, reason, updated_at) VALUES (?, 'retracted', ?, ?) "
+                "ON CONFLICT(claim_id) DO UPDATE SET status='retracted', reason=excluded.reason, updated_at=excluded.updated_at",
+                (claim_id, reason, now),
+            )
+            conn.execute("INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, 'claim.retracted', ?, ?, 'public')", (now, f"claim {claim_id} retracted after curation audit", _dumps({"claim_id": claim_id, "reason": reason})))
+            return self.invalidate_dependents(claim_ids=[claim_id], reason=reason, conn=conn)
+
+    def revise_claim(self, claim: Claim | dict[str, Any], *, reason: str, now: Optional[str] = None) -> list[str]:
+        """Replace a stored claim in place and force all dependents to be re-derived."""
+
+        if not reason.strip():
+            raise ValueError("claim revision requires an explicit reason")
+        now = now or utc_now()
+        new_claim = claim if isinstance(claim, Claim) else Claim.model_validate(claim)
+        payload = new_claim.model_dump(mode="json")
+        payload.pop("claim_id", None)
+        new_hash = _canonical_hash(payload)
+        with self.transaction(immediate=True) as conn:
+            existing = conn.execute("SELECT id, content_hash FROM claims WHERE id = ?", (new_claim.claim_id,)).fetchone()
+            if existing is None:
+                raise KeyError(f"claim {new_claim.claim_id} does not exist")
+            if existing["content_hash"] != new_hash:
+                conn.execute("UPDATE claims SET content_hash=?, claim_json=?, updated_at=? WHERE id=?", (new_hash, new_claim.model_dump_json(), now, new_claim.claim_id))
+            conn.execute("UPDATE claim_lifecycle SET status='active', reason=?, updated_at=? WHERE claim_id=?", (reason, now, new_claim.claim_id))
+            conn.execute("INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, 'claim.revised', ?, ?, 'public')", (now, f"claim {new_claim.claim_id} revised; affected inferences require recheck", _dumps({"claim_id": new_claim.claim_id, "reason": reason})))
+            return self.invalidate_dependents(claim_ids=[new_claim.claim_id], reason=reason, conn=conn)
+
+    def review_candidate(
+        self,
+        candidate_id: str,
+        *,
+        visibility: str,
+        note: str = "",
+        review_status: str = "reviewed",
+        reviewer: str = "",
+        checks: Optional[dict[str, bool]] = None,
+    ) -> bool:
+        """Explicit curator decision. Publication fails closed without structured checks."""
+
         if visibility not in ("private", "public"):
             raise ValueError("visibility must be private or public")
+        now = utc_now()
         with self.transaction(immediate=True) as conn:
+            row = conn.execute("SELECT * FROM candidates WHERE id = ?", (candidate_id,)).fetchone()
+            if row is None:
+                return False
+            if visibility == "public":
+                required = ("proof_source_checked", "axioms_checked", "evidence_traceable", "scope_and_wording_checked")
+                if not note.strip() or not reviewer.strip():
+                    raise ValueError("publication requires reviewer and scientific review note")
+                if checks is None or not all(checks.get(key) is True for key in required):
+                    raise ValueError("publication requires all mandatory checks: " + ", ".join(required))
+                if row["proof_status"] in ("Proven", "Robust", "Conditional"):
+                    if not row["proof_source"] or not set(_loads(row["lean_axioms_json"], [])) <= {"propext", "Classical.choice", "Quot.sound", "Lean.ofReduceBool", "Lean.ofReduceNat", "Lean.trustCompiler"}:
+                        raise ValueError("positive candidate lacks a standard-axiom kernel proof record")
+                links = [r[0] for r in conn.execute("SELECT lean_name FROM candidate_theorems WHERE candidate_id = ?", (candidate_id,))]
+                for name in links:
+                    dep = conn.execute("SELECT kernel_verified FROM theorem_registry WHERE lean_name = ?", (name,)).fetchone()
+                    if name == row["lean_theorem"]:
+                        continue
+                    if dep is not None and not dep["kernel_verified"]:
+                        raise ValueError(f"candidate depends on unverified/invalid theorem {name}")
+                conn.execute(
+                    "INSERT INTO candidate_reviews(candidate_id, candidate_hash, reviewer, checks_json, decision, note, reviewed_at) VALUES (?, ?, ?, ?, 'public', ?, ?) "
+                    "ON CONFLICT(candidate_id) DO UPDATE SET candidate_hash=excluded.candidate_hash, reviewer=excluded.reviewer, checks_json=excluded.checks_json, decision='public', note=excluded.note, reviewed_at=excluded.reviewed_at",
+                    (candidate_id, row["content_hash"], reviewer.strip(), _dumps(checks), note.strip(), now),
+                )
             cur = conn.execute(
                 "UPDATE candidates SET visibility = ?, review_status = ?, review_note = ?, updated_at = ? WHERE id = ?",
-                (visibility, review_status, note, utc_now(), candidate_id),
+                (visibility, review_status, note, now, candidate_id),
             )
+            if visibility == "private":
+                conn.execute("DELETE FROM knowledge_items WHERE id = ?", ("AX-PRED-" + candidate_id,))
             return cur.rowcount > 0
+
+    def get_candidate_review(self, candidate_id: str) -> Optional[dict[str, Any]]:
+        conn = self.connect()
+        try:
+            row = conn.execute("SELECT * FROM candidate_reviews WHERE candidate_id = ?", (candidate_id,)).fetchone()
+        finally:
+            conn.close()
+        if row is None:
+            return None
+        item = dict(row)
+        item["checks"] = _loads(item.pop("checks_json"), {})
+        return item
+
+    # ------------------------------------------------------------------ authoritative databases
+
+    def save_authority_batch(self, batch: Any) -> dict[str, Any]:
+        """Persist a versioned batch with original IDs, payload hash and licence.
+
+        Repeated retrieval of the same release/payload is a no-op. Changed payloads under
+        the same original ID are updated and counted; raw payloads stay in this workspace.
+        """
+
+        started = getattr(batch, "retrieved_at", None) or utc_now()
+        records = list(batch.records)
+        checksum = _canonical_hash([(r["id"], r["payload_hash"]) for r in records])
+        created = updated = unchanged = 0
+        with self.transaction(immediate=True) as conn:
+            previous = conn.execute(
+                "SELECT id, checksum, version, status FROM source_imports WHERE source = ? ORDER BY id DESC LIMIT 1",
+                (batch.source,),
+            ).fetchone()
+            for record in records:
+                old = conn.execute("SELECT payload_hash, source_version, status FROM authoritative_records WHERE id = ?", (record["id"],)).fetchone()
+                if old is None:
+                    conn.execute(
+                        "INSERT INTO authoritative_records(id, source, source_record_id, source_version, record_type, name, species, evidence_type, license_name, license_url, source_url, literature_json, retrieved_at, payload_hash, payload_json, normalized_json, status, updated_at) "
+                        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'active', ?)",
+                        (record["id"], record["source"], record["source_record_id"], record["source_version"], record["record_type"], record["name"], record.get("species"), record["evidence_type"], record["license_name"], record["license_url"], record["source_url"], _dumps(record.get("original_literature") or []), record["retrieved_at"], record["payload_hash"], _dumps(record["payload"]), _dumps(record["normalized"]), utc_now()),
+                    )
+                    created += 1
+                elif old["payload_hash"] == record["payload_hash"] and old["source_version"] == record["source_version"] and old["status"] == "active":
+                    unchanged += 1
+                else:
+                    conn.execute(
+                        "UPDATE authoritative_records SET source_version=?, record_type=?, name=?, species=?, evidence_type=?, license_name=?, license_url=?, source_url=?, literature_json=?, retrieved_at=?, payload_hash=?, payload_json=?, normalized_json=?, status='active', updated_at=? WHERE id=?",
+                        (record["source_version"], record["record_type"], record["name"], record.get("species"), record["evidence_type"], record["license_name"], record["license_url"], record["source_url"], _dumps(record.get("original_literature") or []), record["retrieved_at"], record["payload_hash"], _dumps(record["payload"]), _dumps(record["normalized"]), utc_now(), record["id"]),
+                    )
+                    updated += 1
+            status = "unchanged" if previous is not None and previous["checksum"] == checksum and previous["version"] == batch.version and previous["status"] == "completed" else "completed"
+            cur = conn.execute(
+                "INSERT INTO source_imports(source, version, started_at, finished_at, status, source_urls_json, checksum, record_count, created_count, updated_count, unchanged_count, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (batch.source, batch.version, started, utc_now(), status, _dumps(list(batch.source_urls)), checksum, len(records), created, updated, unchanged, getattr(batch, "notes", "")),
+            )
+            import_id = int(cur.lastrowid)
+            conn.execute("INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, 'authority.imported', ?, ?, 'public')", (utc_now(), f"{batch.source} {batch.version}: {len(records)} curated record(s), {created} new", _dumps({"source": batch.source, "version": batch.version, "records": len(records), "created": created, "updated": updated, "unchanged": unchanged, "import_id": import_id})))
+        return {"id": import_id, "source": batch.source, "version": batch.version, "status": status, "records": len(records), "created": created, "updated": updated, "unchanged": unchanged, "checksum": checksum}
+
+    @staticmethod
+    def _authority_dict(row: sqlite3.Row, include_payload: bool = False) -> dict[str, Any]:
+        item = {
+            "id": row["id"], "source": row["source"], "source_record_id": row["source_record_id"], "source_version": row["source_version"], "record_type": row["record_type"], "name": row["name"], "species": row["species"], "evidence_type": row["evidence_type"], "license_name": row["license_name"], "license_url": row["license_url"], "source_url": row["source_url"], "original_literature": _loads(row["literature_json"], []), "retrieved_at": row["retrieved_at"], "payload_hash": row["payload_hash"], "normalized": _loads(row["normalized_json"], {}), "status": row["status"],
+        }
+        if include_payload:
+            item["payload"] = _loads(row["payload_json"], {})
+        return item
+
+    def get_authority_record(self, record_id: str, include_payload: bool = True) -> Optional[dict[str, Any]]:
+        conn = self.connect()
+        try:
+            row = conn.execute("SELECT * FROM authoritative_records WHERE id = ?", (record_id,)).fetchone()
+        finally:
+            conn.close()
+        return self._authority_dict(row, include_payload) if row else None
+
+    def list_authority_records(self, *, source: Optional[str] = None, record_type: Optional[str] = None, limit: int = 50, offset: int = 0) -> list[dict[str, Any]]:
+        clauses = ["status = 'active'"]
+        params: list[Any] = []
+        if source:
+            clauses.append("source = ?")
+            params.append(source)
+        if record_type:
+            clauses.append("record_type = ?")
+            params.append(record_type)
+        sql = "SELECT * FROM authoritative_records WHERE " + " AND ".join(clauses) + " ORDER BY source, source_record_id LIMIT ? OFFSET ?"
+        params.extend([max(1, min(int(limit), 500)), max(0, int(offset))])
+        conn = self.connect()
+        try:
+            rows = conn.execute(sql, params).fetchall()
+        finally:
+            conn.close()
+        return [self._authority_dict(row) for row in rows]
+
+    def authority_counts(self) -> dict[str, Any]:
+        conn = self.connect()
+        try:
+            sources = {row["source"]: int(row["count"]) for row in conn.execute("SELECT source, COUNT(*) AS count FROM authoritative_records WHERE status='active' GROUP BY source")}
+            latest = {}
+            for row in conn.execute("SELECT source, MAX(id) AS id FROM source_imports WHERE status IN ('completed','unchanged') GROUP BY source"):
+                imp = conn.execute("SELECT source, version, finished_at, record_count, created_count, updated_count, unchanged_count, status, checksum FROM source_imports WHERE id = ?", (row["id"],)).fetchone()
+                latest[row["source"]] = {key: imp[key] for key in imp.keys()}
+            total = sum(sources.values())
+        finally:
+            conn.close()
+        return {"total": total, "by_source": sources, "latest_imports": latest}
+
+    def list_source_imports(self, limit: int = 30) -> list[dict[str, Any]]:
+        conn = self.connect()
+        try:
+            rows = conn.execute("SELECT * FROM source_imports ORDER BY id DESC LIMIT ?", (limit,)).fetchall()
+        finally:
+            conn.close()
+        out = []
+        for row in rows:
+            item = dict(row)
+            item["source_urls"] = _loads(item.pop("source_urls_json"), [])
+            out.append(item)
+        return out
 
     # ------------------------------------------------------------------ counts / heartbeat
 
@@ -1187,7 +1553,8 @@ class KnowledgeStore:
                 "papers": scalar("papers"),
                 "paper_versions": scalar("paper_versions"),
                 "claims": scalar("claims"),
-                "public_claims": scalar("claims", "WHERE visibility='public'"),
+                "public_claims": scalar("claims", "WHERE visibility='public' AND id NOT IN (SELECT claim_id FROM claim_lifecycle WHERE status <> 'active')"),
+                "retracted_claims": scalar("claim_lifecycle", "WHERE status = 'retracted'"),
                 "candidates": scalar("candidates"),
                 "public_candidates": scalar("candidates", "WHERE visibility='public'"),
                 "theorems_total": scalar("theorem_registry"),
@@ -1196,6 +1563,8 @@ class KnowledgeStore:
                 "theorems_verified": scalar("theorem_registry", "WHERE kernel_verified=1"),
                 "axioms": scalar("knowledge_items", "WHERE visibility='public'"),
                 "proof_runs": scalar("proof_runs"),
+                "authoritative_records": scalar("authoritative_records", "WHERE status='active'"),
+                "source_imports": scalar("source_imports"),
                 "events": scalar("events"),
                 "jobs": scalar("jobs"),
             }

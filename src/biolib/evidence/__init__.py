@@ -10,6 +10,7 @@ from .schema import (
     ReviewStatus,
     context_mismatches,
     contexts_compatible,
+    unresolved_context_fields,
 )
 from .store import Combination, EvidenceStore, ValidationIssue, validate_directory
 
@@ -26,5 +27,6 @@ __all__ = [
     "ValidationIssue",
     "context_mismatches",
     "contexts_compatible",
+    "unresolved_context_fields",
     "validate_directory",
 ]

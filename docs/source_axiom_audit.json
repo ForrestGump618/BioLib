@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T06:35:08+00:00",
+  "generated_at": "2026-12-18T08:45:09+00:00",
   "project": "/home/zqy/BioLib",
   "lean_host": "local",
-  "catalogued": 93,
-  "audited": 93,
-  "verified": 93,
-  "marked_in_registry": 93,
+  "catalogued": 98,
+  "audited": 98,
+  "verified": 98,
+  "marked_in_registry": 98,
   "failed": {},
   "axioms_by_theorem": {
     "BioLib.Amount.add_val": [
@@ -441,6 +441,31 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BioLib.PhaseIII.mass_action_positive_two_reactants": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.PhaseIII.negative_edge_decreases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.PhaseIII.positive_edge_increases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.PhaseIII.steadyState_monotone_in_drive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BioLib.PhaseIII.two_negative_edges_compose_increasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "BioLib.Transport.effect_sign_transfer": [
       "propext",
       "Classical.choice",
@@ -462,6 +487,6 @@
       "Quot.sound"
     ]
   },
-  "elapsed_seconds": 1.13,
+  "elapsed_seconds": 65.39,
   "command": "Audit every catalogued source declaration in one Lean invocation with #print axioms; whitelist propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.ofReduceNat, Lean.trustCompiler."
 }
