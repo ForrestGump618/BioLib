@@ -30,7 +30,7 @@ All dates are 2026-12-18 unless noted. Counts below come from commands actually 
 
 ## Phase 3 — BioAxioms, BioModelIR and theorem compositions
 
-- Implemented seven axiom layers and curated definitions/ laws/ principles/ assumptions without creating Lean global axioms.
+- Implemented seven axiom layers and curated definitions/laws/principles/assumptions without creating Lean global axioms.
 - Implemented BioModelIR with all required model element classes, typed fail-closed Lean templates and exact Z3 translations, plus whitelisted AST constraint compiler.
 - Generated three new Lean declarations:
   - `biolib_derived_mediation_decomposition_v1` (3 theorem dependencies);
@@ -86,3 +86,15 @@ PATH="$HOME/.elan/bin:$PATH" PYTHONPATH=src .venv-server/bin/python \
   scripts/verify_source_theorems.py --db "$HOME/BioLib-state/biolib.sqlite3" \
   --report docs/source_axiom_audit.json
 ```
+
+## Publication and live verification
+
+- GitHub repository created public: `ForrestGump618/BioLib`, with the required description and all nine required topics. Initial implementation pushed as commit `916c6198bbe9fe33fe205d1fa29ef2c713e53ee5` on `main`.
+- GitHub Actions **CI** run `50249415291`: completed **success** for Python 3.11, Python 3.12, and **Lean build and axiom audit** on Ubuntu.
+- GitHub Pages was enabled with `build_type=workflow`; rerun `50249415347` completed **success** (verify + deploy). `https://forrestgump618.github.io/BioLib/` returns HTTP 200 with the 24,593-byte explorer shell, 212,690-byte JavaScript and 457,180-byte real snapshot.
+- Headless Edge against the deployed HTTPS page returned HTTP 200, title `BioExplorer · BioLib 形式生物发现台`, showed `后端快照`, formal/empirical separation, p53 content and research-network links; zero page errors and zero console errors. The explorer displayed 96/96 verified theorem records, 4 approved candidates, 19 public evidence records in the evidence page, and all seven knowledge-layer counts.
+- Navigation integration pushed and deployed:
+  - AI4S Medicine radar commit `208684f` (subsequently refreshed by its scheduled snapshot workflow): live HTML contains BioLib plus sibling links.
+  - Clinical Evidence radar commit `d2d15cb`: live HTML contains BioLib plus sibling links; workflow success.
+  - Echo blog commit `549e671`: live homepage contains BioLib, live post `/posts/biolib形式化生物学与自动发现/` returns 200 with title, 93-declaration reconciliation and repository link. Blog unit tests 262 pass; type checks 0 errors/0 warnings; production build succeeded. The repository's pre-existing lint baseline still reports five unrelated errors in old source files; BioLib-related files were separately lint-clean.
+- The runtime worker/API on `ub` were restarted with the precision-fixed extractor and final CLI. The SSH forwarding helper was intermittently reset during the final documentation pass, so public pages continue to serve the captured real-backend snapshot independently of that workstation tunnel.
