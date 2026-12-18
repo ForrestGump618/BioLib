@@ -619,7 +619,7 @@ def cmd_snapshot(args: argparse.Namespace) -> int:
         "claims": "/api/claims?limit=200",
         "graph": "/api/graph",
         "activity": "/api/activity?limit=80",
-        "authority": "/api/authority?limit=200",
+        "authority": "/api/authority?limit=500",
     }
     snapshot: dict[str, object] = {"snapshot_format": 1, "source_api": base}
     for key, endpoint in endpoints.items():

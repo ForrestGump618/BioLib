@@ -26,7 +26,7 @@ All records are in the private runtime workspace, retaining raw payload/hash; pu
 |---|---|---:|---|
 | Reactome | 98 (`/ContentService/data/database/version`) | 4 (3 curated pathways + selection record) | curated pathway, Summation text/PMID literature where supplied, CC BY 4.0. IDs R-HSA-70171 Glycolysis, R-HSA-109582 Hemostasis, R-HSA-1640170 Cell Cycle. |
 | SIGNOR | Oct2026 official latest release (`getLatestRelease.php` content disposition) | 334 (333 causal interactions for human TP53 UniProt P04637 + selection) | original effect/mechanism/PMID/direct/score/sentence, CC BY 4.0 per official About page. Includes SIGNOR-196116 MDM2 down-regulates TP53 by ubiquitination, PMID 22337874. |
-| GO-CAM | retrieval stamp 2026-12-18 (API serialization has no single release header) | 1 model (`gomodel:59cc772c00000000`) | IL1β-mediated signaling pathway (Human), 9 activities, 10 causal associations, evidence codes/PMIDs retained, CC BY 4.0. |
+| GO-CAM | retrieval stamp 2026-12-18 (API serialization has no single release header) | 1 model (`gomodel:59cc772c00000000`) | IL1β-mediated signaling pathway (Human), 9 activities, 9 downstream causal edges, evidence codes/PMIDs retained, CC BY 4.0. |
 | Rhea | release 143, dated 2026-11-04 | 41 (40 real reaction entries + deterministic slice record) | curated stable IDs, definitions, CHEBI equation with coefficients, EC, CC BY 4.0 LICENSE. First reaction RHEA:10000 pentanamide + H2O = pentanoate + NH4(+). |
 
 **Total active authoritative records: 380.** Repeat import returns unchanged and does not duplicate. Writer keeps release version, original IDs, payload hashes and licence. Selection records make explicit these are curated bootstrap subsets, not complete mirrors.
