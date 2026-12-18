@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "case_id": "p53-mdm2",
+      "title": "p53–MDM2: a published negative-feedback loop",
+      "question": "Which candidate interventions and net-effect questions follow from the recorded human p53–MDM2 evidence, and which conclusions remain conditional on explicit modelling assumptions?",
+      "claim_files": [
+        "p53_human.json"
+      ],
+      "source": "Ten human-context claims curated from PubMed abstracts, 1993–2026; each record links its source and states its verification limits",
+      "focus": [
+        "p53",
+        "MDM2",
+        "CDKN1A",
+        "tumour cell growth"
+      ]
+    }
+  ]
+}

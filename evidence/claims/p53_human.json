@@ -1,0 +1,257 @@
+[
+  {
+    "claim_id": "CLM-0001",
+    "subject": "p53",
+    "relation": "activates",
+    "object": "CDKN1A",
+    "intervention": "expression of wild-type p53 in a human brain tumour cell line",
+    "comparator": "mutant p53 gene expression in the same cell line",
+    "outcome": "induction of WAF1/CDKN1A",
+    "species": "Homo sapiens",
+    "disease": "brain tumour",
+    "experimental_model": "cell culture",
+    "measurement": "WAF1 induction was associated with wild-type but not mutant p53 expression; a p53-binding site 2.4 kb upstream of the WAF1 coding sequence conferred p53-dependent inducibility on a heterologous reporter gene",
+    "effect_direction": "increase",
+    "evidence_type": "experimental",
+    "doi": "10.1016/0092-8674(93)90500-p",
+    "pmid": "8242752",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "assumptions": [
+      "the reporter result reflects the endogenous WAF1 promoter"
+    ],
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed, so no figure panel, dose, time point or replicate count is recorded",
+      "the abstract does not state the identity of the cell line or the magnitude of induction"
+    ]
+  },
+  {
+    "claim_id": "CLM-0002",
+    "subject": "CDKN1A",
+    "relation": "inhibits",
+    "object": "tumour cell growth",
+    "intervention": "introduction of WAF1 cDNA into human tumour cells",
+    "comparator": "untransfected human tumour cells in culture",
+    "outcome": "growth of human brain, lung and colon tumour cells in culture",
+    "species": "Homo sapiens",
+    "experimental_model": "cell culture",
+    "measurement": "growth of human brain, lung and colon tumour cells in culture after introduction of WAF1 cDNA",
+    "effect_direction": "decrease",
+    "evidence_type": "experimental",
+    "doi": "10.1016/0092-8674(93)90500-p",
+    "pmid": "8242752",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "assumptions": [
+      "the growth suppression is attributable to WAF1/CDKN1A rather than to the transfection procedure"
+    ],
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed, so no figure panel, dose, time point or replicate count is recorded",
+      "the abstract spans three tumour types and does not separate them, so the disease axis is left unconstrained rather than assigned to one tumour type"
+    ]
+  },
+  {
+    "claim_id": "CLM-0003",
+    "subject": "MDM2",
+    "relation": "inhibits",
+    "object": "p53",
+    "intervention": "MDM2 binding to the p53 tumour suppressor protein",
+    "comparator": "p53 in the absence of MDM2 binding",
+    "outcome": "p53 transcriptional activity and stability",
+    "species": "Homo sapiens",
+    "experimental_model": "human tumour xenograft in nude mouse",
+    "measurement": "MDM2 binds p53 with high affinity and negatively modulates its transcriptional activity and stability",
+    "effect_direction": "decrease",
+    "evidence_type": "experimental",
+    "doi": "10.1126/science.1092472",
+    "pmid": "14704432",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "assumptions": [
+      "the binding and modulation described as a general property hold in the xenograft system used in the same study"
+    ],
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed",
+      "the abstract states the binding and modulation as a general property and does not name the cell line or the assay for that statement, so the experimental model recorded here is the one used for the in vivo arm of the same paper",
+      "the abstract does not state a dose or a time window"
+    ]
+  },
+  {
+    "claim_id": "CLM-0004",
+    "subject": "MDM2 antagonist",
+    "relation": "activates",
+    "object": "p53",
+    "intervention": "small-molecule antagonists that bind MDM2 in the p53-binding pocket",
+    "comparator": "vehicle-treated cancer cells and xenografts",
+    "outcome": "p53 pathway activation, cell cycle arrest, apoptosis and growth inhibition",
+    "species": "Homo sapiens",
+    "experimental_model": "human tumour xenograft in nude mouse",
+    "measurement": "activation of the p53 pathway in cancer cells, leading to cell cycle arrest, apoptosis and growth inhibition of human tumour xenografts in nude mice; the mode of action was confirmed by crystal structures of the complexes",
+    "effect_direction": "increase",
+    "evidence_type": "experimental",
+    "doi": "10.1126/science.1092472",
+    "pmid": "14704432",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "assumptions": [
+      "the compounds act by displacing p53 from MDM2 rather than through an unrelated off-target effect"
+    ],
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed",
+      "the abstract does not name the compounds, the doses, the xenograft lines or the treatment duration",
+      "the host is immunodeficient, so no immune contribution to the response is represented"
+    ]
+  },
+  {
+    "claim_id": "CLM-0005",
+    "subject": "MDM2",
+    "relation": "associated_with",
+    "object": "sarcomatoid renal cell carcinoma",
+    "intervention": "none; this is an observational series",
+    "comparator": "the same series stratified by MDM2 status",
+    "outcome": "MDM2 gene amplification and nuclear protein expression",
+    "species": "Homo sapiens",
+    "disease": "sarcomatoid renal cell carcinoma",
+    "experimental_model": "surgical pathology series",
+    "measurement": "5 of 49 cases (10%) were positive for MDM2 gene amplification by fluorescence in situ hybridisation and 5 of 49 (10%) contained polysomy 12; nuclear MDM2 expression by immunohistochemistry was observed in 30 of 49 (61%) cases",
+    "effect_direction": "undetermined",
+    "evidence_type": "observational",
+    "doi": "10.1016/j.humpath.2019.02.004",
+    "pmid": "30825458",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed",
+      "this is an association in a case series with no control group and no intervention, so it supports no directional claim",
+      "the abstract is in French; the English abstract was used"
+    ]
+  },
+  {
+    "claim_id": "CLM-0006",
+    "subject": "MDM2",
+    "relation": "associated_with",
+    "object": "Ewing sarcoma",
+    "intervention": "none; this is an observational series",
+    "comparator": "the same series stratified by MDM2 status",
+    "outcome": "MDM2 gene amplification by Southern blot",
+    "species": "Homo sapiens",
+    "disease": "Ewing sarcoma",
+    "experimental_model": "surgical pathology series",
+    "measurement": "MDM2 gene amplification was detected in 3 of 30 specimens (10 per cent), including two Ewing sarcoma and one peripheral neuroectodermal tumour, and in neither of the two cell lines examined",
+    "effect_direction": "undetermined",
+    "evidence_type": "observational",
+    "doi": "10.1002/path.1711750209",
+    "pmid": "7738717",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed, and the abstract is truncated at 250 words",
+      "this is an association in a case series with no control group and no intervention, so it supports no directional claim"
+    ]
+  },
+  {
+    "claim_id": "CLM-0007",
+    "subject": "MDM2",
+    "relation": "associated_with",
+    "object": "metastatic disease at diagnosis",
+    "intervention": "none; this is an observational series",
+    "comparator": "MDM2-negative cases in the same series",
+    "outcome": "metastatic disease at diagnosis",
+    "species": "Homo sapiens",
+    "disease": "Ewing sarcoma",
+    "experimental_model": "surgical pathology series",
+    "measurement": "all three cases with MDM2 amplification had metastatic disease at diagnosis, compared with 1 of 15 MDM2-negative cases where the primary tumour was studied; the difference was reported as statistically significant (P = 0.005)",
+    "effect_direction": "undetermined",
+    "uncertainty": "P = 0.005 as reported in the abstract; 3 of 3 versus 1 of 15",
+    "evidence_type": "observational",
+    "doi": "10.1002/path.1711750209",
+    "pmid": "7738717",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed, and the abstract is truncated at 250 words",
+      "three amplified cases is a very small numerator, so the reported significance rests on a small sample",
+      "this is an association, not an intervention, and supports no directional claim"
+    ]
+  },
+  {
+    "claim_id": "CLM-0008",
+    "subject": "p53",
+    "relation": "activates",
+    "object": "MDM2",
+    "intervention": "activation of p53 by MDM2 inhibition",
+    "comparator": "cells without p53 activation",
+    "outcome": "MDM2 transcription",
+    "species": "Homo sapiens",
+    "disease": "Merkel cell carcinoma",
+    "experimental_model": "Merkel cell carcinoma cell lines",
+    "measurement": "p53 activation induces MDM2 transcription, creating a feedback loop that blunts inhibitor efficacy",
+    "effect_direction": "increase",
+    "evidence_type": "experimental",
+    "doi": "10.1172/JCI199049",
+    "pmid": "42383359",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "assumptions": [
+      "the MDM2 induction is a transcriptional response to p53 rather than a consequence of the inhibitor itself"
+    ],
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed",
+      "the abstract states the feedback loop as the mechanism limiting MDM2 inhibitors and does not give the fold change, the time course or the cell line for this statement",
+      "the study is in virus-positive Merkel cell carcinoma, so the result is not asserted for other tumour types"
+    ]
+  },
+  {
+    "claim_id": "CLM-0009",
+    "subject": "MDM2 degrader",
+    "relation": "inhibits",
+    "object": "MDM2",
+    "intervention": "MDM2 degraders KTX-049 and KT-253",
+    "comparator": "the MDM2 inhibitor DS-3032",
+    "outcome": "MDM2 abundance and tumour growth",
+    "species": "Homo sapiens",
+    "disease": "Merkel cell carcinoma",
+    "experimental_model": "patient-derived xenograft",
+    "measurement": "KTX-049 was more than 100-fold more potent than the MDM2 inhibitor DS-3032 across wild-type p53 Merkel cell carcinoma cell lines; in vivo KT-253 produced deep and durable tumour regressions, including complete responses in patient-derived xenograft models",
+    "effect_direction": "decrease",
+    "uncertainty": "potency ratio reported as >100-fold; no confidence interval is given in the abstract",
+    "evidence_type": "experimental",
+    "doi": "10.1172/JCI199049",
+    "pmid": "42383359",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "assumptions": [
+      "the superior potency is attributable to degradation rather than to a difference in target engagement between the two compounds"
+    ],
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed",
+      "the abstract does not give doses, schedules, xenograft identifiers or response rates",
+      "several authors are employees of the company developing the degraders, which is disclosed in the abstract",
+      "the host is immunodeficient, so no immune contribution to the response is represented"
+    ]
+  },
+  {
+    "claim_id": "CLM-0010",
+    "subject": "TP53 mutation",
+    "relation": "associated_with",
+    "object": "acquired resistance to MDM2 degraders",
+    "intervention": "none; this is an observational analysis of acquired resistance",
+    "comparator": "models that did not acquire resistance",
+    "outcome": "acquisition of TP53 mutations",
+    "species": "Homo sapiens",
+    "disease": "Merkel cell carcinoma",
+    "experimental_model": "patient-derived xenograft",
+    "measurement": "acquired resistance was strongly associated with acquisition of TP53 mutations, which the authors interpret as confirming on-target pathway pressure",
+    "effect_direction": "undetermined",
+    "evidence_type": "observational",
+    "doi": "10.1172/JCI199049",
+    "pmid": "42383359",
+    "source_location": "PubMed abstract",
+    "review_status": "pending_verification",
+    "limitations": [
+      "only the PubMed abstract was read; the full text was not accessed",
+      "the abstract does not give the number of resistant models, the number carrying TP53 mutations or a statistical test",
+      "this is an association in a small set of models, not an intervention, so it supports no directional claim"
+    ]
+  }
+]

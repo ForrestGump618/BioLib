@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biolib"
+version = "0.1.0"
+description = "A formal foundation for biological discovery: composable biological knowledge, machine-verified reasoning, and automated scientific conjecture generation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "BioLib contributors" }]
+keywords = [
+  "lean4",
+  "mathlib",
+  "formal-methods",
+  "computational-biology",
+  "systems-biology",
+  "automated-reasoning",
+  "scientific-discovery",
+  "causal-inference",
+  "ai4science",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "pydantic>=2.7,<3",
+  "z3-solver>=4.13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://forrestgump618.github.io/BioLib/"
+Repository = "https://github.com/ForrestGump618/BioLib"
+
+[project.scripts]
+biolib = "biolib.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+biolib = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
