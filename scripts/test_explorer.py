@@ -26,6 +26,7 @@ def verify(browser, base: str, width: int, local: bool):
     page.goto(base, wait_until="networkidle", timeout=60000)
     expect(page.locator(".hero")).to_be_visible()
     assert not page.evaluate('performance.getEntriesByType("resource").some(r=>r.name.includes("snapshot.json")||r.name.includes("authority-"))')
+    assert page.evaluate("""performance.getEntriesByType("resource").filter(r=>r.name.includes("/data/")).length""") == 1
     page.locator("[data-action=theme]").click()
     assert page.evaluate('localStorage.getItem("shokax-color-scheme")') in ("dark", "light")
     page.locator("#network summary").click()
@@ -37,6 +38,17 @@ def verify(browser, base: str, width: int, local: bool):
         expect(page.locator("#view h1")).to_be_visible()
         expect(page.locator(".error")).to_have_count(0)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), key
+        assert page.locator("#tabs").evaluate("nav => nav.scrollWidth <= nav.clientWidth"), key
+        assert page.locator("#tabs [aria-current]").evaluate(
+            "tab => parseFloat(getComputedStyle(tab, '::after').bottom) >= 4"), key
+        if key == "evidence" and page.locator("#view > details").count():
+            for _ in range(2):
+                assert page.evaluate("""() => document.querySelector('#filters').getBoundingClientRect().top -
+                    document.querySelector('#view > details').getBoundingClientRect().bottom >= 14""")
+                page.locator("#view > details summary").click()
+        if key == "candidates" and width <= 610:
+            assert page.evaluate("""() => Math.abs(document.querySelector('#filters a').getBoundingClientRect().top -
+                document.querySelector('#filters select:last-of-type').getBoundingClientRect().top) < 8""")
     page.locator('#tabs [href="#/authority"]').click()
     page.locator("#filters select[name=source]").select_option("rhea")
     page.locator("#filters input").fill("RHEA:10000")

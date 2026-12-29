@@ -158,7 +158,7 @@ function apiBase(value) {
 async function get(url, live = false) {
   const res = await fetch(url, {
     signal: AbortSignal.timeout(12000),
-    credentials: "omit",
+    credentials: live ? "omit" : "same-origin",
     cache: live ? "no-store" : "default",
     referrerPolicy: "no-referrer",
   });
@@ -233,7 +233,8 @@ function prepare(data, live = false) {
     throw Error("数据源未返回完整记录");
   if (live && data.parts) throw Error("只读接口返回了无效的分片");
   for (const k of collections) {
-    if (!live && k !== "candidates" && data.parts?.[k]) {
+    if (!live && data.parts?.[k]) {
+      if (k === "candidates") validatePart(k, data[k]?.items);
       if (!/^\.\/data\/[a-z]+-[a-f0-9]+\.json$/.test(data.parts[k])) throw Error("无效的数据分片");
     } else validatePart(k, data[k]?.items);
   }
@@ -249,7 +250,7 @@ function prepare(data, live = false) {
 }
 async function need(k) {
   const target = db;
-  if (target[k]) return;
+  if (target[k] && !target[k].preview) return;
   if (!target.pending.has(k)) {
     target.pending.set(
       k,
@@ -295,7 +296,7 @@ async function load() {
     }
     if (!data)
       data = prepare(
-        await get(document.documentElement.dataset.index || "./data/snapshot.json", true),
+        await get(document.documentElement.dataset.index || "./data/snapshot.json", token > 1),
       );
     if (token !== request) return;
     db = data;
@@ -420,23 +421,23 @@ function overview() {
   ];
   return `<section class="hero">
     <div><h1>追溯一条<br><em>生物学推论</em></h1>
-      <p>从数据库记录出发，逐项核对模型的假设、证明和实验证据。Lean 检查的是给定前提下的推理。</p>
+      <p>Lean 核验模型推理，实验结果单独标注。</p>
       <a class="solid" href="#/graph">查看证据链 →</a> <button class="outline" data-action="search">搜索知识库</button></div>
     ${
       selected
         ? `<div class="example">
-      <div class="row"><strong>推论溯源</strong><div class="switch">${c
+      <div class="switch" aria-label="切换记录来源">${c
         .slice(0, 6)
         .map(
           (r) =>
             `<a href="${esc(href("overview", { example: r.id }))}" ${r === selected ? 'aria-current="true"' : ""}>${text(r.ir?.source_record?.source || r.id)}</a>`,
         )
-        .join("")}</div></div>
+        .join("")}</div>
       ${chain(selected, "", true)}${status(selected)}</div>`
         : ""
     }
     </section>
-    <div class="row stamp"><button data-action="source">${activeBase ? "只读接口" : "数据快照"} · ${date(db.fetched_at)}</button><span>${s.papers} / ${esc(s.papersTotal)} 篇文献可查 · 数据库另有 ${s.batch} 条批次记录</span></div>
+    <div class="row stamp"><button data-action="source">${activeBase ? "只读接口" : "数据快照"} · ${date(db.fetched_at)}</button></div>
     <nav class="metrics">${metrics.map(([k, n, count]) => `<a href="${href(k)}"><strong>${count}</strong> ${n}<span>↗</span></a>`).join("")}</nav>
     <div class="columns">
     <section><div class="row"><h2>公开推论</h2><a href="#/candidates">全部 →</a></div>
@@ -451,62 +452,30 @@ function overview() {
           `<a class="tally" href="${href("axioms", { layer: k })}">${text(k)}<b>${esc(n)}</b></a>`,
       )
       .join("")}
-    <p class="note">组合定理只统计由其他定理推导的条目。完整目录还收录源码定理。</p></section></div>`;
+    </section></div>`;
 }
 
 const definitions = {
-  graph: [
-    "证据链",
-    "选择任一节点，核对推论引用的原始记录、前提以及 Lean 证明。",
-    ["type", "节点类型"],
-  ],
-  authority: [
-    "专业数据库",
-    "逐项查看数据库版本、许可与原始出处。采集批次单独标注。",
-    ["source", "数据库"],
-    ["record_type", "记录类型"],
-  ],
+  graph: ["证据链", "", ["type", "节点类型"]],
+  authority: ["专业数据库", "", ["source", "数据库"], ["record_type", "记录类型"]],
   candidates: [
     "模型推论",
-    "审阅决定公开范围。模型示例沿用已有知识，实验状态单独列示。",
+    "",
     ["result_kind", "类型"],
     ["proof_status", "形式证明"],
     ["empirical_status", "实验验证"],
   ],
-  theorems: [
-    "定理库",
-    "查看定理的前提、适用边界和证明源码。核验状态来自已有审计记录。",
-    ["origin", "定理来源"],
-    ["module", "模块"],
-  ],
-  papers: [
-    "文献与观察",
-    "可检索的论文和摘自摘要的观察分开列示。文献收录本身不构成验证。",
-    ["area", "领域"],
-    ["source", "来源"],
-  ],
-  claims: [
-    "文献与观察",
-    "核对观察的对象、物种、测量、限制与论文出处。",
-    ["review_status", "审阅状态"],
-    ["species", "物种"],
-  ],
-  axioms: [
-    "知识分层",
-    "按定义、规律、假设和观察分类。经验观察不作为 Lean 全局公理。",
-    ["layer", "知识类别"],
-  ],
-  activity: [
-    "运行日志",
-    "按抓取、核验与审阅事件查看记录。时间按浏览器时区显示。",
-    ["kind", "事件类型"],
-  ],
+  theorems: ["定理库", "", ["origin", "定理来源"], ["module", "模块"]],
+  papers: ["文献与观察", "", ["area", "领域"], ["source", "来源"]],
+  claims: ["文献与观察", "", ["review_status", "审阅状态"], ["species", "物种"]],
+  axioms: ["知识分层", "经验观察不作为 Lean 全局公理。", ["layer", "知识类别"]],
+  activity: ["运行日志", "", ["kind", "事件类型"]],
 };
 const value = (r, k) => (k === "area" ? r.classification?.area : r[k]);
 const attr = (v) => `value="${esc(v)}"`;
 function fields(k, rows, params) {
   return `<form id="filters" role="search">
-    <input aria-label="筛选当前列表" type="search" name="q" placeholder="输入编号、名称或关键词" ${attr(params.get("q"))}>
+    <input aria-label="筛选当前列表" type="search" name="q" placeholder="搜索编号或关键词" ${attr(params.get("q"))}>
     ${definitions[k]
       .slice(2)
       .map(([key, name]) => {
@@ -612,7 +581,9 @@ function results(k, params) {
         .every(([key]) => !params.get(key) || value(r, key) === params.get(key)) && contains(r, q),
   );
   const limit = Math.min(rows.length, Math.max(12, Math.floor(Number(params.get("limit"))) || 12));
-  const header = `<p class="note" role="status">匹配 ${rows.length} ${k === "graph" ? "个节点" : "条记录"}</p>`;
+  const total = (k === "graph" ? db.graph.nodes : list(k)).length;
+  const header =
+    rows.length === total ? "" : `<p class="note" role="status">匹配 ${rows.length} / ${total}</p>`;
   if (!rows.length)
     return (
       header +
@@ -646,7 +617,7 @@ function exportNote(row) {
   });
   return row
     ? `<p class="note">公开导出来源 ${links.join(" ")}</p>`
-    : `<details><summary>文献数据来自同一项目的 ${exports.length} 次公开导出</summary>
+    : `<details><summary>文献来源 · ${exports.length} 次公开导出</summary>
     <p class="note">最近一次导出只列出 ${exports[0].ids.length} 篇，余下 ${db.sizes.papers - exports[0].ids.length} 篇取自较早的公开记录。每篇保留可追溯的最新版本，已核对 PMID、DOI 与内容摘要值。</p>
     ${links.join(" ")}</details>`;
 }
@@ -660,12 +631,13 @@ function collection(k, params) {
     candidates: () =>
       `${list(k).length} 条已审阅 · ${list(k).filter((r) => r.result_kind === "unproved_conjecture" && r.proof_status === "Undetermined").length} 条待证猜想`,
     graph: () => `${db.graph.nodes.length} 个节点 · ${db.graph.edges.length} 条引用`,
-    activity: () => `本次返回 ${s.activity} 条公开事件`,
+    activity: () => `${s.activity} 条公开事件`,
+    axioms: () => `${s.axioms} 条记录`,
   };
   const info = ["claims", "papers"].includes(k)
     ? `<div class="switch"><a href="#/evidence" ${k === "papers" ? 'aria-current="page"' : ""}>文献 ${s.papers} / ${s.papersTotal}</a><a href="#/evidence?tab=claims" ${k === "claims" ? 'aria-current="page"' : ""}>观察 ${s.claims}</a></div>`
     : `<b>${summary[k]?.() || ""}</b>`;
-  return `<header class="intro"><div class="row"><h1>${definitions[k][0]}</h1>${info}</div><p>${definitions[k][1]}</p></header>
+  return `<header class="intro"><div class="row"><h1>${definitions[k][0]}</h1>${info}</div>${definitions[k][1] ? `<p>${definitions[k][1]}</p>` : ""}</header>
     ${k === "activity" ? runtime() : ""}
     ${k === "papers" ? exportNote() : ""}
 

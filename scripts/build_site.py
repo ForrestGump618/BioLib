@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "web"
-PARTS = ("theorems", "claims", "papers", "authority", "activity", "axioms")
+PARTS = ("candidates", "theorems", "claims", "papers", "authority", "activity", "axioms")
 BATCHES = {"pathway_batch", "reaction_slice", "causal_subset"}
 
 
@@ -74,13 +74,31 @@ def build(out: Path, site: Path = SITE) -> None:
     def bundle(name: str, obj: dict) -> str:
         return asset(f"data/{name}.json", json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode())
 
-    index = {key: data[key] for key in ("snapshot_format", "fetched_at", "overview", "candidates", "graph")}
+    index = {key: data[key] for key in ("snapshot_format", "fetched_at", "graph")}
+    # 首页和证据链只携带公开审阅状态、来源、假设和结论。证明源码随详情一起加载。
+    index["overview"] = {key: data["overview"].get(key) for key in (
+        "generated_at", "status", "knowledge_layers", "worker", "crawl", "jobs"
+    )}
+    index["candidates"] = {"preview": True, "items": []}
+    for row in data["candidates"]["items"]:
+        preview = {key: row.get(key) for key in (
+            "id", "statement", "result_kind", "visibility", "review_status", "assumptions",
+            "failure_condition", "proof_status", "empirical_status", "pattern_id"
+        )}
+        preview["structured_review"] = {key: row["structured_review"][key] for key in (
+            "decision", "reviewer", "checks", "candidate_id"
+        )}
+        metadata = (row.get("ir") or {}).get("source_record") or {}
+        preview["ir"] = {"source_record": {key: metadata.get(key) for key in ("source", "source_record_id")}}
+        index["candidates"]["items"].append(preview)
     index["parts"] = {key: bundle(key, data[key]) for key in PARTS}
     index["sizes"] = {key: len(data[key]["items"]) for key in PARTS}
     index["sizes"]["batch"] = sum(row["record_type"] in BATCHES for row in data["authority"]["items"])
     index["sizes"]["papersTotal"] = data["papers"]["total"]
     html = (site / "index.html").read_text(encoding="utf-8")
-    html = html.replace("./data/snapshot.json", bundle("index", index))
+    path = bundle("index", index)
+    html = html.replace("./data/snapshot.json", path)
+    html = html.replace("</title>", f'</title>\n    <link rel="preload" as="fetch" crossorigin="anonymous" href="{path}">')
     for filename in ("assets/app.js", "assets/style.css", "assets/logo.svg"):
         html = html.replace("./" + filename, asset(filename, (site / filename).read_bytes()))
     (out / "index.html").write_text(html, encoding="utf-8")
