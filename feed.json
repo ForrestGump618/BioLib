@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-29T22:30:27+00:00",
-  "heartbeat": "2026-12-29T22:30:24+00:00",
+  "exported": "2026-12-29T22:45:01+00:00",
+  "heartbeat": "2026-12-29T22:44:59+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 160,
+    "done": 169,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T22:10:10+00:00",
+      "at": "2026-12-29T22:40:11+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,48 @@
     }
   },
   "papers": [
+    {
+      "pmid": "41695286",
+      "title": "Synergistic antitumor effect of oroxylin A and donafenib in hepatocellular carcinoma through tumor protein p53 signaling pathway activation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41696102",
+      "title": "Formononetin inhibits p53 signaling pathway activation to delay cellular senescence and ameliorates diabetic kidney disease.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41734995",
+      "title": "Macrophage Mtdh deficiency discordantly regulated tumor growth and metastasis through increased thrombospondin-1 production.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41827849",
+      "title": "Hepatitis C Virus Core Induces p53 Ser-15 Phosphorylation to Facilitate E6-Associated Protein-Mediated Proteasomal Degradation of p53.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41105927",
+      "title": "CDK11 inhibition induces cytoplasmic p21WAF1 splice variant by p53 stabilisation and SF3B1 inactivation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41338311",
+      "title": "Total astragalus saponins enhance the anti-liver fibrosis efficacy of Numb-overexpressed hUC-MSCs through stabilizing the Numb-p53 axis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41616458",
+      "title": "MYLK4 promotes colorectal cancer progression by regulating lipid metabolism reprogramming via targeting ferroptosis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "42651787",
       "title": "MDM2 Alters Cellular Iron Homeostasis by Promoting the Degradation of Proteins Involved in Iron Storage and Iron Export.",
@@ -498,12 +540,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "41749800",
-      "title": "The Structure, Pathogenesis, and Inhibition of the p53-MDM2 Pathway.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
       "pmid": "43089057",
       "title": "Hederagenin Ameliorates Inferior Vena Cava Thrombosis via Modulating the MDM2-p53 Axis to Concurrently Suppress NF-κB-Mediated Endothelial Inflammation, Oxidative Stress, and Platelet Activation.",
       "year": 2026,
@@ -672,7 +708,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T22:10:18+00:00",
+  "crawl": "2026-12-29T22:40:16+00:00",
   "theory": "2026-12-29T22:10:18+00:00",
   "verified": 101,
   "proof": "2026-12-29T22:10:18+00:00",
