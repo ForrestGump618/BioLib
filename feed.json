@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-29T23:30:22+00:00",
-  "heartbeat": "2026-12-29T23:30:19+00:00",
+  "exported": "2026-12-29T23:45:06+00:00",
+  "heartbeat": "2026-12-29T23:45:05+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 187,
+    "done": 196,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T23:10:12+00:00",
+      "at": "2026-12-29T23:40:12+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "41215711",
+      "title": "XPC Deficiency Activate Cisplatin-Mediated Autophagy in Bladder Cancer by Limiting Novel PHRF1-Mediated Ubiquitination of the p53 Protein.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41503907",
+      "title": "Histone Deacetylase Inhibitor Entinostat Exerts Anti-NSCLC Effects Through the EGFR Signaling Pathway and MDM2-p53 Axis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41565392",
+      "title": "Dose-specific lncRNA-mRNA networks modulate DNA damage and immune responses in CD4⁺ T cells under simulated space UVC irradiation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41734599",
+      "title": "Effect of p53 gene mutation with loss of function on the expression of genes and proteins involved in cell proliferation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41535247",
+      "title": "Multi-omics analysis the effects of Dhx37 deficiency on testis development and nucleolar homeostasis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41551910",
+      "title": "ARTS Confers Chemoresistance of Breast Cancer by Inducing Apoptosis-Dependent Autophagy via Livin-MDM2-p53 Pathway.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41653713",
+      "title": "Ochratoxin A drives hepatocellular carcinoma progression via GRPR-mediated activation of PLCβ/IP3R/Ca²⁺ and RPS15A/p53 pathways by regulating cancer cell fate.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41543905",
+      "title": "Proteasomal proteolysis in p62 condensates directs tumor suppression or growth depending on their subcellular localization.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "41450333",
       "title": "Monometal-doped nanozymes ameliorate rheumatoid arthritis by regulating neutrophil ferroptosis via the MDM2-P53-SLC7A11 pathway.",
@@ -774,7 +822,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T23:10:18+00:00",
+  "crawl": "2026-12-29T23:40:16+00:00",
   "theory": "2026-12-29T23:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-29T23:00:01+00:00",
