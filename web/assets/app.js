@@ -28,7 +28,7 @@ const labels = {
   claims: "观察记录",
   axioms: "知识分层",
   activity: "运行日志",
-  illustrative_formalization: "模型示例",
+  illustrative_formalization: "已知关系复现",
   conditional_pattern_instance: "条件推论",
   unproved_conjecture: "未证猜想",
   Conditional: "条件成立",
@@ -70,6 +70,7 @@ const labels = {
   claim: "观察记录",
   curated: "人工整理",
   oncology: "肿瘤学",
+  different_context:"跨物种观察，非直接反驳",paper:"文献",pmid:"外部文献",entity:"实体",benchmark:"回测",mentions:"提及实体",reported_in:"引用文献",model_input:"条件前提",template:"数学模板",conflict:"方向相反",null_difference:"与无变化记录不同",
   proof_step: "使用定理",
   supported_by: "引用观察",
   encoded_from_authority: "引用数据库",
@@ -77,6 +78,7 @@ const labels = {
 };
 const text = (key) => esc(Object.hasOwn(labels, key) ? labels[key] : key || "未标注");
 const types = {
+  paper: "papers",
   authority: "authority",
   claim: "claims",
   candidate: "candidates",
@@ -276,6 +278,110 @@ function modal(name, html) {
 function errorCard(e) {
   return `<div class="error"><h1>数据未载入</h1><p>${esc(e.message)}</p><button class="solid" data-action="refresh">重新读取</button> <button data-action="source">查看来源</button></div>`;
 }
+let service = null, serviceError = false;
+const feedURL = "https://raw.githubusercontent.com/ForrestGump618/BioLib/public-feed/feed.json";
+async function updateService() {
+  if (!db || activeBase) return;
+  try {
+    let value;
+    try { value = await get(feedURL, true); }
+    catch {
+      const file = await get("https://api.github.com/repos/ForrestGump618/BioLib/contents/feed.json?ref=public-feed", true);
+      value = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content), c => c.charCodeAt(0))));
+    }
+    if (value.version !== 1 || !Array.isArray(value.papers) || !value.jobs || !value.sources ||
+        !Date.parse(value.heartbeat) || !Date.parse(value.exported) ||
+        value.papers.some(p => !p || !/^\d+$/.test(p.pmid) || typeof p.title !== "string"))
+      throw Error("Invalid feed");
+    service = value;
+    serviceError = false;
+  } catch { serviceError = true; }
+  if (activeBase || !db) return;
+  for (const el of document.querySelectorAll("[data-service]")) {
+    const open = el.querySelector("details")?.open;
+    el.innerHTML = servicePart(el.dataset.service);
+    if (open && el.querySelector("details")) el.querySelector("details").open = true;
+  }
+}
+function servicePart(mode) {
+  const f = service;
+  if (!f) return serviceError ? "运行摘要暂缺，以下为归档数据" : "正在读取运行摘要…";
+  const age = Date.now() - Date.parse(f.exported);
+  const stale = age > 35 * 60000 || age < -300000;
+  const quiet = f.state === "stopped" || Date.parse(f.exported) - Date.parse(f.heartbeat) > 120000;
+  const label = stale || serviceError ? "摘要已过期或刷新失败" : quiet ? "心跳异常" : "采集时心跳正常";
+  const failed = Object.entries(f.sources).filter(([,v]) => v?.status === "error").map(([k])=>text(k));
+  const partial = Object.entries(f.sources).filter(([,v]) => v?.status === "partial").map(([k])=>text(k));
+  if (mode === "brief") return `<a href="#/activity">${label} · ${date(f.heartbeat)}${failed.length ? " · " + failed.join("、") + " 异常" : partial.length ? " · " + partial.join("、") + " 部分核对" : ""} ↗</a>`;
+  if (mode === "warning") return f.benchmark_active === false ? "相关前提已撤回或未公开，以下仅保留历史回测。" : "";
+  if (mode === "papers") return `<details class="feed-papers"><summary>持续采集 · 最近 ${f.papers.length} 条公开文献索引</summary>
+      <p class="note">${date(f.exported)} 更新，最多显示 200 条含 PMID 的记录。可能与归档重复，未计入下方检索。</p>
+      ${f.papers.map(p=>`<p>${text(p.source)} · ${esc(p.year)} · ${external("https://pubmed.ncbi.nlm.nih.gov/"+p.pmid+"/",p.title)}</p>`).join("")}</details>`;
+  return `<section class="runtime"><strong>${label} · ${date(f.heartbeat)}</strong>
+    <p>完成 ${esc(f.jobs.done)} · 累计失败 ${esc(f.jobs.failed)} · 排队 ${esc(f.jobs.pending)} · 执行中 ${esc(f.jobs.running)}</p>
+    <p>最近采集 ${date(f.crawl)} · 推理完成 ${date(f.theory)}</p>
+    <p>定理核验 ${esc(f.verified)} 条 · 源码审计 ${date(f.audit)} · 最近证明通过 ${date(f.proof)}</p>
+    <p>后台审计 · 待补条件 ${esc(f.blocked)} 条 · 可比冲突 ${esc(f.conflicts)} 组</p>
+    <p>撤回观察 ${esc(f.withdrawn)} 条 · 最近依赖失效 ${f.invalidated ? date(f.invalidated) : "暂无记录"}</p>
+    <p>公开站点构建 ${date(db.built)} · 运行摘要生成 ${date(f.exported)} · 每 15 分钟更新</p>
+    <div class="sources">${Object.entries(f.sources).map(([k,v])=>`<div>${text(k)} · <b>${v.status === "ok" ? "正常" : v.status === "error" ? "异常" : v.status === "partial" ? `部分核对 · ${esc(v.checked)} 条主反应` : "待检查"}</b><br>${date(v.at)}${v.status !== "ok" && v.success ? "<br>沿用 " + date(v.success) : ""}</div>`).join("")}</div>
+    <p class="note">${external(feedURL,"运行摘要")} 仅含汇总和文献索引。下方是独立保存的历史日志。</p></section>`;
+}
+function serviceBox(mode) {
+  return activeBase ? "" : `<div data-service="${mode}">${servicePart(mode)}</div>`;
+}
+const zhTheorems = {
+  positive_edge_increases:"正向调控的单调性", negative_edge_decreases:"负向调控的单调性",
+  mass_action_positive_two_reactants:"双反应物的正向通量", steadyState_monotone_in_drive:"稳态随驱动单调变化",
+  two_negative_edges_compose_increasing:"两次负向调控的组合",
+  steadyState_unique:"稳态解的唯一性", steadyState_fixed:"稳态的不动点性质",
+  medModel_totalEffect:"中介模型的总效应", medModel_naturalDirectEffect:"自然直接效应",
+  medModel_naturalIndirectEffect:"自然间接效应", netModel_totalEffect:"并行网络的总效应",
+  redundant_pathway_intervention:"冗余通路中的干预效应",
+};
+const theoremTitle = n => zhTheorems[n.split(".").pop()] || n;
+const capsule = {
+  signor: ["模型中 MDM2 活性增强，TP53 稳定性下降。","人类蛋白 · 细胞类型、剂量和时间未定","数据库记录涉及降解，线性响应为额外假设。"],
+  rhea: ["两种反应物浓度与速率常数为正时，正向通量为正。","质量作用模型 · 仅正向反应","化学计量未给出体内浓度和逆反应速率。"],
+  reactome: ["在指定反馈模型下，提高外部驱动时稳态不下降。","标量稳态 · 增益小于 1","通路名称未指定反馈形式和参数。"],
+  go_cam: ["正向响应模型中，共受体相关活性随输入增加。","人类 IL-1 信号模型 · 局部路径","活动间的因果标注没有给出定量响应。"],
+};
+function assessment(r) {
+  const a = capsule[r.ir?.source_record?.source];
+  if (!a || r.result_kind !== "illustrative_formalization") return "";
+  return block("依据与适用范围", facts({
+    形式正确性: text(r.proof_status), 语义映射: a[2], 原始证据: "数据库收录，原始研究质量未独立评级",
+    适用情境: a[1], 证据一致性: "尚未系统排查相反证据", 新颖性: "已知关系的模型复现",
+    模型验证: "未见独立参数或模型验证", 新预测: "本例未提出新的实验预测",
+  }));
+}
+function study(full=false) {
+  const r = db.research;
+  if (!r?.model) return "";
+  const { wt, pko } = r.geo;
+  const result = {supported:"方向一致",contradicted:"方向相反",inconclusive:"证据不足"}[r.result];
+  if (!full) return `<section class="spot"><div class="row"><h2>预测回测</h2><a href="#/candidates?study=geo">查看样本与依据 →</a></div>
+    <h3>MDM2 拮抗后，CDKN1A 转录会增加吗？</h3>
+    <p>HCT116 · TP53 野生型 ${result}，缺失组不判定方向。两篇文献构建条件模型，另用 12 个样本回测。</p>
+    <a class="ref" href="#/graph?mode=gaps">${r.blocked.length} 条路径待补条件 · ${r.conflicts.length} 组可比冲突 →</a></section>`;
+  return `<article class="detail"><a class="ref" href="#/candidates">← 模型推论</a>
+    <p class="tag">回顾性个案 · GSE211244 · 独立数据</p><h1>MDM2 拮抗与 CDKN1A 转录</h1>
+    ${serviceBox("warning")}<p>对具有功能性 p53 的 HCT116 细胞，条件模型预测 CDKN1A 转录${r.model.wt>0?"增加":"减少"}。TP53 缺失时中介路径中断，其他路径的净效应方向未定。</p>
+    ${block("两条前提",`<p>${link("claims","CLM-0004","MDM2 拮抗与 p53 激活 · 2004")} ${link("claims","CLM-0001","野生型 p53 与 WAF1 诱导 · 1993")}</p>
+    <p>两个摘要涉及不同肿瘤模型，具体剂量、细胞背景和时间不齐，自动组合已被拦截。这里单独假定两个正向关系能转移到 HCT116，Nutlin-3A 可代表该拮抗作用，且没有更强的抵消路径。</p>
+    <p>沿该路径两次应用 ${link("theorems","BioLib.PhaseIII.positive_edge_increases","正向调控的单调性")}。Lean 核验单步数学模板，生物学映射仍待审阅。</p>`)}
+    ${block("独立样本回测",`<p>人结直肠癌细胞 HCT116 · 5 μM Nutlin-3A 对 DMSO · 6 小时 · 每组 3 个样本</p>
+      ${[[wt,"TP53 野生型",result],[pko,"TP53 缺失","未给方向"]].map(([x,name,verdict])=>`<div class="readout"><b>${name} · ${verdict}</b>
+        <p>作者 DESeq2　log₂FC ${x.log2FC.toFixed(3)}　校正 P ${x.padj.toPrecision(3)}</p>
+        <p>样本 TPM 均值比　log₂ ${x.log2TPM.toFixed(3)}</p>
+        <details><summary>逐样本 TPM</summary>${["dmso","nut"].map(k=>`<p>${k==="nut"?"Nutlin-3A":"DMSO"}</p>${facts(x[k])}`).join("")}</details></div>`).join("")}
+      <p>野生型校正 P &lt; 0.05 且两种方向均与模型相同才记支持，显著反向记反驳，其余为证据不足。缺失组不计命中。未做基因型交互检验。</p>
+      <p>只用两篇早期文献计算方向，再与后来的表达数据比较。案例为事后选取，未做全库历史冻结。单例不估计准确率、校准度或全球新颖性。</p>
+      ${external("https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211244","GEO 数据")} ${external("https://github.com/ForrestGump618/BioLib/blob/main/scripts/replay_geo.py","复算脚本")} ${external("https://github.com/ForrestGump618/BioLib/blob/main/docs/geo_replay.json","文件指纹与分组")}`)}
+    <a class="solid" href="#/graph?node=benchmark:GSE211244&mode=tree">追溯依赖 →</a></article>`;
+}
+
+setInterval(() => { if (!document.hidden) updateService(); }, 300000);
 async function load() {
   const token = ++request;
   const base = selectedBase();
@@ -305,6 +411,7 @@ async function load() {
     $("#origin").textContent = live ? "只读接口" : "数据快照";
     document.body.dataset.mode = live ? "live" : "snapshot";
     await draw();
+    if (!live) updateService();
   } catch (e) {
     if (token !== request) return;
 
@@ -338,6 +445,9 @@ const link = (k, key, label) =>
   `<a class="ref" href="${esc(href(k, { id: key }))}">${esc(label ?? key)} →</a>`;
 const nodeKey = (n) => n.id.slice(n.id.indexOf(":") + 1);
 function nodeLink(n, label) {
+  if (n.type === "pmid") return external("https://pubmed.ncbi.nlm.nih.gov/"+nodeKey(n)+"/",label || n.label);
+  if (n.type === "entity") return `<a class="ref" href="${esc(href("graph",{q:n.label,node:n.id}))}">${esc(label==="打开记录"?"查看关联":label||n.label)}</a>`;
+  if (n.type === "benchmark") return '<a class="ref" href="#/candidates?study=geo">独立回测 ↗</a>';
   return link(types[n.type], nodeKey(n), label || n.label);
 }
 function chainLink(k, r) {
@@ -360,17 +470,19 @@ function compactTitle(c) {
     : c.ir?.source_record?.source_record_id || c.pattern_id || c.id;
 }
 function title(k, r) {
-  if (k === "theorems") return r.lean_name;
+  if (k === "theorems") return theoremTitle(r.lean_name);
   if (k === "candidates") return compactTitle(r);
   if (k === "claims") return [r.subject, r.relation, r.object].join(" ");
   return r.name || r.title || r.message || id(r);
 }
 function status(c) {
-  return `<div class="signals"><span>形式证明 <b>${text(c.proof_status)}</b></span><span>实验验证 <b>${text(c.empirical_status)}</b></span></div>`;
+  return `<div class="signals"><span>形式证明 <b>${text(c.proof_status)}</b></span><span>模型实验验证 <b>${text(c.empirical_status)}</b></span></div>`;
 }
 function recordLabel(n) {
   if (n.type === "candidate") return compactTitle(find("candidates", nodeKey(n)) || n);
-  if (n.type === "theorem") return nodeKey(n).split(".").pop();
+  if (n.type === "theorem") return theoremTitle(nodeKey(n)).split(".").pop();
+  if (n.type === "paper") return n.pmid ? "PMID " + n.pmid : n.label;
+  if (["claim","entity","pmid","benchmark"].includes(n.type)) return n.label;
   return n.source === "rhea" ? "RHEA:" + n.source_record_id : n.source_record_id || nodeKey(n);
 }
 function chain(c, selected = "", hero = false) {
@@ -437,9 +549,9 @@ function overview() {
         : ""
     }
     </section>
-    <div class="row stamp"><button data-action="source">${activeBase ? "只读接口" : "数据快照"} · ${date(db.fetched_at)}</button></div>
+    <div class="row stamp">${serviceBox("brief")}<button data-action="source">${activeBase ? "只读接口" : "审阅快照"} · ${date(db.fetched_at)}</button></div>
     <nav class="metrics">${metrics.map(([k, n, count]) => `<a href="${href(k)}"><strong>${count}</strong> ${n}<span>↗</span></a>`).join("")}</nav>
-    <div class="columns">
+    ${study()}<div class="columns">
     <section><div class="row"><h2>公开推论</h2><a href="#/candidates">全部 →</a></div>
     ${c
       .slice(0, 4)
@@ -469,7 +581,7 @@ const definitions = {
   papers: ["文献与观察", "", ["area", "领域"], ["source", "来源"]],
   claims: ["文献与观察", "", ["review_status", "审阅状态"], ["species", "物种"]],
   axioms: ["知识分层", "经验观察不作为 Lean 全局公理。", ["layer", "知识类别"]],
-  activity: ["运行日志", "", ["kind", "事件类型"]],
+  activity: ["系统状态", "", ["kind", "事件类型"]],
 };
 const value = (r, k) => (k === "area" ? r.classification?.area : r[k]);
 const attr = (v) => `value="${esc(v)}"`;
@@ -503,7 +615,7 @@ function contains(row, q) {
 function subtitle(k, r) {
   switch (k) {
     case "theorems":
-      return [text(r.origin), text(r.module), "Lean 已核验"];
+      return [text(r.origin), text(r.module), "Lean 已核验", ...(theoremTitle(r.lean_name) !== r.lean_name ? [esc(r.lean_name)] : [])];
     case "candidates":
       return [text(r.result_kind), text(r.ir?.source_record?.source || r.id)];
     case "authority":
@@ -528,7 +640,7 @@ function recordRow(k, r) {
     papers: r.abstract,
     theorems: r.statement,
     authority: r.normalized?.sentence || r.normalized?.definition || r.normalized?.summation,
-    candidates: r.statement,
+    candidates: r.result_kind==="illustrative_formalization" ? capsule[r.ir?.source_record?.source]?.[0] || r.statement : r.statement,
     claims: r.measurement,
     axioms: r.statement,
   }[k];
@@ -538,6 +650,46 @@ function recordRow(k, r) {
     ${description && description !== title(k, r) ? `<p>${esc(description)}</p>` : ""}
     ${k === "candidates" ? status(r) : ""}</a>`;
 }
+function graphExtras(rows, params, chosen) {
+  const mode = params.get("mode") || "network";
+  const focus = chosen || rows.find(r => r.type === "benchmark") || rows[0];
+  const nav = ["network","list","tree","gaps"].map((m,i) => {
+    const query = new URLSearchParams(params);
+    query.set("mode", m);
+    return `<a href="${esc(href("graph",query))}" ${mode===m?'aria-current="page"':""}>${["网络","列表","证明树","待解问题"][i]}</a>`;
+  }).join("");
+  const head = `<div class="switch graph-switch">${nav}</div>`;
+  const nodes = new Map(db.graph.nodes.map(n=>[n.id,n]));
+  const jump = (n, m=mode) => `<a class="ref" href="${esc(href("graph",{mode:m,node:n.id}))}">${esc(recordLabel(n))}</a>`;
+  if (mode==="list") return [head + rows.map(n=>`<div class="tally">${text(n.type)} · ${jump(n,"network")}</div>`).join(""),true];
+  if (mode==="gaps") {
+    const r = db.research;
+    if (!r) return [head+"当前数据源没有情境审计。",true];
+    const axes={cell_state:"细胞状态",tissue:"组织",cell_type:"细胞类型",disease:"疾病",dose:"剂量",time_window:"时间",species:"物种",experimental_model:"模型"};
+    const join = keys => keys?.map(k=>axes[k]||k).join("、");
+    return [head + `<section class="selection"><h2>情境不足 · ${r.blocked.length} 条</h2>
+      <p>仅筛选方向与关系一致的实验记录。同名实体用于检索，跨模型的路径需额外论证。</p>
+      ${r.blocked.map(b=>`<div class="readout">${b.ids.map(k=>link("claims",k)).join(" ")}
+        <p>${esc([b.mismatch?.length?"不一致 · "+join(b.mismatch):"", b.missing?.length?"待补 · "+join(b.missing):""].filter(Boolean).join("。") || "需复核来源独立性和终点语义")}</p></div>`).join("")}
+      <h2>跨情境差异</h2><p>${link("claims","CLM-0001","人肿瘤细胞中的 WAF1 诱导")} 与 ${link("claims","CLM-0015","小鼠胚胎鼻上皮中的表达")} 涉及不同物种和比较条件，不能直接判为相互反驳。</p>
+      <h2>可比冲突 · ${r.conflicts.length} 组</h2>
+      ${r.conflicts.map(([a,b,v])=>link("claims",a)+text(v)+link("claims",b)).join("")||"<p>现有快照中没有满足同一干预、对照、终点和完整情境条件的相反记录。证据一致性仍待核实。</p>"}</section>`, true];
+  }
+  const outgoing = n => db.graph.edges.filter(e=>e.source===n.id);
+  if (mode==="tree") {
+    function tree(n, seen=new Set()) {
+      const deps = seen.has(n.id) ? [] : outgoing(n).filter(e=>!["mentions","conflict","null_difference","different_context"].includes(e.relation));
+      return `<li>${nodeLink(n,recordLabel(n))}${deps.length ? "<ul>"+deps.map(e=>`<li><small>${text(e.relation)}</small><ul>${tree(nodes.get(e.target),new Set([...seen,n.id]))}</ul></li>`).join("")+"</ul>" : ""}</li>`;
+    }
+    const roots = chosen ? [chosen] : rows.filter(n=>["candidate","benchmark"].includes(n.type)||outgoing(n).some(e=>e.relation==="depends_on"));
+    return [head+`<section class="selection"><h2>证明与证据依赖</h2><p>数学引用与经验前提分开列出。回测中的单步模板未覆盖情境转移。</p><ul class="proof-tree">${(roots.length?roots:rows).map(n=>tree(n)).join("")}</ul></section>`,true];
+  }
+  const neighbours = db.graph.edges.filter(e=>[e.source,e.target].includes(focus.id));
+  return [head+`<section class="neighbour"><p class="note">点击关联节点继续探索。实体名称相同仅表示提及，未推定调控或支持。</p>
+    <div class="hub"><strong>${esc(recordLabel(focus))}</strong> ${nodeLink(focus,"打开记录")}</div>
+    <div class="spokes">${neighbours.map(e=>`<div><small>${focus.id===e.source?"→":"←"} ${text(e.relation)}</small><br>${jump(nodes.get(focus.id===e.source?e.target:e.source))}</div>`).join("")||"未记录直接连接"}</div></section>`,false];
+}
+
 function graph(rows, params) {
   const selection = params.get("node");
   const connected = new Set(rows.map((r) => r.id));
@@ -549,10 +701,12 @@ function graph(rows, params) {
     );
   });
   const chosen = db.graph.nodes.find((n) => selection === n.id);
+  const [extras,only] = graphExtras(rows,params,chosen);
+  if (only) return extras;
   const related = chosen
     ? db.graph.edges.filter((e) => e.source === selection || e.target === selection)
     : [];
-  return `${
+  return extras + `${
     chosen
       ? `<section class="selection"><div class="row"><h2>${esc(recordLabel(chosen))}</h2>${nodeLink(chosen, "打开记录")}</div>
     <p>${esc(chosen.label)}</p>${related
@@ -638,7 +792,9 @@ function collection(k, params) {
     ? `<div class="switch"><a href="#/evidence" ${k === "papers" ? 'aria-current="page"' : ""}>文献 ${s.papers} / ${s.papersTotal}</a><a href="#/evidence?tab=claims" ${k === "claims" ? 'aria-current="page"' : ""}>观察 ${s.claims}</a></div>`
     : `<b>${summary[k]?.() || ""}</b>`;
   return `<header class="intro"><div class="row"><h1>${definitions[k][0]}</h1>${info}</div>${definitions[k][1] ? `<p>${definitions[k][1]}</p>` : ""}</header>
-    ${k === "activity" ? runtime() : ""}
+    ${k === "activity" ? serviceBox("status")+runtime() : ""}
+    ${k === "papers" ? serviceBox("papers") : ""}
+    ${k === "candidates" ? study() : ""}
     ${k === "papers" ? exportNote() : ""}
 
 
@@ -705,7 +861,7 @@ function recordInfo(k, r) {
     const review = r.structured_review;
     const refs = r.ir?.source_record;
     const dependencies = (r.theorem_links || []).filter((t) => t.lean_name !== r.lean_theorem);
-    return `${status(r)}<p>${esc(r.statement)}</p>
+    return `${status(r)}<p>${esc(r.statement)}</p>${assessment(r)}
       ${block("记录与出处", citations(r) + (refs ? facts({ 数据库: refs.source, 记录版本: refs.source_version, 原始表述: r.ir.source_quote, 许可: refs.license_name }) : ""))}
       ${block("模型假设", bullets(r.assumptions))}
       ${block("边界与反例", esc(r.failure_condition) + code(r.countermodel, "查看反例") + bullets(r.notes))}
@@ -820,7 +976,7 @@ async function draw() {
     const r = params.has("id") && collections.includes(k);
     const record = r && find(k, params.get("id"));
     document.title = (record ? title(k, record) : labels[k]) + " · BioLib";
-    view.innerHTML = k === "overview" ? overview() : r ? detail(k, record) : collection(k, params);
+    view.innerHTML = k === "overview" ? overview() : k==="candidates" && params.get("study")==="geo" && db.research?.model ? study(true) : r ? detail(k, record) : collection(k, params);
     if (k === "overview" && params.has("example")) {
       view.querySelector(".switch [aria-current]")?.focus({ preventScroll: true });
     } else {

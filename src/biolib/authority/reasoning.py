@@ -191,7 +191,7 @@ def formalize_authority_candidates(store: KnowledgeStore, runner: Optional[LeanR
             continue
         verified += 1
         rec = next((r for r in records if r["id"] == model.record_id), {}) or {}
-        srcmeta = {k: rec.get(k) for k in ("source", "source_record_id", "source_version", "evidence_type", "license_name", "license_url", "source_url", "original_literature")}
+        srcmeta = {k: rec.get(k) for k in ("source", "source_record_id", "source_version", "payload_hash", "evidence_type", "license_name", "license_url", "source_url", "original_literature")}
         candidate = {
             "pattern_id": "authority_" + model.domain + "_model_consequence", "result_kind": "illustrative_formalization", "statement": model.statement,
             "formal_statement": model.formal_statement, "proof_status": "Conditional", "empirical_status": "Untested", "proof_source": model.source,

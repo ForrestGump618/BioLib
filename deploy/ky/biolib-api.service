@@ -1,0 +1,22 @@
+[Unit]
+Description=BioLib read-only public API (localhost only)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/BioLib-state/upstream
+Environment=PATH=%h/.elan/bin:%h/BioLib-state/upstream/.venv-server/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONPATH=%h/BioLib-state/upstream/src
+Environment=PYTHONIOENCODING=utf-8
+ExecStart=%h/BioLib-state/upstream/.venv-server/bin/python -m biolib.cli api --db %h/BioLib-state/biolib.sqlite3 --host 127.0.0.1 --port 18787
+Restart=always
+RestartSec=5
+TimeoutStopSec=20
+NoNewPrivileges=true
+UMask=0077
+Environment=BIOLIB_REQUIRE_BUILD=1
+Environment=LEAN_NUM_THREADS=4
+
+[Install]
+WantedBy=default.target

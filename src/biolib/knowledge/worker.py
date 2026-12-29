@@ -180,17 +180,21 @@ class KnowledgeWorker:
 
     def _load_discovery_store(self) -> EvidenceStore:
         curated = EvidenceStore.from_dir(self.config.evidence_dir)
-        claims = list(curated.claims)
-        seen = {claim.claim_id for claim in claims}
-        for claim in self.store.load_claims():
-            if claim.claim_id not in seen:
-                claims.append(claim)
-                seen.add(claim.claim_id)
-        return EvidenceStore(claims, curated.bridges)
+        # bootstrap has imported the curated claims. Re-reading them here would
+        # silently restore withdrawn evidence on the very next cycle.
+        claims = self.store.load_claims()
+        active = {c.claim_id for c in claims}
+        return EvidenceStore(claims, [b for b in curated.bridges if set(b.supporting_claims) <= active])
 
     def _handle_theory(self, payload: dict[str, Any]) -> dict[str, Any]:
+        if os.getenv("BIOLIB_REQUIRE_BUILD") and not (self.config.project_dir / ".lake/build/lib/lean/BioLib.olean").is_file():
+            raise RuntimeError("Lean library not built yet")
         derived = ensure_derived_theorems(self.store, self.runner)
         store = self._load_discovery_store()
+        from ..evidence.assessment import audit, historical_model
+        rows = [c.model_dump(mode="json") for c in store.claims]
+        self.store.set_meta("evidence_audit", audit(rows))
+        self.store.set_meta("benchmark_model", historical_model(rows))
         candidates = generate_candidates(store)
         engine = DiscoveryEngine(store, runner=self.runner, config=EngineConfig(use_lean=True, use_solver=True))
         results = []
@@ -228,13 +232,36 @@ class KnowledgeWorker:
     def _handle_authority_import(self, payload: dict[str, Any]) -> dict[str, Any]:
         from ..authority.connectors import fetch_gocam, fetch_reactome, fetch_rhea, fetch_signor
 
-        batches = [
-            fetch_reactome(["R-HSA-70171", "R-HSA-109582", "R-HSA-1640170"]),
-            fetch_signor("P04637"),
-            fetch_gocam(["59cc772c00000000"]),
-            fetch_rhea(40),
-        ]
-        results = [self.store.save_authority_batch(batch) for batch in batches]
+        sources = {
+            "reactome": lambda: fetch_reactome(["R-HSA-70171", "R-HSA-109582", "R-HSA-1640170"]),
+            "signor": lambda: fetch_signor("P04637"),
+            "go_cam": lambda: fetch_gocam(["59cc772c00000000"]),
+            "rhea": lambda: fetch_rhea(40),
+        }
+        results, errors = [], []
+        for name, fetch in sources.items():
+            try:
+                batch = fetch()
+                if not batch.records or batch.version == "unknown":
+                    raise ValueError("empty or unversioned import")
+                results.append(self.store.save_authority_batch(batch))
+                status = "ok"
+            except Exception as exc:
+                status = "error"
+                if name == "rhea":
+                    from ..authority.connectors import check_rhea_parents
+                    try:
+                        checked = check_rhea_parents(self.store.list_authority_records(source="rhea", limit=100))
+                        status = "partial"
+                        self.store.log_event("authority.partial", f"Rhea: {checked} master equations match, archive unavailable", {"source": name, "records": checked})
+                    except Exception as fallback_error:
+                        self.store.log_event("authority.error", f"Rhea REST: {type(fallback_error).__name__}", {"source": name})
+                if status == "error":
+                    errors.append(name)
+                    self.store.log_event("authority.error", f"{name}: {type(exc).__name__}", {"source": name})
+            self.store.set_meta("health_" + name, {"status": status, "at": utc_now(), "checked": checked if status == "partial" else None})
+        if errors:
+            raise RuntimeError("Failed source(s): " + ", ".join(errors))
         self.store.set_meta("last_authority_import", utc_now())
         self.store.log_event("authority.refreshed", "authoritative source versions checked/imported", {"imports": results})
         return {"imports": results}
@@ -260,6 +287,22 @@ class KnowledgeWorker:
             return None
         self._current_job = int(job["id"])
         self.store.heartbeat(self.worker_id, status=f"running:{job['kind']}", pid=os.getpid(), host=socket.gethostname(), started_at=self.started_at, info={"current_job": job["id"]})
+        finished = threading.Event()
+
+        def renew():
+            while not finished.wait(min(15, max(1, self.config.lease_seconds // 3))):
+                now = _as_utc(self.now_fn())
+                with self.store.transaction(immediate=True) as conn:
+                    if not conn.execute(
+                        "UPDATE jobs SET lease_until=? WHERE id=? AND worker_id=? AND state='running'",
+                        (_iso(now + timedelta(seconds=self.config.lease_seconds)), job["id"], self.worker_id),
+                    ).rowcount:
+                        return
+                self.store.heartbeat(self.worker_id, status=f"running:{job['kind']}", pid=os.getpid(),
+                                     host=socket.gethostname(), started_at=self.started_at)
+
+        pulse = threading.Thread(target=renew, daemon=True)
+        pulse.start()
         try:
             result = self._dispatch(job)
             self.store.complete_job(int(job["id"]), result)
@@ -269,6 +312,8 @@ class KnowledgeWorker:
             self.store.log_event("job.failed", f"job {job['id']} ({job['kind']}) failed; retry state recorded", {"job_id": job["id"], "kind": job["kind"], "error": str(exc)[:300]})
             return {"job_id": job["id"], "kind": job["kind"], "ok": False, "error": str(exc)}
         finally:
+            finished.set()
+            pulse.join()
             self._current_job = None
 
     def run_until_idle(self, *, max_jobs: int = 100, now: Optional[datetime] = None) -> list[dict[str, Any]]:

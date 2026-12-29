@@ -4,9 +4,11 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
 SITE = ROOT / "web"
 PARTS = ("candidates", "theorems", "claims", "papers", "authority", "activity", "axioms")
 BATCHES = {"pathway_batch", "reaction_slice", "causal_subset"}
@@ -76,6 +78,8 @@ def build(out: Path, site: Path = SITE) -> None:
 
     index = {key: data[key] for key in ("snapshot_format", "fetched_at", "graph")}
     # 首页和证据链只携带公开审阅状态、来源、假设和结论。证明源码随详情一起加载。
+    from research_index import enrich
+    enrich(index, data, ROOT)
     index["overview"] = {key: data["overview"].get(key) for key in (
         "generated_at", "status", "knowledge_layers", "worker", "crawl", "jobs"
     )}

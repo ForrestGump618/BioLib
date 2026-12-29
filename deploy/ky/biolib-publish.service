@@ -1,0 +1,10 @@
+[Unit]
+Description=BioLib public metadata feed
+After=biolib-worker.service network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash %h/BioLib-state/upstream/deploy/ky/publish.sh
+NoNewPrivileges=true
+TimeoutStartSec=120
+UMask=0077

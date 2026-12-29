@@ -50,7 +50,7 @@ BioLib is a runnable open-source research system, not a design-document mock-up.
 - Three real cross-theorem compositions are generated and checked (mediation decomposition from three existing theorems; fixed-point uniqueness identification from two; blocked-arm residual plus share equals total from two). They are kernel-verified mathematical consequences, not empirical claims. See [docs/DERIVED_THEOREMS.md](docs/DERIVED_THEOREMS.md).
 - Theory candidates are generated from evidence patterns, scored on the eight recorded dimensions, persisted by content hash, linked to evidence and theorem dependencies, and reused on later ticks. Repeat runs do not duplicate papers, claims, candidates, or knowledge rows.
 - Candidates are **private by default**. A separate `biolib review --public` action records the reviewer note, publishes selected candidates, and adds them to the biological-prediction layer. The public API never exposes unreviewed workspace rows.
-- Production worker/API units run under a user-level systemd manager on the `ub` host. The API is read-only; there is no endpoint for arbitrary code, proof scripts, user queries, or file access.
+- The worker and API run under a user-level systemd manager. The API is read-only; there is no endpoint for arbitrary code, proof scripts, user queries, or file access.
 
 ### 6. BioExplorer and the research network
 
@@ -90,6 +90,8 @@ biolib benchmark --project . --out docs/benchmarks/v0.1.0.json
 Remote proof checking uses `--host HOST --remote-project ~/BioLib`; the probe is sent over SSH and only standard-axiom accepted results count.
 
 ### Persistent service
+
+See the [continuous service runbook](deploy/ky/README.md) for the current worker, local API, isolated public-feed branch, and reproducible [GSE211244 benchmark](docs/geo_replay.json). The public site keeps the reviewed archive separate from worker statistics and recent paper metadata.
 
 Defaults use an external workspace database, never the public evidence tree:
 

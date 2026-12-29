@@ -150,6 +150,8 @@ class EvidenceStore:
         for bridge in self._bridges.values():
             if bridge.review_status is not ReviewStatus.reviewed:
                 continue
+            if not set(bridge.supporting_claims) <= self._claims.keys():
+                continue
             if self._bridge_covers(bridge, a, b):
                 out.append(bridge)
         return out
@@ -162,6 +164,8 @@ class EvidenceStore:
         and the refusal names the field that blocks it.
         """
 
+        if a.dose != b.dose:
+            return Combination(allowed=False, reason="dose mismatch or missing comparator dose")
         unresolved = unresolved_context_fields(a.context(), b.context())
         if unresolved:
             return Combination(

@@ -10,6 +10,7 @@ local-evidence/
 
 # Python environments and generated files.
 .venv/
+.venv-server/
 venv/
 __pycache__/
 *.py[cod]

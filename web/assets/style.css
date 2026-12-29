@@ -1014,3 +1014,18 @@ main > *,
     scroll-behavior: auto !important;
   }
 }
+
+.spot,.neighbour{border-block:1px solid var(--line);padding:24px 0;margin:22px 0}
+.spot h3,.spot p,.readout p,.neighbour p,.feed-papers p{margin:8px 0}
+.spot a,.graph-switch a[aria-current],.sources b,.hub strong{color:var(--data)}
+.readout{border-top:1px solid var(--line);padding:16px 0}
+.graph-switch,.feed-papers{margin-block:16px}
+.sources,.spokes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;margin-top:16px}
+.sources div,.spokes div,.hub{background:var(--surface);padding:14px;font-size:.9rem}
+.hub{border-left:4px solid var(--signal);font-size:1.08rem}
+.spokes div{border-top:2px solid var(--data)}
+.proof-tree,.proof-tree ul{list-style:none;padding-left:12px;border-left:1px solid var(--line);margin:4px 0}
+.proof-tree>li{padding-block:10px}
+[data-service="brief"]{color:var(--data);font-size:.85rem}
+[data-service="warning"]{color:var(--action)}
+.feed-papers{max-height:420px;overflow:auto}

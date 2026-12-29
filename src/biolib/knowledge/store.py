@@ -1153,6 +1153,8 @@ class KnowledgeStore:
         now = now or utc_now()
         content_hash = _canonical_hash(
             {
+                **({"authority_revision": (candidate.get("ir") or {}).get("source_record")}
+                   if (candidate.get("ir") or {}).get("source_record") else {}),
                 "pattern_id": candidate["pattern_id"],
                 "statement": candidate["statement"],
                 "formal_statement": candidate.get("formal_statement"),
@@ -1503,7 +1505,7 @@ class KnowledgeStore:
                     reason="authoritative record payload or release changed",
                     conn=conn,
                 )
-            status = "unchanged" if previous is not None and previous["checksum"] == checksum and previous["version"] == batch.version and previous["status"] == "completed" else "completed"
+            status = "unchanged" if previous is not None and previous["checksum"] == checksum and previous["version"] == batch.version and previous["status"] in ("completed", "unchanged") else "completed"
             cur = conn.execute(
                 "INSERT INTO source_imports(source, version, started_at, finished_at, status, source_urls_json, checksum, record_count, created_count, updated_count, unchanged_count, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (batch.source, batch.version, started, utc_now(), status, _dumps(list(batch.source_urls)), checksum, len(records), created, updated, unchanged, getattr(batch, "notes", "")),

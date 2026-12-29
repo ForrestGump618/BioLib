@@ -151,11 +151,14 @@ def fetch_signor(identifier: str = "P04637", transport: Optional[Transport] = No
     response = transport.get(url, {}, {})
     if response.status != 200:
         raise RuntimeError(f"SIGNOR returned HTTP {response.status}")
-    records = parse_signor_tsv(response.text)
+    records = sorted(parse_signor_tsv(response.text, "pending"), key=lambda r: r["id"])
+    for row in records:
+        row["source_version"] = "content-" + row["payload_hash"][:16]
+    version = "content-" + _hash([(r["id"],r["payload_hash"]) for r in records])[:16]
     notes = f"Human causal interactions returned by official getData for UniProt {identifier}; original effect vocabulary retained."
     if len(records) > 1:
-        records.append(_record("signor", "subset-" + identifier, SIGNOR_RELEASE, "causal_subset", f"SIGNOR human causal neighbours of {identifier}", {"identifier": identifier}, {"identifier": identifier, "record_count": len(records)}, [], "Homo sapiens", "database_curated_causal_selection", SIGNOR_LICENSE[0], SIGNOR_LICENSE[1], url))
-    return AuthorityBatch("signor", SIGNOR_RELEASE, [url], *SIGNOR_LICENSE, records=records, notes=notes)
+        records.append(_record("signor", "subset-" + identifier, version, "causal_subset", f"SIGNOR human causal neighbours of {identifier}", {"identifier": identifier}, {"identifier": identifier, "record_count": len(records)}, [], "Homo sapiens", "database_curated_causal_selection", SIGNOR_LICENSE[0], SIGNOR_LICENSE[1], url))
+    return AuthorityBatch("signor", version, [url], *SIGNOR_LICENSE, records=records, notes=notes)
 
 
 def _evidence_refs(obj: Any) -> list[str]:
@@ -220,10 +223,12 @@ def fetch_gocam(model_ids: list[str], transport: Optional[Transport] = None) -> 
         response = transport.get(url, {}, {})
         if response.status != 200:
             raise RuntimeError(f"GO-CAM {model_id} returned HTTP {response.status}")
-        records.append(parse_gocam(json.loads(response.text), GOCAM_VERSION))
+        payload = json.loads(response.text)
+        records.append(parse_gocam(payload, "content-" + _hash(payload)[:16]))
+    version = "content-" + _hash([r["payload_hash"] for r in records])[:16] if len(records) > 1 else records[0]["source_version"]
     if len(records) > 1:
-        records.append(_record("go_cam", "subset-" + "-".join(m.removeprefix("gomodel:") for m in model_ids), GOCAM_VERSION, "causal_model_subset", "GO-CAM curated model selection", {"model_ids": model_ids}, {"model_ids": model_ids, "record_count": len(records)}, [], None, "database_curated_gocam_selection", GOCAM_LICENSE[0], GOCAM_LICENSE[1], urls[0]))
-    return AuthorityBatch("go_cam", GOCAM_VERSION, urls, *GOCAM_LICENSE, records=records, notes="GO API model serialization; retrieve date is the version stamp.")
+        records.append(_record("go_cam", "subset-" + "-".join(m.removeprefix("gomodel:") for m in model_ids), version, "causal_model_subset", "GO-CAM curated model selection", {"model_ids": model_ids}, {"model_ids": model_ids, "record_count": len(records)}, [], None, "database_curated_gocam_selection", GOCAM_LICENSE[0], GOCAM_LICENSE[1], urls[0]))
+    return AuthorityBatch("go_cam", version, urls, *GOCAM_LICENSE, records=records, notes="GO API model serialization; version is a content fingerprint.")
 
 
 def parse_rhea_text(text: str, version: str = "143") -> list[dict[str, Any]]:
@@ -246,7 +251,7 @@ def parse_rhea_text(text: str, version: str = "143") -> list[dict[str, Any]]:
                 sides = re.split(r"\s*(?:<=>|=>|=)\s*", equation)
                 reactants = parse_side(sides[0]) if sides else []
                 products = parse_side(sides[1]) if len(sides) > 1 else []
-                normalized = {"rhea_id": "RHEA:" + rid, "definition": definition, "equation": equation, "reactants": reactants, "products": products, "ec": enzyme, "direction": "bidirectional" if "<=>" in definition else "directed"}
+                normalized = {"rhea_id": "RHEA:" + rid, "definition": definition, "equation": equation, "reactants": reactants, "products": products, "ec": enzyme, "direction": "bidirectional" if "<=>" in definition else "directed" if "=>" in definition else "unspecified"}
                 payload = {"entry": entry}
                 records.append(_record("rhea", rid, version, "reaction", definition, payload, normalized, [], None, "database_curated_reaction", RHEA_LICENSE[0], RHEA_LICENSE[1], f"https://www.rhea-db.org/rhea/{rid}"))
             entry = {}
@@ -260,6 +265,33 @@ def _default_bytes(url: str, timeout: float = 45.0) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "BioLib/0.1 authoritative-database-importer"})
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return response.read(64 * 1024 * 1024)
+
+
+def check_rhea_parents(records: list[dict[str, Any]], fetch_bytes=None) -> int:
+    """Compare the archive with master equations, without inferring directional IDs."""
+    import subprocess
+    url = "https://www.rhea-db.org/rhea?query=&columns=rhea-id,equation,chebi-id,ec&format=tsv&limit=40"
+    raw = fetch_bytes(url) if fetch_bytes else subprocess.run(
+        ["curl", "-fsSL", "--max-time", "35", url], capture_output=True, check=True, timeout=40,
+    ).stdout
+    expected = {r["normalized"]["rhea_id"]: r["normalized"] for r in records
+                if r["record_type"] == "reaction" and " = " in r["normalized"]["definition"]}
+    if not expected:
+        raise ValueError("no master reactions")
+    rows = csv.DictReader(io.StringIO(raw.decode("utf-8")), delimiter="\t")
+    found = set()
+    for row in rows:
+        key = row["Reaction identifier"]
+        if key not in expected:
+            continue
+        entry = expected[key]
+        if (entry["definition"] != row["Equation"]
+                or set(re.findall(r"CHEBI:\d+", entry["equation"])) != set(row["ChEBI identifier"].split(";"))):
+            raise ValueError("Rhea master changed: " + key)
+        found.add(key)
+    if found != expected.keys():
+        raise ValueError("incomplete Rhea master coverage")
+    return len(found)
 
 
 def fetch_rhea(limit: int = 40, fetch_bytes=_default_bytes) -> AuthorityBatch:
