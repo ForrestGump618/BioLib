@@ -62,6 +62,16 @@ def verify(browser, base: str, width: int, local: bool):
     page.locator(".more").click()
     expect(page.locator(".record")).to_have_count(24)
     page.locator('#tabs [href="#/evidence"]').click()
+    published = json.loads((ROOT / "web/data/snapshot.json").read_text(encoding="utf8"))["papers"]
+    if published.get("public_exports"):
+        expect(page.locator(".switch a").first).to_contain_text(f"{published['total']} / {published['total']}")
+        page.locator("#filters input").fill(published["items"][-1]["pmid"])
+        expect(page.locator(".record")).to_have_count(1)
+        page.locator(".record").first.click()
+        expect(page.locator(".detail .note")).to_contain_text("公开导出来源")
+        expect(page.locator(".detail .note a")).to_have_attribute(
+            "href", "https://github.com/ForrestGump618/BioLib/blob/" + published["public_exports"][-1]["commit"] + "/web/data/snapshot.json")
+        page.locator('#tabs [href="#/evidence"]').click()
     page.locator(".switch a").last.click()
     expect(page.locator(".record").first).to_contain_text("待全文核验")
     if local and width > 1000:

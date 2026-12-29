@@ -630,6 +630,27 @@ function results(k, params) {
       : "")
   );
 }
+// 旧快照只携带最近 50 条文献。复原记录展示实际来源、导出时间与历史提交。
+function exportNote(row) {
+  const exports = db.papers?.public_exports;
+  if (!Array.isArray(exports)) return "";
+  const subset = row ? exports.filter((part) => part.ids.includes(row.id)) : exports;
+  const links = subset.map((part) => {
+    const rev = part.commit;
+    return /^[a-f0-9]{40}$/.test(rev)
+      ? external(
+          "https://github.com/ForrestGump618/BioLib/blob/" + rev + "/web/data/snapshot.json",
+          date(part.captured_at) + " · " + (row ? "v" + row.version : part.ids.length + " 篇"),
+        )
+      : "";
+  });
+  return row
+    ? `<p class="note">公开导出来源 ${links.join(" ")}</p>`
+    : `<details><summary>文献数据来自同一项目的 ${exports.length} 次公开导出</summary>
+    <p class="note">最近一次导出只列出 ${exports[0].ids.length} 篇，余下 ${db.sizes.papers - exports[0].ids.length} 篇取自较早的公开记录。每篇保留可追溯的最新版本，已核对 PMID、DOI 与内容摘要值。</p>
+    ${links.join(" ")}</details>`;
+}
+
 function collection(k, params) {
   const s = db.sizes;
   const summary = {
@@ -646,6 +667,7 @@ function collection(k, params) {
     : `<b>${summary[k]?.() || ""}</b>`;
   return `<header class="intro"><div class="row"><h1>${definitions[k][0]}</h1>${info}</div><p>${definitions[k][1]}</p></header>
     ${k === "activity" ? runtime() : ""}
+    ${k === "papers" ? exportNote() : ""}
 
 
     ${k === "papers" && s.papers < s.papersTotal ? `<p class="note">来源共 ${s.papersTotal} 篇，本次载入 ${s.papers} 篇。搜索范围限于已载入的记录。</p>` : ""}
@@ -764,7 +786,7 @@ function recordInfo(k, r) {
     const refs = list(other).filter(
       (p) => (r.pmid && p.pmid === r.pmid) || (r.doi && norm(p.doi) === norm(r.doi)),
     );
-    return `${paperLinks(r)}${block("同一文献的关联记录", refs.map((p) => link(other, id(p), title(other, p))).join(" "))}
+    return `${paperLinks(r)}${k === "papers" ? exportNote(r) : ""}${block("同一文献的关联记录", refs.map((p) => link(other, id(p), title(other, p))).join(" "))}
       ${
         k === "papers"
           ? facts({

@@ -111,3 +111,20 @@ def test_snapshot_export_fetches_pages_atomically(tmp_path, monkeypatch):
     data["papers"]["total"] += 1
     assert cmd_snapshot(options) == 2
     assert out.read_bytes() == body
+
+
+def test_reconciled_papers_have_unique_identifiers_and_provenance():
+    from restore_papers import validate_listing
+
+    data = snapshot()
+    papers = data["papers"]
+    if "public_exports" not in papers:
+        assert len(papers["items"]) == papers["total"]
+        return
+    versions = data["overview"]["counts"]["paper_versions"]
+    validate_listing(papers, versions)
+    recorded_ids = [key for source in papers["public_exports"] for key in source["ids"]]
+    assert recorded_ids == [row["id"] for row in papers["items"]]
+    papers["items"][-1]["title"] = "modified"
+    with pytest.raises(ValueError, match="invalid paper hash"):
+        validate_listing(papers, versions)
