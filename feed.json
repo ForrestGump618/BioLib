@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-29T20:30:10+00:00",
-  "heartbeat": "2026-12-29T20:30:09+00:00",
+  "exported": "2026-12-29T20:45:22+00:00",
+  "heartbeat": "2026-12-29T20:45:20+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 102,
+    "done": 111,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T20:10:06+00:00",
+      "at": "2026-12-29T20:40:08+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "42292437",
+      "title": "Adenovirus mediated gene therapy in cell lines derived from canine oral melanoma.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41811692",
+      "title": "Targeting the Non-Homologous End Joining Pathway Sensitizes MDM2-Amplified Liposarcoma to Doxorubicin by Enhancing p53-Mediated Senescence.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41905458",
+      "title": "SMN deficiency-induced alternative splicing dysregulation in cardiac defects.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41988701",
+      "title": "Natural Modulators of the TP53 Pathway: Potential Herbal and Plant-Derived Agents for Cancer Therapy.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42153635",
+      "title": "Berberine Chloride Induces Apoptosis and Inhibits Adhesion, Migration, and Invasion in MDA-MB-231 and 4T1 Breast Cancer Cells: An Integrative In Vitro and In Silico Study.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42378021",
+      "title": "Hepatitis B virus X protein induces E6-associated protein-mediated proteasomal degradation of p53 phosphorylated at Ser-15.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41702129",
+      "title": "Bioactive treatments against chronic myeloid leukemia from Hypericum lancasteri targeting p53 pathway.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42413200",
+      "title": "Epigenetic control of p53 activity in regulatory T cells maintains their identity to prevent inflammation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "41644649",
       "title": "miR-340 improves the efficiency of p53 gene therapy in metastatic prostate cancer cells through downregulation of MDM2.",
@@ -468,7 +516,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T20:10:11+00:00",
+  "crawl": "2026-12-29T20:40:13+00:00",
   "theory": "2026-12-29T20:10:11+00:00",
   "verified": 101,
   "proof": "2026-12-29T20:10:11+00:00",
