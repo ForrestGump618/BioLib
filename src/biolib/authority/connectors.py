@@ -248,7 +248,7 @@ def parse_rhea_text(text: str, version: str = "143") -> list[dict[str, Any]]:
                 products = parse_side(sides[1]) if len(sides) > 1 else []
                 normalized = {"rhea_id": "RHEA:" + rid, "definition": definition, "equation": equation, "reactants": reactants, "products": products, "ec": enzyme, "direction": "bidirectional" if "<=>" in definition else "directed"}
                 payload = {"entry": entry}
-                records.append(_record("rhea", rid, version, "reaction", definition, payload, normalized, [], None, "database_curated_reaction", RHEA_LICENSE[0], RHEA_LICENSE[1], f"https://rhea-db.org/entry?chebi=RHEA:{rid}"))
+                records.append(_record("rhea", rid, version, "reaction", definition, payload, normalized, [], None, "database_curated_reaction", RHEA_LICENSE[0], RHEA_LICENSE[1], f"https://www.rhea-db.org/rhea/{rid}"))
             entry = {}
         elif line.startswith(("ENTRY", "DEFINITION", "EQUATION", "ENZYME")):
             key = line.split(None, 1)[0]

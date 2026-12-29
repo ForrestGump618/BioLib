@@ -27,7 +27,14 @@ def main() -> int:
     assert snap["overview"]["status"] == "ok"
     assert snap["overview"]["counts"]["papers"] > 0, "real backend snapshot must contain crawled papers"
     assert snap["overview"]["counts"]["theorems_verified"] >= 98
-    assert snap["overview"]["worker"]["alive"] is True or snap["overview"]["jobs"]["running"] == 0
+    assert (snap["overview"]["worker"] or {}).get("alive") is True or snap["overview"]["jobs"]["running"] == 0
+    assert not snap["overview"].get("last_theory_summary")
+    for worker in snap["overview"]["workers"]:
+        assert not ({"host", "pid", "worker_id", "info"} & worker.keys())
+    for item in snap["activity"]["items"]:
+        assert not ({"worker_id", "error", "candidate_ids", "cursor"} & item["data"].keys())
+    assert all(item["proof_status"] == "Undetermined" and item["result_kind"] == "unproved_conjecture"
+               for item in snap["conjectures"]["items"])
     theorems = snap["theorems"]["items"]
     assert len(theorems) >= 98 and all(item["kernel_verified"] for item in theorems)
     assert all(item["origin"] in ("source", "derived") for item in theorems)
@@ -40,11 +47,10 @@ def main() -> int:
         assert set(item["evidence"]) <= (public_evidence | authoritative_evidence), "public candidate references non-public evidence"
         assert item["proof_source"] and "sorryAx" not in item["lean_axioms"]
         assert item.get("result_kind") in ("illustrative_formalization", "conditional_pattern_instance", "unproved_conjecture")
-        if item.get("result_kind") == "illustrative_formalization":
-            assert item.get("review_status") == "reviewed"
-            review = item.get("structured_review") or {}
-            assert review.get("reviewer") and review.get("decision") == "public"
-            assert all(review.get("checks", {}).get(key) is True for key in ("proof_source_checked", "axioms_checked", "evidence_traceable", "scope_and_wording_checked"))
+        review = item.get("structured_review") or {}
+        assert review.get("candidate_id") == item["id"]
+        assert review.get("reviewer") and review.get("decision") == "public"
+        assert all(review.get("checks", {}).get(key) is True for key in ("proof_source_checked", "axioms_checked", "evidence_traceable", "scope_and_wording_checked"))
     authority = snap["authority"]
     summary = authority["summary"]
     assert summary["total"] >= 380

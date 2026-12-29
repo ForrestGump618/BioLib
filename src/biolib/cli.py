@@ -608,15 +608,16 @@ def cmd_review(args: argparse.Namespace) -> int:
 def cmd_snapshot(args: argparse.Namespace) -> int:
     """Fetch a read-only snapshot from a genuinely running API (never fabricate data)."""
 
+    from .public_snapshot import project_snapshot
+
     base = args.api_url.rstrip("/")
     endpoints = {
         "overview": "/api/overview",
         "theorems": "/api/theorems?limit=500",
         "axioms": "/api/axioms",
-        "candidates": "/api/candidates?limit=200",
-        "conjectures": "/api/conjectures?limit=200",
-        "papers": "/api/papers?limit=50",
-        "claims": "/api/claims?limit=200",
+        "candidates": "/api/candidates?limit=500",
+        "papers": "/api/papers?limit=200",
+        "claims": "/api/claims?limit=300",
         "graph": "/api/graph",
         "activity": "/api/activity?limit=80",
         "authority": "/api/authority?limit=500",
@@ -625,13 +626,32 @@ def cmd_snapshot(args: argparse.Namespace) -> int:
     for key, endpoint in endpoints.items():
         try:
             with urllib.request.urlopen(base + endpoint, timeout=20) as response:
-                snapshot[key] = json.loads(response.read().decode("utf-8"))
+                page = json.loads(response.read().decode("utf-8"))
+            if key in ("papers", "authority", "theorems"):
+                total = {"papers": page.get("total"), "authority": page.get("summary", {}).get("total"),
+                         "theorems": page.get("verified_total")}[key]
+                rows = page["items"]
+                while len(rows) < total:
+                    with urllib.request.urlopen(base + endpoint + f"&offset={len(rows)}", timeout=20) as response:
+                        more = json.loads(response.read().decode("utf-8"))["items"]
+                    if not more:
+                        raise ValueError(f"{key} changed during capture, retry")
+                    rows.extend(more)
+                id_key = "lean_name" if key == "theorems" else "id"
+                if len(rows) != total or len({item[id_key] for item in rows}) != total:
+                    raise ValueError(f"{key} changed during capture, retry")
+                if key == "theorems":
+                    page["returned"] = len(rows)
+            snapshot[key] = page
         except Exception as exc:
             print(f"error: failed to fetch {endpoint}: {exc}", file=sys.stderr)
             return 2
     snapshot["fetched_at"] = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(timespec="seconds")
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    ready = project_snapshot(snapshot)
+    temporary = args.out.with_suffix(args.out.suffix + ".tmp")
+    temporary.write_text(json.dumps(ready, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary.replace(args.out)
     print(f"wrote {args.out} from live API {base}")
     return 0
 

@@ -19,7 +19,7 @@ from fastapi.responses import JSONResponse
 from .. import __version__
 from ..axioms import AXIOM_LAYER_ORDER
 from ..knowledge.store import KnowledgeStore
-from ..knowledge.formalize import DERIVED_THEOREMS
+from ..public_snapshot import is_conjecture, public_event, public_overview
 
 
 def _now() -> datetime:
@@ -85,25 +85,22 @@ def create_app(
             age = _age_seconds(worker["last_seen"], now)
             alive = worker["status"] != "stopped" and age is not None and age <= stale_after_seconds
             workers.append({**worker, "age_seconds": round(age or 0, 1), "alive": alive})
-        worker = workers[0] if workers else None
-        return {
-            "service": "BioLib Phase II",
+        return public_overview({
+            "service": "BioLib",
             "version": __version__,
             "generated_at": now.isoformat(timespec="seconds"),
             "status": "ok",
             "counts": counts,
             "jobs": store.job_counts(),
-            "worker": worker,
             "workers": workers,
             "knowledge_layers": store.count_knowledge_layers(),
             "authority": store.authority_counts(),
             "crawl": store.crawl_states(),
             "last_event": (store.recent_events(limit=1) or [None])[0],
             "last_theory_tick": store.get_meta("last_theory_tick"),
-            "last_theory_summary": store.get_meta("last_theory_summary"),
             "disclaimer": "Kernel verification concerns formal statements under encoded assumptions, not empirical validation of a biological model.",
             "api_mode": "read-only; no arbitrary proof execution; candidates are private until reviewed",
-        }
+        })
 
     @app.get("/api/health")
     def health() -> dict[str, Any]:
@@ -120,7 +117,7 @@ def create_app(
         for row in rows:
             # The UI can expand the abstract; we also keep the record size bounded.
             row["abstract"] = row.get("abstract") or ""
-        return {"total": store.counts()["papers"], "items": rows}
+        return {"total": store.public_paper_count(), "items": rows}
 
     @app.get("/api/papers/{paper_id}")
     def paper(paper_id: int) -> dict[str, Any]:
@@ -174,7 +171,7 @@ def create_app(
     @app.get("/api/conjectures")
     def conjectures(limit: int = Query(100, ge=1, le=500)) -> dict[str, Any]:
         items = store.list_candidates(public_only=True, limit=limit)
-        open_items = [item for item in items if item["proof_status"] in ("Undetermined", "Conditional", "Counterexample", "Inconsistent")]
+        open_items = [item for item in items if is_conjecture(item)]
         return {"items": open_items, "count": len(open_items)}
 
     @app.get("/api/graph")
@@ -197,8 +194,9 @@ def create_app(
             if item is None:
                 return
             node_id = "theorem:" + name
-            if node_id not in nodes:
-                nodes[node_id] = {"id": node_id, "type": "theorem", "label": item["statement"] or name, "lean_name": name, "origin": item["origin"], "verified": item["kernel_verified"]}
+            if node_id in nodes:
+                return
+            nodes[node_id] = {"id": node_id, "type": "theorem", "label": item["statement"] or name, "lean_name": name, "origin": item["origin"], "verified": item["kernel_verified"]}
             for dependency in item.get("dependencies") or []:
                 if dependency in theorems:
                     add_theorem(dependency)
@@ -228,7 +226,7 @@ def create_app(
 
     @app.get("/api/activity")
     def activity(limit: int = Query(40, ge=1, le=200)) -> dict[str, Any]:
-        return {"items": store.recent_events(limit=limit, public_only=True)}
+        return {"items": [public_event(item) for item in store.recent_events(limit=limit, public_only=True)]}
 
     @app.get("/api/authority")
     def authority(

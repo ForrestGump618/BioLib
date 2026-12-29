@@ -20,7 +20,7 @@ BioLib 是可运行、可测试、可复现的开源项目，不是概念代码�
 - **BioModelIR**：实体、上下文、状态、观察、反应、干预、因果关系、约束、动力学、假设、定理、证据、桥接；支持模型可同时生成 Lean 命题与精确 SMT 问题，不支持的目标显式报错。
 - **Persistent worker**：SQLite WAL 队列与租约恢复；PubMed、Europe PMC、Crossref 增量抓取；不依赖商业 LLM 的保守规则抽取；真实 Lean 验证；定理依赖登记；内容哈希去重；重启恢复；八维排序；结果默认私有，显式审核后才公开。
 - **三个真实跨定理组合**：由 2–3 个现有定理生成的新 Lean 命题已通过内核，仅用标准公理；它们是模型内的数学推论，不是经验发现。
-- **BioExplorer**：七视图玻璃拟态静态站，读取真实运行 API 导出的快照并标注抓取时间；支持显式配置的只读 API，失败时回退快照，不伪装实时推理。导航统一到 Echo 博客、AI4S 雷达、临床证据雷达与 BioLib。
+- **BioExplorer**：八个可分享的视图，按需加载文献、定理和专业记录，读取真实运行 API 导出的快照并标注抓取时间；支持显式配置的只读 API，失败时回退快照，不伪装实时推理。导航统一到 Echo 博客、AI4S 雷达、临床证据雷达与 BioLib。
 
 ## 快速开始
 
@@ -61,6 +61,8 @@ biolib worker --db state/biolib.sqlite3 --project . --evidence evidence --timeou
 biolib api --db state/biolib.sqlite3 --host 127.0.0.1 --port 8787
 biolib snapshot --api-url http://127.0.0.1:8787 --out web/data/snapshot.json
 ```
+
+运行 `python scripts/check_site.py` 和 `python scripts/build_site.py` 检查公开数据、已存档的公理审计、代码版本和证据链，生成 `dist/`。用 `python -m http.server 4321 --directory dist` 本地预览。构建校验使用存档结果，重新核验定理需另跑 Lean。
 
 本项目在 `ub` 上用用户级 systemd 托管 `biolib-api.service` 与 `biolib-worker.service`，安装脚本见 `deploy/install_ub.sh`。API 只监听回环地址，只提供只读 GET；不提供任意代码、证明脚本或文献查询执行入口。公开动态接入仍需另行批准的隧道方案；当前 GitHub Pages 展示真实 API 快照。
 

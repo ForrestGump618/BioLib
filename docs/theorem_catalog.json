@@ -2066,7 +2066,7 @@
       "lean_name": "BioLib.PhaseIII.negative_edge_decreases",
       "module": "BioLib.PhaseIII.Basic",
       "source_file": "BioLib/PhaseIII/Basic.lean",
-      "source_line": 18,
+      "source_line": 19,
       "statement": "For every real weight w<0, bias b and inputs x1<x2, affineResponse w b x2 < affineResponse w b x1.",
       "biological_interpretation": "A monotone negative linear edge reverses the ordering of two input levels within the encoded regime.",
       "assumptions": [
@@ -2085,7 +2085,7 @@
       "lean_name": "BioLib.PhaseIII.positive_edge_increases",
       "module": "BioLib.PhaseIII.Basic",
       "source_file": "BioLib/PhaseIII/Basic.lean",
-      "source_line": 24,
+      "source_line": 25,
       "statement": "For w>0, real bias b and x1<x2, affineResponse w b x1 < affineResponse w b x2.",
       "biological_interpretation": "A monotone positive linear edge preserves input ordering within the affine regime.",
       "assumptions": [
@@ -2104,7 +2104,7 @@
       "lean_name": "BioLib.PhaseIII.two_negative_edges_compose_increasing",
       "module": "BioLib.PhaseIII.Basic",
       "source_file": "BioLib/PhaseIII/Basic.lean",
-      "source_line": 30,
+      "source_line": 31,
       "statement": "If w1<0, w2<0 and x1<x2, then affineResponse w2 b2 (affineResponse w1 b1 x1) < affineResponse w2 b2 (affineResponse w1 b1 x2).",
       "biological_interpretation": "Two negative linear edges compose to an increasing two-step response.",
       "assumptions": [
@@ -2123,7 +2123,7 @@
       "lean_name": "BioLib.PhaseIII.mass_action_positive_two_reactants",
       "module": "BioLib.PhaseIII.Basic",
       "source_file": "BioLib/PhaseIII/Basic.lean",
-      "source_line": 41,
+      "source_line": 42,
       "statement": "For k>0 and c1>0, c2>0, massActionFlux k (c1*c2) is positive.",
       "biological_interpretation": "A two-reactant mass-action forward flux is positive when kinetic constant and both reactant pools are positive.",
       "assumptions": [
@@ -2142,7 +2142,7 @@
       "lean_name": "BioLib.PhaseIII.steadyState_monotone_in_drive",
       "module": "BioLib.PhaseIII.Basic",
       "source_file": "BioLib/PhaseIII/Basic.lean",
-      "source_line": 48,
+      "source_line": 49,
       "statement": "For a<1 and b1<=b2, steadyState a b1 <= steadyState a b2.",
       "biological_interpretation": "For scalar affine feedback with gain below one, raising the constant drive cannot lower the steady state.",
       "assumptions": [

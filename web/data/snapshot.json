@@ -31,140 +31,6 @@
       "done": 116,
       "failed": 2
     },
-    "worker": {
-      "worker_id": "ubuntu-System-Product-Name-3531811",
-      "started_at": "2026-12-18T09:43:16+00:00",
-      "last_seen": "2026-12-18T10:08:42+00:00",
-      "status": "idle",
-      "pid": 3531811,
-      "host": "ubuntu-System-Product-Name",
-      "info": {
-        "jobs": {
-          "done": 116,
-          "failed": 2,
-          "pending": 0,
-          "running": 0
-        },
-        "stop_signal": null,
-        "summary": {
-          "authoritative_records": 380,
-          "axioms": 41,
-          "candidates": 25,
-          "claims": 24,
-          "events": 181,
-          "jobs": 118,
-          "paper_versions": 3,
-          "papers": 69,
-          "proof_runs": 84,
-          "public_candidates": 4,
-          "public_claims": 19,
-          "retracted_claims": 0,
-          "source_imports": 9,
-          "theorems_derived": 3,
-          "theorems_source": 98,
-          "theorems_total": 101,
-          "theorems_verified": 101
-        }
-      },
-      "age_seconds": 1.8,
-      "alive": true
-    },
-    "workers": [
-      {
-        "worker_id": "ubuntu-System-Product-Name-3531811",
-        "started_at": "2026-12-18T09:43:16+00:00",
-        "last_seen": "2026-12-18T10:08:42+00:00",
-        "status": "idle",
-        "pid": 3531811,
-        "host": "ubuntu-System-Product-Name",
-        "info": {
-          "jobs": {
-            "done": 116,
-            "failed": 2,
-            "pending": 0,
-            "running": 0
-          },
-          "stop_signal": null,
-          "summary": {
-            "authoritative_records": 380,
-            "axioms": 41,
-            "candidates": 25,
-            "claims": 24,
-            "events": 181,
-            "jobs": 118,
-            "paper_versions": 3,
-            "papers": 69,
-            "proof_runs": 84,
-            "public_candidates": 4,
-            "public_claims": 19,
-            "retracted_claims": 0,
-            "source_imports": 9,
-            "theorems_derived": 3,
-            "theorems_source": 98,
-            "theorems_total": 101,
-            "theorems_verified": 101
-          }
-        },
-        "age_seconds": 1.8,
-        "alive": true
-      },
-      {
-        "worker_id": "ubuntu-System-Product-Name-3519887",
-        "started_at": "2026-12-18T09:32:26+00:00",
-        "last_seen": "2026-12-18T09:43:15+00:00",
-        "status": "stopped",
-        "pid": 3519887,
-        "host": "ubuntu-System-Product-Name",
-        "info": {
-          "current_job": null,
-          "stop_signal": "SIGTERM"
-        },
-        "age_seconds": 1528.8,
-        "alive": false
-      },
-      {
-        "worker_id": "ubuntu-System-Product-Name-3386403",
-        "started_at": "2026-12-18T07:34:59+00:00",
-        "last_seen": "2026-12-18T08:46:52+00:00",
-        "status": "stopped",
-        "pid": 3386403,
-        "host": "ubuntu-System-Product-Name",
-        "info": {
-          "current_job": null,
-          "stop_signal": "SIGTERM"
-        },
-        "age_seconds": 4911.8,
-        "alive": false
-      },
-      {
-        "worker_id": "ubuntu-System-Product-Name-3351309",
-        "started_at": "2026-12-18T07:17:46+00:00",
-        "last_seen": "2026-12-18T07:34:49+00:00",
-        "status": "stopped",
-        "pid": 3351309,
-        "host": "ubuntu-System-Product-Name",
-        "info": {
-          "current_job": null,
-          "stop_signal": "SIGTERM"
-        },
-        "age_seconds": 9234.8,
-        "alive": false
-      },
-      {
-        "worker_id": "ubuntu-System-Product-Name-3326740",
-        "started_at": "2026-12-18T06:45:11+00:00",
-        "last_seen": "2026-12-18T06:45:31+00:00",
-        "status": "stopped",
-        "pid": 3326740,
-        "host": "ubuntu-System-Product-Name",
-        "info": {
-          "current_job": null,
-          "stop_signal": "SIGTERM"
-        },
-        "age_seconds": 12192.8,
-        "alive": false
-      }
-    ],
     "knowledge_layers": {
       "biological_predictions": 4,
       "biological_principles": 6,
@@ -229,34 +95,65 @@
         }
       }
     },
+    "last_theory_tick": "2026-12-18T10:05:01+00:00",
+    "disclaimer": "Kernel verification concerns formal statements under encoded assumptions, not empirical validation of a biological model.",
+    "api_mode": "read-only; no arbitrary proof execution; candidates are private until reviewed",
+    "workers": [
+      {
+        "started_at": "2026-12-18T09:43:16+00:00",
+        "last_seen": "2026-12-18T10:08:42+00:00",
+        "status": "idle",
+        "age_seconds": 1.8,
+        "alive": true
+      },
+      {
+        "started_at": "2026-12-18T09:32:26+00:00",
+        "last_seen": "2026-12-18T09:43:15+00:00",
+        "status": "stopped",
+        "age_seconds": 1528.8,
+        "alive": false
+      },
+      {
+        "started_at": "2026-12-18T07:34:59+00:00",
+        "last_seen": "2026-12-18T08:46:52+00:00",
+        "status": "stopped",
+        "age_seconds": 4911.8,
+        "alive": false
+      },
+      {
+        "started_at": "2026-12-18T07:17:46+00:00",
+        "last_seen": "2026-12-18T07:34:49+00:00",
+        "status": "stopped",
+        "age_seconds": 9234.8,
+        "alive": false
+      },
+      {
+        "started_at": "2026-12-18T06:45:11+00:00",
+        "last_seen": "2026-12-18T06:45:31+00:00",
+        "status": "stopped",
+        "age_seconds": 12192.8,
+        "alive": false
+      }
+    ],
+    "worker": {
+      "started_at": "2026-12-18T09:43:16+00:00",
+      "last_seen": "2026-12-18T10:08:42+00:00",
+      "status": "idle",
+      "age_seconds": 1.8,
+      "alive": true
+    },
     "crawl": [
       {
-        "query_key": "p53_mdm2_europepmc",
         "source": "europepmc",
-        "query": "(TITLE:\"p53\" OR ABSTRACT:\"p53\") AND (TITLE:\"MDM2\" OR ABSTRACT:\"MDM2\") AND (OPEN_ACCESS:Y) AND (SRC:MED OR SRC:PMC)",
-        "cursor": {
-          "cursorMark": "AoIIQNAAEig1NzAwNDIzMQ==",
-          "total": 2178
-        },
         "total_seen": 23,
         "last_status": "error",
-        "last_error": "HTTP Error 503: ",
         "last_run_at": "2026-12-18T10:01:04+00:00",
         "next_run_at": "2026-12-18T10:06:04+00:00"
       },
       {
-        "query_key": "p53_mdm2_feedback",
         "source": "pubmed",
-        "query": "p53[Title/Abstract] AND MDM2[Title/Abstract] AND (feedback OR degradation OR inhibition) AND (human[Title/Abstract] OR mouse[Title/Abstract] OR mice[Title/Abstract])",
-        "cursor": {
-          "count": 3236,
-          "page_retstart": 40,
-          "page_size": 8,
-          "retstart": 48
-        },
         "total_seen": 46,
         "last_status": "ok",
-        "last_error": null,
         "last_run_at": "2026-12-18T10:02:39+00:00",
         "next_run_at": "2026-12-18T10:32:39+00:00"
       }
@@ -266,36 +163,8 @@
       "ts": "2026-12-18T10:08:29+00:00",
       "kind": "review.approved",
       "message": "four biologically worded conditional conclusions approved after structured review; explicitly non-discovery",
-      "data": {
-        "candidate_ids": [
-          "cand-5fbcc98b2a08938e",
-          "cand-70e1ab922abaa4fe",
-          "cand-86fb3256ca8b0991",
-          "cand-ec5a53f3f1130b0d"
-        ]
-      }
-    },
-    "last_theory_tick": "2026-12-18T10:05:01+00:00",
-    "last_theory_summary": {
-      "authority": {
-        "candidate_ids": [],
-        "domains": {
-          "dynamics": 1,
-          "metabolism": 1,
-          "signal_transduction": 4
-        },
-        "generated": 6,
-        "new_candidates": 0,
-        "verified": 6
-      },
-      "candidate_ids": [],
-      "derived_attempted": [],
-      "generated": 0,
-      "new_candidates": 0,
-      "status_counts": {}
-    },
-    "disclaimer": "Kernel verification concerns formal statements under encoded assumptions, not empirical validation of a biological model.",
-    "api_mode": "read-only; no arbitrary proof execution; candidates are private until reviewed"
+      "data": {}
+    }
   },
   "theorems": {
     "items": [
@@ -3387,7 +3256,7 @@
         "lean_name": "BioLib.PhaseIII.mass_action_positive_two_reactants",
         "module": "BioLib.PhaseIII.Basic",
         "source_path": "BioLib/PhaseIII/Basic.lean",
-        "source_line": 41,
+        "source_line": 42,
         "statement": "For k>0 and c1>0, c2>0, massActionFlux k (c1*c2) is positive.",
         "biological_interpretation": "A two-reactant mass-action forward flux is positive when kinetic constant and both reactant pools are positive.",
         "assumptions": [
@@ -3418,7 +3287,7 @@
         "lean_name": "BioLib.PhaseIII.negative_edge_decreases",
         "module": "BioLib.PhaseIII.Basic",
         "source_path": "BioLib/PhaseIII/Basic.lean",
-        "source_line": 18,
+        "source_line": 19,
         "statement": "For every real weight w<0, bias b and inputs x1<x2, affineResponse w b x2 < affineResponse w b x1.",
         "biological_interpretation": "A monotone negative linear edge reverses the ordering of two input levels within the encoded regime.",
         "assumptions": [
@@ -3449,7 +3318,7 @@
         "lean_name": "BioLib.PhaseIII.positive_edge_increases",
         "module": "BioLib.PhaseIII.Basic",
         "source_path": "BioLib/PhaseIII/Basic.lean",
-        "source_line": 24,
+        "source_line": 25,
         "statement": "For w>0, real bias b and x1<x2, affineResponse w b x1 < affineResponse w b x2.",
         "biological_interpretation": "A monotone positive linear edge preserves input ordering within the affine regime.",
         "assumptions": [
@@ -3480,7 +3349,7 @@
         "lean_name": "BioLib.PhaseIII.steadyState_monotone_in_drive",
         "module": "BioLib.PhaseIII.Basic",
         "source_path": "BioLib/PhaseIII/Basic.lean",
-        "source_line": 48,
+        "source_line": 49,
         "statement": "For a<1 and b1<=b2, steadyState a b1 <= steadyState a b2.",
         "biological_interpretation": "For scalar affine feedback with gain below one, raising the constant drive cannot lower the steady state.",
         "assumptions": [
@@ -3511,7 +3380,7 @@
         "lean_name": "BioLib.PhaseIII.two_negative_edges_compose_increasing",
         "module": "BioLib.PhaseIII.Basic",
         "source_path": "BioLib/PhaseIII/Basic.lean",
-        "source_line": 30,
+        "source_line": 31,
         "statement": "If w1<0, w2<0 and x1<x2, then affineResponse w2 b2 (affineResponse w1 b1 x1) < affineResponse w2 b2 (affineResponse w1 b1 x2).",
         "biological_interpretation": "Two negative linear edges compose to an increasing two-step response.",
         "assumptions": [
@@ -5218,284 +5087,8 @@
     "policy": "Workspace candidates are private by default. Only separately reviewed candidates appear here; proof status and empirical status remain independent."
   },
   "conjectures": {
-    "items": [
-      {
-        "id": "cand-86fb3256ca8b0991",
-        "pattern_id": "authority_metabolism_model_consequence",
-        "statement": "对 Rhea 记录的反应 RHEA:10000（戊酰胺 + 水 ⇌ 戊酸根 + 铵离子），按质量作用动力学描述正向反应：当速率常数大于零，且前两种反应物浓度都大于零时，正向反应通量为正。这只说明质量作用模型下的方向与正性，Rhea 本身不提供速率常数、浓度或细胞环境，也不代表该反应在体内一定净向前进行。",
-        "formal_statement": "∀ (k c1 c2 : ℝ), 0 < k → 0 < c1 → 0 < c2 → 0 < BioLib.PhaseIII.massActionFlux k (c1 * c2)",
-        "proof_status": "Conditional",
-        "empirical_status": "Untested",
-        "proof_source": "import BioLib.PhaseIII.Basic\nimport BioLib.Dynamics.Basic\ntheorem biolib_authority_mass_action_08fd50d58e84 :\n    ∀ (k c1 c2 : ℝ), 0 < k → 0 < c1 → 0 < c2 → 0 < BioLib.PhaseIII.massActionFlux k (c1 * c2) := by\n  intro k c1 c2 hk hc1 hc2\n  exact BioLib.PhaseIII.mass_action_positive_two_reactants k c1 c2 hk hc1 hc2\n",
-        "lean_theorem": "biolib_authority_mass_action_08fd50d58e84",
-        "lean_axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "evidence": [
-          "rhea:10000"
-        ],
-        "bridges": [],
-        "assumptions": [
-          "the curated reaction is represented by mass-action flux k*c1*c2",
-          "the first two reactant pools are positive and rate constant is positive",
-          "enzyme saturation, regulation, reverse flux and units are not supplied by Rhea"
-        ],
-        "scores": {
-          "evidence_support": 0.5,
-          "formal_strength": 0.75,
-          "testability": 0.6
-        },
-        "ir": {
-          "domain": "metabolism",
-          "source_quote": "CHEBI:16459 + CHEBI:15377 = CHEBI:31011 + CHEBI:28938",
-          "source_record": {
-            "evidence_type": "database_curated_reaction",
-            "license_name": "CC BY 4.0",
-            "license_url": "https://ftp.expasy.org/databases/rhea/LICENSE.txt",
-            "original_literature": [],
-            "source": "rhea",
-            "source_record_id": "10000",
-            "source_url": "https://rhea-db.org/entry?chebi=RHEA:10000",
-            "source_version": "143"
-          },
-          "template": "BioLib.PhaseIII.mass_action_positive_two_reactants",
-          "title": "对 Rhea 记录的反应 RHEA:10000（戊酰胺 + 水 ⇌ 戊酸根 + 铵离子），按质量作用动力学描述正向反应：当速率常数大于零，且前两种反应物浓度都大于零时，正向反应通量为正。这只说明质量作用模型下的方向与正性，Rhea 本身不提供速率常数、浓度或细胞环境，也不代表该反应在体内一定净向前进行。"
-        },
-        "artifact": "",
-        "detail": "generated from a curated authoritative record and accepted by Lean with standard axioms",
-        "countermodel": null,
-        "failure_condition": "a reactant is depleted/zero, the rate constant is nonpositive, or the actual mechanism is not mass action; positivity of flux does not assert a pathway's net direction in vivo.",
-        "notes": [
-          "Formal model consequence; not a new empirical discovery.",
-          "Original database evidence vocabulary and provenance are preserved; no abstract-level LLM extraction was used."
-        ],
-        "visibility": "public",
-        "review_status": "reviewed",
-        "review_note": "Phase III structured review: conclusion states the biological relation in natural scientific language with model extrapolation explicitly conditional; real kernel proof/standard axioms, authoritative record version/licence and original evidence vocabulary checked; classified as an illustrative formalization, not a new empirical discovery.",
-        "result_kind": "illustrative_formalization",
-        "created_at": "2026-12-18T10:08:02+00:00",
-        "updated_at": "2026-12-18T10:08:29+00:00",
-        "theorem_links": [
-          {
-            "lean_name": "BioLib.PhaseIII.mass_action_positive_two_reactants",
-            "relation": "proof_step"
-          }
-        ]
-      },
-      {
-        "id": "cand-ec5a53f3f1130b0d",
-        "pattern_id": "authority_dynamics_model_consequence",
-        "statement": "在 Reactome 的“细胞周期”过程（R-HSA-1640170）中，如果把周期推进粗略概括为一个可收缩的单变量负反馈——反馈增益小于 1、外界推动量保持恒定——那么提高这个推动量时，模型中的稳态推进水平不会下降。Reactome 只提供过程身份，没有给出这里的增益或推动量；这只是条件性动力学模板，并非对某个细胞周期实验的定量预测。",
-        "formal_statement": "∀ (a b1 b2 : ℝ), a < 1 → b1 ≤ b2 → BioLib.Dynamics.steadyState a b1 ≤ BioLib.Dynamics.steadyState a b2",
-        "proof_status": "Conditional",
-        "empirical_status": "Untested",
-        "proof_source": "import BioLib.PhaseIII.Basic\nimport BioLib.Dynamics.Basic\ntheorem biolib_authority_steady_state_4c618febdbbd :\n    ∀ (a b1 b2 : ℝ), a < 1 → b1 ≤ b2 → BioLib.Dynamics.steadyState a b1 ≤ BioLib.Dynamics.steadyState a b2 := by\n  intro a b1 b2 ha hb\n  exact BioLib.PhaseIII.steadyState_monotone_in_drive a b1 b2 ha hb\n",
-        "lean_theorem": "biolib_authority_steady_state_4c618febdbbd",
-        "lean_axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "evidence": [
-          "reactome:R-HSA-1640170"
-        ],
-        "bridges": [],
-        "assumptions": [
-          "the biological process is hypothetically represented by scalar affine feedback with gain a < 1 and constant drive b",
-          "the model parameters are not imported from Reactome and require independent measurement"
-        ],
-        "scores": {
-          "evidence_support": 0.5,
-          "formal_strength": 0.75,
-          "testability": 0.6
-        },
-        "ir": {
-          "domain": "dynamics",
-          "source_quote": "The replication of the genome and the subsequent segregation of chromosomes into daughter cells are controlled by a series of events collectively known as the cell cycle . DNA replication is carried out during a discrete temporal period known as the S (synthesis)-phase, and chromosome segregation occurs during a massive reorganization to cellular architecture at mitosis. Two gap-phases separate these major cell cycle events: G1 between mitosis and S-phase, and G2 between S-phase and mitosis. In ",
-          "source_record": {
-            "evidence_type": "database_curated_pathway",
-            "license_name": "CC BY 4.0",
-            "license_url": "https://reactome.org/license",
-            "original_literature": [],
-            "source": "reactome",
-            "source_record_id": "R-HSA-1640170",
-            "source_url": "https://reactome.org/ContentService/data/query/R-HSA-1640170",
-            "source_version": "98"
-          },
-          "template": "BioLib.PhaseIII.steadyState_monotone_in_drive",
-          "title": "在 Reactome 的“细胞周期”过程（R-HSA-1640170）中，如果把周期推进粗略概括为一个可收缩的单变量负反馈——反馈增益小于 1、外界推动量保持恒定——那么提高这个推动量时，模型中的稳态推进水平不会下降。Reactome 只提供过程身份，没有给出这里的增益或推动量；这只是条件性动力学模板，并非对某个细胞周期实验的定量预测。"
-        },
-        "artifact": "",
-        "detail": "generated from a curated authoritative record and accepted by Lean with standard axioms",
-        "countermodel": null,
-        "failure_condition": "the affine one-dimensional model, constant drive, or gain below one does not match the biological process; oscillatory, multi-dimensional or time-varying mechanisms are outside this template.",
-        "notes": [
-          "Formal model consequence; not a new empirical discovery.",
-          "Original database evidence vocabulary and provenance are preserved; no abstract-level LLM extraction was used."
-        ],
-        "visibility": "public",
-        "review_status": "reviewed",
-        "review_note": "Phase III structured review: conclusion states the biological relation in natural scientific language with model extrapolation explicitly conditional; real kernel proof/standard axioms, authoritative record version/licence and original evidence vocabulary checked; classified as an illustrative formalization, not a new empirical discovery.",
-        "result_kind": "illustrative_formalization",
-        "created_at": "2026-12-18T10:08:01+00:00",
-        "updated_at": "2026-12-18T10:08:29+00:00",
-        "theorem_links": [
-          {
-            "lean_name": "BioLib.PhaseIII.steadyState_monotone_in_drive",
-            "relation": "proof_step"
-          }
-        ]
-      },
-      {
-        "id": "cand-5fbcc98b2a08938e",
-        "pattern_id": "authority_signal_transduction_model_consequence",
-        "statement": "在人类细胞中，MDM2 通过泛素化作用使 TP53 的蛋白稳定性（丰度）降低（SIGNOR 记录：down-regulates quantity by destabilization，机制：ubiquitination；PMID 22337874）。若把这种负向调控近似为单调响应，那么增强 MDM2 的作用时，TP53 的蛋白稳定性（丰度）应进一步降低。原始记录没有给出响应强度；这只是条件性推论，不是新的实验发现。",
-        "formal_statement": "∀ (w b x1 x2 : ℝ), w < 0 → x1 < x2 → BioLib.PhaseIII.affineResponse w b x2 < BioLib.PhaseIII.affineResponse w b x1",
-        "proof_status": "Conditional",
-        "empirical_status": "Untested",
-        "proof_source": "import BioLib.PhaseIII.Basic\nimport BioLib.Dynamics.Basic\ntheorem biolib_authority_negative_edge_dc61d00fe325 :\n    ∀ (w b x1 x2 : ℝ), w < 0 → x1 < x2 → BioLib.PhaseIII.affineResponse w b x2 < BioLib.PhaseIII.affineResponse w b x1 := by\n  intro w b x1 x2 hw hx\n  exact BioLib.PhaseIII.negative_edge_decreases w b x1 x2 hw hx\n",
-        "lean_theorem": "biolib_authority_negative_edge_dc61d00fe325",
-        "lean_axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "evidence": [
-          "signor:SIGNOR-196116"
-        ],
-        "bridges": [],
-        "assumptions": [
-          "the curated inhibitory relation is encoded as an affine edge with negative slope w < 0",
-          "comparison holds other modelled inputs constant and within the linear regime"
-        ],
-        "scores": {
-          "evidence_support": 0.5,
-          "formal_strength": 0.75,
-          "testability": 0.6
-        },
-        "ir": {
-          "domain": "signal_transduction",
-          "source_quote": "The E3 ubiquitin ligase, MDM2, uses a dual-site mechanism to ubiquitinate and degrade the tumor suppressor protein p53, involving interactions with the N-terminal hydrophobic pocket and the acidic domain of MDM2.",
-          "source_record": {
-            "evidence_type": "database_curated_causal_relation",
-            "license_name": "CC BY 4.0",
-            "license_url": "https://creativecommons.org/licenses/by/4.0/",
-            "original_literature": [
-              "PMID:22337874"
-            ],
-            "source": "signor",
-            "source_record_id": "SIGNOR-196116",
-            "source_url": "https://signor.uniroma2.it/relation_result.php?id=SIGNOR-196116",
-            "source_version": "Oct2026"
-          },
-          "template": "BioLib.PhaseIII.negative_edge_decreases",
-          "title": "MDM2 通过泛素化影响 TP53（SIGNOR；PMID 22337874）"
-        },
-        "artifact": "",
-        "detail": "generated from a curated authoritative record and accepted by Lean with standard axioms",
-        "countermodel": null,
-        "failure_condition": "the encoded edge is activating, non-monotone, saturated, or context-dependent outside the linear model; a negative edge alone does not establish a net organism-level effect.",
-        "notes": [
-          "Formal model consequence; not a new empirical discovery.",
-          "Original database evidence vocabulary and provenance are preserved; no abstract-level LLM extraction was used."
-        ],
-        "visibility": "public",
-        "review_status": "reviewed",
-        "review_note": "Phase III structured review: conclusion states the biological relation in natural scientific language with model extrapolation explicitly conditional; real kernel proof/standard axioms, authoritative record version/licence and original evidence vocabulary checked; classified as an illustrative formalization, not a new empirical discovery.",
-        "result_kind": "illustrative_formalization",
-        "created_at": "2026-12-18T10:08:05+00:00",
-        "updated_at": "2026-12-18T10:08:28+00:00",
-        "theorem_links": [
-          {
-            "lean_name": "BioLib.PhaseIII.negative_edge_decreases",
-            "relation": "proof_step"
-          }
-        ]
-      },
-      {
-        "id": "cand-70e1ab922abaa4fe",
-        "pattern_id": "authority_signal_transduction_model_consequence",
-        "statement": "在人类 IL-1 信号通路中，GO-CAM 模型记录：IL1R1 直接正向促进 IL1RAP 的共受体活性。若这种正向作用可近似为单调响应，则在其他条件一致时，增强 IL1R1 的活性应提高 IL1RAP 的共受体活性。这是对已有因果模型的条件性外推；模型本身没有给出该步骤的响应强度或动力学参数。",
-        "formal_statement": "∀ (w b x1 x2 : ℝ), 0 < w → x1 < x2 → BioLib.PhaseIII.affineResponse w b x1 < BioLib.PhaseIII.affineResponse w b x2",
-        "proof_status": "Conditional",
-        "empirical_status": "Untested",
-        "proof_source": "import BioLib.PhaseIII.Basic\nimport BioLib.Dynamics.Basic\ntheorem biolib_authority_positive_edge_991d021310e4 :\n    ∀ (w b x1 x2 : ℝ), 0 < w → x1 < x2 → BioLib.PhaseIII.affineResponse w b x1 < BioLib.PhaseIII.affineResponse w b x2 := by\n  intro w b x1 x2 hw hx\n  exact BioLib.PhaseIII.positive_edge_increases w b x1 x2 hw hx\n",
-        "lean_theorem": "biolib_authority_positive_edge_991d021310e4",
-        "lean_axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "evidence": [
-          "go_cam:59cc772c00000000"
-        ],
-        "bridges": [],
-        "assumptions": [
-          "the curated activating relation is encoded as an affine edge with positive slope w > 0",
-          "comparison holds other modelled inputs constant and within the linear regime"
-        ],
-        "scores": {
-          "evidence_support": 0.5,
-          "formal_strength": 0.75,
-          "testability": 0.6
-        },
-        "ir": {
-          "domain": "signal_transduction",
-          "source_quote": "IL1beta-mediated signaling pathway (Human)",
-          "source_record": {
-            "evidence_type": "database_curated_causal_model",
-            "license_name": "CC BY 4.0",
-            "license_url": "https://geneontology.org/docs/go-citation-policy/",
-            "original_literature": [
-              "PMID:10854325",
-              "PMID:11460167",
-              "PMID:11960013",
-              "PMID:14625308",
-              "PMID:15326478",
-              "PMID:20041150",
-              "PMID:20197547",
-              "PMID:20485341",
-              "PMID:2530587",
-              "PMID:2787508",
-              "PMID:2950091",
-              "PMID:33246504",
-              "PMID:7775431",
-              "PMID:9065432",
-              "PMID:9430229"
-            ],
-            "source": "go_cam",
-            "source_record_id": "59cc772c00000000",
-            "source_url": "https://api.geneontology.org/api/gocam-model/59cc772c00000000",
-            "source_version": "2026-12-18"
-          },
-          "template": "BioLib.PhaseIII.positive_edge_increases",
-          "title": "IL1R1 正向促进 IL1RAP 的共受体活性（GO-CAM 人类 IL-1 信号模型）"
-        },
-        "artifact": "",
-        "detail": "generated from a curated authoritative record and accepted by Lean with standard axioms",
-        "countermodel": null,
-        "failure_condition": "the encoded edge is inhibitory, non-monotone, saturated in the opposite direction, or acts in a different context; sign encoding is not a measured dose-response.",
-        "notes": [
-          "Formal model consequence; not a new empirical discovery.",
-          "Original database evidence vocabulary and provenance are preserved; no abstract-level LLM extraction was used."
-        ],
-        "visibility": "public",
-        "review_status": "reviewed",
-        "review_note": "Phase III structured review: conclusion states the biological relation in natural scientific language with model extrapolation explicitly conditional; real kernel proof/standard axioms, authoritative record version/licence and original evidence vocabulary checked; classified as an illustrative formalization, not a new empirical discovery.",
-        "result_kind": "illustrative_formalization",
-        "created_at": "2026-12-18T10:08:00+00:00",
-        "updated_at": "2026-12-18T10:08:28+00:00",
-        "theorem_links": [
-          {
-            "lean_name": "BioLib.PhaseIII.positive_edge_increases",
-            "relation": "proof_step"
-          }
-        ]
-      }
-    ],
-    "count": 4
+    "items": [],
+    "count": 0
   },
   "papers": {
     "total": 69,
@@ -8903,14 +8496,7 @@
         "ts": "2026-12-18T10:08:29+00:00",
         "kind": "review.approved",
         "message": "four biologically worded conditional conclusions approved after structured review; explicitly non-discovery",
-        "data": {
-          "candidate_ids": [
-            "cand-5fbcc98b2a08938e",
-            "cand-70e1ab922abaa4fe",
-            "cand-86fb3256ca8b0991",
-            "cand-ec5a53f3f1130b0d"
-          ]
-        }
+        "data": {}
       },
       {
         "id": 180,
@@ -8918,11 +8504,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 6 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 6,
           "verified": 6
         }
@@ -8933,13 +8514,12 @@
         "kind": "authority.imported",
         "message": "go_cam 2026-12-18: 1 curated record(s), 0 new",
         "data": {
-          "created": 0,
-          "import_id": 9,
-          "records": 1,
           "source": "go_cam",
-          "unchanged": 0,
+          "version": "2026-12-18",
+          "records": 1,
+          "created": 0,
           "updated": 1,
-          "version": "2026-12-18"
+          "unchanged": 0
         }
       },
       {
@@ -8948,9 +8528,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -8959,11 +8538,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -8976,10 +8550,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 69,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 8,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 8
         }
       },
       {
@@ -8990,10 +8562,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 68,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 7,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 7
         }
       },
       {
@@ -9004,10 +8574,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 53,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 10,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 10
         }
       },
       {
@@ -9018,10 +8586,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 67,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 10,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 10
         }
       },
       {
@@ -9032,10 +8598,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 66,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 7,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 7
         }
       },
       {
@@ -9046,10 +8610,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 65,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 13,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 13
         }
       },
       {
@@ -9060,10 +8622,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 64,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 20,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 20
         }
       },
       {
@@ -9074,10 +8634,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 63,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 10,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 10
         }
       },
       {
@@ -9086,20 +8644,12 @@
         "kind": "crawl.completed",
         "message": "p53_mdm2_feedback: fetched 8, new 7",
         "data": {
-          "created": 7,
-          "cursor": {
-            "count": 3236,
-            "page_retstart": 40,
-            "page_size": 8,
-            "retstart": 48
-          },
-          "duplicates": 0,
-          "fetched": 8,
-          "mechanistic_candidates": 7,
-          "query_key": "p53_mdm2_feedback",
           "source": "pubmed",
-          "total_available": 3236,
-          "updated": 1
+          "created": 7,
+          "updated": 1,
+          "fetched": 8,
+          "duplicates": 0,
+          "total_available": 3236
         }
       },
       {
@@ -9107,42 +8657,28 @@
         "ts": "2026-12-18T10:01:11+00:00",
         "kind": "job.failed",
         "message": "job 107 (crawl) failed; retry state recorded",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "job_id": 107,
-          "kind": "crawl"
-        }
+        "data": {}
       },
       {
         "id": 166,
         "ts": "2026-12-18T10:01:11+00:00",
         "kind": "crawl.error",
         "message": "p53_mdm2_europepmc: literature fetch failed",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "query_key": "p53_mdm2_europepmc"
-        }
+        "data": {}
       },
       {
         "id": 165,
         "ts": "2026-12-18T10:00:33+00:00",
         "kind": "job.failed",
         "message": "job 107 (crawl) failed; retry state recorded",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "job_id": 107,
-          "kind": "crawl"
-        }
+        "data": {}
       },
       {
         "id": 164,
         "ts": "2026-12-18T10:00:33+00:00",
         "kind": "crawl.error",
         "message": "p53_mdm2_europepmc: literature fetch failed",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "query_key": "p53_mdm2_europepmc"
-        }
+        "data": {}
       },
       {
         "id": 163,
@@ -9150,9 +8686,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9161,11 +8696,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9175,21 +8705,14 @@
         "ts": "2026-12-18T10:00:11+00:00",
         "kind": "job.failed",
         "message": "job 107 (crawl) failed; retry state recorded",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "job_id": 107,
-          "kind": "crawl"
-        }
+        "data": {}
       },
       {
         "id": 160,
         "ts": "2026-12-18T10:00:10+00:00",
         "kind": "crawl.error",
         "message": "p53_mdm2_europepmc: literature fetch failed",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "query_key": "p53_mdm2_europepmc"
-        }
+        "data": {}
       },
       {
         "id": 159,
@@ -9197,9 +8720,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9208,11 +8730,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9223,9 +8740,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9234,11 +8750,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9249,9 +8760,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9260,11 +8770,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9274,20 +8779,14 @@
         "ts": "2026-12-18T09:43:26+00:00",
         "kind": "worker.started",
         "message": "continuous discovery worker started",
-        "data": {
-          "worker_id": "ubuntu-System-Product-Name-3531811"
-        }
+        "data": {}
       },
       {
         "id": 152,
         "ts": "2026-12-18T09:43:26+00:00",
         "kind": "service.bootstrap",
         "message": "workspace initialised from public sources",
-        "data": {
-          "curated_axioms_added": 0,
-          "recovered_jobs": 0,
-          "source_theorems_registered": 98
-        }
+        "data": {}
       },
       {
         "id": 151,
@@ -9295,8 +8794,7 @@
         "kind": "worker.stopped",
         "message": "continuous discovery worker stopped",
         "data": {
-          "signal": "SIGTERM",
-          "worker_id": "ubuntu-System-Product-Name-3519887"
+          "signal": "SIGTERM"
         }
       },
       {
@@ -9305,9 +8803,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9316,11 +8813,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9331,9 +8823,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9342,11 +8833,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9356,21 +8842,14 @@
         "ts": "2026-12-18T09:34:07+00:00",
         "kind": "job.failed",
         "message": "job 90 (crawl) failed; retry state recorded",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "job_id": 90,
-          "kind": "crawl"
-        }
+        "data": {}
       },
       {
         "id": 145,
         "ts": "2026-12-18T09:34:07+00:00",
         "kind": "crawl.error",
         "message": "p53_mdm2_europepmc: literature fetch failed",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "query_key": "p53_mdm2_europepmc"
-        }
+        "data": {}
       },
       {
         "id": 144,
@@ -9378,9 +8857,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9389,11 +8867,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9404,9 +8877,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 0 candidate(s); 0 new",
         "data": {
-          "generated": 0,
           "new_candidates": 0,
-          "status_counts": {}
+          "generated": 0
         }
       },
       {
@@ -9415,11 +8887,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9430,15 +8897,6 @@
         "kind": "theory.kernel_verified",
         "message": "derived theorem accepted by Lean: biolib_derived_parallel_residual_and_total_v1",
         "data": {
-          "axioms": [
-            "propext",
-            "Classical.choice",
-            "Quot.sound"
-          ],
-          "dependencies": [
-            "BioLib.Causality.Models.redundant_pathway_intervention",
-            "BioLib.Causality.Models.netModel_totalEffect"
-          ],
           "theorem": "biolib_derived_parallel_residual_and_total_v1"
         }
       },
@@ -9447,13 +8905,7 @@
         "ts": "2026-12-18T09:33:33+00:00",
         "kind": "knowledge.invalidated",
         "message": "revision invalidated 1 theorem(s) and 0 candidate(s)",
-        "data": {
-          "candidate_ids": [],
-          "reason": "derived theorem source changed; kernel re-verification required",
-          "theorems": [
-            "biolib_derived_parallel_residual_and_total_v1"
-          ]
-        }
+        "data": {}
       },
       {
         "id": 138,
@@ -9461,15 +8913,6 @@
         "kind": "theory.kernel_verified",
         "message": "derived theorem accepted by Lean: biolib_derived_fixed_point_is_steady_state_v1",
         "data": {
-          "axioms": [
-            "propext",
-            "Classical.choice",
-            "Quot.sound"
-          ],
-          "dependencies": [
-            "BioLib.Dynamics.steadyState_unique",
-            "BioLib.Dynamics.steadyState_fixed"
-          ],
           "theorem": "biolib_derived_fixed_point_is_steady_state_v1"
         }
       },
@@ -9478,13 +8921,7 @@
         "ts": "2026-12-18T09:33:31+00:00",
         "kind": "knowledge.invalidated",
         "message": "revision invalidated 1 theorem(s) and 0 candidate(s)",
-        "data": {
-          "candidate_ids": [],
-          "reason": "derived theorem source changed; kernel re-verification required",
-          "theorems": [
-            "biolib_derived_fixed_point_is_steady_state_v1"
-          ]
-        }
+        "data": {}
       },
       {
         "id": 136,
@@ -9492,16 +8929,6 @@
         "kind": "theory.kernel_verified",
         "message": "derived theorem accepted by Lean: biolib_derived_mediation_decomposition_v1",
         "data": {
-          "axioms": [
-            "propext",
-            "Classical.choice",
-            "Quot.sound"
-          ],
-          "dependencies": [
-            "BioLib.Causality.Models.medModel_totalEffect",
-            "BioLib.Causality.Models.medModel_naturalDirectEffect",
-            "BioLib.Causality.Models.medModel_naturalIndirectEffect"
-          ],
           "theorem": "biolib_derived_mediation_decomposition_v1"
         }
       },
@@ -9510,94 +8937,28 @@
         "ts": "2026-12-18T09:33:29+00:00",
         "kind": "knowledge.invalidated",
         "message": "revision invalidated 1 theorem(s) and 5 candidate(s)",
-        "data": {
-          "candidate_ids": [
-            "cand-11d59647df01ccc9",
-            "cand-6e084772bc823149",
-            "cand-7660a0314538a170",
-            "cand-87f0b01cd920406d",
-            "cand-f6c2c334a54e3d32"
-          ],
-          "reason": "derived theorem source changed; kernel re-verification required",
-          "theorems": [
-            "biolib_derived_mediation_decomposition_v1"
-          ]
-        }
+        "data": {}
       },
       {
         "id": 134,
         "ts": "2026-12-18T09:33:29+00:00",
         "kind": "job.failed",
         "message": "job 90 (crawl) failed; retry state recorded",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "job_id": 90,
-          "kind": "crawl"
-        }
+        "data": {}
       },
       {
         "id": 133,
         "ts": "2026-12-18T09:33:28+00:00",
         "kind": "crawl.error",
         "message": "p53_mdm2_europepmc: literature fetch failed",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "query_key": "p53_mdm2_europepmc"
-        }
+        "data": {}
       },
       {
         "id": 132,
         "ts": "2026-12-18T09:33:19+00:00",
         "kind": "authority.refreshed",
         "message": "authoritative source versions checked/imported",
-        "data": {
-          "imports": [
-            {
-              "checksum": "98f68b54eb41cc046a61f29591f95918acf822e383422248ca851ce6f0dc35ed",
-              "created": 0,
-              "id": 5,
-              "records": 4,
-              "source": "reactome",
-              "status": "unchanged",
-              "unchanged": 4,
-              "updated": 0,
-              "version": "98"
-            },
-            {
-              "checksum": "3cba1340e94a65ec89e1f02116e06619e4793acf9160777b08ace838b29a1183",
-              "created": 0,
-              "id": 6,
-              "records": 334,
-              "source": "signor",
-              "status": "completed",
-              "unchanged": 334,
-              "updated": 0,
-              "version": "Oct2026"
-            },
-            {
-              "checksum": "0eea73f0e2cb38490a66b1a034ff0aefa86a386daa27e38d97d000b949416dc8",
-              "created": 0,
-              "id": 7,
-              "records": 1,
-              "source": "go_cam",
-              "status": "unchanged",
-              "unchanged": 1,
-              "updated": 0,
-              "version": "2026-12-18"
-            },
-            {
-              "checksum": "65641af8181c7fe81363b8dd6673d19f70937f117e499bf02810b4af26a6658d",
-              "created": 0,
-              "id": 8,
-              "records": 41,
-              "source": "rhea",
-              "status": "unchanged",
-              "unchanged": 41,
-              "updated": 0,
-              "version": "143"
-            }
-          ]
-        }
+        "data": {}
       },
       {
         "id": 131,
@@ -9605,13 +8966,12 @@
         "kind": "authority.imported",
         "message": "rhea 143: 41 curated record(s), 0 new",
         "data": {
-          "created": 0,
-          "import_id": 8,
-          "records": 41,
           "source": "rhea",
-          "unchanged": 41,
+          "version": "143",
+          "records": 41,
+          "created": 0,
           "updated": 0,
-          "version": "143"
+          "unchanged": 41
         }
       },
       {
@@ -9620,13 +8980,12 @@
         "kind": "authority.imported",
         "message": "go_cam 2026-12-18: 1 curated record(s), 0 new",
         "data": {
-          "created": 0,
-          "import_id": 7,
-          "records": 1,
           "source": "go_cam",
-          "unchanged": 1,
+          "version": "2026-12-18",
+          "records": 1,
+          "created": 0,
           "updated": 0,
-          "version": "2026-12-18"
+          "unchanged": 1
         }
       },
       {
@@ -9635,13 +8994,12 @@
         "kind": "authority.imported",
         "message": "signor Oct2026: 334 curated record(s), 0 new",
         "data": {
-          "created": 0,
-          "import_id": 6,
-          "records": 334,
           "source": "signor",
-          "unchanged": 334,
+          "version": "Oct2026",
+          "records": 334,
+          "created": 0,
           "updated": 0,
-          "version": "Oct2026"
+          "unchanged": 334
         }
       },
       {
@@ -9650,13 +9008,12 @@
         "kind": "authority.imported",
         "message": "reactome 98: 4 curated record(s), 0 new",
         "data": {
-          "created": 0,
-          "import_id": 5,
-          "records": 4,
           "source": "reactome",
-          "unchanged": 4,
+          "version": "98",
+          "records": 4,
+          "created": 0,
           "updated": 0,
-          "version": "98"
+          "unchanged": 4
         }
       },
       {
@@ -9664,21 +9021,14 @@
         "ts": "2026-12-18T09:32:56+00:00",
         "kind": "job.failed",
         "message": "job 90 (crawl) failed; retry state recorded",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "job_id": 90,
-          "kind": "crawl"
-        }
+        "data": {}
       },
       {
         "id": 126,
         "ts": "2026-12-18T09:32:56+00:00",
         "kind": "crawl.error",
         "message": "p53_mdm2_europepmc: literature fetch failed",
-        "data": {
-          "error": "HTTP Error 503: ",
-          "query_key": "p53_mdm2_europepmc"
-        }
+        "data": {}
       },
       {
         "id": 125,
@@ -9688,10 +9038,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 62,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 14,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 14
         }
       },
       {
@@ -9702,10 +9050,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 61,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 9,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 9
         }
       },
       {
@@ -9716,10 +9062,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 60,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 10,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 10
         }
       },
       {
@@ -9730,10 +9074,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 59,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 10,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 10
         }
       },
       {
@@ -9744,10 +9086,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 58,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 9,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 9
         }
       },
       {
@@ -9758,10 +9098,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 57,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 8,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 8
         }
       },
       {
@@ -9772,10 +9110,8 @@
         "data": {
           "claims_created": 1,
           "claims_matched": 1,
-          "paper_id": 56,
-          "reason": "completed",
-          "sentences_scanned": 17,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 17
         }
       },
       {
@@ -9786,10 +9122,8 @@
         "data": {
           "claims_created": 0,
           "claims_matched": 0,
-          "paper_id": 55,
-          "reason": "no unambiguous active-voice relation matched",
-          "sentences_scanned": 9,
-          "skipped_ambiguous_context": 0
+          "skipped_ambiguous_context": 0,
+          "sentences_scanned": 9
         }
       },
       {
@@ -9798,20 +9132,12 @@
         "kind": "crawl.completed",
         "message": "p53_mdm2_feedback: fetched 8, new 8",
         "data": {
-          "created": 8,
-          "cursor": {
-            "count": 3236,
-            "page_retstart": 32,
-            "page_size": 8,
-            "retstart": 40
-          },
-          "duplicates": 0,
-          "fetched": 8,
-          "mechanistic_candidates": 8,
-          "query_key": "p53_mdm2_feedback",
           "source": "pubmed",
-          "total_available": 3236,
-          "updated": 0
+          "created": 8,
+          "updated": 0,
+          "fetched": 8,
+          "duplicates": 0,
+          "total_available": 3236
         }
       },
       {
@@ -9819,20 +9145,14 @@
         "ts": "2026-12-18T09:32:37+00:00",
         "kind": "worker.started",
         "message": "continuous discovery worker started",
-        "data": {
-          "worker_id": "ubuntu-System-Product-Name-3519887"
-        }
+        "data": {}
       },
       {
         "id": 115,
         "ts": "2026-12-18T09:32:37+00:00",
         "kind": "service.bootstrap",
         "message": "workspace initialised from public sources",
-        "data": {
-          "curated_axioms_added": 0,
-          "recovered_jobs": 0,
-          "source_theorems_registered": 98
-        }
+        "data": {}
       },
       {
         "id": 114,
@@ -9840,17 +9160,6 @@
         "kind": "review.approved",
         "message": "four authoritative-record formalizations approved after structured formal and scientific review; explicitly labeled non-discovery",
         "data": {
-          "candidate_ids": [
-            "cand-04a62122a697af53",
-            "cand-4975baea4aac1cfb",
-            "cand-37e783866c84778c",
-            "cand-246669ab4c453464"
-          ],
-          "domains": [
-            "signal_transduction",
-            "metabolism",
-            "dynamics"
-          ],
           "result_kind": "illustrative_formalization"
         }
       },
@@ -9860,11 +9169,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 6 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 6,
           "verified": 6
         }
@@ -9875,11 +9179,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 0 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 0,
           "verified": 6
         }
@@ -9890,11 +9189,6 @@
         "kind": "authority.formalized",
         "message": "authoritative-record templates: 6 kernel-verified, 6 new private candidate(s)",
         "data": {
-          "domains": {
-            "dynamics": 1,
-            "metabolism": 1,
-            "signal_transduction": 4
-          },
           "new_candidates": 6,
           "verified": 6
         }
@@ -9904,17 +9198,7 @@
         "ts": "2026-12-18T08:48:48+00:00",
         "kind": "review.revoked",
         "message": "legacy pattern candidates withdrawn after Phase III semantic/context audit",
-        "data": {
-          "candidate_ids": [
-            "cand-11d59647df01ccc9",
-            "cand-0e21f55649a9f132",
-            "cand-7f282d8e7d614d0d",
-            "cand-7660a0314538a170",
-            "cand-f6c2c334a54e3d32",
-            "cand-6e084772bc823149",
-            "cand-87f0b01cd920406d"
-          ]
-        }
+        "data": {}
       },
       {
         "id": 109,
@@ -9922,8 +9206,7 @@
         "kind": "worker.stopped",
         "message": "continuous discovery worker stopped",
         "data": {
-          "signal": "SIGTERM",
-          "worker_id": "ubuntu-System-Product-Name-3386403"
+          "signal": "SIGTERM"
         }
       },
       {
@@ -9932,13 +9215,12 @@
         "kind": "authority.imported",
         "message": "rhea 143: 41 curated record(s), 41 new",
         "data": {
-          "created": 41,
-          "import_id": 4,
-          "records": 41,
           "source": "rhea",
-          "unchanged": 0,
+          "version": "143",
+          "records": 41,
+          "created": 41,
           "updated": 0,
-          "version": "143"
+          "unchanged": 0
         }
       },
       {
@@ -9947,13 +9229,12 @@
         "kind": "authority.imported",
         "message": "go_cam 2026-12-18: 1 curated record(s), 1 new",
         "data": {
-          "created": 1,
-          "import_id": 3,
-          "records": 1,
           "source": "go_cam",
-          "unchanged": 0,
+          "version": "2026-12-18",
+          "records": 1,
+          "created": 1,
           "updated": 0,
-          "version": "2026-12-18"
+          "unchanged": 0
         }
       },
       {
@@ -9962,13 +9243,12 @@
         "kind": "authority.imported",
         "message": "signor Oct2026: 334 curated record(s), 334 new",
         "data": {
-          "created": 334,
-          "import_id": 2,
-          "records": 334,
           "source": "signor",
-          "unchanged": 0,
+          "version": "Oct2026",
+          "records": 334,
+          "created": 334,
           "updated": 0,
-          "version": "Oct2026"
+          "unchanged": 0
         }
       },
       {
@@ -9977,13 +9257,12 @@
         "kind": "authority.imported",
         "message": "reactome 98: 4 curated record(s), 4 new",
         "data": {
-          "created": 4,
-          "import_id": 1,
-          "records": 4,
           "source": "reactome",
-          "unchanged": 0,
+          "version": "98",
+          "records": 4,
+          "created": 4,
           "updated": 0,
-          "version": "98"
+          "unchanged": 0
         }
       },
       {
@@ -9992,10 +9271,10 @@
         "kind": "theorems.audited",
         "message": "Lean axiom audit: 98 verified, 0 failed",
         "data": {
-          "catalogued": 98,
-          "elapsed_seconds": 65.39,
+          "verified": 98,
           "failed": 0,
-          "verified": 98
+          "catalogued": 98,
+          "elapsed_seconds": 65.39
         }
       },
       {
@@ -10004,11 +9283,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 7 candidate(s); 0 new",
         "data": {
-          "generated": 7,
           "new_candidates": 0,
-          "status_counts": {
-            "Conditional": 7
-          }
+          "generated": 7
         }
       },
       {
@@ -10017,11 +9293,8 @@
         "kind": "theory.completed",
         "message": "discovery cycle evaluated 7 candidate(s); 0 new",
         "data": {
-          "generated": 7,
           "new_candidates": 0,
-          "status_counts": {
-            "Conditional": 7
-          }
+          "generated": 7
         }
       }
     ]

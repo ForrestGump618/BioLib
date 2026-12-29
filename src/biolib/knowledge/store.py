@@ -822,6 +822,13 @@ class KnowledgeStore:
             conn.close()
         return self._paper_dict(row) if row else None
 
+    def public_paper_count(self) -> int:
+        conn = self.connect()
+        try:
+            return conn.execute("SELECT COUNT(*) FROM papers WHERE source IN ('pubmed', 'europepmc', 'crossref')").fetchone()[0]
+        finally:
+            conn.close()
+
     def list_papers(self, limit: int = 30, offset: int = 0, public_only: bool = True) -> list[dict[str, Any]]:
         # Published metadata are public; the abstract remains a source excerpt, not a BioLib claim.
         sql = "SELECT * FROM papers"
@@ -1164,6 +1171,7 @@ class KnowledgeStore:
             if same_id is not None:
                 # Revised proof/status under the same stable conclusion id: retain the id,
                 # replace the candidate payload, cascade old links/reviews and require re-review.
+                conn.execute("DELETE FROM knowledge_items WHERE id = ?", ("AX-PRED-" + candidate_id,))
                 conn.execute("DELETE FROM candidates WHERE id = ?", (candidate_id,))
             conn.execute(
                 "INSERT INTO candidates(id, content_hash, pattern_id, statement, formal_statement, proof_status, "
@@ -1304,6 +1312,7 @@ class KnowledgeStore:
                 connection.execute("BEGIN IMMEDIATE")
             invalid_candidates: set[str] = set()
             for claim_id in claim_ids or []:
+                connection.execute("DELETE FROM knowledge_items WHERE id=?", ("AX-OBS-" + claim_id,))
                 invalid_candidates.update(row[0] for row in connection.execute("SELECT candidate_id FROM candidate_evidence WHERE claim_id = ?", (claim_id,)))
             invalid_theorems: set[str] = set(theorem_names or [])
             changed = True
@@ -1353,7 +1362,7 @@ class KnowledgeStore:
                 "ON CONFLICT(claim_id) DO UPDATE SET status='retracted', reason=excluded.reason, updated_at=excluded.updated_at",
                 (claim_id, reason, now),
             )
-            conn.execute("INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, 'claim.retracted', ?, ?, 'public')", (now, f"claim {claim_id} retracted after curation audit", _dumps({"claim_id": claim_id, "reason": reason})))
+            conn.execute("INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, 'claim.retracted', ?, ?, 'public')", (now, "claim retracted after curation audit", _dumps({"claim_id": claim_id, "reason": reason})))
             return self.invalidate_dependents(claim_ids=[claim_id], reason=reason, conn=conn)
 
     def revise_claim(self, claim: Claim | dict[str, Any], *, reason: str, now: Optional[str] = None) -> list[str]:
@@ -1373,7 +1382,7 @@ class KnowledgeStore:
             if existing["content_hash"] != new_hash:
                 conn.execute("UPDATE claims SET content_hash=?, claim_json=?, updated_at=? WHERE id=?", (new_hash, new_claim.model_dump_json(), now, new_claim.claim_id))
             conn.execute("UPDATE claim_lifecycle SET status='active', reason=?, updated_at=? WHERE claim_id=?", (reason, now, new_claim.claim_id))
-            conn.execute("INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, 'claim.revised', ?, ?, 'public')", (now, f"claim {new_claim.claim_id} revised; affected inferences require recheck", _dumps({"claim_id": new_claim.claim_id, "reason": reason})))
+            conn.execute("INSERT INTO events(ts, kind, message, data_json, visibility) VALUES (?, 'claim.revised', ?, ?, 'public')", (now, "claim revised; affected inferences require recheck", _dumps({"claim_id": new_claim.claim_id, "reason": reason})))
             return self.invalidate_dependents(claim_ids=[new_claim.claim_id], reason=reason, conn=conn)
 
     def review_candidate(
@@ -1396,11 +1405,24 @@ class KnowledgeStore:
             if row is None:
                 return False
             if visibility == "public":
+                if review_status != "reviewed":
+                    raise ValueError("public candidates must be reviewed")
+                if row["review_status"] == "needs_recheck":
+                    raise ValueError("stale candidates require a fresh verification before review")
                 required = ("proof_source_checked", "axioms_checked", "evidence_traceable", "scope_and_wording_checked")
                 if not note.strip() or not reviewer.strip():
                     raise ValueError("publication requires reviewer and scientific review note")
                 if checks is None or not all(checks.get(key) is True for key in required):
                     raise ValueError("publication requires all mandatory checks: " + ", ".join(required))
+                for evidence_id in _loads(row["evidence_json"], []):
+                    available = conn.execute(
+                        "SELECT 1 FROM claims WHERE id=? AND visibility='public' AND id NOT IN "
+                        "(SELECT claim_id FROM claim_lifecycle WHERE status<>'active') "
+                        "UNION ALL SELECT 1 FROM authoritative_records WHERE id=? AND status='active'",
+                        (evidence_id, evidence_id),
+                    ).fetchone()
+                    if not available:
+                        raise ValueError(f"evidence is not active and public: {evidence_id}")
                 if row["proof_status"] in ("Proven", "Robust", "Conditional"):
                     if not row["proof_source"] or not set(_loads(row["lean_axioms_json"], [])) <= {"propext", "Classical.choice", "Quot.sound", "Lean.ofReduceBool", "Lean.ofReduceNat", "Lean.trustCompiler"}:
                         raise ValueError("positive candidate lacks a standard-axiom kernel proof record")
@@ -1409,7 +1431,7 @@ class KnowledgeStore:
                     dep = conn.execute("SELECT kernel_verified FROM theorem_registry WHERE lean_name = ?", (name,)).fetchone()
                     if name == row["lean_theorem"]:
                         continue
-                    if dep is not None and not dep["kernel_verified"]:
+                    if dep is None or not dep["kernel_verified"]:
                         raise ValueError(f"candidate depends on unverified/invalid theorem {name}")
                 conn.execute(
                     "INSERT INTO candidate_reviews(candidate_id, candidate_hash, reviewer, checks_json, decision, note, reviewed_at) VALUES (?, ?, ?, ?, 'public', ?, ?) "

@@ -54,7 +54,7 @@ BioLib is a runnable open-source research system, not a design-document mock-up.
 
 ### 6. BioExplorer and the research network
 
-- Static glass-style explorer in [web/](web/) with seven deep-link views: overview, axiom layers, theorem library, approved candidates, papers/evidence, dependency graph, and activity log.
+- The static explorer in [web/](web/) links eight views covering the overview, evidence chains, model conclusions, theorem library, curated databases, papers and observations, knowledge layers and activity log. Run `python scripts/check_site.py` then `python scripts/build_site.py` to validate references and source hashes against the archived audit and generate versioned assets in `dist/`. Serve with `python -m http.server 4321 --directory dist`. This consistency check does not invoke Lean.
 - It fetches a read-only snapshot produced by the **real running API** (`biolib snapshot`) and labels it as a backend snapshot with its capture time. A live API mode is available only when a reachable HTTPS/local API base is explicitly configured; failures fall back to the snapshot instead of pretending to be live.
 - Research-network navigation links Echo, AI4S Medicine radar, Clinical Evidence radar, and BioLib. No reasoning textbox is presented to the public.
 
