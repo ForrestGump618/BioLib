@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-29T18:30:23+00:00",
-  "heartbeat": "2026-12-29T18:30:22+00:00",
+  "exported": "2026-12-29T18:45:14+00:00",
+  "heartbeat": "2026-12-29T18:45:12+00:00",
   "state": "idle",
-  "blocked": 9,
+  "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 44,
+    "done": 54,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T18:10:02+00:00",
+      "at": "2026-12-29T18:40:02+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,48 @@
     }
   },
   "papers": [
+    {
+      "pmid": "42735475",
+      "title": "Chronic PPDs/6PPDQ exposure triggers lung injury via MDM2 binding-mediated p53 accumulation and PI3K-AKT signaling repression.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42812154",
+      "title": "Synergistic antitumor effect of HMGB2 targeting combined with MDM2 inhibitor in diffuse intrinsic pontine glioma therapy.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42857263",
+      "title": "Correction: Resveratrol targeting MDM2/P53/PUMA axis to inhibit colonocyte apoptosis in DSS-induced ulcerative colitis mice.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42781876",
+      "title": "IGK Suppresses Keloid Fibroblast Activation Through Modulation of MDM2 Expression and p53 Signaling.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42855468",
+      "title": "SLC4A9 deficiency is involved in Sjögren's syndrome and enamel defects through RPS27-triggered ribosomal stress.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42839074",
+      "title": "KT-253, a highly potent and selective MDM2 protein degrader, eliminates malignant myelofibrosis stem/progenitor cells.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42844336",
+      "title": "RSL24D1 links ribosome biogenesis to p53 activation in melanoma.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "42356433",
       "title": "Discovery of Benzophenanthridine Alkaloids from <i>Zanthoxylum nitidum</i> That Target the MDM2-p53 Axis in NSCLC.",
@@ -162,12 +204,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "42766263",
-      "title": "Opportunities in cancer gene therapy: inhibiting MDM2 and restoring p14ARF as a means to activate p53.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
       "pmid": "42464388",
       "title": "TWIST1 bridges p53 and MDM2 and impairs the efficacy of MDM2 inhibitors.",
       "year": 2026,
@@ -234,10 +270,10 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T18:10:22+00:00",
-  "theory": "2026-12-29T18:14:22+00:00",
+  "crawl": "2026-12-29T18:40:07+00:00",
+  "theory": "2026-12-29T18:40:08+00:00",
   "verified": 101,
-  "proof": "2026-12-29T18:14:22+00:00",
+  "proof": "2026-12-29T18:40:08+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
