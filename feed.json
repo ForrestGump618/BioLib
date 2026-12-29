@@ -1,48 +1,142 @@
 {
   "version": 1,
-  "exported": "2026-12-29T18:06:34+00:00",
-  "heartbeat": "2026-12-29T18:06:32+00:00",
+  "exported": "2026-12-29T18:11:20+00:00",
+  "heartbeat": "2026-12-29T18:11:18+00:00",
   "state": "idle",
   "blocked": 9,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 22,
+    "done": 41,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T17:56:18+00:00",
+      "at": "2026-12-29T18:10:02+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-29T17:56:21+00:00",
+      "at": "2026-12-29T18:10:07+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2026-12-29T18:05:37+00:00",
-      "success": "2026-12-29T18:05:37+00:00",
+      "at": "2026-12-29T18:10:24+00:00",
+      "success": "2026-12-29T18:10:24+00:00",
+      "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-29T18:06:22+00:00",
+      "at": "2026-12-29T18:11:10+00:00",
       "success": "2026-12-18T08:46:24+00:00",
-      "status": "error"
+      "checked": 10,
+      "status": "partial"
     },
     "reactome": {
-      "at": "2026-12-29T18:05:35+00:00",
-      "success": "2026-12-29T18:05:35+00:00",
+      "at": "2026-12-29T18:10:22+00:00",
+      "success": "2026-12-29T18:10:22+00:00",
+      "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2026-12-29T18:05:37+00:00",
-      "success": "2026-12-29T18:05:37+00:00",
+      "at": "2026-12-29T18:10:24+00:00",
+      "success": "2026-12-29T18:10:24+00:00",
+      "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "42356433",
+      "title": "Discovery of Benzophenanthridine Alkaloids from <i>Zanthoxylum nitidum</i> That Target the MDM2-p53 Axis in NSCLC.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41749800",
+      "title": "The Structure, Pathogenesis, and Inhibition of the p53-MDM2 Pathway.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43089057",
+      "title": "Hederagenin Ameliorates Inferior Vena Cava Thrombosis via Modulating the MDM2-p53 Axis to Concurrently Suppress NF-κB-Mediated Endothelial Inflammation, Oxidative Stress, and Platelet Activation.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42632308",
+      "title": "Hypoxia-Inducible Factor-1α Stabilization Alleviates Hypoxia-Induced Temporomandibular Joint Osteoarthritis by Activating MDM2 to Suppression of p53 Signalling.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43160904",
+      "title": "Smoking-associated changes in serum TP53 levels and molecular characterization of nicotine interaction with the MDM2-p53 complex: an integrated clinical and in silico study.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41976281",
+      "title": "MDM4 at the Crossroads: Beyond p53 and MDM2.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42997689",
+      "title": "Eriodyctiol induces P53-dependent apoptosis in pancreatic cancer through disruption of MDM2-P53 interaction and synergistically enhances gemcitabine efficacy.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42490398",
+      "title": "The NPM1/p53 nucleolar stress signaling pathway promotes endometrial receptivity establishment in goats via the Wnt/β-catenin pathway†.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42964330",
+      "title": "p53 activation via pharmacologic MDM2 inhibition constrains exhaustion and enhances antitumor function of human CD8+ T cells.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42496668",
+      "title": "Identification of core pathways in perfluorooctane sulfonamide-induced liver injury using a network toxicology approach.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42567474",
+      "title": "MDM2 deletion and its associated p53 activation in subcutaneous white adipose tissue induce hepatic fibrosis via galectin-3 in a mouse model.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42545171",
+      "title": "A Selective CK1α Degrader Targets Acute Myeloid Leukemia and Spares Normal Hematopoietic Cells.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42986184",
+      "title": "RPS17 can act as a tumor suppressive ribosomal protein in human cell lines.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43089413",
+      "title": "Genetic and Epigenetic Determinants of Endometrial LIF Expression and the Potential Role of Human Papillomavirus E6-Mediated p53 Degradation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43018842",
+      "title": "Critical Role of hnRNP U and NOVA1 in Developing Stage-specific Progression of Metabolic Stress in the Hypothalamus.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "42383359",
       "title": "Targeted degradation of MDM2 overcomes feedback regulation of p53 signaling in Merkel cell carcinoma models.",
@@ -140,12 +234,12 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T17:56:28+00:00",
-  "theory": "2026-12-29T18:06:29+00:00",
+  "crawl": "2026-12-29T18:10:22+00:00",
+  "theory": "2026-12-29T18:11:18+00:00",
   "verified": 101,
-  "proof": "2026-12-29T18:06:29+00:00",
+  "proof": "2026-12-29T18:11:18+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
-  "invalidated": "2026-12-29T18:05:37+00:00",
+  "invalidated": "2026-12-29T18:10:24+00:00",
   "withdrawn": 0,
   "records": 380
 }
