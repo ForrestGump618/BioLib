@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-29T20:00:18+00:00",
-  "heartbeat": "2026-12-29T20:00:16+00:00",
+  "exported": "2026-12-29T20:15:02+00:00",
+  "heartbeat": "2026-12-29T20:15:00+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 83,
+    "done": 102,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T19:40:04+00:00",
+      "at": "2026-12-29T20:10:06+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-29T19:10:09+00:00",
+      "at": "2026-12-29T20:10:10+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "41644649",
+      "title": "miR-340 improves the efficiency of p53 gene therapy in metastatic prostate cancer cells through downregulation of MDM2.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42318056",
+      "title": "The miR-16-1-3p suppresses proliferation and invasiveness via the MDM2-p53 axis in TGF-β1 signaling in osteosarcoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42710443",
+      "title": "miR-6615-3p-androgen receptor axis modulates granulosa cell fate via the MDM2-p53-BCL2 pathway in hen Prehierarchical follicles.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41901322",
+      "title": "The MDM2-p53 Axis in Osteosarcoma: Current Understanding of Regulatory Mechanisms and Targeted Therapeutic Strategies.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41629729",
+      "title": "Novel antagonist APG-115 targets MDM2-p53 to induce p53-mediated apoptosis and radiosensitization in colorectal cancer.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42301774",
+      "title": "The physiological relevance of downstream effectors of p53 activity.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42434090",
+      "title": "MRPL12 regulates high glucose-induced ferroptosis in renal tubular epithelial cells via GPX4.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42449998",
+      "title": "Harnessing p53 for Proximity Killing.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41881094",
+      "title": "The p75NTR/Mdm2 signaling axis promotes odontogenic differentiation and mineralization in ectomesenchymal stem cells.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42139975",
+      "title": "Shenfu decoction attenuates radiation-induced heart disease by modulating the P53-MDM2 complex and the STAT1-BATF2 axis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42364717",
+      "title": "Signaling pathways in tobacco smoking-induced cervical carcinogenesis: Beyond HPV-mediated activation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "42694763",
       "title": "Tropolone Derivative JO-122(2) Enhances Temozolomide Efficacy and p53-Mediated Apoptosis in Glioblastoma Xenografts.",
@@ -140,12 +206,6 @@
     {
       "pmid": "42323176",
       "title": "PET radiotracers targeting MDM2 protein interaction: From preclinical validation to first-in-human studies.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42957651",
-      "title": "Targeted degradation of P-TEFb via MDM2 substrate substitution collapses oncogenic transcriptional programs in MDM2-amplified cancers.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -408,10 +468,10 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T19:40:09+00:00",
-  "theory": "2026-12-29T20:00:01+00:00",
+  "crawl": "2026-12-29T20:10:11+00:00",
+  "theory": "2026-12-29T20:10:11+00:00",
   "verified": 101,
-  "proof": "2026-12-29T20:00:01+00:00",
+  "proof": "2026-12-29T20:10:11+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
