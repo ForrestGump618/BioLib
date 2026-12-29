@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "exported": "2026-12-29T18:01:06+00:00",
+  "heartbeat": "2026-12-29T18:01:04+00:00",
+  "state": "running",
+  "jobs": {
+    "done": 19,
+    "pending": 3,
+    "running": 1,
+    "failed": 1
+  },
+  "sources": {
+    "pubmed": {
+      "at": "2026-12-29T17:56:18+00:00",
+      "status": "ok"
+    },
+    "europepmc": {
+      "at": "2026-12-29T17:56:21+00:00",
+      "status": "ok"
+    },
+    "signor": {
+      "at": "2026-12-29T18:00:51+00:00",
+      "success": "2026-12-29T18:00:51+00:00",
+      "status": "ok"
+    },
+    "rhea": {
+      "at": "2026-12-29T18:00:48+00:00",
+      "success": null,
+      "status": "error"
+    },
+    "reactome": {
+      "at": "2026-12-29T18:00:50+00:00",
+      "success": "2026-12-29T18:00:49+00:00",
+      "status": "ok"
+    },
+    "go_cam": {
+      "at": "2026-12-29T18:00:51+00:00",
+      "success": "2026-12-29T18:00:51+00:00",
+      "status": "ok"
+    }
+  },
+  "papers": [
+    {
+      "pmid": "42383359",
+      "title": "Targeted degradation of MDM2 overcomes feedback regulation of p53 signaling in Merkel cell carcinoma models.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42168156",
+      "title": "USP21 functions as an oncogenic regulator of the Mdm2-p53 axis in colorectal cancer.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43162229",
+      "title": "SBMB-004: A first-in-class dual MDM2/BRD4 inhibitor restoring p53 function and suppressing oncogenic transcription in acute myeloid leukemia.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42678985",
+      "title": "Association of MDM2 rs2279744 and rs937282 polymorphisms with breast cancer susceptibility and circulating MDM2 and p53 levels in Bangladeshi women: A case-control study.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42766263",
+      "title": "Opportunities in cancer gene therapy: inhibiting MDM2 and restoring p14ARF as a means to activate p53.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42464388",
+      "title": "TWIST1 bridges p53 and MDM2 and impairs the efficacy of MDM2 inhibitors.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43204583",
+      "title": "Restoring p53 function via multi-state allosteric modulation of the MDM2 E3 ligase by non-canonical natural bioactives.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43177753",
+      "title": "Proteomic and Structural Insights Into the Effects of Andrographolide on Ribosomal Proteins and MDM2-p53 Signaling in Primary Effusion Lymphoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43100683",
+      "title": "p53 supports healthy aging.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43143210",
+      "title": "Integrated Molecular and Biological Evidence Reveals Diosmin as a Potent Modulator of MDM2/p53 Signaling in Human SJSA-1 Cell Line.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43124763",
+      "title": "Discovery of ASTX295, a Potent, Next-Generation Small Molecule Antagonist of MDM2 with a Differentiated Pharmacokinetic Profile.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43180885",
+      "title": "Liposomal Encapsulation of ASO-lncRPAR Inhibits Glioblastoma Progression by Modulating Impaired Ribosome Biogenesis Checkpoint Response via RPL5-PSMB2.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41951044",
+      "title": "GL-V9 disrupts the mitochondrial homeostasis and triggers the integrated stress response by promoting the binding of cytosolic MDM2 with NDUFS1 in colorectal cancer.",
+      "year": 2027,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43102068",
+      "title": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion via the p53/PD‑L1 axis: A study integrating machine learning identification and methapyrilene repurposing.",
+      "year": 2027,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43121991",
+      "title": "PNRC1 drives self-reinforcing activation of p53 in colorectal cancer.",
+      "year": 2027,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43170133",
+      "title": "Discovery of Danthron as a potent p53 activator for the treatment of head and neck cancers.",
+      "year": 2027,
+      "source": "pubmed"
+    }
+  ],
+  "crawl": "2026-12-29T17:56:28+00:00",
+  "theory": "2026-12-29T17:58:07+00:00",
+  "verified": 0,
+  "proof": null,
+  "audit": null,
+  "invalidated": null,
+  "withdrawn": 0,
+  "records": 339
+}
