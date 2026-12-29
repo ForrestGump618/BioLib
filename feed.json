@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-29T21:30:10+00:00",
-  "heartbeat": "2026-12-29T21:30:07+00:00",
+  "exported": "2026-12-29T21:45:20+00:00",
+  "heartbeat": "2026-12-29T21:45:18+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 130,
+    "done": 140,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T21:10:09+00:00",
+      "at": "2026-12-29T21:40:09+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "41942427",
+      "title": "p53: from understanding its structure to advances in therapeutic targeting.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41970231",
+      "title": "Discovery of a First-in-Class Murine Double Minute 2-Recruiting Positive Transcription Elongation Factor B PROTAC Degrader With Selective Antitumor Activity.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42078936",
+      "title": "Dexmedetomidine attenuates Alzheimer's pathogenesis by targeting the ROS-mediated XIAP-MDM2-p53 signaling axis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42045029",
+      "title": "[Jianpi Zishen Formula improves renal damage in mice with systemic lupus erythematosus by inhibiting p53-MDM2 signaling axis-mediated ferroptosis].",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42051013",
+      "title": "Exploring the therapeutic potential of ethyl acetate fractions from algerian propolis against neuroblastoma: chemical profile, in vitro bioactivities and in silico inhibition of MDM2-P53 interaction.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42056242",
+      "title": "Ginkgetin enhances the antitumor effect of Taxol on human breast cancer MCF-7 cells via ferroptosis mediated by the MDM2-p53-YAP1 axis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42094059",
+      "title": "Dual-stress-responsive-pathways prevent HCC initiation via p53 suppression of MTHFD1L-RNA m6A-elicited autonomous growth and immune evasion.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41317224",
+      "title": "Helicobacter pylori Lipopolysaccharide Upregulates MDM2 via the TLR4/MAPK/AP-1 Pathway to Promote Gastric Cancer Progression.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "42268555",
       "title": "The influence of the secretome from human amniotic mesenchymal stem cells on p53 and MDM2 expression in MDA-MB-231 breast cancer cell line.",
@@ -576,10 +624,10 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T21:10:15+00:00",
-  "theory": "2026-12-29T21:00:01+00:00",
+  "crawl": "2026-12-29T21:40:14+00:00",
+  "theory": "2026-12-29T21:40:14+00:00",
   "verified": 101,
-  "proof": "2026-12-29T21:00:01+00:00",
+  "proof": "2026-12-29T21:40:14+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
