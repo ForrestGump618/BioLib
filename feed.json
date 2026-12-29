@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-29T21:00:06+00:00",
-  "heartbeat": "2026-12-29T21:00:04+00:00",
+  "exported": "2026-12-29T21:15:03+00:00",
+  "heartbeat": "2026-12-29T21:15:01+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 112,
+    "done": 130,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T20:40:08+00:00",
+      "at": "2026-12-29T21:10:09+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-29T20:10:10+00:00",
+      "at": "2026-12-29T21:10:14+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "42268555",
+      "title": "The influence of the secretome from human amniotic mesenchymal stem cells on p53 and MDM2 expression in MDA-MB-231 breast cancer cell line.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40801560",
+      "title": "The Role of Nuclear Phosphoinositides in the p53-MDM2 Nexus.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42821135",
+      "title": "Transient peak of p53 induction persists at low radiation doses in MCF-7 cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43151119",
+      "title": "Biological evaluation of Ferulasong A, a sesquiterpenoid from <i>Ferula songarica</i>, in gastric cancer models: multi-omics profiling and exploratory MDM2-focused computational analysis.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43088384",
+      "title": "The p53 Pathway in Malignant Primary CNS Tumors: From Molecular Biology to Therapeutic Opportunities.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42318649",
+      "title": "Harnessing MDM2-Mediated Targeted Degradation of Transcriptional and Epigenetic Machinery to Disrupt Oncogenic Addictions in Pediatric Sarcoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41855714",
+      "title": "Demethyleneberberine alleviates cellular senescence of human fibroblasts by directly activating FEN1.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41866032",
+      "title": "The RING E3 ligase RLIM drives oxidative stress-induced stem cell dysfunction through MDM2-p53 signaling.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42182453",
+      "title": "DNA double-strand break signaling induces aberrant neuronal activity.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42095082",
+      "title": "Inhibiting MDM2 enhances RIPK3-mediated necroptosis and synergizes with immune checkpoint blockade therapy.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42144058",
+      "title": "Primary cilia protect against intervertebral disc degeneration and spine scoliosis by regulating Hedgehog-P53-mediated cell apoptosis signaling.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42151881",
+      "title": "5-Methoxyflavone suppresses nasopharyngeal carcinoma proliferation through regulating p53/SREBP/SCD signaling-mediated lipid synthesis and ferroptosis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "42292437",
       "title": "Adenovirus mediated gene therapy in cell lines derived from canine oral melanoma.",
@@ -210,12 +282,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "42192505",
-      "title": "Enolase 2-mediated lactylation-dependent disruption of the GNL3-MDM2-p53 axis in age-related osteoarthritis.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
       "pmid": "42992259",
       "title": "Guanidinium side-chain substitutions in the CPP-grafted p53-MDM2 inhibitor St3-R.",
       "year": 2026,
@@ -296,12 +362,6 @@
     {
       "pmid": "42735475",
       "title": "Chronic PPDs/6PPDQ exposure triggers lung injury via MDM2 binding-mediated p53 accumulation and PI3K-AKT signaling repression.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42812154",
-      "title": "Synergistic antitumor effect of HMGB2 targeting combined with MDM2 inhibitor in diffuse intrinsic pontine glioma therapy.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -516,7 +576,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T20:40:13+00:00",
+  "crawl": "2026-12-29T21:10:15+00:00",
   "theory": "2026-12-29T21:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-29T21:00:01+00:00",
