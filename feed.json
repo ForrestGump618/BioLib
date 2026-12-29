@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-29T23:00:28+00:00",
-  "heartbeat": "2026-12-29T23:00:26+00:00",
+  "exported": "2026-12-29T23:15:25+00:00",
+  "heartbeat": "2026-12-29T23:15:22+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 170,
+    "done": 187,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T22:40:11+00:00",
+      "at": "2026-12-29T23:10:12+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-29T22:10:15+00:00",
+      "at": "2026-12-29T23:10:17+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "41450333",
+      "title": "Monometal-doped nanozymes ameliorate rheumatoid arthritis by regulating neutrophil ferroptosis via the MDM2-P53-SLC7A11 pathway.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41515979",
+      "title": "MDM2 in Tumor Biology and Cancer Therapy: A Review of Current Clinical Trials.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41395253",
+      "title": "CDK12-Mediated Phosphorylation of FOXA1 Promotes Prostate Cancer Progression via the MDM2-p53 Axis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42793175",
+      "title": "Determinants of C<sub>16</sub>-Ceramide Binding to p53.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40721017",
+      "title": "Regulation of the MDM2-p53 nexus by a nuclear phosphoinositide and small heat shock protein complex.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41827906",
+      "title": "PROTAC-Mediated Targeted Degradation of MDM2 Induces Tumor-Suppressive Signaling in Osteosarcoma Cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41539306",
+      "title": "Dominant-negative TP53 mutations potentiated by the HSF1-regulated proteostasis network.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41659265",
+      "title": "RACGAP1 defines a malignant proliferative niche and represents a therapeutic vulnerability in lung adenocarcinoma.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40628545",
+      "title": "Time as a danger signal promoting G1 arrest after mitosis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41407825",
+      "title": "The pathogenesis of therapy-related myeloid neoplasms from TP53-mutant clonal hematopoiesis.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41468642",
+      "title": "RAB18 is upregulated in colorectal cancer and promotes tumor progression.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41571889",
+      "title": "Switching off CK2-mediated activation of survivin offers new therapeutic opportunities in neuroblastoma.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41644777",
+      "title": "METTL7B-stabilized lncRNA-MIR22HG to drive p53-mediated neuronal apoptosis via the ubiquitinating JARID2 in cerebral ischemia/reperfusion injury.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "41695286",
       "title": "Synergistic antitumor effect of oroxylin A and donafenib in hepatocellular carcinoma through tumor protein p53 signaling pathway activation.",
@@ -336,12 +414,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "41629729",
-      "title": "Novel antagonist APG-115 targets MDM2-p53 to induce p53-mediated apoptosis and radiosensitization in colorectal cancer.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
       "pmid": "42301774",
       "title": "The physiological relevance of downstream effectors of p53 activity.",
       "year": 2026,
@@ -476,12 +548,6 @@
     {
       "pmid": "42744795",
       "title": "Engineered bacteria as exogenous organelle mimics restore PTEN and p53 tumor suppressor functions for cancer therapy.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "43045839",
-      "title": "KIF15 promotes clear cell renal cell carcinoma growth by downregulating p53 pathway through USP15-mediated MDM2 deubiquitylation.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -708,7 +774,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T22:40:16+00:00",
+  "crawl": "2026-12-29T23:10:18+00:00",
   "theory": "2026-12-29T23:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-29T23:00:01+00:00",
