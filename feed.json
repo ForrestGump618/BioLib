@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-29T22:00:10+00:00",
-  "heartbeat": "2026-12-29T22:00:08+00:00",
+  "exported": "2026-12-29T22:15:30+00:00",
+  "heartbeat": "2026-12-29T22:15:28+00:00",
   "state": "idle",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 141,
+    "done": 160,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T21:40:09+00:00",
+      "at": "2026-12-29T22:10:10+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-29T21:10:14+00:00",
+      "at": "2026-12-29T22:10:15+00:00",
       "status": "ok"
     },
     "signor": {
@@ -48,6 +48,78 @@
   },
   "papers": [
     {
+      "pmid": "42651787",
+      "title": "MDM2 Alters Cellular Iron Homeostasis by Promoting the Degradation of Proteins Involved in Iron Storage and Iron Export.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42086932",
+      "title": "MDM2 inhibitors in myeloid cancers: from basic biology to clinical use in myeloproliferative neoplasms.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40277907",
+      "title": "Strategies for p53 Activation and Targeted Inhibitors of the p53-Mdm2/MdmX Interaction.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41390711",
+      "title": "MDM2-P53-V-ATPases axis driven by dehydroevodiamine to fight intracellular bacterial infection.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41781430",
+      "title": "Synthesis, characterization, antioxidant and anticancer potential of Kalanchoe pinnata green synthesized silver nanoparticles targeting p53/MDM2 nexus in hepatic cancer: integrated in vitro and in silico study.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41787518",
+      "title": "The p53 tumor suppressor modulates the expression of proteins that control natural killer cell activity.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41930148",
+      "title": "Lactic Acid Drives ESM1 to Attenuate DNA Damage and CD8+ T Cell Infiltration in Cancer.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41837341",
+      "title": "Urolithin A Attenuates Aging-Induced Liver Injury by Inhibiting Nur77 Ubiquitination and Degradation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41886492",
+      "title": "HIF1α mediates resistance to radiation and to KRAS inhibitors in pancreatic adenocarcinoma.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41850457",
+      "title": "Exploring the binding dynamics of triazolyl-thio-oxazines for MDM2-p53 disruption: Design, synthesis, and p53 upregulation.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41873346",
+      "title": "Competitive binding of EGR1 to MDM2 causes P53 to promote high glucose-induced impairment of Schwann cell function.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41922312",
+      "title": "A unified therapeutic theory for treating cancer via master regulators of the universal apoptosis network.",
+      "year": 2026,
+      "source": "pubmed"
+    },
+    {
       "pmid": "41942427",
       "title": "p53: from understanding its structure to advances in therapeutic targeting.",
       "year": 2026,
@@ -60,12 +132,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "42078936",
-      "title": "Dexmedetomidine attenuates Alzheimer's pathogenesis by targeting the ROS-mediated XIAP-MDM2-p53 signaling axis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "42045029",
       "title": "[Jianpi Zishen Formula improves renal damage in mice with systemic lupus erythematosus by inhibiting p53-MDM2 signaling axis-mediated ferroptosis].",
       "year": 2026,
@@ -74,12 +140,6 @@
     {
       "pmid": "42051013",
       "title": "Exploring the therapeutic potential of ethyl acetate fractions from algerian propolis against neuroblastoma: chemical profile, in vitro bioactivities and in silico inhibition of MDM2-P53 interaction.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42056242",
-      "title": "Ginkgetin enhances the antitumor effect of Taxol on human breast cancer MCF-7 cells via ferroptosis mediated by the MDM2-p53-YAP1 axis.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -134,12 +194,6 @@
     {
       "pmid": "41855714",
       "title": "Demethyleneberberine alleviates cellular senescence of human fibroblasts by directly activating FEN1.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41866032",
-      "title": "The RING E3 ligase RLIM drives oxidative stress-induced stem cell dysfunction through MDM2-p53 signaling.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -396,12 +450,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "42556724",
-      "title": "FKBP52 dictates the dual role of p53 in hepatocellular carcinoma: Mutation-specific prognostic stratification and therapeutic implications.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "42644293",
       "title": "Latest developments of spirooxindoles and their derivatives in medicinal chemistry.",
       "year": 2026,
@@ -624,10 +672,10 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T21:40:14+00:00",
-  "theory": "2026-12-29T22:00:02+00:00",
+  "crawl": "2026-12-29T22:10:18+00:00",
+  "theory": "2026-12-29T22:10:18+00:00",
   "verified": 101,
-  "proof": "2026-12-29T22:00:02+00:00",
+  "proof": "2026-12-29T22:10:18+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
