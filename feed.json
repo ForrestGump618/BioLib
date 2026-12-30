@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T20:30:28+00:00",
-  "heartbeat": "2026-12-30T20:30:25+00:00",
+  "exported": "2026-12-30T20:45:05+00:00",
+  "heartbeat": "2026-12-30T20:45:05+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 788,
+    "done": 797,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T20:11:14+00:00",
+      "at": "2026-12-30T20:41:15+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36339265",
+      "title": "Single-cell RNA sequencing reveals different signatures of mesenchymal stromal cell pluripotent-like and multipotent populations.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36430918",
+      "title": "Ononitol Monohydrate-A Glycoside Potentially Inhibit HT-115 Human Colorectal Cancer Cell Proliferation through COX-2/PGE-2 Inflammatory Axis Regulations.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36375063",
+      "title": "PAHSAs reduce cellular senescence and protect pancreatic beta cells from metabolic stress through regulation of Mdm2/p53.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34986508",
+      "title": "Canopy Homolog 2 contributes to liver oncogenesis by promoting unfolded protein response-dependent destabilization of tumor protein P53.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35829882",
+      "title": "Inorganic arsenic induces MDM2, p53, and their phosphorylation and affects the MDM2/p53 complex in vitro.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36007676",
+      "title": "Mechanism of apoptosis activation by Curcumin rescued mutant p53Y220C in human pancreatic cancer.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36348012",
+      "title": "EXOSC8 promotes colorectal cancer tumorigenesis via regulating ribosome biogenesis-related processes.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36456590",
+      "title": "PPM1D suppresses p53-dependent transactivation and cell death by inhibiting the Integrated Stress Response.",
+      "year": 2022,
+      "source": "pubmed"
+    },
     {
       "pmid": "36471402",
       "title": "p53 immunostaining pattern is a useful surrogate marker for TP53 gene mutations.",
@@ -1198,57 +1246,9 @@
       "title": "Targeting MDM2-p53 interaction for breast cancer therapy.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "40421959",
-      "title": "MDM2 as a therapeutic target in advanced biliary tract cancers.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40743751",
-      "title": "Molecular profile and clinical impact of MDM2 amplification in patients with advanced biliary tract cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38062753",
-      "title": "Effects of the Nonstructural Protein-Nucleolar and Coiled-Body Phosphoprotein 1 Protein Interaction on rRNA Synthesis Through Telomeric Repeat-Binding Factor 2 Regulation Under Nucleolar Stress.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38078919",
-      "title": "Licochalcone A alleviates ferroptosis in doxorubicin-induced cardiotoxicity via the PI3K/AKT/MDM2/p53 pathway.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38663106",
-      "title": "Helminth-derived molecules improve 5-fluorouracil treatment on experimental colon tumorigenesis.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38679255",
-      "title": "Investigation of the MDM2-binding potential of de novo designed peptides using enhanced sampling simulations.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38802602",
-      "title": "TRIM47 silencing inhibits the malignant biological behaviors of prostate cancer cells by regulating MDM2/p53 signaling.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38729160",
-      "title": "Understanding the complexity of p53 in a new era of tumor suppression.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T20:11:18+00:00",
+  "crawl": "2026-12-30T20:41:19+00:00",
   "theory": "2026-12-30T20:11:18+00:00",
   "verified": 101,
   "proof": "2026-12-30T20:11:18+00:00",
