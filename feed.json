@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T19:00:16+00:00",
-  "heartbeat": "2026-12-30T19:00:15+00:00",
+  "exported": "2026-12-30T19:15:20+00:00",
+  "heartbeat": "2026-12-30T19:15:18+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 741,
+    "done": 759,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T18:41:12+00:00",
+      "at": "2026-12-30T19:11:12+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T18:10:39+00:00",
+      "at": "2026-12-30T19:10:41+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36342355",
+      "title": "Nutlin-3 acts as a DNA methyltransferase inhibitor to sensitize esophageal cancer to chemoradiation.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36585955",
+      "title": "Cyclo-glycylproline attenuates hydrogen peroxide-induced cellular damage mediated by the MDM2-p53 pathway in human neural stem cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36831221",
+      "title": "Caveolin-1-Related Intervention for Fibrotic Lung Diseases.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36638791",
+      "title": "Ribosomal proteins regulate 2-cell-stage transcriptome in mouse embryonic stem cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36837574",
+      "title": "Expression and Clinical Significance of MDM2 in Non-Functioning PitNETs.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36727434",
+      "title": "P-TEFb promotes cell survival upon p53 activation by suppressing intrinsic apoptosis pathway.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35995868",
+      "title": "p52-ZER6: a determinant of tumor cell sensitivity to MDM2-p53 binding inhibitors.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36416364",
+      "title": "Blockage of MDM2-mediated p53 ubiquitination by yuanhuacine restrains the carcinogenesis of prostate carcinoma cells by suppressing LncRNA LINC00665.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40523886",
+      "title": "Repurposing MDM2 inhibitor RG7388 for TP53-mutant NSCLC: a p53-independent pyroptotic mechanism via ROS/p-p38/NOXA/caspase-3/GSDME axis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40308267",
+      "title": "Computational identification of potential natural terpenoid inhibitors of MDM2 for breast cancer therapy: molecular docking, molecular dynamics simulation, and ADMET analysis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39047034",
+      "title": "Induction of the Mdm2 gene and protein by kinase signaling pathways is repressed by the pVHL tumor suppressor.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42788365",
+      "title": "[Retracted] CALB1 enhances the interaction between p53 and MDM2, and inhibits the senescence of ovarian cancer cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "36941277",
       "title": "MDM2 inhibitors, nutlin-3a and navtemadelin, retain efficacy in human and mouse cancer cells cultured in hypoxia.",
@@ -1086,12 +1158,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "38890407",
-      "title": "Analysis of MDM2 and TP53 genes in canine liposarcoma.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
       "pmid": "39026496",
       "title": "[Relationship between GTSE1 and Cell Cycle and Potential Regulatory Mechanisms in Lung Cancer Cells].",
       "year": 2024,
@@ -1180,75 +1246,9 @@
       "title": "A first-in-human phase I study of a novel MDM2/p53 inhibitor alrizomadlin in advanced solid tumors.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39107279",
-      "title": "Thermal stress, p53 structures and learning from elephants.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39143552",
-      "title": "METTL3-mediated m6A modification of circGLIS3 promotes prostate cancer progression and represents a potential target for ARSI therapy.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39053726",
-      "title": "An MDM2 degrader shows potent cytotoxicity to MDM2-overexpressing acute lymphoblastic leukemia cells with minimal toxicity to normal cells/tissues.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38869281",
-      "title": "14-3-3σ/Stratifin and p21 limit AKT-related malignant progression in skin carcinogenesis following MDM2-associated p53 loss.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38896079",
-      "title": "ZBTB7A interferes with the RPL5-P53 feedback loop and reduces endoplasmic reticulum stress-induced apoptosis of pancreatic cancer cells.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39011853",
-      "title": "Rhodojaponin VI ameliorates podocyte injury related with MDM2/Notch1 pathway in rat experimental membranous nephropathy.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39111082",
-      "title": "Schisandrol B inhibits calcification of aortic valve by targeting p53 related inflammatory and senescence.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39273544",
-      "title": "Fluoride Alters Gene Expression via Histone H3K27 Acetylation in Ameloblast-like LS8 Cells.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41079615",
-      "title": "The <i>p53</i> mRNA exhibits riboswitch-like features under DNA damage conditions.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41282624",
-      "title": "Anticancer activity of MDM2 inhibition in 2D and bioprinted 3D retinoblastoma cell models.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42193933",
-      "title": "The USP19-DnaJC7 Axis Stabilizes p53 in Cisplatin-Treated Epithelial Ovarian Cancer.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T18:41:17+00:00",
+  "crawl": "2026-12-30T19:11:17+00:00",
   "theory": "2026-12-30T19:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T19:00:02+00:00",
