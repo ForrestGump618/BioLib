@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T15:00:30+00:00",
-  "heartbeat": "2026-12-30T15:00:29+00:00",
+  "exported": "2026-12-30T15:15:30+00:00",
+  "heartbeat": "2026-12-30T15:15:29+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 631,
+    "done": 648,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T14:41:03+00:00",
+      "at": "2026-12-30T15:11:03+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T14:10:34+00:00",
+      "at": "2026-12-30T15:10:34+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "37731691",
+      "title": "Hybrid molecules of protoflavones and spirooxindole derivatives with selective cytotoxicity against triple-negative breast cancer cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37339579",
+      "title": "Epichaperome inhibition targets TP53-mutant AML and AML stem/progenitor cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37833954",
+      "title": "Oryza sativa L. Indica Seed Coat Ameliorated Concanavalin A-Induced Acute Hepatitis in Mice via MDM2/p53 and PKCα/MAPK1 Signaling Pathways.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37779953",
+      "title": "Targeting MDM2-p53 Axis through Drug Repurposing for Cancer Therapy: A Multidisciplinary Approach.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37540951",
+      "title": "New Schiff bases derived from dimethylpyridine-1,2,4-triazole hybrid as cytotoxic agents targeting gastrointestinal cancers: Design, synthesis, biological evaluation and molecular docking studies.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37600507",
+      "title": "Discovery of deoxyandrographolide and its novel effect on vascular senescence by targeting HDAC1.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37818252",
+      "title": "Advancements in MDM2 inhibition: Clinical and pre-clinical investigations of combination therapeutic regimens.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37480689",
+      "title": "Upregulation of USP25 promotes progression of human diffuse large B-cell lymphoma through blocking the ubiquitinated degradation of MDM2.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39525665",
+      "title": "Therapy-relevant MDM2 amplification in cholangiocarcinomas in Caucasian patients.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42940173",
+      "title": "Computational Analysis of the Homologous Mouse Double RINGs Interface for Targeted Anticancer Drug Design.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38473360",
+      "title": "Jun Dimerization Protein 2 (JDP2) Increases p53 Transactivation by Decreasing MDM2.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "37894939",
       "title": "Proximal Tubular Lats2 Ablation Exacerbates Ischemia/Reperfusion Injury (IRI)-Induced Renal Maladaptive Repair through the Upregulation of P53.",
@@ -1180,75 +1246,9 @@
       "title": "Antibacterial Activity of the p53 Tumor Suppressor Protein-How Strong Is the Evidence?",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39841459",
-      "title": "GATA2 links stemness to chemotherapy resistance in acute myeloid leukemia.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40338442",
-      "title": "HucMSCs-Derived Extracellular Vesicles Deliver RPS27A Protein to Manipulate the MDM2-P53 Axis and Ameliorate Neurological Dysfunction in Parkinson's Disease.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39795242",
-      "title": "Novel Inhibitors for MDM2-MDM4 E3 Ligase Potently Induce p53-Indepedent Apoptosis in Drug-Resistant Leukemic Cells.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39940844",
-      "title": "Pharmacological Inhibition of MDM2 Induces Apoptosis in p53-Mutated Triple-Negative Breast Cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41664821",
-      "title": "Pharmacokinetic-pharmacodynamic-efficacy modeling of the MDM2 inhibitor brigimadlin in glioblastoma patient-derived xenografts.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38914920",
-      "title": "Cordycepin Ameliorates Psoriasis-Like Skin Lesion by Regulating p53/MDM2 Feedback Loop.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39441231",
-      "title": "Investigating the Mechanisms of Anti-tumoral Effect of Combination Therapy of Calcitriol and Sodium Pentaborate Pentahydrate on HepG2 Hepatocellular Carcinoma Cells.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39994352",
-      "title": "Tripartite motif-containing protein 26 promotes colorectal cancer growth by inactivating p53.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40175625",
-      "title": "CircTADA2A stabilizes p53 via interacting with TRIM28 and suppresses the maintenance of FLT3-ITD acute myeloid leukemia.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40247991",
-      "title": "Ferroptosis as a therapeutic vulnerability in MDM2 inhibition in dedifferentiated liposarcoma.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40390546",
-      "title": "Gelsolin's Protective Role in MASH through F-Actin Regulation and P53 Degradation.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T14:41:08+00:00",
+  "crawl": "2026-12-30T15:11:07+00:00",
   "theory": "2026-12-30T15:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T15:00:02+00:00",
