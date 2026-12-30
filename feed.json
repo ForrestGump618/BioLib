@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T14:30:00+00:00",
-  "heartbeat": "2026-12-30T14:29:58+00:00",
+  "exported": "2026-12-30T14:45:30+00:00",
+  "heartbeat": "2026-12-30T14:45:30+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 620,
+    "done": 630,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T14:11:02+00:00",
+      "at": "2026-12-30T14:41:03+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "37894939",
+      "title": "Proximal Tubular Lats2 Ablation Exacerbates Ischemia/Reperfusion Injury (IRI)-Induced Renal Maladaptive Repair through the Upregulation of P53.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37347719",
+      "title": "TP53/p53 Facilitates Stress-Induced Exosome and Protein Secretion by Adipocytes.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37586625",
+      "title": "Inhibition of human cervical cancer development through p53-dependent pathways induced by the specified triple helical β-glucan.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37700392",
+      "title": "ZNF500 abolishes breast cancer proliferation and sensitizes chemotherapy by stabilizing P53 via competing with MDM2.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37749958",
+      "title": "Senolytic treatment reduces oxidative protein stress in an aging male murine model of post-traumatic osteoarthritis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37542992",
+      "title": "METTL3-mediated N6-methyladenosine modification stimulates mitochondrial damage and ferroptosis of kidney tubular epithelial cells following acute kidney injury by modulating the stabilization of MDM2-p53-LMNB1 axis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37731306",
+      "title": "Tetrahydrobiopterin from cyanide-degrading bacterium Bacillus pumilus strain SVD06 induces apoptosis in human lung adenocarcinoma cell (A549).",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37804415",
+      "title": "Death-associated protein kinase 1 phosphorylates MDM2 and inhibits its protein stability and function.",
+      "year": 2023,
+      "source": "pubmed"
+    },
     {
       "pmid": "37864286",
       "title": "Inorganic arsenic-mediated upregulation of TUG1 promotes apoptosis in human bronchial epithelial cells by activating the p53 signaling pathway.",
@@ -1198,60 +1246,12 @@
       "title": "Gelsolin's Protective Role in MASH through F-Actin Regulation and P53 Degradation.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39764218",
-      "title": "Modulating the p53-MDM2 pathway: the therapeutic potential of natural compounds in cancer treatment.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42341042",
-      "title": "p53 overrides <i>METTL5</i> loss-induced tumor suppression via mitochondrial respiration.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43022025",
-      "title": "Ambrisentan ameliorates methotrexate nephrotoxicity through modulation of RhoA/ROCK and PI3K/MDM2-associated signaling: network pharmacology-guided discovery and in vivo confirmation.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39991005",
-      "title": "MDM2 inhibitors induce apoptosis by suppressing MDM2 and enhancing p53, Bax, Puma and Noxa expression levels in imatinib‑resistant chronic myeloid leukemia cells.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40626562",
-      "title": "A cancer persistent DNA repair circuit driven by MDM2, MDM4 (MDMX), and mutant p53 for recruitment of MDC1 and 53BP1 on chromatin.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40461512",
-      "title": "AIDS patients suffer higher risk of advanced knee osteoarthritis progression due to lopinavir-induced Zmpste24 inhibition.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40484944",
-      "title": "Marine natural product Methyl mycophenolate inhibits gastric cancer growth through regulating p53 and the downstream pathways.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39045884",
-      "title": "Dihydroisotanshinone I regulates ferroptosis via PI3K/AKT pathway to enhance cisplatin sensitivity in lung adenocarcinoma.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T14:11:06+00:00",
-  "theory": "2026-12-30T14:00:02+00:00",
+  "crawl": "2026-12-30T14:41:08+00:00",
+  "theory": "2026-12-30T14:41:08+00:00",
   "verified": 101,
-  "proof": "2026-12-30T14:00:02+00:00",
+  "proof": "2026-12-30T14:41:08+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
