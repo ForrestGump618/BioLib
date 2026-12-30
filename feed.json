@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T22:00:17+00:00",
-  "heartbeat": "2026-12-30T22:00:15+00:00",
+  "exported": "2026-12-30T22:15:03+00:00",
+  "heartbeat": "2026-12-30T22:15:03+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 825,
+    "done": 843,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T21:41:16+00:00",
+      "at": "2026-12-30T22:11:16+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T21:10:43+00:00",
+      "at": "2026-12-30T22:10:44+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35896951",
+      "title": "Transcriptional Repression of Aerobic Glycolysis by OVOL2 in Breast Cancer.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35946055",
+      "title": "p53 as a unique target of action of cisplatin in acute leukaemia cells.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36120600",
+      "title": "Qishen Granule Protects against Doxorubicin-Induced Cardiotoxicity by Coordinating MDM2-p53-Mediated Mitophagy and Mitochondrial Biogenesis.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36071402",
+      "title": "Identification of a small-molecule RPL11 mimetic that inhibits tumor growth by targeting MDM2-p53 pathway.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35853161",
+      "title": "Targeting MDM2 enhances antileukemia immunity after allogeneic transplantation via MHC-II and TRAIL-R1/2 upregulation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36225643",
+      "title": "In vitro and in vivo study of GSK2830371 and RG7388 combination in liver adenocarcinoma.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36232374",
+      "title": "MDM2-Based Proteolysis-Targeting Chimeras (PROTACs): An Innovative Drug Strategy for Cancer Treatment.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36922937",
+      "title": "The MDM2 Inhibitor Navtemadlin Arrests Mouse Melanoma Growth In Vivo and Potentiates Radiotherapy.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41230869",
+      "title": "Reduced structural rigidity of MDMX protein enhances binding to TP53 mRNA.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40487439",
+      "title": "<i>p21</i>, <i>ccng1</i>, <i>foxo3b</i>, and <i>fbxw7</i> contribute to <i>p53</i>-dependent cell cycle arrest.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39990225",
+      "title": "OTUD7B is a new deubiquitinase targeting p53.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40468683",
+      "title": "Real-world survival outcomes and MDM2 prevalence in US patients with metastatic dedifferentiated liposarcoma.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41653631",
+      "title": "miRNA profiling reveals that gga-let-7i/COL1A2 axis induces cell cycle arrest and triggers cellular senescence to accelerate ovarian aging in laying hens by suppressing the PI3K/AKT/MDM2 pathway.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "36180435",
       "title": "Nonsense-mediated mRNA decay inhibition synergizes with MDM2 inhibition to suppress TP53 wild-type cancer cells in p53 isoform-dependent manner.",
@@ -660,12 +738,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "37496993",
-      "title": "MDM2 inhibition is synthetic lethal with PTEN loss in colorectal cancer cells via the p53-dependent mechanism.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
       "pmid": "37509605",
       "title": "The Novel MDM4 Inhibitor CEP-1347 Activates the p53 Pathway and Blocks Malignant Meningioma Growth In Vitro and In Vivo.",
       "year": 2023,
@@ -758,12 +830,6 @@
     {
       "pmid": "37667747",
       "title": "Chidamide and Oxaliplatin Synergistically Inhibit Colorectal Cancer Growth by Regulating the RPS27A-MDM2-P53 Axis.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37686602",
-      "title": "Antagonizing MDM2 Overexpression Induced by MDM4 Inhibitor CEP-1347 Effectively Reactivates Wild-Type p53 in Malignant Brain Tumor Cells.",
       "year": 2023,
       "source": "pubmed"
     },
@@ -1180,75 +1246,9 @@
       "title": "PELI1: key players in the oncogenic characteristics of pancreatic Cancer.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37872294",
-      "title": "Inhibition of p53-MDM2 binding reduces senescent cell abundance and improves the adaptive responses of skeletal muscle from aged mice.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41751440",
-      "title": "Simultaneous Inhibition of MDM2 and XIAP by MX69 Induced Cell Cycle Arrest and Apoptosis in HUH7 and Hep3B Cell Lines.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38612758",
-      "title": "The MDM2-p53 Axis Represents a Therapeutic Vulnerability Unique to Glioma Stem Cells.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41832266",
-      "title": "LINC-AC092535.5 regulates MICAL2 mRNA level to inhibit p53-mediated ferroptosis in nasopharyngeal carcinoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40826166",
-      "title": "Synergistic effect of MDM2 inhibitors and radiotherapy in endometrial cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40382619",
-      "title": "Epstein-Barr virus nuclear antigen 1 (EBNA1) increases the expression levels of MDM2 and MDM4 genes in HeLa cells: a review on MDM2 and MDM4 roles in cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39234815",
-      "title": "FGF12 Positively Regulates Keratinocyte Proliferation by Stabilizing MDM2 and Inhibiting p53 Activity in Psoriasis.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41484250",
-      "title": "The p53 R181C mutation accumulates through impaired deacetylation by Sirt1 and facilitates tumor development.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38602256",
-      "title": "USP7 inhibitors suppress tumour neoangiogenesis and promote synergy with immune checkpoint inhibitors by downregulating fibroblast VEGF.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38589357",
-      "title": "p53 promotes revival stem cells in the regenerating intestine after severe radiation injury.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38623081",
-      "title": "Microfluidic Fabricated Liposomes for Nutlin-3a Ocular Delivery as Potential Candidate for Proliferative Vitreoretinal Diseases Treatment.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T21:41:21+00:00",
+  "crawl": "2026-12-30T22:11:20+00:00",
   "theory": "2026-12-30T22:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-30T22:00:00+00:00",
