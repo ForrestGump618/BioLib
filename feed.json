@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T00:30:23+00:00",
-  "heartbeat": "2026-12-30T00:30:20+00:00",
+  "exported": "2026-12-30T00:45:26+00:00",
+  "heartbeat": "2026-12-30T00:45:24+00:00",
   "state": "idle",
   "blocked": 13,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 216,
+    "done": 225,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T00:10:12+00:00",
+      "at": "2026-12-30T00:40:13+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "41303513",
+      "title": "Dysfunction of the Autophagy System and MDM2-p53 Axis Leads to the Accumulation of Amyloidogenic Proteins in Angelman Syndrome Models.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41261168",
+      "title": "DNA methyltransferase Dnmt3ba-mediated epigenetic modulation of Integrin signaling is essential for hematopoietic stem and progenitor cell development.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40335839",
+      "title": "Elucidating the transcriptomic response of adult-derived mHypoA-2/12 mouse hypothalamic neuron cell line to cannabidiol (CBD) exposure.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40580306",
+      "title": "Cytotoxic and proapoptotic effects of alizarin in mice with Ehrlich solid tumor: novel insights into ERα-mediated MDM2/p-Rb/E2F1 signaling pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40652043",
+      "title": "hMTR4 promotes p53 protein degradation and tumor growth by accelerating rRNA processing and regulating the RPL5-MDM2 axis.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40848448",
+      "title": "Idasanutlin-ionizable lipid nanocomplex for enhanced solubility, stability, and anticancer activity in p53 sensitive lung cancer.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41065300",
+      "title": "DNA-hypermethylated human gastric cancer circumvents apoptosis in the absence of TP53 mutation.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41276030",
+      "title": "MDM2 in the signaling pathways related to neurological diseases.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "40427535",
       "title": "Mechanistic Role of the Mdm2/MdmX Lid Domain in Regulating Their Interactions with p53.",
@@ -888,7 +936,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T00:10:22+00:00",
+  "crawl": "2026-12-30T00:40:17+00:00",
   "theory": "2026-12-30T00:10:22+00:00",
   "verified": 101,
   "proof": "2026-12-30T00:10:22+00:00",
