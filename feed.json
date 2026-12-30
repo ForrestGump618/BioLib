@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T16:30:24+00:00",
-  "heartbeat": "2026-12-30T16:30:22+00:00",
+  "exported": "2026-12-30T16:45:28+00:00",
+  "heartbeat": "2026-12-30T16:45:26+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 675,
+    "done": 684,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T16:11:06+00:00",
+      "at": "2026-12-30T16:41:06+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "37291112",
+      "title": "hMOF induces cisplatin resistance of ovarian cancer by regulating the stability and expression of MDM2.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37294480",
+      "title": "The crosstalk between ubiquitin-conjugating enzyme E2Q1 and p53 in colorectal cancer: An in vitro analysis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36881716",
+      "title": "hCINAP alleviates senescence by regulating MDM2 via p14ARF and the HDAC1/CoREST complex.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37211711",
+      "title": "Evolution of affinity between p53 transactivation domain and MDM2 across the animal kingdom demonstrates high plasticity of motif-mediated interactions.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37130471",
+      "title": "Synthesis and biological evaluation of dual MDM2/XIAP inhibitors based on the tetrahydroquinoline scaffold.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37496993",
+      "title": "MDM2 inhibition is synthetic lethal with PTEN loss in colorectal cancer cells via the p53-dependent mechanism.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37509605",
+      "title": "The Novel MDM4 Inhibitor CEP-1347 Activates the p53 Pathway and Blocks Malignant Meningioma Growth In Vitro and In Vivo.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37511096",
+      "title": "SF3B1 Mutations Are Associated with Resistance to Non-Genotoxic MDM2 Inhibition in Chronic Lymphocytic Leukemia.",
+      "year": 2023,
+      "source": "pubmed"
+    },
     {
       "pmid": "37468508",
       "title": "Evaluation of the p53 pathway in polycystic ovarian syndrome pathogenesis and apoptosis enhancement in human granulosa cells through transcriptome data analysis.",
@@ -1198,57 +1246,9 @@
       "title": "Taraxasterol regulates p53 transcriptional activity to inhibit pancreatic cancer by inducing MDM2 ubiquitination degradation.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39740390",
-      "title": "Illudin S inhibits p53-Mdm2 interaction for anticancer efficacy in colorectal cancer.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41062308",
-      "title": "Quercetin, a Natural Dietary Flavonoid, Emerges a Novel USP7 Inhibitor with Anti-colorectal Cancer Effects.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40251828",
-      "title": "Integrative machine learning approach for identification of new molecular scaffold and prediction of inhibition responses in cancer cells using multi-omics data.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39732045",
-      "title": "Anlotinib enhances the pro-apoptotic effect of APG-115 on acute myeloid leukemia cell lines by inhibiting the P13K/AKT signaling pathway.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39746389",
-      "title": "Lactamase β reprograms lipid metabolism to inhibit the progression of endometrial cancer through attenuating MDM2-mediated p53 ubiquitination and degradation.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39755936",
-      "title": "Engineered MSC-sEVs as a Versatile Nanoplatform for Enhanced Osteoarthritis Treatment via Targeted Elimination of Senescent Chondrocytes and Maintenance of Cartilage Matrix Metabolic Homeostasis.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39840810",
-      "title": "Citrullination at the N-terminal region of MDM2 by the PADI4 enzyme.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40031988",
-      "title": "Harnessing p53 for targeted cancer therapy: new advances and future directions.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T16:11:12+00:00",
+  "crawl": "2026-12-30T16:41:10+00:00",
   "theory": "2026-12-30T16:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-30T16:00:00+00:00",
