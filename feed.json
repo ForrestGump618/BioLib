@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T05:30:05+00:00",
-  "heartbeat": "2026-12-30T05:30:03+00:00",
+  "exported": "2026-12-30T05:45:31+00:00",
+  "heartbeat": "2026-12-30T05:45:29+00:00",
   "state": "idle",
-  "blocked": 21,
+  "blocked": 30,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 360,
+    "done": 370,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T05:10:43+00:00",
+      "at": "2026-12-30T05:40:44+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "39875582",
+      "title": "Mutant p53 regulates a distinct gene set by a mode of genome occupancy that is shared with wild type.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40044657",
+      "title": "p53 enhances DNA repair and suppresses cytoplasmic chromatin fragments and inflammation in senescent cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40082762",
+      "title": "Genome-wide screening in human embryonic stem cells identifies genes and pathways involved in the p53 pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38989952",
+      "title": "Impacts of Nutlin-3a and exercise on murine double minute 2-enriched glioma treatment.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39970536",
+      "title": "Divergent PTEN-p53 interaction upon DNA damage in a human thyroid organoid model with germline PTEN mutations.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40188162",
+      "title": "Trifluridine/tipiracil induces ferroptosis by targeting p53 via the p53-SLC7A11 axis in colorectal cancer 3D organoids.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39765233",
+      "title": "Lactate shuttling links histone lactylation to adult hippocampal neurogenesis in mice.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39903703",
+      "title": "The Mdm2-p53 axis links cementocyte survival to cellular cementum volume.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "40287431",
       "title": "p53 protein degradation redefines the initiation mechanisms and drives transitional mutations in colorectal cancer.",
@@ -1198,60 +1246,12 @@
       "title": "Latest developments of spirooxindoles and their derivatives in medicinal chemistry.",
       "year": 2026,
       "source": "pubmed"
-    },
-    {
-      "pmid": "42735475",
-      "title": "Chronic PPDs/6PPDQ exposure triggers lung injury via MDM2 binding-mediated p53 accumulation and PI3K-AKT signaling repression.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42857263",
-      "title": "Correction: Resveratrol targeting MDM2/P53/PUMA axis to inhibit colonocyte apoptosis in DSS-induced ulcerative colitis mice.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42781876",
-      "title": "IGK Suppresses Keloid Fibroblast Activation Through Modulation of MDM2 Expression and p53 Signaling.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42855468",
-      "title": "SLC4A9 deficiency is involved in Sjögren's syndrome and enamel defects through RPS27-triggered ribosomal stress.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42839074",
-      "title": "KT-253, a highly potent and selective MDM2 protein degrader, eliminates malignant myelofibrosis stem/progenitor cells.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42844336",
-      "title": "RSL24D1 links ribosome biogenesis to p53 activation in melanoma.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42356433",
-      "title": "Discovery of Benzophenanthridine Alkaloids from <i>Zanthoxylum nitidum</i> That Target the MDM2-p53 Axis in NSCLC.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43089057",
-      "title": "Hederagenin Ameliorates Inferior Vena Cava Thrombosis via Modulating the MDM2-p53 Axis to Concurrently Suppress NF-κB-Mediated Endothelial Inflammation, Oxidative Stress, and Platelet Activation.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T05:10:47+00:00",
-  "theory": "2026-12-30T05:00:00+00:00",
+  "crawl": "2026-12-30T05:40:49+00:00",
+  "theory": "2026-12-30T05:40:49+00:00",
   "verified": 101,
-  "proof": "2026-12-30T05:00:00+00:00",
+  "proof": "2026-12-30T05:40:49+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
