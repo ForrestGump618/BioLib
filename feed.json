@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T02:30:31+00:00",
-  "heartbeat": "2026-12-30T02:30:31+00:00",
+  "exported": "2026-12-30T02:45:22+00:00",
+  "heartbeat": "2026-12-30T02:45:20+00:00",
   "state": "idle",
   "blocked": 17,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 275,
+    "done": 284,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T02:10:14+00:00",
+      "at": "2026-12-30T02:40:14+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "40766499",
+      "title": "A small molecule inhibitor of NVL suppresses tumor growth by blocking ribosome biogenesis.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40827233",
+      "title": "Bionic Power Play: Dual-Targeting MDMX/MDM2 to Reboot p53 to Beat Lung Adenocarcinoma's Immune Tricks.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40576645",
+      "title": "Discovery of a Phenylalanine-Derived Natural Compound as a Potential Dual Inhibitor of MDM2 and MDMX.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40830167",
+      "title": "In-frame germline TP53 variant impairs p53 oligomerization and predisposes to cancer.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40866949",
+      "title": "Dual functionality of MDM2 in PROTACs expands the horizons of targeted protein degradation.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40883295",
+      "title": "Reduction of lymphotoxin beta receptor induces cellular senescence via the MDMX-p53 pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40940922",
+      "title": "Extra-Ribosomal Roles for Ribosomal Proteins and Their Relevance to Tumour Suppression, Carcinogenesis and Cancer Progression.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40886264",
+      "title": "USF1-induced RPS6KB2 activation influences aggressive phenotype in B-cell non-Hodgkin lymphoma.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "41642454",
       "title": "ENY2 transcription and export complex 2 subunit deficiency induces nucleolar stress to inhibit tumor progression through NPM1/MDM2/p53-dependent and -independent responses.",
@@ -1128,7 +1176,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T02:10:24+00:00",
+  "crawl": "2026-12-30T02:40:19+00:00",
   "theory": "2026-12-30T02:10:19+00:00",
   "verified": 101,
   "proof": "2026-12-30T02:10:19+00:00",
