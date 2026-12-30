@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T01:00:20+00:00",
-  "heartbeat": "2026-12-30T01:00:18+00:00",
+  "exported": "2026-12-30T01:15:20+00:00",
+  "heartbeat": "2026-12-30T01:15:18+00:00",
   "state": "idle",
-  "blocked": 13,
+  "blocked": 17,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 226,
+    "done": 246,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T00:40:13+00:00",
+      "at": "2026-12-30T01:10:14+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T00:10:19+00:00",
+      "at": "2026-12-30T01:10:21+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "42204266",
+      "title": "MST4 plays dual roles in lung adenocarcinoma by regulating homeostasis of wild-type and mutant p53 protein.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40006086",
+      "title": "The Therapeutic Potential of Spirooxindoles in Cancer: A Focus on p53-MDM2 Modulation.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40470795",
+      "title": "Lipid Droplet-Organized MDM2-Mediated P53 Degradation: A Metabolic Switch Governing Diet-Driven Tumor Progression.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42883129",
+      "title": "CRISPR/Cas9-Directed PEPD Targeting Is Associated with Reduced PEPD Activity and an Exploratory p53- and Apoptosis-Related Protein Pattern in MCF7 Breast Cancer Cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41051594",
+      "title": "A novel β-carboline alkaloid derivative targeting MDM2-p53 pathway suppresses colorectal cancer progression.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42885740",
+      "title": "Case Report WIN-MTB-2024001 - WIN International Molecular Tumor Board: A 55-year-old male with glioblastoma exhibiting amplifications in MDM2 and EGFR.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41045452",
+      "title": "Characterizing Elephant MDM2's Role in p53 Regulation.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41178953",
+      "title": "Quercetin reverses β1-adrenoceptor autoantibody-induced heart failure by promoting MDM2-mediated ubiquitination and degradation of p53 in cardiomyocytes.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41179301",
+      "title": "Efficacy of Wee1 G2 Checkpoint Kinase and Mouse Double Minute 2 Homolog Inhibitors in Gastrointestinal Stromal Tumors Determined by p53 Status.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41246348",
+      "title": "Selenium nanoparticle-delivered MDM2 inhibitor reactivates p53 and reprograms tumor immune microenvironment in colorectal cancer.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40721007",
+      "title": "Dihydroartemisinin inhibits NSCLC by targeting MDM2/c-Myc axis independent of p53.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41138651",
+      "title": "Serdemetan promotes bone regeneration via coordinated regulation of osteoblast and osteoclast activity.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41283296",
+      "title": "Fbrsl1 is required for cranial neural crest development and reflects a conserved function of the human disease-associated protein.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40602221",
+      "title": "Targeting p53 activation: Recent therapeutic advances in cancer and diabetic macular edema.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "41303513",
       "title": "Dysfunction of the Autophagy System and MDM2-p53 Axis Leads to the Accumulation of Amyloidogenic Proteins in Angelman Syndrome Models.",
@@ -612,12 +696,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "42694763",
-      "title": "Tropolone Derivative JO-122(2) Enhances Temozolomide Efficacy and p53-Mediated Apoptosis in Glioblastoma Xenografts.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "41962329",
       "title": "Synthesis and evaluation of RG7388-based fluorinated MDM2 inhibitors for developing 18F-labeled probes for PET imaging.",
       "year": 2026,
@@ -834,12 +912,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "43089413",
-      "title": "Genetic and Epigenetic Determinants of Endometrial LIF Expression and the Potential Role of Human Papillomavirus E6-Mediated p53 Degradation.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "43018842",
       "title": "Critical Role of hnRNP U and NOVA1 in Developing Stage-specific Progression of Metabolic Stress in the Hypothalamus.",
       "year": 2026,
@@ -936,10 +1008,10 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T00:40:17+00:00",
-  "theory": "2026-12-30T01:00:00+00:00",
+  "crawl": "2026-12-30T01:10:23+00:00",
+  "theory": "2026-12-30T01:10:23+00:00",
   "verified": 101,
-  "proof": "2026-12-30T01:00:00+00:00",
+  "proof": "2026-12-30T01:10:23+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
