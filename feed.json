@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "exported": "2026-12-29T23:45:06+00:00",
-  "heartbeat": "2026-12-29T23:45:05+00:00",
-  "state": "idle",
+  "exported": "2026-12-30T00:00:12+00:00",
+  "heartbeat": "2026-12-30T00:00:01+00:00",
+  "state": "running",
   "blocked": 11,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
     "done": 196,
-    "pending": 0,
-    "running": 0,
+    "pending": 1,
+    "running": 1,
     "failed": 5
   },
   "sources": {
@@ -22,8 +22,8 @@
       "status": "ok"
     },
     "signor": {
-      "at": "2026-12-29T18:10:24+00:00",
-      "success": "2026-12-29T18:13:04+00:00",
+      "at": "2026-12-30T00:00:06+00:00",
+      "success": "2026-12-30T00:00:06+00:00",
       "checked": null,
       "status": "ok"
     },
@@ -34,14 +34,14 @@
       "status": "partial"
     },
     "reactome": {
-      "at": "2026-12-29T18:10:22+00:00",
-      "success": "2026-12-29T18:10:22+00:00",
+      "at": "2026-12-30T00:00:04+00:00",
+      "success": "2026-12-30T00:00:04+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2026-12-29T18:10:24+00:00",
-      "success": "2026-12-29T18:10:24+00:00",
+      "at": "2026-12-30T00:00:07+00:00",
+      "success": "2026-12-30T00:00:07+00:00",
       "checked": null,
       "status": "ok"
     }
