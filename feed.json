@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T07:30:13+00:00",
-  "heartbeat": "2026-12-30T07:30:13+00:00",
+  "exported": "2026-12-30T07:45:17+00:00",
+  "heartbeat": "2026-12-30T07:45:15+00:00",
   "state": "idle",
   "blocked": 30,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 418,
+    "done": 428,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T07:10:46+00:00",
+      "at": "2026-12-30T07:40:48+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,42 @@
     }
   },
   "papers": [
+    {
+      "pmid": "39480241",
+      "title": "Discovery of MD-265: A Potent MDM2 Degrader That Achieves Complete Tumor Regression and Improves Long-Term Survival of Mice with Leukemia.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39543744",
+      "title": "MDM2 drives resistance to Osimertinib by contextually disrupting FBW7-mediated destruction of MCL-1 protein in EGFR mutant NSCLC.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39177411",
+      "title": "PEITC Induces DNA Damage and Inhibits DNA Repair-Associated Proteins in Human Retinoblastoma Cells In Vitro.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39435470",
+      "title": "An update patent review of MDM2-p53 interaction inhibitors (2019-2023).",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39528186",
+      "title": "Omega-3 polyunsaturated fatty acids protect against cisplatin-induced nephrotoxicity by activating the Nrf2 signaling pathway.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39630408",
+      "title": "Dysregulation of the p53 pathway provides a therapeutic target in aggressive pediatric sarcomas with stem-like traits.",
+      "year": 2024,
+      "source": "pubmed"
+    },
     {
       "pmid": "38196284",
       "title": "Dissecting the geometric and hydrophobic constraints of stapled peptides.",
@@ -246,12 +282,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "39763603",
-      "title": "Small-molecule MMRi36 induces apoptosis in p53-mutant lymphomas by targeting MDM2/MDM4/XIAP for degradation.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
       "pmid": "43140794",
       "title": "Shenqi Xiaoyan formula suppresses triple-negative breast cancer progression with alterations in p53-Associated AMPK/mTOR signaling.",
       "year": 2026,
@@ -352,12 +382,6 @@
       "title": "HucMSCs-Derived Extracellular Vesicles Deliver RPS27A Protein to Manipulate the MDM2-P53 Axis and Ameliorate Neurological Dysfunction in Parkinson's Disease.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39259562",
-      "title": "Discovery and Characterization of Brigimadlin, a Novel and Highly Potent MDM2-p53 Antagonist Suitable for Intermittent Dose Schedules.",
-      "year": 2024,
-      "source": "europepmc"
     },
     {
       "pmid": "39795242",
@@ -1222,36 +1246,12 @@
       "title": "The p53 Pathway in Malignant Primary CNS Tumors: From Molecular Biology to Therapeutic Opportunities.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "42318649",
-      "title": "Harnessing MDM2-Mediated Targeted Degradation of Transcriptional and Epigenetic Machinery to Disrupt Oncogenic Addictions in Pediatric Sarcoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41855714",
-      "title": "Demethyleneberberine alleviates cellular senescence of human fibroblasts by directly activating FEN1.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42182453",
-      "title": "DNA double-strand break signaling induces aberrant neuronal activity.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42144058",
-      "title": "Primary cilia protect against intervertebral disc degeneration and spine scoliosis by regulating Hedgehog-P53-mediated cell apoptosis signaling.",
-      "year": 2026,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T07:10:51+00:00",
-  "theory": "2026-12-30T07:00:00+00:00",
+  "crawl": "2026-12-30T07:40:53+00:00",
+  "theory": "2026-12-30T07:40:53+00:00",
   "verified": 101,
-  "proof": "2026-12-30T07:00:00+00:00",
+  "proof": "2026-12-30T07:40:53+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
