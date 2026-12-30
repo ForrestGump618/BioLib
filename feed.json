@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T04:00:33+00:00",
-  "heartbeat": "2026-12-30T04:00:32+00:00",
+  "exported": "2026-12-30T04:15:04+00:00",
+  "heartbeat": "2026-12-30T04:15:02+00:00",
   "state": "idle",
-  "blocked": 17,
+  "blocked": 21,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 313,
+    "done": 332,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T03:40:18+00:00",
+      "at": "2026-12-30T04:10:19+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T03:10:23+00:00",
+      "at": "2026-12-30T04:10:24+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "39764218",
+      "title": "Modulating the p53-MDM2 pathway: the therapeutic potential of natural compounds in cancer treatment.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42341042",
+      "title": "p53 overrides <i>METTL5</i> loss-induced tumor suppression via mitochondrial respiration.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43022025",
+      "title": "Ambrisentan ameliorates methotrexate nephrotoxicity through modulation of RhoA/ROCK and PI3K/MDM2-associated signaling: network pharmacology-guided discovery and in vivo confirmation.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39991005",
+      "title": "MDM2 inhibitors induce apoptosis by suppressing MDM2 and enhancing p53, Bax, Puma and Noxa expression levels in imatinib‑resistant chronic myeloid leukemia cells.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40626562",
+      "title": "A cancer persistent DNA repair circuit driven by MDM2, MDM4 (MDMX), and mutant p53 for recruitment of MDC1 and 53BP1 on chromatin.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40451984",
+      "title": "Penicilazaphilone C triggers ferroptosis in triple-negative breast cancer cells via the MDM2/p53/SLC7 A11/GPX4 pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40461512",
+      "title": "AIDS patients suffer higher risk of advanced knee osteoarthritis progression due to lopinavir-induced Zmpste24 inhibition.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40484944",
+      "title": "Marine natural product Methyl mycophenolate inhibits gastric cancer growth through regulating p53 and the downstream pathways.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39045884",
+      "title": "Dihydroisotanshinone I regulates ferroptosis via PI3K/AKT pathway to enhance cisplatin sensitivity in lung adenocarcinoma.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40378836",
+      "title": "Genetic modeling of ELP1-associated Sonic hedgehog medulloblastoma identifies MDM2 as a selective therapeutic target.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40345273",
+      "title": "Mechanism of Rabdosia rubescens extract against gastric cancer microenvironment by SIRT1/NF-κB/p53 pathway and promoting tumor-associated macrophage polarization.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40565276",
+      "title": "miR-7-5p and Importin-7 Regulate the p53 Dynamics and Stability in Malignant and Benign Thyroid Cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40081463",
+      "title": "Dependence on Mdm2 for Mdm4 inhibition of p53 activity.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "40599572",
       "title": "Recent advances in the halogenated spirooxindoles as novel anticancer scaffolds: chemistry and bioactivity approach.",
@@ -264,12 +342,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "40856423",
-      "title": "The GNL3L-MDM2 Interaction Drives Esophageal Squamous Cell Carcinoma Progression.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
       "pmid": "40943567",
       "title": "Synergistic MDM2-STAT3 Inhibition Demonstrates Strong Anti-Leukemic Efficacy in Acute Lymphoblastic Leukemia.",
       "year": 2025,
@@ -410,12 +482,6 @@
     {
       "pmid": "40602221",
       "title": "Targeting p53 activation: Recent therapeutic advances in cancer and diabetic macular edema.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41303513",
-      "title": "Dysfunction of the Autophagy System and MDM2-p53 Axis Leads to the Accumulation of Amyloidogenic Proteins in Angelman Syndrome Models.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -930,12 +996,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "42301774",
-      "title": "The physiological relevance of downstream effectors of p53 activity.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "42434090",
       "title": "MRPL12 regulates high glucose-induced ferroptosis in renal tubular epithelial cells via GPX4.",
       "year": 2026,
@@ -1186,72 +1246,12 @@
       "title": "USP21 functions as an oncogenic regulator of the Mdm2-p53 axis in colorectal cancer.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "43162229",
-      "title": "SBMB-004: A first-in-class dual MDM2/BRD4 inhibitor restoring p53 function and suppressing oncogenic transcription in acute myeloid leukemia.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42678985",
-      "title": "Association of MDM2 rs2279744 and rs937282 polymorphisms with breast cancer susceptibility and circulating MDM2 and p53 levels in Bangladeshi women: A case-control study.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42464388",
-      "title": "TWIST1 bridges p53 and MDM2 and impairs the efficacy of MDM2 inhibitors.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43204583",
-      "title": "Restoring p53 function via multi-state allosteric modulation of the MDM2 E3 ligase by non-canonical natural bioactives.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43177753",
-      "title": "Proteomic and Structural Insights Into the Effects of Andrographolide on Ribosomal Proteins and MDM2-p53 Signaling in Primary Effusion Lymphoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43100683",
-      "title": "p53 supports healthy aging.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "43143210",
-      "title": "Integrated Molecular and Biological Evidence Reveals Diosmin as a Potent Modulator of MDM2/p53 Signaling in Human SJSA-1 Cell Line.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "43124763",
-      "title": "Discovery of ASTX295, a Potent, Next-Generation Small Molecule Antagonist of MDM2 with a Differentiated Pharmacokinetic Profile.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41951044",
-      "title": "GL-V9 disrupts the mitochondrial homeostasis and triggers the integrated stress response by promoting the binding of cytosolic MDM2 with NDUFS1 in colorectal cancer.",
-      "year": 2027,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "43102068",
-      "title": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion via the p53/PD‑L1 axis: A study integrating machine learning identification and methapyrilene repurposing.",
-      "year": 2027,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T03:40:22+00:00",
-  "theory": "2026-12-30T04:00:02+00:00",
+  "crawl": "2026-12-30T04:10:28+00:00",
+  "theory": "2026-12-30T04:10:28+00:00",
   "verified": 101,
-  "proof": "2026-12-30T04:00:02+00:00",
+  "proof": "2026-12-30T04:10:28+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
