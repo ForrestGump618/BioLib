@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T08:30:21+00:00",
-  "heartbeat": "2026-12-30T08:30:20+00:00",
+  "exported": "2026-12-30T08:45:18+00:00",
+  "heartbeat": "2026-12-30T08:45:15+00:00",
   "state": "idle",
-  "blocked": 30,
+  "blocked": 39,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 446,
+    "done": 456,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T08:10:50+00:00",
+      "at": "2026-12-30T08:40:52+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "39237877",
+      "title": "Inverse correlation between TP53 gene status and PD-L1 protein levels in a melanoma cell model depends on an IRF1/SOX10 regulatory axis.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39266552",
+      "title": "A metabolic crosstalk between liposarcoma and muscle sustains tumor growth.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39329730",
+      "title": "Targeting the p90RSK/MDM2/p53 Pathway Is Effective in Blocking Tumors with Oncogenic Up-Regulation of the MAPK Pathway Such as Melanoma and Lung Cancer.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38045344",
+      "title": "Linked regulation of genome integrity and senescence-associated inflammation by p53.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39304868",
+      "title": "Network pharmacology, molecular docking, and in vitro study on Aspilia pluriseta against prostate cancer.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39404389",
+      "title": "An Anti-Invasive Role for Mdmx through the RhoA GTPase under the Control of the NEDD8 Pathway.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39068622",
+      "title": "Strong activation of p53 by actinomycin D and nutlin-3a overcomes the resistance of cancer cells to the pro-apoptotic activity of the FAS ligand.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39345743",
+      "title": "Upregulation of YPEL3 expression and induction of human breast cancer cell death by microRNAs.",
+      "year": 2024,
+      "source": "pubmed"
+    },
     {
       "pmid": "38941598",
       "title": "Optimizing drug combinations for T-PLL: restoring DNA damage and P53-mediated apoptotic responses.",
@@ -1198,60 +1246,12 @@
       "title": "MDM2-P53-V-ATPases axis driven by dehydroevodiamine to fight intracellular bacterial infection.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "41781430",
-      "title": "Synthesis, characterization, antioxidant and anticancer potential of Kalanchoe pinnata green synthesized silver nanoparticles targeting p53/MDM2 nexus in hepatic cancer: integrated in vitro and in silico study.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41787518",
-      "title": "The p53 tumor suppressor modulates the expression of proteins that control natural killer cell activity.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41930148",
-      "title": "Lactic Acid Drives ESM1 to Attenuate DNA Damage and CD8+ T Cell Infiltration in Cancer.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41837341",
-      "title": "Urolithin A Attenuates Aging-Induced Liver Injury by Inhibiting Nur77 Ubiquitination and Degradation.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41886492",
-      "title": "HIF1α mediates resistance to radiation and to KRAS inhibitors in pancreatic adenocarcinoma.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41850457",
-      "title": "Exploring the binding dynamics of triazolyl-thio-oxazines for MDM2-p53 disruption: Design, synthesis, and p53 upregulation.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41873346",
-      "title": "Competitive binding of EGR1 to MDM2 causes P53 to promote high glucose-induced impairment of Schwann cell function.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41922312",
-      "title": "A unified therapeutic theory for treating cancer via master regulators of the universal apoptosis network.",
-      "year": 2026,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T08:10:55+00:00",
-  "theory": "2026-12-30T08:00:01+00:00",
+  "crawl": "2026-12-30T08:40:56+00:00",
+  "theory": "2026-12-30T08:40:56+00:00",
   "verified": 101,
-  "proof": "2026-12-30T08:00:01+00:00",
+  "proof": "2026-12-30T08:40:56+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
