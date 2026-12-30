@@ -1,52 +1,118 @@
 {
   "version": 1,
-  "exported": "2026-12-30T18:00:02+00:00",
-  "heartbeat": "2026-12-30T18:00:02+00:00",
-  "state": "running",
+  "exported": "2026-12-30T18:15:25+00:00",
+  "heartbeat": "2026-12-30T18:15:25+00:00",
+  "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 712,
-    "pending": 1,
-    "running": 1,
+    "done": 731,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T17:41:09+00:00",
+      "at": "2026-12-30T18:11:11+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T17:10:37+00:00",
+      "at": "2026-12-30T18:10:39+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2026-12-30T12:00:03+00:00",
-      "success": "2026-12-30T12:00:03+00:00",
+      "at": "2026-12-30T18:00:05+00:00",
+      "success": "2026-12-30T18:00:05+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-30T12:00:52+00:00",
+      "at": "2026-12-30T18:01:11+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2026-12-30T12:00:01+00:00",
-      "success": "2026-12-30T12:00:01+00:00",
+      "at": "2026-12-30T18:00:03+00:00",
+      "success": "2026-12-30T18:00:03+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2026-12-30T12:00:05+00:00",
-      "success": "2026-12-30T12:00:05+00:00",
+      "at": "2026-12-30T18:00:06+00:00",
+      "success": "2026-12-30T18:00:06+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "36602782",
+      "title": "Combination Therapies Targeting ALK-aberrant Neuroblastoma in Preclinical Models.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37024504",
+      "title": "Targeting USP2 regulation of VPRBP-mediated degradation of p53 and PD-L1 for cancer therapy.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37095494",
+      "title": "Prevalence, causes and impact of TP53-loss phenocopying events in human tumors.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37128274",
+      "title": "Synthesis of Amino Acids Bearing Halodifluoromethyl Moieties and Their Application to p53-Derived Peptides Binding to Mdm2/Mdm4.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37162959",
+      "title": "p53 promotes revival stem cells in the regenerating intestine after severe radiation injury.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36515454",
+      "title": "Downregulation of MDM2 by small interference RNA induces apoptosis and sensitizes MCF-7 breast cells to resveratrol.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36898827",
+      "title": "MDM2 for the practicing pathologist: a primer.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36964053",
+      "title": "Small-molecule correctors and stabilizers to target p53.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40799434",
+      "title": "Prognostic implications of MDM2 expression in surgically resected epidermal growth factor receptor mutant lung cancer with pathological lymph node metastasis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42610546",
+      "title": "Photobiomodulation‑Engineered Extracellular Vesicles Enhance Neural Differentiation via UFL1‑Mediated UFMylation in Spinal Cord Injury.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39081544",
+      "title": "Synthesis, characterization, and anti-cancer potential of novel p53-mediated Mdm2 and Pirh2 modulators: an integrated In silico and In vitro approach.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "37052262",
       "title": "Epigenetic silencing of ZCCHC10 by the lncRNA SNHG1 promotes progression and venetoclax resistance of acute myeloid leukemia.",
@@ -1086,12 +1152,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "39273281",
-      "title": "Cucurbitacin B Inhibits the Proliferation of WPMY-1 Cells and HPRF Cells via the p53/MDM2 Axis.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
       "pmid": "38869281",
       "title": "14-3-3σ/Stratifin and p21 limit AKT-related malignant progression in skin carcinogenesis following MDM2-associated p53 loss.",
       "year": 2024,
@@ -1186,72 +1246,12 @@
       "title": "Upregulation of YPEL3 expression and induction of human breast cancer cell death by microRNAs.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "38941598",
-      "title": "Optimizing drug combinations for T-PLL: restoring DNA damage and P53-mediated apoptotic responses.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39300610",
-      "title": "Design, Synthesis, and Biological Evaluation of Lysine-Stapled Peptide Inhibitors of p53-MDM2/MDMX Interactions with Potent Antitumor Activity In Vivo.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39436667",
-      "title": "The mitochondrial enzyme pyruvate carboxylase restricts pancreatic β-cell senescence by blocking p53 activation.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38760541",
-      "title": "MDM2 accelerated renal senescence via ubiquitination and degradation of HDAC1.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39264435",
-      "title": "Licochalcone A decreases cancer cell proliferation and enhances ferroptosis in acute myeloid leukemia through suppressing the IGF2BP3/MDM2 cascade.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39601371",
-      "title": "Ubiquitination of P53 Regulated by Ubiquitin-Specific Protease 14 Delays the Invasion of Hepatitis B Virus and the Development of Hepatitis.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39393354",
-      "title": "Long-term breast cancer response to CDK4/6 inhibition defined by TP53-mediated geroconversion.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41890241",
-      "title": "Targeting the p53 pathway to treat atypical teratoid rhabdoid tumors.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40264676",
-      "title": "MDM2 inhibitor induces apoptosis in colon cancer cells through activation of the CHOP-DR5 pathway, independent of p53 phenotype.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39164253",
-      "title": "Mdm2 requires Sprouty4 to regulate focal adhesion formation and metastasis independent of p53.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T17:41:14+00:00",
-  "theory": "2026-12-30T17:10:38+00:00",
+  "crawl": "2026-12-30T18:11:15+00:00",
+  "theory": "2026-12-30T18:01:11+00:00",
   "verified": 101,
-  "proof": "2026-12-30T17:10:38+00:00",
+  "proof": "2026-12-30T18:01:11+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
