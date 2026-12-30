@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T15:30:24+00:00",
-  "heartbeat": "2026-12-30T15:30:23+00:00",
+  "exported": "2026-12-30T15:45:27+00:00",
+  "heartbeat": "2026-12-30T15:45:27+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 648,
+    "done": 657,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T15:11:03+00:00",
+      "at": "2026-12-30T15:41:04+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "37667747",
+      "title": "Chidamide and Oxaliplatin Synergistically Inhibit Colorectal Cancer Growth by Regulating the RPS27A-MDM2-P53 Axis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37686602",
+      "title": "Antagonizing MDM2 Overexpression Induced by MDM4 Inhibitor CEP-1347 Effectively Reactivates Wild-Type p53 in Malignant Brain Tumor Cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37451662",
+      "title": "Small-molecular cyclic peptide exerts viability suppression effects on HepG2 cells via triggering p53 apoptotic pathways.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37473983",
+      "title": "Benzo[b]fluoranthene induces male reproductive toxicity and apoptosis via Akt-Mdm2-p53 signaling axis in mouse Leydig cells: Integrating computational toxicology and experimental approaches.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37674974",
+      "title": "DNA-dependent protein kinase catalytic subunit binds to the transactivation domain 1 of NF-κB p65.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37692215",
+      "title": "5-Methoxyisatin N(4)-Pyrrolidinyl Thiosemicarbazone (MeOIstPyrd) Restores Mutant p53 and Inhibits the Growth of Skin Cancer Cells, In Vitro.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37696858",
+      "title": "Tumor suppressor p53 mediates interleukin-6 expression to enable cancer cell evasion of genotoxic stress.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37759497",
+      "title": "High-Intensity Focused Ultrasound Increases Collagen and Elastin Fiber Synthesis by Modulating Caveolin-1 in Aging Skin.",
+      "year": 2023,
+      "source": "pubmed"
+    },
     {
       "pmid": "37731691",
       "title": "Hybrid molecules of protoflavones and spirooxindole derivatives with selective cytotoxicity against triple-negative breast cancer cells.",
@@ -1198,57 +1246,9 @@
       "title": "Impacts of Nutlin-3a and exercise on murine double minute 2-enriched glioma treatment.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39970536",
-      "title": "Divergent PTEN-p53 interaction upon DNA damage in a human thyroid organoid model with germline PTEN mutations.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40188162",
-      "title": "Trifluridine/tipiracil induces ferroptosis by targeting p53 via the p53-SLC7A11 axis in colorectal cancer 3D organoids.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39765233",
-      "title": "Lactate shuttling links histone lactylation to adult hippocampal neurogenesis in mice.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39903703",
-      "title": "The Mdm2-p53 axis links cementocyte survival to cellular cementum volume.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40287431",
-      "title": "p53 protein degradation redefines the initiation mechanisms and drives transitional mutations in colorectal cancer.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39789211",
-      "title": "DARPin-induced reactivation of p53 in HPV-positive cells.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40328921",
-      "title": "Assessing phototoxic drug properties of hydrochlorothiazide using human skin biopsies.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40362653",
-      "title": "Antibacterial Activity of the p53 Tumor Suppressor Protein-How Strong Is the Evidence?",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T15:11:07+00:00",
+  "crawl": "2026-12-30T15:41:08+00:00",
   "theory": "2026-12-30T15:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T15:00:02+00:00",
