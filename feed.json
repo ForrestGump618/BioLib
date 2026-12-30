@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T08:00:04+00:00",
-  "heartbeat": "2026-12-30T08:00:01+00:00",
+  "exported": "2026-12-30T08:15:04+00:00",
+  "heartbeat": "2026-12-30T08:15:02+00:00",
   "state": "idle",
   "blocked": 30,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 429,
+    "done": 446,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T07:40:48+00:00",
+      "at": "2026-12-30T08:10:50+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T07:10:26+00:00",
+      "at": "2026-12-30T08:10:27+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38941598",
+      "title": "Optimizing drug combinations for T-PLL: restoring DNA damage and P53-mediated apoptotic responses.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39300610",
+      "title": "Design, Synthesis, and Biological Evaluation of Lysine-Stapled Peptide Inhibitors of p53-MDM2/MDMX Interactions with Potent Antitumor Activity In Vivo.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39436667",
+      "title": "The mitochondrial enzyme pyruvate carboxylase restricts pancreatic β-cell senescence by blocking p53 activation.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38760541",
+      "title": "MDM2 accelerated renal senescence via ubiquitination and degradation of HDAC1.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39264435",
+      "title": "Licochalcone A decreases cancer cell proliferation and enhances ferroptosis in acute myeloid leukemia through suppressing the IGF2BP3/MDM2 cascade.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39601371",
+      "title": "Ubiquitination of P53 Regulated by Ubiquitin-Specific Protease 14 Delays the Invasion of Hepatitis B Virus and the Development of Hepatitis.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39393354",
+      "title": "Long-term breast cancer response to CDK4/6 inhibition defined by TP53-mediated geroconversion.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41890241",
+      "title": "Targeting the p53 pathway to treat atypical teratoid rhabdoid tumors.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37467495",
+      "title": "The role of the MDM2/p53 axis in antitumor immune responses.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40264676",
+      "title": "MDM2 inhibitor induces apoptosis in colon cancer cells through activation of the CHOP-DR5 pathway, independent of p53 phenotype.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39164253",
+      "title": "Mdm2 requires Sprouty4 to regulate focal adhesion formation and metastasis independent of p53.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42035345",
+      "title": "Aspartate Transporter SLC1A3 Promotes Colorectal Cancer via MDM2-p53 Pathway and M2 Macrophage Polarization.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "39480241",
       "title": "Discovery of MD-265: A Potent MDM2 Degrader That Achieves Complete Tumor Regression and Improves Long-Term Survival of Mice with Leukemia.",
@@ -288,12 +360,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "39596239",
-      "title": "p53 and the E3 Ubiquitin Ligase MDM2 in Glaucomatous Lamina Cribrosa Cells.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
       "pmid": "39875582",
       "title": "Mutant p53 regulates a distinct gene set by a mode of genome occupancy that is shared with wild type.",
       "year": 2025,
@@ -344,12 +410,6 @@
     {
       "pmid": "40287431",
       "title": "p53 protein degradation redefines the initiation mechanisms and drives transitional mutations in colorectal cancer.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40371345",
-      "title": "Resveratrol targeting MDM2/P53/PUMA axis to inhibit colonocyte apoptosis in DSS-induced ulcerative colitis mice.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -1186,69 +1246,9 @@
       "title": "A unified therapeutic theory for treating cancer via master regulators of the universal apoptosis network.",
       "year": 2026,
       "source": "pubmed"
-    },
-    {
-      "pmid": "41970231",
-      "title": "Discovery of a First-in-Class Murine Double Minute 2-Recruiting Positive Transcription Elongation Factor B PROTAC Degrader With Selective Antitumor Activity.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42045029",
-      "title": "[Jianpi Zishen Formula improves renal damage in mice with systemic lupus erythematosus by inhibiting p53-MDM2 signaling axis-mediated ferroptosis].",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42051013",
-      "title": "Exploring the therapeutic potential of ethyl acetate fractions from algerian propolis against neuroblastoma: chemical profile, in vitro bioactivities and in silico inhibition of MDM2-P53 interaction.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42094059",
-      "title": "Dual-stress-responsive-pathways prevent HCC initiation via p53 suppression of MTHFD1L-RNA m6A-elicited autonomous growth and immune evasion.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41317224",
-      "title": "Helicobacter pylori Lipopolysaccharide Upregulates MDM2 via the TLR4/MAPK/AP-1 Pathway to Promote Gastric Cancer Progression.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42268555",
-      "title": "The influence of the secretome from human amniotic mesenchymal stem cells on p53 and MDM2 expression in MDA-MB-231 breast cancer cell line.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40801560",
-      "title": "The Role of Nuclear Phosphoinositides in the p53-MDM2 Nexus.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42821135",
-      "title": "Transient peak of p53 induction persists at low radiation doses in MCF-7 cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43151119",
-      "title": "Biological evaluation of Ferulasong A, a sesquiterpenoid from <i>Ferula songarica</i>, in gastric cancer models: multi-omics profiling and exploratory MDM2-focused computational analysis.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43088384",
-      "title": "The p53 Pathway in Malignant Primary CNS Tumors: From Molecular Biology to Therapeutic Opportunities.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T07:40:53+00:00",
+  "crawl": "2026-12-30T08:10:55+00:00",
   "theory": "2026-12-30T08:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-30T08:00:01+00:00",
