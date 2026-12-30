@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T02:00:27+00:00",
-  "heartbeat": "2026-12-30T02:00:24+00:00",
+  "exported": "2026-12-30T02:15:18+00:00",
+  "heartbeat": "2026-12-30T02:15:16+00:00",
   "state": "idle",
   "blocked": 17,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 256,
+    "done": 275,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T01:40:14+00:00",
+      "at": "2026-12-30T02:10:14+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T01:10:21+00:00",
+      "at": "2026-12-30T02:10:22+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "41642454",
+      "title": "ENY2 transcription and export complex 2 subunit deficiency induces nucleolar stress to inhibit tumor progression through NPM1/MDM2/p53-dependent and -independent responses.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40559991",
+      "title": "Analysis of p53-Independent Functions of the Mdm2-MdmX Complex Using Data-Independent Acquisition-Based Profiling.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43177460",
+      "title": "Held-Out Evaluation of a Fixed 50-Gene Transcriptional Response Score for MDM2 Inhibition in A549 Cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42425489",
+      "title": "The p53-CerS6 interaction on the ER integrates p53 and sphingolipid signaling pathways in metabolic stress response.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41965789",
+      "title": "High-throughput strategy for targeting MDM2 in uveal melanoma to reverse radiation therapy resistance.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39648478",
+      "title": "KT-253, a Novel MDM2 Degrader and p53 Stabilizer, Has Superior Potency and Efficacy than MDM2 Small-Molecule Inhibitors.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40181167",
+      "title": "The PIWI-interacting RNA CRAPIR alleviates myocardial ischemia‒reperfusion injury by reducing p53-mediated apoptosis via binding to SRSF1.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40563010",
+      "title": "The PURB-HOTAIR complex regulates p53-dependent promoter-specific transcriptional activation.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40582629",
+      "title": "Deep RNA analyses for BeWo cells and placentae of HIV positive pregnant women treated with lopinavir/ritonavir.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40856423",
+      "title": "The GNL3L-MDM2 Interaction Drives Esophageal Squamous Cell Carcinoma Progression.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40943567",
+      "title": "Synergistic MDM2-STAT3 Inhibition Demonstrates Strong Anti-Leukemic Efficacy in Acute Lymphoblastic Leukemia.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40961077",
+      "title": "Blockade of interleukin-6 (IL-6) signaling in dedifferentiated liposarcoma (DDLPS) decreases mouse double minute 2 (MDM2) oncogenicity via alternative splicing.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40896364",
+      "title": "Targeting MDM2 homodimer and heterodimer disruption with DRx-098D in TP53 wild-type and mutant cancer cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40906370",
+      "title": "Discovery of Novel Drug-Conjugate Molecule ZM484 with Dual p53-MDM2 and TOP1 Inhibition for the Treatment of Colorectal Cancer.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "40998517",
       "title": "Therapeutic inhibition of USP7 promotes antitumor immune responses.",
@@ -146,12 +230,6 @@
     {
       "pmid": "41179301",
       "title": "Efficacy of Wee1 G2 Checkpoint Kinase and Mouse Double Minute 2 Homolog Inhibitors in Gastrointestinal Stromal Tumors Determined by p53 Status.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41246348",
-      "title": "Selenium nanoparticle-delivered MDM2 inhibitor reactivates p53 and reprograms tumor immune microenvironment in colorectal cancer.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -720,12 +798,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "42449998",
-      "title": "Harnessing p53 for Proximity Killing.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "41881094",
       "title": "The p75NTR/Mdm2 signaling axis promotes odontogenic differentiation and mineralization in ectomesenchymal stem cells.",
       "year": 2026,
@@ -1056,10 +1128,10 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T01:40:18+00:00",
-  "theory": "2026-12-30T02:00:00+00:00",
+  "crawl": "2026-12-30T02:10:24+00:00",
+  "theory": "2026-12-30T02:10:19+00:00",
   "verified": 101,
-  "proof": "2026-12-30T02:00:00+00:00",
+  "proof": "2026-12-30T02:10:19+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
