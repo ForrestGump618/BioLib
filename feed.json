@@ -1,52 +1,142 @@
 {
   "version": 1,
-  "exported": "2026-12-30T06:00:05+00:00",
-  "heartbeat": "2026-12-30T06:00:01+00:00",
-  "state": "running",
+  "exported": "2026-12-30T06:15:15+00:00",
+  "heartbeat": "2026-12-30T06:15:14+00:00",
+  "state": "idle",
   "blocked": 30,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 370,
-    "pending": 1,
-    "running": 1,
+    "done": 389,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T05:40:44+00:00",
+      "at": "2026-12-30T06:10:45+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T05:10:26+00:00",
+      "at": "2026-12-30T06:10:26+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2026-12-30T00:00:06+00:00",
-      "success": "2026-12-30T00:00:06+00:00",
+      "at": "2026-12-30T06:00:15+00:00",
+      "success": "2026-12-30T06:00:15+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-30T00:00:55+00:00",
+      "at": "2026-12-30T06:01:09+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2026-12-30T00:00:04+00:00",
-      "success": "2026-12-30T00:00:04+00:00",
+      "at": "2026-12-30T06:00:13+00:00",
+      "success": "2026-12-30T06:00:13+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2026-12-30T00:00:07+00:00",
-      "success": "2026-12-30T00:00:07+00:00",
+      "at": "2026-12-30T06:00:17+00:00",
+      "success": "2026-12-30T06:00:17+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "40031988",
+      "title": "Harnessing p53 for targeted cancer therapy: new advances and future directions.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39945321",
+      "title": "The G-quadruplex experimental drug QN-302 impairs liposarcoma cell growth by inhibiting MDM2 expression and restoring p53 levels.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39960347",
+      "title": "Structure and function of MDM2 and MDM4 in health and disease.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39970230",
+      "title": "A window-of-opportunity trial reveals mechanisms of response and resistance to navtemadlin in patients with recurrent glioblastoma.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40083383",
+      "title": "Melatonin protects retinal pigment epithelium cells against ferroptosis in AMD via the PI3K/AKT/MDM2/P53 pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39756787",
+      "title": "FLT3 inhibitors induce p53 instability, driven by STAT5/MDM2/p53 competitive interactions in acute myeloid leukemia.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39384887",
+      "title": "A structure-based virtual screening identifies a novel MDM2 antagonist in the activation of the p53 signaling and inhibition of tumor growth.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39548735",
+      "title": "FBXO46 negatively regulates p53 activity by stabilizing Mdm2.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40761517",
+      "title": "Dual-targeted N-PMI<sup>plus</sup>@CA nanoplatform for concurrent MDM2 and β-catenin inhibition in p53 wild-type lung adenocarcinoma.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40251552",
+      "title": "CCT8 drives colorectal cancer progression via the RPL4-MDM2-p53 axis and immune modulation.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43246458",
+      "title": "Compound Zhebei granules enhance chemotherapy-mediated antileukemic activity and modulate immunogenicity-related features of leukemia stem cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40619412",
+      "title": "HOXD13 knockdown attenuates apoptosis in prostate cancer via the upregulation of MDM2/p53 signaling.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39763603",
+      "title": "Small-molecule MMRi36 induces apoptosis in p53-mutant lymphomas by targeting MDM2/MDM4/XIAP for degradation.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43140794",
+      "title": "Shenqi Xiaoyan formula suppresses triple-negative breast cancer progression with alterations in p53-Associated AMPK/mTOR signaling.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39596239",
+      "title": "p53 and the E3 Ubiquitin Ligase MDM2 in Glaucomatous Lamina Cribrosa Cells.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "39875582",
       "title": "Mutant p53 regulates a distinct gene set by a mode of genome occupancy that is shared with wild type.",
@@ -1156,102 +1246,12 @@
       "title": "α-Synuclein triggers intercellular nanotubes formation to prevent apoptosis in astroglia by promoting stemness.",
       "year": 2026,
       "source": "pubmed"
-    },
-    {
-      "pmid": "42414319",
-      "title": "Lumican deficiency dysregulates trophoblast function via PI3K/AKT and P53 signaling in preeclampsia.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41855139",
-      "title": "A human ex vivo model of radiation-induced skin injury recapitulates p53-driven profibrotic response to radiotherapy.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42614015",
-      "title": "SPRR2B knockdown inhibits the proliferation and inflammatory response in M5-treated human HaCaT keratinocytes.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42214222",
-      "title": "Wedelolactone alleviates rheumatoid arthritis by gut microbiota-dependent immunomodulation and p53-mediated inhibition of fibroblast-like synoviocytes.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42463305",
-      "title": "Benzothiazole-Triphenylphosphonium Conjugates: Synthesis, In Silico Analysis, and Exploratory In Vitro Effects on HT-29 Colorectal Cancer Cell Viability.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42992259",
-      "title": "Guanidinium side-chain substitutions in the CPP-grafted p53-MDM2 inhibitor St3-R.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43109549",
-      "title": "Centrosome clustering and m6A writer-reader activity shape p53 surveillance after whole-genome doubling.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42212339",
-      "title": "SREBP2-activated CNPY3 Phase Separation Promotes Colorectal Cancer by Enhancing MDM2-mediated p53 Degradation.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43207028",
-      "title": "MDM2 inhibition restores p53 function to overcome dual endocrine and CDK4/6 inhibitor resistance in ER+ breast cancer.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41826728",
-      "title": "Ubiquitination of MEIS1 by MDM2 serves as a switch for p53 stabilization and DNA damage response activation.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41617974",
-      "title": "Identification of MKRN1 as a key modulator of the p53-MDM2 feedback loop.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42323176",
-      "title": "PET radiotracers targeting MDM2 protein interaction: From preclinical validation to first-in-human studies.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42585289",
-      "title": "Mutant p53 reactivation and DNA demethylation in the treatment of AML/MDS.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42676829",
-      "title": "Mirror-Peptidizer: In Silico Mirror-Image Screening Enables De Novo Design of D-Peptide Binders without D-Protein Synthesis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42644293",
-      "title": "Latest developments of spirooxindoles and their derivatives in medicinal chemistry.",
-      "year": 2026,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T05:40:49+00:00",
-  "theory": "2026-12-30T05:40:49+00:00",
+  "crawl": "2026-12-30T06:10:49+00:00",
+  "theory": "2026-12-30T06:01:09+00:00",
   "verified": 101,
-  "proof": "2026-12-30T05:40:49+00:00",
+  "proof": "2026-12-30T06:01:09+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
