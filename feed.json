@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T05:00:14+00:00",
-  "heartbeat": "2026-12-30T05:00:12+00:00",
+  "exported": "2026-12-30T05:15:14+00:00",
+  "heartbeat": "2026-12-30T05:15:12+00:00",
   "state": "idle",
   "blocked": 21,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 343,
+    "done": 360,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T04:40:22+00:00",
+      "at": "2026-12-30T05:10:43+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T04:10:24+00:00",
+      "at": "2026-12-30T05:10:26+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "40287431",
+      "title": "p53 protein degradation redefines the initiation mechanisms and drives transitional mutations in colorectal cancer.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40371345",
+      "title": "Resveratrol targeting MDM2/P53/PUMA axis to inhibit colonocyte apoptosis in DSS-induced ulcerative colitis mice.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39789211",
+      "title": "DARPin-induced reactivation of p53 in HPV-positive cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40328921",
+      "title": "Assessing phototoxic drug properties of hydrochlorothiazide using human skin biopsies.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40362653",
+      "title": "Antibacterial Activity of the p53 Tumor Suppressor Protein-How Strong Is the Evidence?",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39841459",
+      "title": "GATA2 links stemness to chemotherapy resistance in acute myeloid leukemia.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40338442",
+      "title": "HucMSCs-Derived Extracellular Vesicles Deliver RPS27A Protein to Manipulate the MDM2-P53 Axis and Ameliorate Neurological Dysfunction in Parkinson's Disease.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39259562",
+      "title": "Discovery and Characterization of Brigimadlin, a Novel and Highly Potent MDM2-p53 Antagonist Suitable for Intermittent Dose Schedules.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39795242",
+      "title": "Novel Inhibitors for MDM2-MDM4 E3 Ligase Potently Induce p53-Indepedent Apoptosis in Drug-Resistant Leukemic Cells.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39940844",
+      "title": "Pharmacological Inhibition of MDM2 Induces Apoptosis in p53-Mutated Triple-Negative Breast Cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41664821",
+      "title": "Pharmacokinetic-pharmacodynamic-efficacy modeling of the MDM2 inhibitor brigimadlin in glioblastoma patient-derived xenografts.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "40508092",
       "title": "The Intrabody Against Murine Double Minute 2 via a p53-Dependent Pathway Induces Apoptosis of Cancer Cell.",
@@ -216,12 +282,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "40316529",
-      "title": "FLT4 activation promotes acute lymphoid leukemia survival through stabilization of MDM2/MDMX and inactivation of p53.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
       "pmid": "42614981",
       "title": "p53 Pathway-Targeted Therapeutic Strategies in Glioblastoma: A CNS-Specific Framework Integrating Therapeutic Resistance, Molecular Stratification, CNS Pharmacology, and Clinical Translation.",
       "year": 2026,
@@ -270,12 +330,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "40022459",
-      "title": "Targeting the MDM2-MDM4 interaction interface reveals an otherwise therapeutically active wild-type p53 in colorectal cancer.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
       "pmid": "40585033",
       "title": "Long-term SiNPs exposure induced genetic instability and malignant transformation via SQSTM1/p62-mediated autophagy dysfunction in lungs.",
       "year": 2025,
@@ -284,12 +338,6 @@
     {
       "pmid": "40766499",
       "title": "A small molecule inhibitor of NVL suppresses tumor growth by blocking ribosome biogenesis.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40827233",
-      "title": "Bionic Power Play: Dual-Targeting MDMX/MDM2 to Reboot p53 to Beat Lung Adenocarcinoma's Immune Tricks.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -488,12 +536,6 @@
     {
       "pmid": "41045452",
       "title": "Characterizing Elephant MDM2's Role in p53 Regulation.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41178953",
-      "title": "Quercetin reverses β1-adrenoceptor autoantibody-induced heart failure by promoting MDM2-mediated ubiquitination and degradation of p53 in cardiomyocytes.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -1204,51 +1246,9 @@
       "title": "Hederagenin Ameliorates Inferior Vena Cava Thrombosis via Modulating the MDM2-p53 Axis to Concurrently Suppress NF-κB-Mediated Endothelial Inflammation, Oxidative Stress, and Platelet Activation.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "42632308",
-      "title": "Hypoxia-Inducible Factor-1α Stabilization Alleviates Hypoxia-Induced Temporomandibular Joint Osteoarthritis by Activating MDM2 to Suppression of p53 Signalling.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43160904",
-      "title": "Smoking-associated changes in serum TP53 levels and molecular characterization of nicotine interaction with the MDM2-p53 complex: an integrated clinical and in silico study.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41976281",
-      "title": "MDM4 at the Crossroads: Beyond p53 and MDM2.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42997689",
-      "title": "Eriodyctiol induces P53-dependent apoptosis in pancreatic cancer through disruption of MDM2-P53 interaction and synergistically enhances gemcitabine efficacy.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42490398",
-      "title": "The NPM1/p53 nucleolar stress signaling pathway promotes endometrial receptivity establishment in goats via the Wnt/β-catenin pathway†.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42964330",
-      "title": "p53 activation via pharmacologic MDM2 inhibition constrains exhaustion and enhances antitumor function of human CD8+ T cells.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42496668",
-      "title": "Identification of core pathways in perfluorooctane sulfonamide-induced liver injury using a network toxicology approach.",
-      "year": 2026,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T04:40:26+00:00",
+  "crawl": "2026-12-30T05:10:47+00:00",
   "theory": "2026-12-30T05:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-30T05:00:00+00:00",
