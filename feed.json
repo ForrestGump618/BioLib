@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T11:00:22+00:00",
-  "heartbeat": "2026-12-30T11:00:20+00:00",
+  "exported": "2026-12-30T11:15:29+00:00",
+  "heartbeat": "2026-12-30T11:15:26+00:00",
   "state": "idle",
   "blocked": 41,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 515,
+    "done": 533,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T10:40:56+00:00",
+      "at": "2026-12-30T11:10:56+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T10:10:29+00:00",
+      "at": "2026-12-30T11:10:31+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,96 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38738269",
+      "title": "Anticancer therapeutic strategies for targeting mutant p53-Y220C.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38741108",
+      "title": "MDM2: current research status and prospects of tumor treatment.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38689642",
+      "title": "Ubiquitin-specific protease 7 inhibitors reveal a differentiated mechanism of p53-driven anti-cancer activity.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38758782",
+      "title": "Ketogenic diet induces p53-dependent cellular senescence in multiple organs.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38733986",
+      "title": "Age-specific induction of mutant p53 drives clonal hematopoiesis and acute myeloid leukemia in adult mice.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38832038",
+      "title": "Identification of potential obese-specific biomarkers and pathways associated with abdominal subcutaneous fat deposition in pig using a comprehensive bioinformatics strategy.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38927053",
+      "title": "Recent Advances on Mutant p53: Unveiling Novel Oncogenic Roles, Degradation Pathways, and Therapeutic Interventions.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37450037",
+      "title": "Swietenolide isolated from Swietenia macrophylla King in Hook seeds shows in vitro anti-colorectal cancer activity through inhibition of mouse double minute 2 (MDM2) homolog.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42268294",
+      "title": "Brigimadlin versus Doxorubicin in Advanced Dedifferentiated Liposarcoma: Efficacy, Safety, and Translational Data from Brightline-1, a Randomized Phase II/III Trial.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41898804",
+      "title": "The Regulation of p53 by Ubiquitination and Implications for Therapeutic Targeting in Colorectal Cancer.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39738367",
+      "title": "Tumor hypoxia evidences the differential regulation of Mdm2-p53 axis by PTEN in tumor derived vs. normal endothelial cells.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39789219",
+      "title": "MDM2 functions as a timer reporting the length of mitosis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40191734",
+      "title": "Targeting MDM2-p53 interaction for breast cancer therapy.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40421959",
+      "title": "MDM2 as a therapeutic target in advanced biliary tract cancers.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40743751",
+      "title": "Molecular profile and clinical impact of MDM2 amplification in patients with advanced biliary tract cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "38062753",
       "title": "Effects of the Nonstructural Protein-Nucleolar and Coiled-Body Phosphoprotein 1 Protein Interaction on rRNA Synthesis Through Telomeric Repeat-Binding Factor 2 Regulation Under Nucleolar Stress.",
@@ -554,12 +644,6 @@
     {
       "pmid": "40031988",
       "title": "Harnessing p53 for targeted cancer therapy: new advances and future directions.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39960347",
-      "title": "Structure and function of MDM2 and MDM4 in health and disease.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -1162,93 +1246,9 @@
       "title": "hMTR4 promotes p53 protein degradation and tumor growth by accelerating rRNA processing and regulating the RPL5-MDM2 axis.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "40848448",
-      "title": "Idasanutlin-ionizable lipid nanocomplex for enhanced solubility, stability, and anticancer activity in p53 sensitive lung cancer.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41065300",
-      "title": "DNA-hypermethylated human gastric cancer circumvents apoptosis in the absence of TP53 mutation.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41276030",
-      "title": "MDM2 in the signaling pathways related to neurological diseases.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40427535",
-      "title": "Mechanistic Role of the Mdm2/MdmX Lid Domain in Regulating Their Interactions with p53.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41053158",
-      "title": "In silico identification of prospective p53-MDM2 inhibitors from ASINEX database using a comprehensive molecular modelling approach.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41727550",
-      "title": "A novel pyrrolidine-chalcone derivative exhibits synergistic anti-cervical cancer activity by dual-targeting MDM2-p53 axis and ferroptosis pathway.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41729969",
-      "title": "Strategic selection of MDM2 inhibitors enhances the efficacy of FAK inhibition in mesothelioma based on TP53 genotype.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41349257",
-      "title": "Balancing cell cycle arrest and immune activation: A synergistic window for idasanutlin and anti-PD-1 therapy in a syngeneic mouse model.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41487147",
-      "title": "From foe to friend: Rewiring oncogenic pathways through artificial selenoprotein to combat immune-resistant tumor.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41381494",
-      "title": "C1q drives neural stem cell quiescence by regulating cell cycle and metabolism through BAI1.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40914210",
-      "title": "A concise review on MDM2 inhibitors and recent progress in radiopharmaceutical development for imaging MDM2 expression in tumors with PET or SPECT.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40997457",
-      "title": "Discovery of N-pyridazin-3-piperidine derivatives acting as p53 activators against breast cancer: In vitro and in silico evaluations.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41284810",
-      "title": "Mutation of the Collagen Type 1α Gene in Human Fibrosarcoma Cells Using the CRISPR/Cas9 System.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41428874",
-      "title": "Multiplex mapping of protein-protein interaction interfaces.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T10:41:01+00:00",
+  "crawl": "2026-12-30T11:11:01+00:00",
   "theory": "2026-12-30T11:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T11:00:02+00:00",
