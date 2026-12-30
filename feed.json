@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T20:00:24+00:00",
-  "heartbeat": "2026-12-30T20:00:22+00:00",
+  "exported": "2026-12-30T20:15:05+00:00",
+  "heartbeat": "2026-12-30T20:15:04+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 769,
+    "done": 788,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T19:41:14+00:00",
+      "at": "2026-12-30T20:11:14+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T19:10:41+00:00",
+      "at": "2026-12-30T20:10:42+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36471402",
+      "title": "p53 immunostaining pattern is a useful surrogate marker for TP53 gene mutations.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36473920",
+      "title": "MDMX elevation by a novel Mdmx-p53 interaction inhibitor mitigates neuronal damage after ischemic stroke.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36279969",
+      "title": "What does not kill mesangial cells makes it stronger? The response of the endoplasmic reticulum stress and the O-GlcNAc signaling to ATP depletion.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36528652",
+      "title": "USP5-Beclin 1 axis overrides p53-dependent senescence and drives Kras-induced tumorigenicity.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36678521",
+      "title": "Therapeutic Strategies to Activate p53.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35702782",
+      "title": "Comparative Dynamic Features of Apo and Bound MDM2 Protein Reveal the Mechanism of Inhibitor Recognition for Anti-Cancer Activity.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36404440",
+      "title": "Helicobacter pylori promotes epithelial-to-mesenchymal transition by downregulating CK2β in gastric cancer cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36435197",
+      "title": "Ribosomal protein RPL11 haploinsufficiency causes anemia in mice via activation of the RP-MDM2-p53 pathway.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37353565",
+      "title": "Tau protein binds to the P53 E3 ubiquitin ligase MDM2.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43201861",
+      "title": "Ferulic Acid Promotes Nucleus Pulposus Cell Autophagy and Apoptosis in a Rat Model of Ruptured Lumbar Disc Herniation via NPAS2 Regulation.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39857778",
+      "title": "Ezetimibe Anticancer Activity via the p53/Mdm2 Pathway.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "36578176",
       "title": "Characterisation of a novel transcript LNPPS acting as tumour suppressor in bladder cancer via PDCD5-mediated p53 degradation blockage.",
@@ -924,12 +990,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "38396916",
-      "title": "Association of MDM2 Overexpression in Ameloblastomas with MDM2 Amplification and BRAFV600E Expression.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
       "pmid": "38409361",
       "title": "BOP1 contributes to the activation of autophagy in polycystic ovary syndrome via nucleolar stress response.",
       "year": 2024,
@@ -1186,72 +1246,12 @@
       "title": "Understanding the complexity of p53 in a new era of tumor suppression.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "38838015",
-      "title": "OGA mutant aberrantly hydrolyzes O-GlcNAc modification from PDLIM7 to modulate p53 and cytoskeleton in promoting cancer cell malignancy.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38866752",
-      "title": "Canonical and non-canonical functions of p53 isoforms: potentiating the complexity of tumor development and therapy resistance.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38939837",
-      "title": "Terfenadine, a histamine H1 receptor antagonist, induces apoptosis by suppressing STAT3 signaling in human colorectal cancer HCT116 cells.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39026496",
-      "title": "[Relationship between GTSE1 and Cell Cycle and Potential Regulatory Mechanisms in Lung Cancer Cells].",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38784022",
-      "title": "MDM2/MDMX inhibition by Sulanemadlin synergizes with anti-Programmed Death 1 immunotherapy in wild-type p53 tumors.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38523676",
-      "title": "Twenty years of Gendicine® rAd-p53 cancer gene therapy: The first-in-class human cancer gene therapy in the era of personalized oncology.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38678954",
-      "title": "Ganoderic acid D attenuates gemcitabine resistance of triple-negative breast cancer cells by inhibiting glycolysis via HIF-1α destabilization.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38871298",
-      "title": "Small molecule NMD and MDM2 inhibitors synergistically trigger apoptosis in HeLa cells.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42157947",
-      "title": "NOP56 Drives Colorectal Cancer Progression by Modulating p53 Acetylation through SIRT1/p300.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41510173",
-      "title": "Splicing factor FUS facilitates the progression of PIT1-lineage PitNETs by upregulating MDM2.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T19:41:18+00:00",
-  "theory": "2026-12-30T20:00:01+00:00",
+  "crawl": "2026-12-30T20:11:18+00:00",
+  "theory": "2026-12-30T20:11:18+00:00",
   "verified": 101,
-  "proof": "2026-12-30T20:00:01+00:00",
+  "proof": "2026-12-30T20:11:18+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
