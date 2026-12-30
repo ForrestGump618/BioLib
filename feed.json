@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T12:30:15+00:00",
-  "heartbeat": "2026-12-30T12:30:15+00:00",
+  "exported": "2026-12-30T12:45:05+00:00",
+  "heartbeat": "2026-12-30T12:45:04+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 563,
+    "done": 572,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T12:10:58+00:00",
+      "at": "2026-12-30T12:40:59+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38008232",
+      "title": "Molecular mechanism of NR4A1/MDM2/P53 signaling pathway regulation inducing ferroptosis in renal tubular epithelial cells involved in the progression of renal ischemia-reperfusion injury.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38237679",
+      "title": "Characterizing the protein-protein interaction between MDM2 and 14-3-3σ; proof of concept for small molecule stabilization.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38301272",
+      "title": "Conservation of Affinity Rather Than Sequence Underlies a Dynamic Evolution of the Motif-Mediated p53/MDM2 Interaction in Ray-Finned Fishes.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38342564",
+      "title": "A naturally derived small molecule compound suppresses tumor growth and metastasis in mice by relieving p53-dependent repression of CDK2/Rb signaling and the Snail-driven EMT.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38338471",
+      "title": "Discovery of Novel Antitumor Small-Molecule Agent with Dual Action of CDK2/p-RB and MDM2/p53.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38265263",
+      "title": "FPFT-2216, a Novel Anti-lymphoma Compound, Induces Simultaneous Degradation of IKZF1/3 and CK1α to Activate p53 and Inhibit NFκB Signaling.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38390263",
+      "title": "Inhibition of OCT4 binding at the MYCN locus induces neuroblastoma cell death accompanied by downregulation of transcripts with high-open reading frame dominance.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38396916",
+      "title": "Association of MDM2 Overexpression in Ameloblastomas with MDM2 Amplification and BRAFV600E Expression.",
+      "year": 2024,
+      "source": "pubmed"
+    },
     {
       "pmid": "38409361",
       "title": "BOP1 contributes to the activation of autophagy in polycystic ovary syndrome via nucleolar stress response.",
@@ -1198,57 +1246,9 @@
       "title": "The p53-CerS6 interaction on the ER integrates p53 and sphingolipid signaling pathways in metabolic stress response.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "41965789",
-      "title": "High-throughput strategy for targeting MDM2 in uveal melanoma to reverse radiation therapy resistance.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39648478",
-      "title": "KT-253, a Novel MDM2 Degrader and p53 Stabilizer, Has Superior Potency and Efficacy than MDM2 Small-Molecule Inhibitors.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40181167",
-      "title": "The PIWI-interacting RNA CRAPIR alleviates myocardial ischemia‒reperfusion injury by reducing p53-mediated apoptosis via binding to SRSF1.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40563010",
-      "title": "The PURB-HOTAIR complex regulates p53-dependent promoter-specific transcriptional activation.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40582629",
-      "title": "Deep RNA analyses for BeWo cells and placentae of HIV positive pregnant women treated with lopinavir/ritonavir.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40943567",
-      "title": "Synergistic MDM2-STAT3 Inhibition Demonstrates Strong Anti-Leukemic Efficacy in Acute Lymphoblastic Leukemia.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40961077",
-      "title": "Blockade of interleukin-6 (IL-6) signaling in dedifferentiated liposarcoma (DDLPS) decreases mouse double minute 2 (MDM2) oncogenicity via alternative splicing.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40906370",
-      "title": "Discovery of Novel Drug-Conjugate Molecule ZM484 with Dual p53-MDM2 and TOP1 Inhibition for the Treatment of Colorectal Cancer.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T12:11:03+00:00",
+  "crawl": "2026-12-30T12:41:03+00:00",
   "theory": "2026-12-30T12:11:03+00:00",
   "verified": 101,
   "proof": "2026-12-30T12:11:03+00:00",
