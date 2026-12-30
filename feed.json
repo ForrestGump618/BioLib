@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T23:30:18+00:00",
-  "heartbeat": "2026-12-30T23:30:17+00:00",
+  "exported": "2026-12-30T23:45:28+00:00",
+  "heartbeat": "2026-12-30T23:45:25+00:00",
   "state": "idle",
   "blocked": 49,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 872,
+    "done": 881,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T23:11:18+00:00",
+      "at": "2026-12-30T23:41:19+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35436588",
+      "title": "Stapled peptides as scaffolds for developing radiotracers for intracellular targets: Preliminary evaluation of a radioiodinated MDM2-binding stapled peptide in the SJSA-1 osteosarcoma model.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35725485",
+      "title": "Metabolomics and integrated network pharmacology analysis reveal SNKAF decoction suppresses cell proliferation and induced cell apoptisis in hepatocellular carcinoma via PI3K/Akt/P53/FoxO signaling axis.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35774082",
+      "title": "High Expression of UPK3A Promotes the Progression of Gastric Cancer Cells by Inactivating p53 Pathway.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34937123",
+      "title": "Targeted β-catenin ubiquitination and degradation by multifunctional stapled peptides.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35266593",
+      "title": "Hsp90 inhibition protects brain endothelial cells against LPS-induced injury.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35524581",
+      "title": "Hepatic MDM2 Causes Metabolic Associated Fatty Liver Disease by Blocking Triglyceride-VLDL Secretion via ApoB Degradation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35605292",
+      "title": "Establishment of an experimental model of normal dog bladder organoid using a three-dimensional culture method.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36197780",
+      "title": "Nutlin-3 Promotes TRAIL-Induced Liver Cancer Cells Apoptosis by Activating p53 to Inhibit bcl-2 and Surviving Expression.",
+      "year": 2022,
+      "source": "pubmed"
+    },
     {
       "pmid": "35780125",
       "title": "LIN28B inhibition sensitizes cells to p53-restoring PPI therapy through unleashed translational suppression.",
@@ -1198,57 +1246,9 @@
       "title": "Brightline-2: a phase IIa/IIb trial of brigimadlin (BI 907828) in advanced biliary tract cancer, pancreatic ductal adenocarcinoma or other solid tumors.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "38404269",
-      "title": "[Investigation on the signaling pathways in the mechanism of hyperoxia-induced acute lung injury based on transcriptomics sequencing].",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39034729",
-      "title": "A Novel Tryptanthrin Derivative D6 Induces Apoptosis and DNA Damage in Non-small-cell Lung Cancer Cells Through Regulating the EGFR Pathway.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39344766",
-      "title": "Effects of Mdm2 Inhibitors on Cellular Viability of Breast Cancer Cell Lines HP100, MCF7.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37828724",
-      "title": "Delivery versus Potency in Treating Brain Tumors: BI-907828, a MDM2-p53 Antagonist with Limited BBB Penetration but Significant In Vivo Efficacy in Glioblastoma.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38179193",
-      "title": "Red-light modulated ortho-chloro azobenzene photoswitch for peptide stapling via aromatic substitution.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38260302",
-      "title": "Tripartite motif-containing protein 26 promotes colorectal cancer growth by inactivating p53.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38229760",
-      "title": "MDM2 Antagonist Idasanutlin Reduces HDAC1/2 Abundance and Corepressor Partners but Not HDAC3.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38134636",
-      "title": "MDM2-p53 mediate a miR-181c-3p/LIF axis to regulate low dose-rate radiation-induced DNA damage in human B lymphocytes.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T23:11:22+00:00",
+  "crawl": "2026-12-30T23:41:24+00:00",
   "theory": "2026-12-30T23:11:22+00:00",
   "verified": 101,
   "proof": "2026-12-30T23:11:22+00:00",
