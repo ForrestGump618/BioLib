@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T09:30:15+00:00",
-  "heartbeat": "2026-12-30T09:30:14+00:00",
+  "exported": "2026-12-30T09:45:09+00:00",
+  "heartbeat": "2026-12-30T09:45:06+00:00",
   "state": "idle",
-  "blocked": 39,
+  "blocked": 41,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 476,
+    "done": 486,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T09:10:54+00:00",
+      "at": "2026-12-30T09:40:55+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38657608",
+      "title": "Repurposing AS1411 for constructing ANM-PROTACs.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39044262",
+      "title": "DNA methylation-mediated suppression of TUSC1 expression regulates the malignant progression of esophagogastric junction cancer.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39199272",
+      "title": "Ribosomal Protein S4 X-Linked as a Novel Modulator of MDM2 Stability by Suppressing MDM2 Auto-Ubiquitination and SCF Complex-Mediated Ubiquitination.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39061007",
+      "title": "Novel hypoxia-induced HIF-1αactivation in asthma pathogenesis.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38994637",
+      "title": "Unveiling the role of circRBBP7 in myoblast proliferation and differentiation: A novel regulator of muscle development.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38844154",
+      "title": "Mitochondria-targeted catalase induced cell malignant transformation by the downregulation of p53 protein stability via USP28/miR-200b/PP2A-Cα axis.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39002360",
+      "title": "A first-in-human phase I study of a novel MDM2/p53 inhibitor alrizomadlin in advanced solid tumors.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39107279",
+      "title": "Thermal stress, p53 structures and learning from elephants.",
+      "year": 2024,
+      "source": "pubmed"
+    },
     {
       "pmid": "39143552",
       "title": "METTL3-mediated m6A modification of circGLIS3 promotes prostate cancer progression and represents a potential target for ARSI therapy.",
@@ -1198,60 +1246,12 @@
       "title": "PROTAC-Mediated Targeted Degradation of MDM2 Induces Tumor-Suppressive Signaling in Osteosarcoma Cells.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "41539306",
-      "title": "Dominant-negative TP53 mutations potentiated by the HSF1-regulated proteostasis network.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41659265",
-      "title": "RACGAP1 defines a malignant proliferative niche and represents a therapeutic vulnerability in lung adenocarcinoma.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40628545",
-      "title": "Time as a danger signal promoting G1 arrest after mitosis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41407825",
-      "title": "The pathogenesis of therapy-related myeloid neoplasms from TP53-mutant clonal hematopoiesis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41468642",
-      "title": "RAB18 is upregulated in colorectal cancer and promotes tumor progression.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41571889",
-      "title": "Switching off CK2-mediated activation of survivin offers new therapeutic opportunities in neuroblastoma.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41644777",
-      "title": "METTL7B-stabilized lncRNA-MIR22HG to drive p53-mediated neuronal apoptosis via the ubiquitinating JARID2 in cerebral ischemia/reperfusion injury.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41695286",
-      "title": "Synergistic antitumor effect of oroxylin A and donafenib in hepatocellular carcinoma through tumor protein p53 signaling pathway activation.",
-      "year": 2026,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T09:10:59+00:00",
-  "theory": "2026-12-30T09:10:59+00:00",
+  "crawl": "2026-12-30T09:40:59+00:00",
+  "theory": "2026-12-30T09:40:59+00:00",
   "verified": 101,
-  "proof": "2026-12-30T09:10:59+00:00",
+  "proof": "2026-12-30T09:40:59+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
