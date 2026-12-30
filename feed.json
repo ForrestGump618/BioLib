@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T23:00:04+00:00",
-  "heartbeat": "2026-12-30T23:00:02+00:00",
+  "exported": "2026-12-30T23:15:02+00:00",
+  "heartbeat": "2026-12-30T23:15:02+00:00",
   "state": "idle",
   "blocked": 49,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 854,
+    "done": 872,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T22:41:17+00:00",
+      "at": "2026-12-30T23:11:18+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T22:10:44+00:00",
+      "at": "2026-12-30T23:10:46+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35780125",
+      "title": "LIN28B inhibition sensitizes cells to p53-restoring PPI therapy through unleashed translational suppression.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35802572",
+      "title": "Model-based translation of DNA damage signaling dynamics across cell types.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35850611",
+      "title": "Tolfenamic acid inhibits ROS-generating oxidase Nox1-regulated p53 activity in intrastriatal injection of malonic acid rats.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35851102",
+      "title": "Cytoplasmic sequestration of p53 by lncRNA-CIRPILalleviates myocardial ischemia/reperfusion injury.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35967339",
+      "title": "DNAM-1-chimeric receptor-engineered NK cells, combined with Nutlin-3a, more effectively fight neuroblastoma cells in vitro: a proof-of-concept study.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35220830",
+      "title": "Dlx3 Ubiquitination by Nuclear Mdm2 Is Essential for Dentinogenesis in Mice.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35477814",
+      "title": "Exportin-1 is critical for cell proliferation and survival in adult T cell leukemia.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35900024",
+      "title": "Structural studies of antitumor compounds that target the RING domain of MDM2.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "43135820",
+      "title": "Novel ursolic acid derivatives as potential anti-NSCLC agents: design, synthesis, biological evaluation, and <i>in silico</i> studies.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42192448",
+      "title": "Molecular mechanisms underlying liposarcoma subtype transition and proteasome-associated targeted interventions.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39858058",
+      "title": "Targeting the MDM2-p53 Interaction with Siremadlin: A Promising Therapeutic Strategy for Treating TP53 Wild-Type Chronic Lymphocytic Leukemia.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38902430",
+      "title": "Fibronectin and vitronectin alleviate adipose-derived stem cells senescence during long-term culture through the AKT/MDM2/P53 pathway.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "35928802",
       "title": "HS-1793 inhibits cell proliferation in lung cancer by interfering with the interaction between p53 and MDM2.",
@@ -1174,84 +1246,12 @@
       "title": "MDM2-p53 mediate a miR-181c-3p/LIF axis to regulate low dose-rate radiation-induced DNA damage in human B lymphocytes.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "38263255",
-      "title": "MDM2 provides TOP2 poison resistance by promoting proteolysis of TOP2βcc in a p53-independent manner.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37981069",
-      "title": "CircFSCN1 induces tumor progression and triggers epithelial-mesenchymal transition in bladder cancer through augmentation of MDM2-mediated p53 silencing.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40280721",
-      "title": "<i>MDM2</i> Knockdown Reduces the Oncogenic Activities and Enhances NIS Protein Abundance in Papillary Thyroid Cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41552592",
-      "title": "The Interaction of Structural Analogues of Phenothiazines in p53-Dependent Cellular Signaling Pathways.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42544847",
-      "title": "Synergistic p53 Pathway Activation Through Sono-Gene Therapy Induced by Ultrasound-Triggered Theranostic Mesoporous Nanoparticles.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38081879",
-      "title": "Molecular mechanism of CCDC106 regulating the p53-Mdm2/MdmX signaling axis.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38008232",
-      "title": "Molecular mechanism of NR4A1/MDM2/P53 signaling pathway regulation inducing ferroptosis in renal tubular epithelial cells involved in the progression of renal ischemia-reperfusion injury.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38237679",
-      "title": "Characterizing the protein-protein interaction between MDM2 and 14-3-3σ; proof of concept for small molecule stabilization.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38301272",
-      "title": "Conservation of Affinity Rather Than Sequence Underlies a Dynamic Evolution of the Motif-Mediated p53/MDM2 Interaction in Ray-Finned Fishes.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38342564",
-      "title": "A naturally derived small molecule compound suppresses tumor growth and metastasis in mice by relieving p53-dependent repression of CDK2/Rb signaling and the Snail-driven EMT.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38338471",
-      "title": "Discovery of Novel Antitumor Small-Molecule Agent with Dual Action of CDK2/p-RB and MDM2/p53.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38265263",
-      "title": "FPFT-2216, a Novel Anti-lymphoma Compound, Induces Simultaneous Degradation of IKZF1/3 and CK1α to Activate p53 and Inhibit NFκB Signaling.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T22:41:22+00:00",
-  "theory": "2026-12-30T23:00:02+00:00",
+  "crawl": "2026-12-30T23:11:22+00:00",
+  "theory": "2026-12-30T23:11:22+00:00",
   "verified": 101,
-  "proof": "2026-12-30T23:00:02+00:00",
+  "proof": "2026-12-30T23:11:22+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
