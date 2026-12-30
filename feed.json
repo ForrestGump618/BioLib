@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T22:30:07+00:00",
-  "heartbeat": "2026-12-30T22:30:06+00:00",
+  "exported": "2026-12-30T22:45:27+00:00",
+  "heartbeat": "2026-12-30T22:45:26+00:00",
   "state": "idle",
-  "blocked": 47,
+  "blocked": 49,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 843,
+    "done": 853,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T22:11:16+00:00",
+      "at": "2026-12-30T22:41:17+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35928802",
+      "title": "HS-1793 inhibits cell proliferation in lung cancer by interfering with the interaction between p53 and MDM2.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35881792",
+      "title": "Dynamic regulation and requirement for ribosomal RNA transcription during mammalian development.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35927226",
+      "title": "Long noncoding RNA CERS6-AS1 modulates glucose metabolism and tumor progression in hepatocellular carcinoma by promoting the MDM2/p53 signaling pathway.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35955808",
+      "title": "Kaposi's Sarcoma-Associated Herpesvirus ORF50 Protein Represses Cellular MDM2 Expression via Suppressing the Sp1- and p53-Mediated Transactivation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35941392",
+      "title": "Emerging role of tumor suppressor p53 in acute and chronic kidney diseases.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35944929",
+      "title": "Bivalent binding of p14ARF to MDM2 RING and acidic domains inhibits E3 ligase function.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35691827",
+      "title": "Discovery of a Potent and Selective Degrader for USP7.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35696550",
+      "title": "Constitutive Activation of the Tumor Suppressor p53 in Hepatocytes Paradoxically Promotes Non-Cell Autonomous Liver Carcinogenesis.",
+      "year": 2022,
+      "source": "pubmed"
+    },
     {
       "pmid": "35896951",
       "title": "Transcriptional Repression of Aerobic Glycolysis by OVOL2 in Breast Cancer.",
@@ -1198,60 +1246,12 @@
       "title": "FPFT-2216, a Novel Anti-lymphoma Compound, Induces Simultaneous Degradation of IKZF1/3 and CK1α to Activate p53 and Inhibit NFκB Signaling.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "38390263",
-      "title": "Inhibition of OCT4 binding at the MYCN locus induces neuroblastoma cell death accompanied by downregulation of transcripts with high-open reading frame dominance.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38409361",
-      "title": "BOP1 contributes to the activation of autophagy in polycystic ovary syndrome via nucleolar stress response.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37966020",
-      "title": "Allyl isothiocyanate induces DNA damage and inhibits DNA repair-associated proteins in a human gastric cancer cells in vitro.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38287107",
-      "title": "Translating p53-based therapies for cancer into the clinic.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38474404",
-      "title": "Alcohol Exposure Induces Nucleolar Stress and Apoptosis in Mouse Neural Stem Cells and Late-Term Fetal Brain.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38590417",
-      "title": "Cistanche phenylethanoid glycosides induce apoptosis and pyroptosis in T-cell lymphoma.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38309276",
-      "title": "Alternative polyadenylation determines the functional landscape of inverted Alu repeats.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38528516",
-      "title": "PELI1: key players in the oncogenic characteristics of pancreatic Cancer.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T22:11:20+00:00",
-  "theory": "2026-12-30T22:00:00+00:00",
+  "crawl": "2026-12-30T22:41:22+00:00",
+  "theory": "2026-12-30T22:41:23+00:00",
   "verified": 101,
-  "proof": "2026-12-30T22:00:00+00:00",
+  "proof": "2026-12-30T22:41:23+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
