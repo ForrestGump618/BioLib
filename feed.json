@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T12:00:25+00:00",
-  "heartbeat": "2026-12-30T12:00:15+00:00",
-  "state": "running",
-  "blocked": 41,
+  "exported": "2026-12-30T12:15:02+00:00",
+  "heartbeat": "2026-12-30T12:15:01+00:00",
+  "state": "idle",
+  "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 542,
-    "pending": 1,
-    "running": 1,
+    "done": 563,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T11:40:58+00:00",
+      "at": "2026-12-30T12:10:58+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T11:10:31+00:00",
+      "at": "2026-12-30T12:10:33+00:00",
       "status": "ok"
     },
     "signor": {
@@ -28,7 +28,7 @@
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-30T06:01:09+00:00",
+      "at": "2026-12-30T12:00:52+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
@@ -47,6 +47,96 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38409361",
+      "title": "BOP1 contributes to the activation of autophagy in polycystic ovary syndrome via nucleolar stress response.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37966020",
+      "title": "Allyl isothiocyanate induces DNA damage and inhibits DNA repair-associated proteins in a human gastric cancer cells in vitro.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38287107",
+      "title": "Translating p53-based therapies for cancer into the clinic.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38474404",
+      "title": "Alcohol Exposure Induces Nucleolar Stress and Apoptosis in Mouse Neural Stem Cells and Late-Term Fetal Brain.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38590417",
+      "title": "Cistanche phenylethanoid glycosides induce apoptosis and pyroptosis in T-cell lymphoma.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38309276",
+      "title": "Alternative polyadenylation determines the functional landscape of inverted Alu repeats.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38528516",
+      "title": "PELI1: key players in the oncogenic characteristics of pancreatic Cancer.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37872294",
+      "title": "Inhibition of p53-MDM2 binding reduces senescent cell abundance and improves the adaptive responses of skeletal muscle from aged mice.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41751440",
+      "title": "Simultaneous Inhibition of MDM2 and XIAP by MX69 Induced Cell Cycle Arrest and Apoptosis in HUH7 and Hep3B Cell Lines.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38612758",
+      "title": "The MDM2-p53 Axis Represents a Therapeutic Vulnerability Unique to Glioma Stem Cells.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41832266",
+      "title": "LINC-AC092535.5 regulates MICAL2 mRNA level to inhibit p53-mediated ferroptosis in nasopharyngeal carcinoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40826166",
+      "title": "Synergistic effect of MDM2 inhibitors and radiotherapy in endometrial cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40382619",
+      "title": "Epstein-Barr virus nuclear antigen 1 (EBNA1) increases the expression levels of MDM2 and MDM4 genes in HeLa cells: a review on MDM2 and MDM4 roles in cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39234815",
+      "title": "FGF12 Positively Regulates Keratinocyte Proliferation by Stabilizing MDM2 and Inhibiting p53 Activity in Psoriasis.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41484250",
+      "title": "The p53 R181C mutation accumulates through impaired deacetylation by Sirt1 and facilitates tumor development.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "38602256",
       "title": "USP7 inhibitors suppress tumour neoangiogenesis and promote synergy with immune checkpoint inhibitors by downregulating fibroblast VEGF.",
@@ -422,12 +512,6 @@
     {
       "pmid": "39266552",
       "title": "A metabolic crosstalk between liposarcoma and muscle sustains tumor growth.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39329730",
-      "title": "Targeting the p90RSK/MDM2/p53 Pathway Is Effective in Blocking Tumors with Oncogenic Up-Regulation of the MAPK Pathway Such as Melanoma and Lung Cancer.",
       "year": 2024,
       "source": "pubmed"
     },
@@ -1162,96 +1246,12 @@
       "title": "Discovery of Novel Drug-Conjugate Molecule ZM484 with Dual p53-MDM2 and TOP1 Inhibition for the Treatment of Colorectal Cancer.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "40998517",
-      "title": "Therapeutic inhibition of USP7 promotes antitumor immune responses.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40482911",
-      "title": "Gobal crotonylome reveals that HNRNPC and its crotonylation promote p53-deficient tumor growth by stabilizing CCND1 and MCM3 mRNAs.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40592005",
-      "title": "Constitutively active Akt-mediated cellular senescence inhibits apoptosis in adenocarcinoma of the esophagogastric junction.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40709397",
-      "title": "Pan‑cancer analysis of the carcinogenic role of WSB2 in human tumors.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40876087",
-      "title": "Pracinostat inhibits the nefarious biological behavior of pancreatic cancer by targeting the miR-381-3p/MDM2 axis to activate the p53 signaling pathway.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41508211",
-      "title": "[Mechanism of icariin in inhibiting spermatogonium apoptosis induced by high-fat diet based on Akt/MDM2/p53 pathway and mitochondrial fusion].",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41155617",
-      "title": "Design and Optimization of Spiro-Isatin-Thiazolidinone Hybrids with Promising Anticancer Activity.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42204266",
-      "title": "MST4 plays dual roles in lung adenocarcinoma by regulating homeostasis of wild-type and mutant p53 protein.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40006086",
-      "title": "The Therapeutic Potential of Spirooxindoles in Cancer: A Focus on p53-MDM2 Modulation.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42883129",
-      "title": "CRISPR/Cas9-Directed PEPD Targeting Is Associated with Reduced PEPD Activity and an Exploratory p53- and Apoptosis-Related Protein Pattern in MCF7 Breast Cancer Cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41051594",
-      "title": "A novel β-carboline alkaloid derivative targeting MDM2-p53 pathway suppresses colorectal cancer progression.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42885740",
-      "title": "Case Report WIN-MTB-2024001 - WIN International Molecular Tumor Board: A 55-year-old male with glioblastoma exhibiting amplifications in MDM2 and EGFR.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41045452",
-      "title": "Characterizing Elephant MDM2's Role in p53 Regulation.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41179301",
-      "title": "Efficacy of Wee1 G2 Checkpoint Kinase and Mouse Double Minute 2 Homolog Inhibitors in Gastrointestinal Stromal Tumors Determined by p53 Status.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T11:41:03+00:00",
-  "theory": "2026-12-30T11:00:02+00:00",
+  "crawl": "2026-12-30T12:11:03+00:00",
+  "theory": "2026-12-30T12:11:03+00:00",
   "verified": 101,
-  "proof": "2026-12-30T11:00:02+00:00",
+  "proof": "2026-12-30T12:11:03+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
