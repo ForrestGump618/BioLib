@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T01:30:20+00:00",
-  "heartbeat": "2026-12-30T01:30:18+00:00",
+  "exported": "2026-12-30T01:45:04+00:00",
+  "heartbeat": "2026-12-30T01:45:04+00:00",
   "state": "idle",
   "blocked": 17,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 246,
+    "done": 255,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T01:10:14+00:00",
+      "at": "2026-12-30T01:40:14+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "40998517",
+      "title": "Therapeutic inhibition of USP7 promotes antitumor immune responses.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40482911",
+      "title": "Gobal crotonylome reveals that HNRNPC and its crotonylation promote p53-deficient tumor growth by stabilizing CCND1 and MCM3 mRNAs.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40592005",
+      "title": "Constitutively active Akt-mediated cellular senescence inhibits apoptosis in adenocarcinoma of the esophagogastric junction.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40709397",
+      "title": "Pan‑cancer analysis of the carcinogenic role of WSB2 in human tumors.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40876087",
+      "title": "Pracinostat inhibits the nefarious biological behavior of pancreatic cancer by targeting the miR-381-3p/MDM2 axis to activate the p53 signaling pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41508211",
+      "title": "[Mechanism of icariin in inhibiting spermatogonium apoptosis induced by high-fat diet based on Akt/MDM2/p53 pathway and mitochondrial fusion].",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41155617",
+      "title": "Design and Optimization of Spiro-Isatin-Thiazolidinone Hybrids with Promising Anticancer Activity.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40788172",
+      "title": "Milademetan in Advanced Solid Tumors with MDM2 Amplification and Wild-type TP53: Preclinical and Phase II Clinical Trial Results.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "42204266",
       "title": "MST4 plays dual roles in lung adenocarcinoma by regulating homeostasis of wild-type and mutant p53 protein.",
@@ -1008,7 +1056,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T01:10:23+00:00",
+  "crawl": "2026-12-30T01:40:18+00:00",
   "theory": "2026-12-30T01:10:23+00:00",
   "verified": 101,
   "proof": "2026-12-30T01:10:23+00:00",
