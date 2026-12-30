@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T00:00:12+00:00",
-  "heartbeat": "2026-12-30T00:00:01+00:00",
-  "state": "running",
-  "blocked": 11,
+  "exported": "2026-12-30T00:15:09+00:00",
+  "heartbeat": "2026-12-30T00:15:08+00:00",
+  "state": "idle",
+  "blocked": 13,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 196,
-    "pending": 1,
-    "running": 1,
+    "done": 216,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-29T23:40:12+00:00",
+      "at": "2026-12-30T00:10:12+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-29T23:10:17+00:00",
+      "at": "2026-12-30T00:10:19+00:00",
       "status": "ok"
     },
     "signor": {
@@ -28,7 +28,7 @@
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-29T18:11:10+00:00",
+      "at": "2026-12-30T00:00:55+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "40427535",
+      "title": "Mechanistic Role of the Mdm2/MdmX Lid Domain in Regulating Their Interactions with p53.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41053158",
+      "title": "In silico identification of prospective p53-MDM2 inhibitors from ASINEX database using a comprehensive molecular modelling approach.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41727550",
+      "title": "A novel pyrrolidine-chalcone derivative exhibits synergistic anti-cervical cancer activity by dual-targeting MDM2-p53 axis and ferroptosis pathway.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41729969",
+      "title": "Strategic selection of MDM2 inhibitors enhances the efficacy of FAK inhibition in mesothelioma based on TP53 genotype.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40452017",
+      "title": "Mdm2 targeting via PROteolysis TArgeting Chimeras (PROTAC) is efficient in p53 wildtype, p53-mutated, and abemaciclib-resistant estrogen receptor-positive cell lines and superior to mdm2 inhibition.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41349257",
+      "title": "Balancing cell cycle arrest and immune activation: A synergistic window for idasanutlin and anti-PD-1 therapy in a syngeneic mouse model.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41487147",
+      "title": "From foe to friend: Rewiring oncogenic pathways through artificial selenoprotein to combat immune-resistant tumor.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41381494",
+      "title": "C1q drives neural stem cell quiescence by regulating cell cycle and metabolism through BAI1.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40914210",
+      "title": "A concise review on MDM2 inhibitors and recent progress in radiopharmaceutical development for imaging MDM2 expression in tumors with PET or SPECT.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40997457",
+      "title": "Discovery of N-pyridazin-3-piperidine derivatives acting as p53 activators against breast cancer: In vitro and in silico evaluations.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41284810",
+      "title": "Mutation of the Collagen Type 1α Gene in Human Fibrosarcoma Cells Using the CRISPR/Cas9 System.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41428874",
+      "title": "Multiplex mapping of protein-protein interaction interfaces.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40600992",
+      "title": "Nobiletin's role in idiopathic pulmonary fibrosis via the PI3K/AKT/MDM2/p53 signaling pathway.",
+      "year": 2026,
+      "source": "pubmed"
+    },
     {
       "pmid": "41215711",
       "title": "XPC Deficiency Activate Cisplatin-Mediated Autophagy in Bladder Cancer by Limiting Novel PHRF1-Mediated Ubiquitination of the p53 Protein.",
@@ -74,12 +152,6 @@
     {
       "pmid": "41535247",
       "title": "Multi-omics analysis the effects of Dhx37 deficiency on testis development and nucleolar homeostasis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41551910",
-      "title": "ARTS Confers Chemoresistance of Breast Cancer by Inducing Apoptosis-Dependent Autophagy via Livin-MDM2-p53 Pathway.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -368,12 +440,6 @@
     {
       "pmid": "42182453",
       "title": "DNA double-strand break signaling induces aberrant neuronal activity.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42095082",
-      "title": "Inhibiting MDM2 enhances RIPK3-mediated necroptosis and synergizes with immune checkpoint blockade therapy.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -822,10 +888,10 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-29T23:40:16+00:00",
-  "theory": "2026-12-29T23:00:01+00:00",
+  "crawl": "2026-12-30T00:10:22+00:00",
+  "theory": "2026-12-30T00:10:22+00:00",
   "verified": 101,
-  "proof": "2026-12-29T23:00:01+00:00",
+  "proof": "2026-12-30T00:10:22+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
