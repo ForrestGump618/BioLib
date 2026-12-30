@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T03:00:06+00:00",
-  "heartbeat": "2026-12-30T03:00:05+00:00",
+  "exported": "2026-12-30T03:15:06+00:00",
+  "heartbeat": "2026-12-30T03:15:04+00:00",
   "state": "idle",
   "blocked": 17,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 285,
+    "done": 303,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T02:40:14+00:00",
+      "at": "2026-12-30T03:10:16+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T02:10:22+00:00",
+      "at": "2026-12-30T03:10:23+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "40316529",
+      "title": "FLT4 activation promotes acute lymphoid leukemia survival through stabilization of MDM2/MDMX and inactivation of p53.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42614981",
+      "title": "p53 Pathway-Targeted Therapeutic Strategies in Glioblastoma: A CNS-Specific Framework Integrating Therapeutic Resistance, Molecular Stratification, CNS Pharmacology, and Clinical Translation.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43214607",
+      "title": "Dual <i>PTEN</i>/<i>p53</i> mRNA-Loaded Lipid Nanoparticles for Tumor Suppressor Restoration and Enhanced Antitumor Activity in PTEN-Null and TP53 Mutant Prostate Cancer.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40339040",
+      "title": "Anti-cancer activity elucidation of geissolosimine as an MDM2-p53 interaction inhibitor: An in-silico study.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40697880",
+      "title": "Anticancer effects and mechanisms of Pulsatilla chinensis, Bupleurum chinense and Polyporus umbellatus on human lung carcinoma and hepatoma cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40327322",
+      "title": "Synergistic Activity of Combined FLT3-ITD and MDM2 Inhibition with Quizartinib and Milademetan in FLT3-ITD Mutant/TP53 Wild-type Acute Myeloid Leukemias.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40733263",
+      "title": "Selective Cleaning Enhances Machine Learning Accuracy for Drug Repurposing: Multiscale Discovery of MDM2 Inhibitors.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40860150",
+      "title": "PTEN-mediated senescence of lung epithelial cells drives ventilator-induced pulmonary fibrosis.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40867533",
+      "title": "The Multifaceted Role of p53 in Cancer Molecular Biology: Insights for Precision Diagnosis and Therapeutic Breakthroughs.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40022459",
+      "title": "Targeting the MDM2-MDM4 interaction interface reveals an otherwise therapeutically active wild-type p53 in colorectal cancer.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40585033",
+      "title": "Long-term SiNPs exposure induced genetic instability and malignant transformation via SQSTM1/p62-mediated autophagy dysfunction in lungs.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "40766499",
       "title": "A small molecule inhibitor of NVL suppresses tumor growth by blocking ribosome biogenesis.",
@@ -236,12 +302,6 @@
     {
       "pmid": "40006086",
       "title": "The Therapeutic Potential of Spirooxindoles in Cancer: A Focus on p53-MDM2 Modulation.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40470795",
-      "title": "Lipid Droplet-Organized MDM2-Mediated P53 Degradation: A Metabolic Switch Governing Diet-Driven Tumor Progression.",
       "year": 2025,
       "source": "europepmc"
     },
@@ -570,12 +630,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "41827849",
-      "title": "Hepatitis C Virus Core Induces p53 Ser-15 Phosphorylation to Facilitate E6-Associated Protein-Mediated Proteasomal Degradation of p53.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "41105927",
       "title": "CDK11 inhibition induces cytoplasmic p21WAF1 splice variant by p53 stabilisation and SF3B1 inactivation.",
       "year": 2026,
@@ -792,12 +846,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "42378021",
-      "title": "Hepatitis B virus X protein induces E6-associated protein-mediated proteasomal degradation of p53 phosphorylated at Ser-15.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "41702129",
       "title": "Bioactive treatments against chronic myeloid leukemia from Hypericum lancasteri targeting p53 pathway.",
       "year": 2026,
@@ -950,12 +998,6 @@
     {
       "pmid": "42585289",
       "title": "Mutant p53 reactivation and DNA demethylation in the treatment of AML/MDS.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42744795",
-      "title": "Engineered bacteria as exogenous organelle mimics restore PTEN and p53 tumor suppressor functions for cancer therapy.",
       "year": 2026,
       "source": "pubmed"
     },
@@ -1146,12 +1188,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "43180885",
-      "title": "Liposomal Encapsulation of ASO-lncRPAR Inhibits Glioblastoma Progression by Modulating Impaired Ribosome Biogenesis Checkpoint Response via RPL5-PSMB2.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "41951044",
       "title": "GL-V9 disrupts the mitochondrial homeostasis and triggers the integrated stress response by promoting the binding of cytosolic MDM2 with NDUFS1 in colorectal cancer.",
       "year": 2027,
@@ -1176,7 +1212,7 @@
       "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T02:40:19+00:00",
+  "crawl": "2026-12-30T03:10:24+00:00",
   "theory": "2026-12-30T03:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T03:00:02+00:00",
