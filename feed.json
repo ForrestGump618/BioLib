@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T07:00:13+00:00",
-  "heartbeat": "2026-12-30T07:00:12+00:00",
+  "exported": "2026-12-30T07:15:17+00:00",
+  "heartbeat": "2026-12-30T07:15:16+00:00",
   "state": "idle",
   "blocked": 30,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 400,
+    "done": 418,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T06:40:46+00:00",
+      "at": "2026-12-30T07:10:46+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T06:10:26+00:00",
+      "at": "2026-12-30T07:10:26+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38196284",
+      "title": "Dissecting the geometric and hydrophobic constraints of stapled peptides.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39129160",
+      "title": "Expression and Function of FAM72A Gene in Multiple MyelomaFAM72A.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39258423",
+      "title": "SRBD1 Regulates the Cell Cycle, Apoptosis, and M2 Macrophage Polarization via the RPL11-MDM2-p53 Pathway in Glioma.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39277057",
+      "title": "Unlocking the potential of LHPP: Inhibiting glioma growth and cell cycle via the MDM2/p53 pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39358852",
+      "title": "KDM4B Histone Demethylase Inhibition Attenuates Tumorigenicity of Malignant Melanoma Cells by Overriding the p53-Mediated Tumor Suppressor Pathway.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39614742",
+      "title": "Resurrecting p53 by an Artificial Nano-Protein for Potent Photodynamic Retinoblastoma Therapy.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39667542",
+      "title": "Targeting protein-protein interactions in drug discovery: Modulators approved or in clinical trials for cancer treatment.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39668330",
+      "title": "Investigating the P53-dependent anti-cancer effect of ibutamoren in human cancer cell lines.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41348740",
+      "title": "Characterization of p53 p.T253I as a pathogenic mutation underlying Li-Fraumeni Syndrome.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42197156",
+      "title": "Dispiroindolinone-Glutarimide Conjugates: Synthesis and Evaluation as Potential Hetero-PROTACs for p53 Reactivation.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39134014",
+      "title": "MDM2 Is Essential to Maintain the Homeostasis of Epithelial Cells by Targeting p53.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40581637",
+      "title": "ZNF146 accelerates lung adenocarcinoma progression through MDM2/p53 and PHGDH/ferroptosis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41704375",
+      "title": "Synthesis and Biological Evaluation of a Novel Dual-Targeting Small Molecule Drug Conjugate Modulating the Crosstalk between α5β1 Integrin and MDM2 in Glioblastoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "39671783",
       "title": "Taraxasterol regulates p53 transcriptional activity to inhibit pancreatic cancer by inducing MDM2 ubiquitination degradation.",
@@ -528,12 +606,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "40576645",
-      "title": "Discovery of a Phenylalanine-Derived Natural Compound as a Potential Dual Inhibitor of MDM2 and MDMX.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
       "pmid": "40830167",
       "title": "In-frame germline TP53 variant impairs p53 oligomerization and predisposes to cancer.",
       "year": 2025,
@@ -996,12 +1068,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "41696102",
-      "title": "Formononetin inhibits p53 signaling pathway activation to delay cellular senescence and ameliorates diabetic kidney disease.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "41734995",
       "title": "Macrophage Mtdh deficiency discordantly regulated tumor growth and metastasis through increased thrombospondin-1 production.",
       "year": 2026,
@@ -1098,12 +1164,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "41942427",
-      "title": "p53: from understanding its structure to advances in therapeutic targeting.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
       "pmid": "41970231",
       "title": "Discovery of a First-in-Class Murine Double Minute 2-Recruiting Positive Transcription Elongation Factor B PROTAC Degrader With Selective Antitumor Activity.",
       "year": 2026,
@@ -1186,69 +1246,9 @@
       "title": "Primary cilia protect against intervertebral disc degeneration and spine scoliosis by regulating Hedgehog-P53-mediated cell apoptosis signaling.",
       "year": 2026,
       "source": "pubmed"
-    },
-    {
-      "pmid": "42151881",
-      "title": "5-Methoxyflavone suppresses nasopharyngeal carcinoma proliferation through regulating p53/SREBP/SCD signaling-mediated lipid synthesis and ferroptosis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42292437",
-      "title": "Adenovirus mediated gene therapy in cell lines derived from canine oral melanoma.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41811692",
-      "title": "Targeting the Non-Homologous End Joining Pathway Sensitizes MDM2-Amplified Liposarcoma to Doxorubicin by Enhancing p53-Mediated Senescence.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41905458",
-      "title": "SMN deficiency-induced alternative splicing dysregulation in cardiac defects.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41988701",
-      "title": "Natural Modulators of the TP53 Pathway: Potential Herbal and Plant-Derived Agents for Cancer Therapy.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42153635",
-      "title": "Berberine Chloride Induces Apoptosis and Inhibits Adhesion, Migration, and Invasion in MDA-MB-231 and 4T1 Breast Cancer Cells: An Integrative In Vitro and In Silico Study.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41702129",
-      "title": "Bioactive treatments against chronic myeloid leukemia from Hypericum lancasteri targeting p53 pathway.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42413200",
-      "title": "Epigenetic control of p53 activity in regulatory T cells maintains their identity to prevent inflammation.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41644649",
-      "title": "miR-340 improves the efficiency of p53 gene therapy in metastatic prostate cancer cells through downregulation of MDM2.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42318056",
-      "title": "The miR-16-1-3p suppresses proliferation and invasiveness via the MDM2-p53 axis in TGF-β1 signaling in osteosarcoma.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T06:40:51+00:00",
+  "crawl": "2026-12-30T07:10:51+00:00",
   "theory": "2026-12-30T07:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-30T07:00:00+00:00",
