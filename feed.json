@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T19:30:07+00:00",
-  "heartbeat": "2026-12-30T19:30:05+00:00",
+  "exported": "2026-12-30T19:45:01+00:00",
+  "heartbeat": "2026-12-30T19:44:58+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 759,
+    "done": 768,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T19:11:12+00:00",
+      "at": "2026-12-30T19:41:14+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36578176",
+      "title": "Characterisation of a novel transcript LNPPS acting as tumour suppressor in bladder cancer via PDCD5-mediated p53 degradation blockage.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37259935",
+      "title": "Dysregulation of Transfer RNA-derived Small RNAs that Regulate Cell Activity and its Related Signaling Pathways in Human Cancers.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36672146",
+      "title": "Aglianico Grape Seed Semi-Polar Extract Exerts Anticancer Effects by Modulating MDM2 Expression and Metabolic Pathways.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36609449",
+      "title": "Helicobacter pylori-induced NAT10 stabilizes MDM2 mRNA via RNA acetylation to facilitate gastric cancer progression.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36672267",
+      "title": "The Multitasker Protein: A Look at the Multiple Capabilities of NUMB.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36997335",
+      "title": "Murine herpesvirus-68-related growth factors treatment correlates with decrease of p53 and HIF-1α protein levels.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36768733",
+      "title": "Splicing Modulation Results in Aberrant Isoforms and Protein Products of p53 Pathway Genes and the Sensitization of B Cells to Non-Genotoxic MDM2 Inhibition.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36168817",
+      "title": "Rapeseed peptide inhibits HepG2 cell proliferation by regulating the mitochondrial and P53 signaling pathways.",
+      "year": 2023,
+      "source": "pubmed"
+    },
     {
       "pmid": "36342355",
       "title": "Nutlin-3 acts as a DNA methyltransferase inhibitor to sensitize esophageal cancer to chemoradiation.",
@@ -1198,57 +1246,9 @@
       "title": "Splicing factor FUS facilitates the progression of PIT1-lineage PitNETs by upregulating MDM2.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "41514585",
-      "title": "PUMA-p53 Dysregulation and Ki-67 Overexpression Define Unfavorable Prognostic Signatures in Colorectal Cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38657608",
-      "title": "Repurposing AS1411 for constructing ANM-PROTACs.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39044262",
-      "title": "DNA methylation-mediated suppression of TUSC1 expression regulates the malignant progression of esophagogastric junction cancer.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39199272",
-      "title": "Ribosomal Protein S4 X-Linked as a Novel Modulator of MDM2 Stability by Suppressing MDM2 Auto-Ubiquitination and SCF Complex-Mediated Ubiquitination.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39061007",
-      "title": "Novel hypoxia-induced HIF-1αactivation in asthma pathogenesis.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38994637",
-      "title": "Unveiling the role of circRBBP7 in myoblast proliferation and differentiation: A novel regulator of muscle development.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38844154",
-      "title": "Mitochondria-targeted catalase induced cell malignant transformation by the downregulation of p53 protein stability via USP28/miR-200b/PP2A-Cα axis.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39002360",
-      "title": "A first-in-human phase I study of a novel MDM2/p53 inhibitor alrizomadlin in advanced solid tumors.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T19:11:17+00:00",
+  "crawl": "2026-12-30T19:41:18+00:00",
   "theory": "2026-12-30T19:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T19:00:02+00:00",
