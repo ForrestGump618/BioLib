@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T10:30:10+00:00",
-  "heartbeat": "2026-12-30T10:30:09+00:00",
+  "exported": "2026-12-30T10:45:27+00:00",
+  "heartbeat": "2026-12-30T10:45:26+00:00",
   "state": "idle",
   "blocked": 41,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 505,
+    "done": 514,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T10:10:55+00:00",
+      "at": "2026-12-30T10:40:56+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38062753",
+      "title": "Effects of the Nonstructural Protein-Nucleolar and Coiled-Body Phosphoprotein 1 Protein Interaction on rRNA Synthesis Through Telomeric Repeat-Binding Factor 2 Regulation Under Nucleolar Stress.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38078919",
+      "title": "Licochalcone A alleviates ferroptosis in doxorubicin-induced cardiotoxicity via the PI3K/AKT/MDM2/p53 pathway.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38663106",
+      "title": "Helminth-derived molecules improve 5-fluorouracil treatment on experimental colon tumorigenesis.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38679255",
+      "title": "Investigation of the MDM2-binding potential of de novo designed peptides using enhanced sampling simulations.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38802602",
+      "title": "TRIM47 silencing inhibits the malignant biological behaviors of prostate cancer cells by regulating MDM2/p53 signaling.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38729160",
+      "title": "Understanding the complexity of p53 in a new era of tumor suppression.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38838015",
+      "title": "OGA mutant aberrantly hydrolyzes O-GlcNAc modification from PDLIM7 to modulate p53 and cytoskeleton in promoting cancer cell malignancy.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38866752",
+      "title": "Canonical and non-canonical functions of p53 isoforms: potentiating the complexity of tumor development and therapy resistance.",
+      "year": 2024,
+      "source": "pubmed"
+    },
     {
       "pmid": "38939837",
       "title": "Terfenadine, a histamine H1 receptor antagonist, induces apoptosis by suppressing STAT3 signaling in human colorectal cancer HCT116 cells.",
@@ -1198,57 +1246,9 @@
       "title": "Multiplex mapping of protein-protein interaction interfaces.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "40600992",
-      "title": "Nobiletin's role in idiopathic pulmonary fibrosis via the PI3K/AKT/MDM2/p53 signaling pathway.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41215711",
-      "title": "XPC Deficiency Activate Cisplatin-Mediated Autophagy in Bladder Cancer by Limiting Novel PHRF1-Mediated Ubiquitination of the p53 Protein.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41503907",
-      "title": "Histone Deacetylase Inhibitor Entinostat Exerts Anti-NSCLC Effects Through the EGFR Signaling Pathway and MDM2-p53 Axis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41565392",
-      "title": "Dose-specific lncRNA-mRNA networks modulate DNA damage and immune responses in CD4⁺ T cells under simulated space UVC irradiation.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41734599",
-      "title": "Effect of p53 gene mutation with loss of function on the expression of genes and proteins involved in cell proliferation.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41535247",
-      "title": "Multi-omics analysis the effects of Dhx37 deficiency on testis development and nucleolar homeostasis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41653713",
-      "title": "Ochratoxin A drives hepatocellular carcinoma progression via GRPR-mediated activation of PLCβ/IP3R/Ca²⁺ and RPS15A/p53 pathways by regulating cancer cell fate.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41543905",
-      "title": "Proteasomal proteolysis in p62 condensates directs tumor suppression or growth depending on their subcellular localization.",
-      "year": 2026,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T10:11:00+00:00",
+  "crawl": "2026-12-30T10:41:01+00:00",
   "theory": "2026-12-30T10:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-30T10:00:00+00:00",
