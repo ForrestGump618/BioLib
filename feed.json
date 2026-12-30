@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T16:00:06+00:00",
-  "heartbeat": "2026-12-30T16:00:03+00:00",
+  "exported": "2026-12-30T16:15:08+00:00",
+  "heartbeat": "2026-12-30T16:15:07+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 658,
+    "done": 675,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T15:41:04+00:00",
+      "at": "2026-12-30T16:11:06+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T15:10:34+00:00",
+      "at": "2026-12-30T16:10:35+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "37468508",
+      "title": "Evaluation of the p53 pathway in polycystic ovarian syndrome pathogenesis and apoptosis enhancement in human granulosa cells through transcriptome data analysis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37568720",
+      "title": "Interruption of p53-MDM2 Interaction by Nutlin-3a in Human Lymphoma Cell Models Initiates a Cell-Dependent Global Effect on Transcriptome and Proteome Level.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37071397",
+      "title": "MDM2 Inhibition Enhances Immune Checkpoint Inhibitor Efficacy by Increasing IL15 and MHC Class II Production.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37245583",
+      "title": "Prion protein-dependent regulation of p53-MDM2 crosstalk during endoplasmic reticulum stress and doxorubicin treatments might be essential for cell fate in human breast cancer cell line, MCF-7.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37291423",
+      "title": "Structure of nascent 5S RNPs at the crossroad between ribosome assembly and MDM2-p53 pathways.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37409874",
+      "title": "New insights into cancer: MDM2 binds to the citrullinating enzyme PADI4.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37382239",
+      "title": "LncRNA NRON promotes tumorigenesis by enhancing MDM2 activity toward tumor suppressor substrates.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37612280",
+      "title": "Deletion of ARGLU1 causes global defects in alternative splicing in vivo and mouse cortical malformations primarily via apoptosis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42316241",
+      "title": "Combined inhibition of PLK4 and PPM1D promotes cell death in cancer cells with 17q amplification.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40295432",
+      "title": "Natural products that target p53 for cancer therapy.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38519029",
+      "title": "FOXO1 promotes cancer cell growth through MDM2-mediated p53 degradation.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41360924",
+      "title": "Pharmacological activation of p53 induces dose-dependent changes in endothelial cell fate during angiogenic sprouting.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39222276",
+      "title": "BH3-mimetics or DNA-damaging agents in combination with RG7388 overcome p53 mutation-induced resistance to MDM2 inhibition.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "37667747",
       "title": "Chidamide and Oxaliplatin Synergistically Inhibit Colorectal Cancer Growth by Regulating the RPS27A-MDM2-P53 Axis.",
@@ -1168,87 +1246,9 @@
       "title": "Harnessing p53 for targeted cancer therapy: new advances and future directions.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39970230",
-      "title": "A window-of-opportunity trial reveals mechanisms of response and resistance to navtemadlin in patients with recurrent glioblastoma.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39756787",
-      "title": "FLT3 inhibitors induce p53 instability, driven by STAT5/MDM2/p53 competitive interactions in acute myeloid leukemia.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39384887",
-      "title": "A structure-based virtual screening identifies a novel MDM2 antagonist in the activation of the p53 signaling and inhibition of tumor growth.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39548735",
-      "title": "FBXO46 negatively regulates p53 activity by stabilizing Mdm2.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40761517",
-      "title": "Dual-targeted N-PMI<sup>plus</sup>@CA nanoplatform for concurrent MDM2 and β-catenin inhibition in p53 wild-type lung adenocarcinoma.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40251552",
-      "title": "CCT8 drives colorectal cancer progression via the RPL4-MDM2-p53 axis and immune modulation.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43246458",
-      "title": "Compound Zhebei granules enhance chemotherapy-mediated antileukemic activity and modulate immunogenicity-related features of leukemia stem cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40619412",
-      "title": "HOXD13 knockdown attenuates apoptosis in prostate cancer via the upregulation of MDM2/p53 signaling.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43140794",
-      "title": "Shenqi Xiaoyan formula suppresses triple-negative breast cancer progression with alterations in p53-Associated AMPK/mTOR signaling.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39875582",
-      "title": "Mutant p53 regulates a distinct gene set by a mode of genome occupancy that is shared with wild type.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40044657",
-      "title": "p53 enhances DNA repair and suppresses cytoplasmic chromatin fragments and inflammation in senescent cells.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40082762",
-      "title": "Genome-wide screening in human embryonic stem cells identifies genes and pathways involved in the p53 pathway.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38989952",
-      "title": "Impacts of Nutlin-3a and exercise on murine double minute 2-enriched glioma treatment.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T15:41:08+00:00",
+  "crawl": "2026-12-30T16:11:12+00:00",
   "theory": "2026-12-30T16:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-30T16:00:00+00:00",
