@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T10:00:16+00:00",
-  "heartbeat": "2026-12-30T10:00:15+00:00",
+  "exported": "2026-12-30T10:15:06+00:00",
+  "heartbeat": "2026-12-30T10:15:03+00:00",
   "state": "idle",
   "blocked": 41,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 487,
+    "done": 505,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T09:40:55+00:00",
+      "at": "2026-12-30T10:10:55+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T09:10:29+00:00",
+      "at": "2026-12-30T10:10:29+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,66 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38939837",
+      "title": "Terfenadine, a histamine H1 receptor antagonist, induces apoptosis by suppressing STAT3 signaling in human colorectal cancer HCT116 cells.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38890407",
+      "title": "Analysis of MDM2 and TP53 genes in canine liposarcoma.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39026496",
+      "title": "[Relationship between GTSE1 and Cell Cycle and Potential Regulatory Mechanisms in Lung Cancer Cells].",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38784022",
+      "title": "MDM2/MDMX inhibition by Sulanemadlin synergizes with anti-Programmed Death 1 immunotherapy in wild-type p53 tumors.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38523676",
+      "title": "Twenty years of Gendicine® rAd-p53 cancer gene therapy: The first-in-class human cancer gene therapy in the era of personalized oncology.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38678954",
+      "title": "Ganoderic acid D attenuates gemcitabine resistance of triple-negative breast cancer cells by inhibiting glycolysis via HIF-1α destabilization.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38871298",
+      "title": "Small molecule NMD and MDM2 inhibitors synergistically trigger apoptosis in HeLa cells.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42157947",
+      "title": "NOP56 Drives Colorectal Cancer Progression by Modulating p53 Acetylation through SIRT1/p300.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41510173",
+      "title": "Splicing factor FUS facilitates the progression of PIT1-lineage PitNETs by upregulating MDM2.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41514585",
+      "title": "PUMA-p53 Dysregulation and Ki-67 Overexpression Define Unfavorable Prognostic Signatures in Colorectal Cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "38657608",
       "title": "Repurposing AS1411 for constructing ANM-PROTACs.",
@@ -264,12 +324,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "37467495",
-      "title": "The role of the MDM2/p53 axis in antitumor immune responses.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
       "pmid": "40264676",
       "title": "MDM2 inhibitor induces apoptosis in colon cancer cells through activation of the CHOP-DR5 pathway, independent of p53 phenotype.",
       "year": 2025,
@@ -464,12 +518,6 @@
     {
       "pmid": "39970230",
       "title": "A window-of-opportunity trial reveals mechanisms of response and resistance to navtemadlin in patients with recurrent glioblastoma.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40083383",
-      "title": "Melatonin protects retinal pigment epithelium cells against ferroptosis in AMD via the PI3K/AKT/MDM2/P53 pathway.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -852,18 +900,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "40866949",
-      "title": "Dual functionality of MDM2 in PROTACs expands the horizons of targeted protein degradation.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40883295",
-      "title": "Reduction of lymphotoxin beta receptor induces cellular senescence via the MDMX-p53 pathway.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
       "pmid": "40940922",
       "title": "Extra-Ribosomal Roles for Ribosomal Proteins and Their Relevance to Tumour Suppression, Carcinogenesis and Cancer Progression.",
       "year": 2025,
@@ -1210,45 +1246,9 @@
       "title": "Proteasomal proteolysis in p62 condensates directs tumor suppression or growth depending on their subcellular localization.",
       "year": 2026,
       "source": "pubmed"
-    },
-    {
-      "pmid": "41450333",
-      "title": "Monometal-doped nanozymes ameliorate rheumatoid arthritis by regulating neutrophil ferroptosis via the MDM2-P53-SLC7A11 pathway.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41515979",
-      "title": "MDM2 in Tumor Biology and Cancer Therapy: A Review of Current Clinical Trials.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41395253",
-      "title": "CDK12-Mediated Phosphorylation of FOXA1 Promotes Prostate Cancer Progression via the MDM2-p53 Axis.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42793175",
-      "title": "Determinants of C<sub>16</sub>-Ceramide Binding to p53.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40721017",
-      "title": "Regulation of the MDM2-p53 nexus by a nuclear phosphoinositide and small heat shock protein complex.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41827906",
-      "title": "PROTAC-Mediated Targeted Degradation of MDM2 Induces Tumor-Suppressive Signaling in Osteosarcoma Cells.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T09:40:59+00:00",
+  "crawl": "2026-12-30T10:11:00+00:00",
   "theory": "2026-12-30T10:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-30T10:00:00+00:00",
