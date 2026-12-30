@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T17:00:08+00:00",
-  "heartbeat": "2026-12-30T17:00:08+00:00",
+  "exported": "2026-12-30T17:15:22+00:00",
+  "heartbeat": "2026-12-30T17:15:19+00:00",
   "state": "idle",
-  "blocked": 45,
+  "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 685,
+    "done": 703,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T16:41:06+00:00",
+      "at": "2026-12-30T17:11:08+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T16:10:35+00:00",
+      "at": "2026-12-30T17:10:37+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36906190",
+      "title": "Endogenous production of ω-3 polyunsaturated fatty acids mitigates cisplatin-induced myelosuppression by regulating NRF2-MDM2-p53 signaling pathway.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37256374",
+      "title": "Anticancer efficacy of hirsuteine against colorectal cancer by opposite modulation of wild-type and mutant p53.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36309626",
+      "title": "1H, 15N and 13C backbone resonance assignments of the acidic domain of the human MDM2 protein.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36727260",
+      "title": "The miR-29 family members induce glioblastoma cell apoptosis by targeting cell division cycle 42 in a p53-dependent manner.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37062218",
+      "title": "Suppression of USP7 negatively regulates the stability of ETS proto-oncogene 2 protein.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37087976",
+      "title": "UTP11 deficiency suppresses cancer development via nucleolar stress and ferroptosis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37099958",
+      "title": "Environmental toxin chlorpyrifos induces liver injury by activating P53-mediated ferroptosis via GSDMD-mtROS.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37203180",
+      "title": "Fenpropathrin Induces GLT-1 Ubiquitination and Increases IL-6 Secretion through the Mdm2-p53 Pathway.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41331036",
+      "title": "O-GlcNAcylation of DDB1 at Ser-764 by OGT promotes cancer cell stemness in colorectal cancer through increased polyubiquitination of p53.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39313097",
+      "title": "Activation of the Snail transcription factor induces Mdm2 gene expression.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41203614",
+      "title": "Cellular activity upregulation of the thermolabile p53 cancer mutant Y220C by small molecule indazole derivatives.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39830683",
+      "title": "Raman active diyne-girder conformationally constrained p53 stapled peptides bind to MDM2 for visualisation without fluorophores.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40046748",
+      "title": "Dual inhibitor of MDM2 and NFAT1 for experimental therapy of breast cancer: <i>in vitro</i> and <i>in vivo</i> anticancer activities and newly discovered effects on cancer metabolic pathways.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "37291112",
       "title": "hMOF induces cisplatin resistance of ovarian cancer by regulating the stability and expression of MDM2.",
@@ -714,12 +792,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "38741108",
-      "title": "MDM2: current research status and prospects of tumor treatment.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
       "pmid": "38689642",
       "title": "Ubiquitin-specific protease 7 inhibitors reveal a differentiated mechanism of p53-driven anti-cancer activity.",
       "year": 2024,
@@ -1174,84 +1246,12 @@
       "title": "Dissecting the geometric and hydrophobic constraints of stapled peptides.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39129160",
-      "title": "Expression and Function of FAM72A Gene in Multiple MyelomaFAM72A.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39258423",
-      "title": "SRBD1 Regulates the Cell Cycle, Apoptosis, and M2 Macrophage Polarization via the RPL11-MDM2-p53 Pathway in Glioma.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39277057",
-      "title": "Unlocking the potential of LHPP: Inhibiting glioma growth and cell cycle via the MDM2/p53 pathway.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39358852",
-      "title": "KDM4B Histone Demethylase Inhibition Attenuates Tumorigenicity of Malignant Melanoma Cells by Overriding the p53-Mediated Tumor Suppressor Pathway.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39614742",
-      "title": "Resurrecting p53 by an Artificial Nano-Protein for Potent Photodynamic Retinoblastoma Therapy.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39667542",
-      "title": "Targeting protein-protein interactions in drug discovery: Modulators approved or in clinical trials for cancer treatment.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39668330",
-      "title": "Investigating the P53-dependent anti-cancer effect of ibutamoren in human cancer cell lines.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41348740",
-      "title": "Characterization of p53 p.T253I as a pathogenic mutation underlying Li-Fraumeni Syndrome.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42197156",
-      "title": "Dispiroindolinone-Glutarimide Conjugates: Synthesis and Evaluation as Potential Hetero-PROTACs for p53 Reactivation.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40581637",
-      "title": "ZNF146 accelerates lung adenocarcinoma progression through MDM2/p53 and PHGDH/ferroptosis.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41704375",
-      "title": "Synthesis and Biological Evaluation of a Novel Dual-Targeting Small Molecule Drug Conjugate Modulating the Crosstalk between α5β1 Integrin and MDM2 in Glioblastoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39671783",
-      "title": "Taraxasterol regulates p53 transcriptional activity to inhibit pancreatic cancer by inducing MDM2 ubiquitination degradation.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T16:41:10+00:00",
-  "theory": "2026-12-30T17:00:02+00:00",
+  "crawl": "2026-12-30T17:11:12+00:00",
+  "theory": "2026-12-30T17:10:38+00:00",
   "verified": 101,
-  "proof": "2026-12-30T17:00:02+00:00",
+  "proof": "2026-12-30T17:10:38+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
