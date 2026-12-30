@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T21:30:06+00:00",
-  "heartbeat": "2026-12-30T21:30:05+00:00",
+  "exported": "2026-12-30T21:45:19+00:00",
+  "heartbeat": "2026-12-30T21:45:18+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 815,
+    "done": 824,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T21:11:15+00:00",
+      "at": "2026-12-30T21:41:16+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36180435",
+      "title": "Nonsense-mediated mRNA decay inhibition synergizes with MDM2 inhibition to suppress TP53 wild-type cancer cells in p53 isoform-dependent manner.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35672379",
+      "title": "Deletion of Smurf1 attenuates liver steatosis via stabilization of p53.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35688336",
+      "title": "Irf2bp2a regulates liver development via stabilizing P53 protein in zebrafish.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35730240",
+      "title": "Transcription factor YY1 contributes to human melanoma cell growth through modulating the p53 signalling pathway.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35752348",
+      "title": "A common pathway to cancer: Oncogenic mutations abolish p53 oscillations.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36381321",
+      "title": "CKB affects human osteosarcoma progression by regulating the p53 pathway.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36291909",
+      "title": "Association between Dysfunction of the Nucleolar Stress Response and Multidrug Resistance in Pediatric Acute Lymphoblastic Leukemia.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36267915",
+      "title": "MiRNA-103 downmodulates CCR5 expression reducing human immunodeficiency virus type-1 entry and impacting latency establishment in CD4+ T cells.",
+      "year": 2022,
+      "source": "pubmed"
+    },
     {
       "pmid": "36358645",
       "title": "ZFP14 Regulates Cancer Cell Growth and Migration by Modulating p53 Protein Stability as Part of the MDM2 E3 Ubiquitin Ligase Complex.",
@@ -1198,57 +1246,9 @@
       "title": "Microfluidic Fabricated Liposomes for Nutlin-3a Ocular Delivery as Potential Candidate for Proliferative Vitreoretinal Diseases Treatment.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37997385",
-      "title": "Actinomycin D synergizes with Doxorubicin in triple-negative breast cancer by inducing P53-dependent cell apoptosis.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38581732",
-      "title": "Discovery of ganoderic acid A (GAA) PROTACs as MDM2 protein degraders for the treatment of breast cancer.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38522240",
-      "title": "An anti-GD2 aptamer-based bifunctional spherical nucleic acid nanoplatform for synergistic therapy targeting MDM2 for retinoblastoma.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38812135",
-      "title": "[Effects of plumbagin on proliferation and apoptosis of human hepatocellular carcinoma cells based on CKB/p53 signaling pathway].",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38697854",
-      "title": "MDM2 Inhibitors for Cancer Therapy: The Past, Present, and Future.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38738269",
-      "title": "Anticancer therapeutic strategies for targeting mutant p53-Y220C.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38689642",
-      "title": "Ubiquitin-specific protease 7 inhibitors reveal a differentiated mechanism of p53-driven anti-cancer activity.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38758782",
-      "title": "Ketogenic diet induces p53-dependent cellular senescence in multiple organs.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T21:11:20+00:00",
+  "crawl": "2026-12-30T21:41:21+00:00",
   "theory": "2026-12-30T21:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T21:00:02+00:00",
