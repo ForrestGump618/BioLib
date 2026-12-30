@@ -280,11 +280,14 @@ function errorCard(e) {
 }
 let service = null, serviceError = false;
 const feedURL = "https://raw.githubusercontent.com/ForrestGump618/BioLib/public-feed/feed.json";
+let feedRequest = 0;
 async function updateService() {
   if (!db || activeBase) return;
+  const current = ++feedRequest;
   try {
     let value;
-    try { value = await get(feedURL, true); }
+    // GitHub Raw caches responses for five minutes even when the browser revalidates.
+    try { value = await get(feedURL + "?minute=" + Math.floor(Date.now() / 60000), true); }
     catch {
       const file = await get("https://api.github.com/repos/ForrestGump618/BioLib/contents/feed.json?ref=public-feed", true);
       value = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content), c => c.charCodeAt(0))));
@@ -293,9 +296,13 @@ async function updateService() {
         !Date.parse(value.heartbeat) || !Date.parse(value.exported) ||
         value.papers.some(p => !p || !/^\d+$/.test(p.pmid) || typeof p.title !== "string"))
       throw Error("Invalid feed");
+    if (current !== feedRequest || (service && Date.parse(value.exported) < Date.parse(service.exported))) return;
     service = value;
     serviceError = false;
-  } catch { serviceError = true; }
+  } catch {
+    if (current !== feedRequest) return;
+    serviceError = true;
+  }
   if (activeBase || !db) return;
   for (const el of document.querySelectorAll("[data-service]")) {
     const open = el.querySelector("details")?.open;
@@ -381,7 +388,11 @@ function study(full=false) {
     <a class="solid" href="#/graph?node=benchmark:GSE211244&mode=tree">追溯依赖 →</a></article>`;
 }
 
-setInterval(() => { if (!document.hidden) updateService(); }, 300000);
+function refreshVisibleService() {
+  if (!document.hidden) updateService();
+}
+setInterval(refreshVisibleService, 300000);
+document.addEventListener("visibilitychange", refreshVisibleService);
 async function load() {
   const token = ++request;
   const base = selectedBase();
