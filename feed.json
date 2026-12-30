@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T04:30:07+00:00",
-  "heartbeat": "2026-12-30T04:30:05+00:00",
+  "exported": "2026-12-30T04:45:30+00:00",
+  "heartbeat": "2026-12-30T04:45:30+00:00",
   "state": "idle",
   "blocked": 21,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 332,
+    "done": 342,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T04:10:19+00:00",
+      "at": "2026-12-30T04:40:22+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,48 @@
     }
   },
   "papers": [
+    {
+      "pmid": "40508092",
+      "title": "The Intrabody Against Murine Double Minute 2 via a p53-Dependent Pathway Induces Apoptosis of Cancer Cell.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38914920",
+      "title": "Cordycepin Ameliorates Psoriasis-Like Skin Lesion by Regulating p53/MDM2 Feedback Loop.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39441231",
+      "title": "Investigating the Mechanisms of Anti-tumoral Effect of Combination Therapy of Calcitriol and Sodium Pentaborate Pentahydrate on HepG2 Hepatocellular Carcinoma Cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39994352",
+      "title": "Tripartite motif-containing protein 26 promotes colorectal cancer growth by inactivating p53.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40175625",
+      "title": "CircTADA2A stabilizes p53 via interacting with TRIM28 and suppresses the maintenance of FLT3-ITD acute myeloid leukemia.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40247991",
+      "title": "Ferroptosis as a therapeutic vulnerability in MDM2 inhibition in dedifferentiated liposarcoma.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40390546",
+      "title": "Gelsolin's Protective Role in MASH through F-Actin Regulation and P53 Degradation.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "39764218",
       "title": "Modulating the p53-MDM2 pathway: the therapeutic potential of natural compounds in cancer treatment.",
@@ -549,12 +591,6 @@
       "pmid": "41729969",
       "title": "Strategic selection of MDM2 inhibitors enhances the efficacy of FAK inhibition in mesothelioma based on TP53 genotype.",
       "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40452017",
-      "title": "Mdm2 targeting via PROteolysis TArgeting Chimeras (PROTAC) is efficient in p53 wildtype, p53-mutated, and abemaciclib-resistant estrogen receptor-positive cell lines and superior to mdm2 inhibition.",
-      "year": 2025,
       "source": "europepmc"
     },
     {
@@ -1210,48 +1246,12 @@
       "title": "Identification of core pathways in perfluorooctane sulfonamide-induced liver injury using a network toxicology approach.",
       "year": 2026,
       "source": "pubmed"
-    },
-    {
-      "pmid": "42567474",
-      "title": "MDM2 deletion and its associated p53 activation in subcutaneous white adipose tissue induce hepatic fibrosis via galectin-3 in a mouse model.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42545171",
-      "title": "A Selective CK1α Degrader Targets Acute Myeloid Leukemia and Spares Normal Hematopoietic Cells.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42986184",
-      "title": "RPS17 can act as a tumor suppressive ribosomal protein in human cell lines.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "43018842",
-      "title": "Critical Role of hnRNP U and NOVA1 in Developing Stage-specific Progression of Metabolic Stress in the Hypothalamus.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42383359",
-      "title": "Targeted degradation of MDM2 overcomes feedback regulation of p53 signaling in Merkel cell carcinoma models.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42168156",
-      "title": "USP21 functions as an oncogenic regulator of the Mdm2-p53 axis in colorectal cancer.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T04:10:28+00:00",
-  "theory": "2026-12-30T04:10:28+00:00",
+  "crawl": "2026-12-30T04:40:26+00:00",
+  "theory": "2026-12-30T04:40:26+00:00",
   "verified": 101,
-  "proof": "2026-12-30T04:10:28+00:00",
+  "proof": "2026-12-30T04:40:26+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
