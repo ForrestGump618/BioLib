@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T17:30:25+00:00",
-  "heartbeat": "2026-12-30T17:30:22+00:00",
+  "exported": "2026-12-30T17:45:22+00:00",
+  "heartbeat": "2026-12-30T17:45:20+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 703,
+    "done": 712,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T17:11:08+00:00",
+      "at": "2026-12-30T17:41:09+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "37052262",
+      "title": "Epigenetic silencing of ZCCHC10 by the lncRNA SNHG1 promotes progression and venetoclax resistance of acute myeloid leukemia.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36521007",
+      "title": "BI-907828, a novel potent MDM2 inhibitor, inhibits glioblastoma brain tumor stem cells in vitro and prolongs survival in orthotopic xenograft mouse models.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36734633",
+      "title": "Targeted MDM2 Degradation Reveals a New Vulnerability for p53-Inactivated Triple-Negative Breast Cancer.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37175323",
+      "title": "Synthesis and Antineoplastic Activity of a Dimer, Spiroindolinone Pyrrolidinecarboxamide.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37165174",
+      "title": "Heat shock factor 1 is a promising therapeutic target against adult T-cell leukemia.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37240028",
+      "title": "Design, Synthesis and Antitumor Activity of 1H-indazole-3-amine Derivatives.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37179400",
+      "title": "Regorafenib inhibits EphA2 phosphorylation and leads to liver damage via the ERK/MDM2/p53 axis.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37293161",
+      "title": "NPM1 promotes nasopharyngeal carcinoma metastasis and stemness by recruiting Mdm2 to induce the ubiquitination-mediated degradation of p53.",
+      "year": 2023,
+      "source": "pubmed"
+    },
     {
       "pmid": "36906190",
       "title": "Endogenous production of ω-3 polyunsaturated fatty acids mitigates cisplatin-induced myelosuppression by regulating NRF2-MDM2-p53 signaling pathway.",
@@ -1198,57 +1246,9 @@
       "title": "Mdm2 requires Sprouty4 to regulate focal adhesion formation and metastasis independent of p53.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "42035345",
-      "title": "Aspartate Transporter SLC1A3 Promotes Colorectal Cancer via MDM2-p53 Pathway and M2 Macrophage Polarization.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39480241",
-      "title": "Discovery of MD-265: A Potent MDM2 Degrader That Achieves Complete Tumor Regression and Improves Long-Term Survival of Mice with Leukemia.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39543744",
-      "title": "MDM2 drives resistance to Osimertinib by contextually disrupting FBW7-mediated destruction of MCL-1 protein in EGFR mutant NSCLC.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39177411",
-      "title": "PEITC Induces DNA Damage and Inhibits DNA Repair-Associated Proteins in Human Retinoblastoma Cells In Vitro.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39435470",
-      "title": "An update patent review of MDM2-p53 interaction inhibitors (2019-2023).",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39528186",
-      "title": "Omega-3 polyunsaturated fatty acids protect against cisplatin-induced nephrotoxicity by activating the Nrf2 signaling pathway.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39630408",
-      "title": "Dysregulation of the p53 pathway provides a therapeutic target in aggressive pediatric sarcomas with stem-like traits.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38196284",
-      "title": "Dissecting the geometric and hydrophobic constraints of stapled peptides.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T17:11:12+00:00",
+  "crawl": "2026-12-30T17:41:14+00:00",
   "theory": "2026-12-30T17:10:38+00:00",
   "verified": 101,
   "proof": "2026-12-30T17:10:38+00:00",
