@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T14:00:10+00:00",
-  "heartbeat": "2026-12-30T14:00:08+00:00",
+  "exported": "2026-12-30T14:15:13+00:00",
+  "heartbeat": "2026-12-30T14:15:10+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 603,
+    "done": 620,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T13:41:00+00:00",
+      "at": "2026-12-30T14:11:02+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T13:10:33+00:00",
+      "at": "2026-12-30T14:10:34+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "37864286",
+      "title": "Inorganic arsenic-mediated upregulation of TUG1 promotes apoptosis in human bronchial epithelial cells by activating the p53 signaling pathway.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38081931",
+      "title": "Gankyrin inhibits ferroptosis through the p53/SLC7A11/GPX4 axis in triple-negative breast cancer cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38028203",
+      "title": "A CRISPR-Cas9 library screening identifies CARM1 as a critical inhibitor of ferroptosis in hepatocellular carcinoma cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38093368",
+      "title": "Nutlin-3a induces KRAS mutant/p53 wild type lung cancer specific methuosis-like cell death that is dependent on GFPT2.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38062557",
+      "title": "Discovery of JN122, a Spiroindoline-Containing Molecule that Inhibits MDM2/p53 Protein-Protein Interaction and Exerts Robust In Vivo Antitumor Efficacy.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38159247",
+      "title": "SRSF7 downregulation induces cellular senescence through generation of MDM2 variants.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38192254",
+      "title": "SP-8356: A Novel Verbenone Derivative Exerts In Vitro Anti-Non-Small Cell Lung Cancer Effects, Promotes Apoptosis via The P53/MDM2 Axis and Inhibits Tumor Formation in Mice.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37670707",
+      "title": "Research Progress of the Molecular Mechanism of Antithyroid Cancer Activity of Shikonin.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42955887",
+      "title": "Correction: Molecular Mechanism of Mutant p53 Stabilization: The Role of HSP70 and MDM2.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40427096",
+      "title": "The Central Role of Ribosomal Proteins in p53 Regulation.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42074558",
+      "title": "lncRNA-803 Suppresses Apoptosis in DF-1 Cells via the miR-6555-3p/MDM4/p53 Axis.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42947920",
+      "title": "Preclinical Assessment of Ezetimibe Combined with Curcumin in Colorectal Cancer Models.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "37963443",
       "title": "The Pathology according to p53 Pathway.",
@@ -1174,81 +1246,9 @@
       "title": "Dihydroisotanshinone I regulates ferroptosis via PI3K/AKT pathway to enhance cisplatin sensitivity in lung adenocarcinoma.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "40378836",
-      "title": "Genetic modeling of ELP1-associated Sonic hedgehog medulloblastoma identifies MDM2 as a selective therapeutic target.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40345273",
-      "title": "Mechanism of Rabdosia rubescens extract against gastric cancer microenvironment by SIRT1/NF-κB/p53 pathway and promoting tumor-associated macrophage polarization.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40081463",
-      "title": "Dependence on Mdm2 for Mdm4 inhibition of p53 activity.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40599572",
-      "title": "Recent advances in the halogenated spirooxindoles as novel anticancer scaffolds: chemistry and bioactivity approach.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40604787",
-      "title": "Bio-engineered microRNA-7 effectively interferes with the Akt3/p53 axis to suppress human non-small cell lung cancer.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40349458",
-      "title": "Effects of n-Myc and c-Myc on the expression of p53 family members and their transcriptional targets in human neuroblastoma cells.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40608674",
-      "title": "The transcription factor Bcl11a is essential for B-1a cell maintenance during aging.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40627684",
-      "title": "The MDM2-p53 axis regulates norrin/frizzled4 signaling and blood-CNS barrier function.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40511819",
-      "title": "MD-4251: A First-in-Class Oral MDM2 Degrader Inducing Complete Tumor Regression with Single-Dose Administration.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40568869",
-      "title": "MDM2 Degrader as a Promising Therapeutic Strategy for Cancer Treatment.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40317844",
-      "title": "Hijacking the MDM2 E3 Ligase with Novel BRD4-Targeting Proteolysis-Targeting Chimeras in Pancreatic Cancer Cells.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42614981",
-      "title": "p53 Pathway-Targeted Therapeutic Strategies in Glioblastoma: A CNS-Specific Framework Integrating Therapeutic Resistance, Molecular Stratification, CNS Pharmacology, and Clinical Translation.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T13:41:04+00:00",
+  "crawl": "2026-12-30T14:11:06+00:00",
   "theory": "2026-12-30T14:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T14:00:02+00:00",
