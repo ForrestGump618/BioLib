@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T21:00:18+00:00",
-  "heartbeat": "2026-12-30T21:00:17+00:00",
+  "exported": "2026-12-30T21:15:19+00:00",
+  "heartbeat": "2026-12-30T21:15:18+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 798,
+    "done": 815,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T20:41:15+00:00",
+      "at": "2026-12-30T21:11:15+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T20:10:42+00:00",
+      "at": "2026-12-30T21:10:43+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36358645",
+      "title": "ZFP14 Regulates Cancer Cell Growth and Migration by Modulating p53 Protein Stability as Part of the MDM2 E3 Ubiquitin Ligase Complex.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36358925",
+      "title": "Inhibition of Wdr5 Attenuates Ang-II-Induced Fibroblast-to-Myofibroblast Transition in Cardiac Fibrosis by Regulating Mdm2/P53/P21 Pathway.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35895384",
+      "title": "Quantitation of navtemadlin in human plasma and brain tissue by liquid chromatography-tandem mass spectrometry.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36054965",
+      "title": "RANKL down-regulates the mast cell proliferation through inducing senescence.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36182968",
+      "title": "CRISPR-based kinome-screening revealed MINK1 as a druggable player to rewire 5FU-resistance in OSCC through AKT/MDM2/p53 axis.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36322626",
+      "title": "TRIM35-mediated degradation of nuclear PKM2 destabilizes GATA4/6 and induces P53 in cardiomyocytes to promote heart failure.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36099437",
+      "title": "p53 Pathway Inactivation Drives SMARCB1-deficient p53-wildtype Epithelioid Sarcoma Onset Indicating Therapeutic Vulnerability Through MDM2 Inhibition.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36439412",
+      "title": "Targeting the MDM2-p53 pathway in dedifferentiated liposarcoma.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40115185",
+      "title": "Affinity-based protein profiling of MDM2 inhibitor Navtemadlin.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38203613",
+      "title": "The Antiproliferative and Proapoptotic Effects of Cucurbitacin B on BPH-1 Cells via the p53/MDM2 Axis.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40108539",
+      "title": "Fc fragment of IgG binding protein suppresses tumor growth by stabilizing wild type P53 in colorectal cancer cells.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "36339265",
       "title": "Single-cell RNA sequencing reveals different signatures of mesenchymal stromal cell pluripotent-like and multipotent populations.",
@@ -320,12 +386,6 @@
     {
       "pmid": "36796718",
       "title": "Attenuation of indoxyl sulfate-induced cell damage by cinchonidine-a Cinchona alkaloid-through the downregulation of p53 signaling pathway by promoting MDM2 cytoplasmic-nuclear shuttling in endothelial cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37326394",
-      "title": "P53/MDM2 Complex-Based Targeted Strategies in Colon Adenocarcinoma.",
       "year": 2023,
       "source": "pubmed"
     },
@@ -710,12 +770,6 @@
     {
       "pmid": "37833954",
       "title": "Oryza sativa L. Indica Seed Coat Ameliorated Concanavalin A-Induced Acute Hepatitis in Mice via MDM2/p53 and PKCα/MAPK1 Signaling Pathways.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37779953",
-      "title": "Targeting MDM2-p53 Axis through Drug Repurposing for Cancer Therapy: A Multidisciplinary Approach.",
       "year": 2023,
       "source": "pubmed"
     },
@@ -1192,63 +1246,9 @@
       "title": "Ketogenic diet induces p53-dependent cellular senescence in multiple organs.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "38733986",
-      "title": "Age-specific induction of mutant p53 drives clonal hematopoiesis and acute myeloid leukemia in adult mice.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38832038",
-      "title": "Identification of potential obese-specific biomarkers and pathways associated with abdominal subcutaneous fat deposition in pig using a comprehensive bioinformatics strategy.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38927053",
-      "title": "Recent Advances on Mutant p53: Unveiling Novel Oncogenic Roles, Degradation Pathways, and Therapeutic Interventions.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37450037",
-      "title": "Swietenolide isolated from Swietenia macrophylla King in Hook seeds shows in vitro anti-colorectal cancer activity through inhibition of mouse double minute 2 (MDM2) homolog.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42268294",
-      "title": "Brigimadlin versus Doxorubicin in Advanced Dedifferentiated Liposarcoma: Efficacy, Safety, and Translational Data from Brightline-1, a Randomized Phase II/III Trial.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41898804",
-      "title": "The Regulation of p53 by Ubiquitination and Implications for Therapeutic Targeting in Colorectal Cancer.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39738367",
-      "title": "Tumor hypoxia evidences the differential regulation of Mdm2-p53 axis by PTEN in tumor derived vs. normal endothelial cells.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39789219",
-      "title": "MDM2 functions as a timer reporting the length of mitosis.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40191734",
-      "title": "Targeting MDM2-p53 interaction for breast cancer therapy.",
-      "year": 2025,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T20:41:19+00:00",
+  "crawl": "2026-12-30T21:11:20+00:00",
   "theory": "2026-12-30T21:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T21:00:02+00:00",
