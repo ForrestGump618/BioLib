@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T09:00:12+00:00",
-  "heartbeat": "2026-12-30T09:00:09+00:00",
+  "exported": "2026-12-30T09:15:05+00:00",
+  "heartbeat": "2026-12-30T09:15:03+00:00",
   "state": "idle",
   "blocked": 39,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 457,
+    "done": 476,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T08:40:52+00:00",
+      "at": "2026-12-30T09:10:54+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T08:10:27+00:00",
+      "at": "2026-12-30T09:10:29+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "39143552",
+      "title": "METTL3-mediated m6A modification of circGLIS3 promotes prostate cancer progression and represents a potential target for ARSI therapy.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39053726",
+      "title": "An MDM2 degrader shows potent cytotoxicity to MDM2-overexpressing acute lymphoblastic leukemia cells with minimal toxicity to normal cells/tissues.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39273281",
+      "title": "Cucurbitacin B Inhibits the Proliferation of WPMY-1 Cells and HPRF Cells via the p53/MDM2 Axis.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38869281",
+      "title": "14-3-3σ/Stratifin and p21 limit AKT-related malignant progression in skin carcinogenesis following MDM2-associated p53 loss.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38896079",
+      "title": "ZBTB7A interferes with the RPL5-P53 feedback loop and reduces endoplasmic reticulum stress-induced apoptosis of pancreatic cancer cells.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39011853",
+      "title": "Rhodojaponin VI ameliorates podocyte injury related with MDM2/Notch1 pathway in rat experimental membranous nephropathy.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39111082",
+      "title": "Schisandrol B inhibits calcification of aortic valve by targeting p53 related inflammatory and senescence.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39273544",
+      "title": "Fluoride Alters Gene Expression via Histone H3K27 Acetylation in Ameloblast-like LS8 Cells.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41079615",
+      "title": "The <i>p53</i> mRNA exhibits riboswitch-like features under DNA damage conditions.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41282624",
+      "title": "Anticancer activity of MDM2 inhibition in 2D and bioprinted 3D retinoblastoma cell models.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42193933",
+      "title": "The USP19-DnaJC7 Axis Stabilizes p53 in Cisplatin-Treated Epithelial Ovarian Cancer.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41086217",
+      "title": "Citrullination negatively regulates the functions of the p53 protein and opposes its ubiquitination and degradation.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "39237877",
       "title": "Inverse correlation between TP53 gene status and PD-L1 protein levels in a melanoma cell model depends on an IRF1/SOX10 regulatory axis.",
@@ -336,12 +408,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "39945321",
-      "title": "The G-quadruplex experimental drug QN-302 impairs liposarcoma cell growth by inhibiting MDM2 expression and restoring p53 levels.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
       "pmid": "39960347",
       "title": "Structure and function of MDM2 and MDM4 in health and disease.",
       "year": 2025,
@@ -580,12 +646,6 @@
       "title": "A cancer persistent DNA repair circuit driven by MDM2, MDM4 (MDMX), and mutant p53 for recruitment of MDC1 and 53BP1 on chromatin.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "40451984",
-      "title": "Penicilazaphilone C triggers ferroptosis in triple-negative breast cancer cells via the MDM2/p53/SLC7 A11/GPX4 pathway.",
-      "year": 2025,
-      "source": "pubmed"
     },
     {
       "pmid": "40461512",
@@ -834,12 +894,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "40896364",
-      "title": "Targeting MDM2 homodimer and heterodimer disruption with DRx-098D in TP53 wild-type and mutant cancer cells.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
       "pmid": "40906370",
       "title": "Discovery of Novel Drug-Conjugate Molecule ZM484 with Dual p53-MDM2 and TOP1 Inhibition for the Treatment of Colorectal Cancer.",
       "year": 2025,
@@ -884,12 +938,6 @@
     {
       "pmid": "41155617",
       "title": "Design and Optimization of Spiro-Isatin-Thiazolidinone Hybrids with Promising Anticancer Activity.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40788172",
-      "title": "Milademetan in Advanced Solid Tumors with MDM2 Amplification and Wild-type TP53: Preclinical and Phase II Clinical Trial Results.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -1198,60 +1246,12 @@
       "title": "Synergistic antitumor effect of oroxylin A and donafenib in hepatocellular carcinoma through tumor protein p53 signaling pathway activation.",
       "year": 2026,
       "source": "pubmed"
-    },
-    {
-      "pmid": "41734995",
-      "title": "Macrophage Mtdh deficiency discordantly regulated tumor growth and metastasis through increased thrombospondin-1 production.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41105927",
-      "title": "CDK11 inhibition induces cytoplasmic p21WAF1 splice variant by p53 stabilisation and SF3B1 inactivation.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41338311",
-      "title": "Total astragalus saponins enhance the anti-liver fibrosis efficacy of Numb-overexpressed hUC-MSCs through stabilizing the Numb-p53 axis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41616458",
-      "title": "MYLK4 promotes colorectal cancer progression by regulating lipid metabolism reprogramming via targeting ferroptosis.",
-      "year": 2026,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42651787",
-      "title": "MDM2 Alters Cellular Iron Homeostasis by Promoting the Degradation of Proteins Involved in Iron Storage and Iron Export.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42086932",
-      "title": "MDM2 inhibitors in myeloid cancers: from basic biology to clinical use in myeloproliferative neoplasms.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40277907",
-      "title": "Strategies for p53 Activation and Targeted Inhibitors of the p53-Mdm2/MdmX Interaction.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41390711",
-      "title": "MDM2-P53-V-ATPases axis driven by dehydroevodiamine to fight intracellular bacterial infection.",
-      "year": 2025,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T08:40:56+00:00",
-  "theory": "2026-12-30T09:00:00+00:00",
+  "crawl": "2026-12-30T09:10:59+00:00",
+  "theory": "2026-12-30T09:10:59+00:00",
   "verified": 101,
-  "proof": "2026-12-30T09:00:00+00:00",
+  "proof": "2026-12-30T09:10:59+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
