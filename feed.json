@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T18:30:03+00:00",
-  "heartbeat": "2026-12-30T18:30:01+00:00",
+  "exported": "2026-12-30T18:45:29+00:00",
+  "heartbeat": "2026-12-30T18:45:27+00:00",
   "state": "idle",
   "blocked": 47,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 731,
+    "done": 740,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T18:11:11+00:00",
+      "at": "2026-12-30T18:41:12+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "36941277",
+      "title": "MDM2 inhibitors, nutlin-3a and navtemadelin, retain efficacy in human and mouse cancer cells cultured in hypoxia.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36867535",
+      "title": "Tumor suppressor p53 regulates heat shock factor 1 protein degradation in Huntington's disease.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36940336",
+      "title": "Proteasome inhibitor bortezomib stabilizes and activates p53 in hematopoietic stem/progenitors and double-negative T cells in vivo.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36546586",
+      "title": "Reduced murine double minute 2 and 4 protein, but not messenger RNA, expression is associated with more severe disease in myelodysplastic syndromes and acute myeloblastic leukaemia.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36681780",
+      "title": "Cell differentiation modifies the p53 transcriptional program through a combination of gene silencing and constitutive transactivation.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36758667",
+      "title": "CopA3 peptide inhibits MDM2-p53 complex stability in colorectal cancers and activates p53 mediated cell death machinery.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36796718",
+      "title": "Attenuation of indoxyl sulfate-induced cell damage by cinchonidine-a Cinchona alkaloid-through the downregulation of p53 signaling pathway by promoting MDM2 cytoplasmic-nuclear shuttling in endothelial cells.",
+      "year": 2023,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37326394",
+      "title": "P53/MDM2 Complex-Based Targeted Strategies in Colon Adenocarcinoma.",
+      "year": 2023,
+      "source": "pubmed"
+    },
     {
       "pmid": "36602782",
       "title": "Combination Therapies Targeting ALK-aberrant Neuroblastoma in Preclinical Models.",
@@ -1198,57 +1246,9 @@
       "title": "The USP19-DnaJC7 Axis Stabilizes p53 in Cisplatin-Treated Epithelial Ovarian Cancer.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "41086217",
-      "title": "Citrullination negatively regulates the functions of the p53 protein and opposes its ubiquitination and degradation.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39237877",
-      "title": "Inverse correlation between TP53 gene status and PD-L1 protein levels in a melanoma cell model depends on an IRF1/SOX10 regulatory axis.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39266552",
-      "title": "A metabolic crosstalk between liposarcoma and muscle sustains tumor growth.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38045344",
-      "title": "Linked regulation of genome integrity and senescence-associated inflammation by p53.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39304868",
-      "title": "Network pharmacology, molecular docking, and in vitro study on Aspilia pluriseta against prostate cancer.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39404389",
-      "title": "An Anti-Invasive Role for Mdmx through the RhoA GTPase under the Control of the NEDD8 Pathway.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39068622",
-      "title": "Strong activation of p53 by actinomycin D and nutlin-3a overcomes the resistance of cancer cells to the pro-apoptotic activity of the FAS ligand.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39345743",
-      "title": "Upregulation of YPEL3 expression and induction of human breast cancer cell death by microRNAs.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T18:11:15+00:00",
+  "crawl": "2026-12-30T18:41:17+00:00",
   "theory": "2026-12-30T18:01:11+00:00",
   "verified": 101,
   "proof": "2026-12-30T18:01:11+00:00",
