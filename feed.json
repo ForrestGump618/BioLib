@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-30T13:00:31+00:00",
-  "heartbeat": "2026-12-30T13:00:31+00:00",
+  "exported": "2026-12-30T13:15:19+00:00",
+  "heartbeat": "2026-12-30T13:15:16+00:00",
   "state": "idle",
   "blocked": 45,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 573,
+    "done": 592,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T12:40:59+00:00",
+      "at": "2026-12-30T13:10:59+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T12:10:33+00:00",
+      "at": "2026-12-30T13:10:33+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "39344766",
+      "title": "Effects of Mdm2 Inhibitors on Cellular Viability of Breast Cancer Cell Lines HP100, MCF7.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37828724",
+      "title": "Delivery versus Potency in Treating Brain Tumors: BI-907828, a MDM2-p53 Antagonist with Limited BBB Penetration but Significant In Vivo Efficacy in Glioblastoma.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38179193",
+      "title": "Red-light modulated ortho-chloro azobenzene photoswitch for peptide stapling via aromatic substitution.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38260302",
+      "title": "Tripartite motif-containing protein 26 promotes colorectal cancer growth by inactivating p53.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38229760",
+      "title": "MDM2 Antagonist Idasanutlin Reduces HDAC1/2 Abundance and Corepressor Partners but Not HDAC3.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38134636",
+      "title": "MDM2-p53 mediate a miR-181c-3p/LIF axis to regulate low dose-rate radiation-induced DNA damage in human B lymphocytes.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38263255",
+      "title": "MDM2 provides TOP2 poison resistance by promoting proteolysis of TOP2βcc in a p53-independent manner.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37981069",
+      "title": "CircFSCN1 induces tumor progression and triggers epithelial-mesenchymal transition in bladder cancer through augmentation of MDM2-mediated p53 silencing.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40280721",
+      "title": "<i>MDM2</i> Knockdown Reduces the Oncogenic Activities and Enhances NIS Protein Abundance in Papillary Thyroid Cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41552592",
+      "title": "The Interaction of Structural Analogues of Phenothiazines in p53-Dependent Cellular Signaling Pathways.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42544847",
+      "title": "Synergistic p53 Pathway Activation Through Sono-Gene Therapy Induced by Ultrasound-Triggered Theranostic Mesoporous Nanoparticles.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38081879",
+      "title": "Molecular mechanism of CCDC106 regulating the p53-Mdm2/MdmX signaling axis.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "38008232",
       "title": "Molecular mechanism of NR4A1/MDM2/P53 signaling pathway regulation inducing ferroptosis in renal tubular epithelial cells involved in the progression of renal ischemia-reperfusion injury.",
@@ -984,12 +1056,6 @@
       "source": "europepmc"
     },
     {
-      "pmid": "40508092",
-      "title": "The Intrabody Against Murine Double Minute 2 via a p53-Dependent Pathway Induces Apoptosis of Cancer Cell.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
       "pmid": "38914920",
       "title": "Cordycepin Ameliorates Psoriasis-Like Skin Lesion by Regulating p53/MDM2 Feedback Loop.",
       "year": 2025,
@@ -1082,12 +1148,6 @@
     {
       "pmid": "40345273",
       "title": "Mechanism of Rabdosia rubescens extract against gastric cancer microenvironment by SIRT1/NF-κB/p53 pathway and promoting tumor-associated macrophage polarization.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40565276",
-      "title": "miR-7-5p and Importin-7 Regulate the p53 Dynamics and Stability in Malignant and Benign Thyroid Cells.",
       "year": 2025,
       "source": "pubmed"
     },
@@ -1186,72 +1246,12 @@
       "title": "PTEN-mediated senescence of lung epithelial cells drives ventilator-induced pulmonary fibrosis.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "40867533",
-      "title": "The Multifaceted Role of p53 in Cancer Molecular Biology: Insights for Precision Diagnosis and Therapeutic Breakthroughs.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40585033",
-      "title": "Long-term SiNPs exposure induced genetic instability and malignant transformation via SQSTM1/p62-mediated autophagy dysfunction in lungs.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40766499",
-      "title": "A small molecule inhibitor of NVL suppresses tumor growth by blocking ribosome biogenesis.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40830167",
-      "title": "In-frame germline TP53 variant impairs p53 oligomerization and predisposes to cancer.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40940922",
-      "title": "Extra-Ribosomal Roles for Ribosomal Proteins and Their Relevance to Tumour Suppression, Carcinogenesis and Cancer Progression.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40886264",
-      "title": "USF1-induced RPS6KB2 activation influences aggressive phenotype in B-cell non-Hodgkin lymphoma.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41642454",
-      "title": "ENY2 transcription and export complex 2 subunit deficiency induces nucleolar stress to inhibit tumor progression through NPM1/MDM2/p53-dependent and -independent responses.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40559991",
-      "title": "Analysis of p53-Independent Functions of the Mdm2-MdmX Complex Using Data-Independent Acquisition-Based Profiling.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43177460",
-      "title": "Held-Out Evaluation of a Fixed 50-Gene Transcriptional Response Score for MDM2 Inhibition in A549 Cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42425489",
-      "title": "The p53-CerS6 interaction on the ER integrates p53 and sphingolipid signaling pathways in metabolic stress response.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-30T12:41:03+00:00",
-  "theory": "2026-12-30T13:00:01+00:00",
+  "crawl": "2026-12-30T13:11:03+00:00",
+  "theory": "2026-12-30T13:11:03+00:00",
   "verified": 101,
-  "proof": "2026-12-30T13:00:01+00:00",
+  "proof": "2026-12-30T13:11:03+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
