@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T11:30:22+00:00",
-  "heartbeat": "2026-12-30T11:30:20+00:00",
+  "exported": "2026-12-30T11:45:28+00:00",
+  "heartbeat": "2026-12-30T11:45:28+00:00",
   "state": "idle",
   "blocked": 41,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 533,
+    "done": 542,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T11:10:56+00:00",
+      "at": "2026-12-30T11:40:58+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "38602256",
+      "title": "USP7 inhibitors suppress tumour neoangiogenesis and promote synergy with immune checkpoint inhibitors by downregulating fibroblast VEGF.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38589357",
+      "title": "p53 promotes revival stem cells in the regenerating intestine after severe radiation injury.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38623081",
+      "title": "Microfluidic Fabricated Liposomes for Nutlin-3a Ocular Delivery as Potential Candidate for Proliferative Vitreoretinal Diseases Treatment.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37997385",
+      "title": "Actinomycin D synergizes with Doxorubicin in triple-negative breast cancer by inducing P53-dependent cell apoptosis.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38581732",
+      "title": "Discovery of ganoderic acid A (GAA) PROTACs as MDM2 protein degraders for the treatment of breast cancer.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38522240",
+      "title": "An anti-GD2 aptamer-based bifunctional spherical nucleic acid nanoplatform for synergistic therapy targeting MDM2 for retinoblastoma.",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38812135",
+      "title": "[Effects of plumbagin on proliferation and apoptosis of human hepatocellular carcinoma cells based on CKB/p53 signaling pathway].",
+      "year": 2024,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38697854",
+      "title": "MDM2 Inhibitors for Cancer Therapy: The Past, Present, and Future.",
+      "year": 2024,
+      "source": "pubmed"
+    },
     {
       "pmid": "38738269",
       "title": "Anticancer therapeutic strategies for targeting mutant p53-Y220C.",
@@ -1198,57 +1246,9 @@
       "title": "Efficacy of Wee1 G2 Checkpoint Kinase and Mouse Double Minute 2 Homolog Inhibitors in Gastrointestinal Stromal Tumors Determined by p53 Status.",
       "year": 2025,
       "source": "pubmed"
-    },
-    {
-      "pmid": "40721007",
-      "title": "Dihydroartemisinin inhibits NSCLC by targeting MDM2/c-Myc axis independent of p53.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41138651",
-      "title": "Serdemetan promotes bone regeneration via coordinated regulation of osteoblast and osteoclast activity.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41283296",
-      "title": "Fbrsl1 is required for cranial neural crest development and reflects a conserved function of the human disease-associated protein.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40602221",
-      "title": "Targeting p53 activation: Recent therapeutic advances in cancer and diabetic macular edema.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41261168",
-      "title": "DNA methyltransferase Dnmt3ba-mediated epigenetic modulation of Integrin signaling is essential for hematopoietic stem and progenitor cell development.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40335839",
-      "title": "Elucidating the transcriptomic response of adult-derived mHypoA-2/12 mouse hypothalamic neuron cell line to cannabidiol (CBD) exposure.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40580306",
-      "title": "Cytotoxic and proapoptotic effects of alizarin in mice with Ehrlich solid tumor: novel insights into ERα-mediated MDM2/p-Rb/E2F1 signaling pathway.",
-      "year": 2025,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40652043",
-      "title": "hMTR4 promotes p53 protein degradation and tumor growth by accelerating rRNA processing and regulating the RPL5-MDM2 axis.",
-      "year": 2025,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T11:11:01+00:00",
+  "crawl": "2026-12-30T11:41:03+00:00",
   "theory": "2026-12-30T11:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T11:00:02+00:00",
