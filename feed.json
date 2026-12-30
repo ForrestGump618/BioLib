@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-30T03:30:26+00:00",
-  "heartbeat": "2026-12-30T03:30:25+00:00",
+  "exported": "2026-12-30T03:45:23+00:00",
+  "heartbeat": "2026-12-30T03:45:20+00:00",
   "state": "idle",
   "blocked": 17,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 303,
+    "done": 312,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T03:10:16+00:00",
+      "at": "2026-12-30T03:40:18+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "40599572",
+      "title": "Recent advances in the halogenated spirooxindoles as novel anticancer scaffolds: chemistry and bioactivity approach.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40604787",
+      "title": "Bio-engineered microRNA-7 effectively interferes with the Akt3/p53 axis to suppress human non-small cell lung cancer.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40349458",
+      "title": "Effects of n-Myc and c-Myc on the expression of p53 family members and their transcriptional targets in human neuroblastoma cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40608674",
+      "title": "The transcription factor Bcl11a is essential for B-1a cell maintenance during aging.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40627684",
+      "title": "The MDM2-p53 axis regulates norrin/frizzled4 signaling and blood-CNS barrier function.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40511819",
+      "title": "MD-4251: A First-in-Class Oral MDM2 Degrader Inducing Complete Tumor Regression with Single-Dose Administration.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40568869",
+      "title": "MDM2 Degrader as a Promising Therapeutic Strategy for Cancer Treatment.",
+      "year": 2025,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40317844",
+      "title": "Hijacking the MDM2 E3 Ligase with Novel BRD4-Targeting Proteolysis-Targeting Chimeras in Pancreatic Cancer Cells.",
+      "year": 2025,
+      "source": "pubmed"
+    },
     {
       "pmid": "40316529",
       "title": "FLT4 activation promotes acute lymphoid leukemia survival through stabilization of MDM2/MDMX and inactivation of p53.",
@@ -1198,21 +1246,9 @@
       "title": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion via the p53/PD‑L1 axis: A study integrating machine learning identification and methapyrilene repurposing.",
       "year": 2027,
       "source": "pubmed"
-    },
-    {
-      "pmid": "43121991",
-      "title": "PNRC1 drives self-reinforcing activation of p53 in colorectal cancer.",
-      "year": 2027,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "43170133",
-      "title": "Discovery of Danthron as a potent p53 activator for the treatment of head and neck cancers.",
-      "year": 2027,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T03:10:24+00:00",
+  "crawl": "2026-12-30T03:40:22+00:00",
   "theory": "2026-12-30T03:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-30T03:00:02+00:00",
