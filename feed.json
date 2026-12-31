@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T23:30:05+00:00",
-  "heartbeat": "2026-12-31T23:30:03+00:00",
+  "exported": "2026-12-31T23:45:25+00:00",
+  "heartbeat": "2026-12-31T23:45:25+00:00",
   "state": "idle",
-  "blocked": 166,
+  "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1554,
+    "done": 1564,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T23:12:15+00:00",
+      "at": "2026-12-31T23:42:17+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30936423",
+      "title": "Increased expression of NAF1 contributes to malignant phenotypes of glioma cells through promoting protein synthesis and associates with poor patient survival.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30966857",
+      "title": "Comparison of genotoxic versus nongenotoxic stabilization of p53 provides insight into parallel stress-responsive transcriptional networks.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31081101",
+      "title": "Research on miR-126 in glioma targeted regulation of PTEN/PI3K/Akt and MDM2-p53 pathways.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30948704",
+      "title": "Mad1 destabilizes p53 by preventing PML from sequestering MDM2.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31024344",
+      "title": "A Single Conserved Amino Acid Residue as a Critical Context-Specific Determinant of the Differential Ability of Mdm2 and MdmX RING Domains to Dimerize.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30995479",
+      "title": "Lethal Poisoning of Cancer Cells by Respiratory Chain Inhibition plus Dimethyl α-Ketoglutarate.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30794402",
+      "title": "Discovering Putative Protein Targets of Small Molecules: A Study of the p53 Activator Nutlin.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31023317",
+      "title": "Fn14 overcomes cisplatin resistance of high-grade serous ovarian cancer by promoting Mdm2-mediated p53-R248Q ubiquitination and degradation.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "30226276",
       "title": "Ras association domain family 1 isoform A suppresses colonic tumor cell growth through p21WAF1 activation in a p53-dependent manner.",
@@ -1198,60 +1246,12 @@
       "title": "Targeted Brain Tumor Therapy by Inhibiting the MDM2 Oncogene: In Vitro and In Vivo Antitumor Activity and Mechanism of Action.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "32691963",
-      "title": "Proposing novel MDM2 inhibitors: Combined physics-driven high-throughput virtual screening and in vitro studies.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32655895",
-      "title": "AMG-232 sensitizes high MDM2-expressing tumor cells to T-cell-mediated killing.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32359398",
-      "title": "Identification of a Structural Determinant for Selective Targeting of HDMX.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32650545",
-      "title": "Potential Metabolite Nymphayol Isolated from Water Lily (Nymphaea stellata) Flower Inhibits MCF-7 Human Breast Cancer Cell Growth via Upregulation of Cdkn2a, pRb2, p53 and Downregulation of PCNA mRNA Expressions.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32475643",
-      "title": "Berberine-induced nucleolar stress response in a human breast cancer cell line.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37509518",
-      "title": "MDM2 Inhibition in the Treatment of Glioblastoma: From Concept to Clinical Investigation.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40551011",
-      "title": "WIP1 mutations suppress DNA damage triggered bypass of the mitotic timer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37269344",
-      "title": "The MDM2-p53 Antagonist Brigimadlin (BI 907828) in Patients with Advanced or Metastatic Solid Tumors: Results of a Phase Ia, First-in-Human, Dose-Escalation Study.",
-      "year": 2023,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T23:12:20+00:00",
-  "theory": "2026-12-31T23:00:00+00:00",
+  "crawl": "2026-12-31T23:42:21+00:00",
+  "theory": "2026-12-31T23:42:21+00:00",
   "verified": 101,
-  "proof": "2026-12-31T23:00:00+00:00",
+  "proof": "2026-12-31T23:42:21+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
