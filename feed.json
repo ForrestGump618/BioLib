@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T22:30:24+00:00",
-  "heartbeat": "2026-12-31T22:30:22+00:00",
+  "exported": "2026-12-31T22:45:31+00:00",
+  "heartbeat": "2026-12-31T22:45:30+00:00",
   "state": "idle",
-  "blocked": 127,
+  "blocked": 166,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1525,
+    "done": 1535,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T22:12:13+00:00",
+      "at": "2026-12-31T22:42:15+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30656973",
+      "title": "MDM2 antagonist-loaded targeted micelles in combination with doxorubicin: effective synergism against human glioblastoma via p53 re-activation.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30861422",
+      "title": "A tetrameric protein scaffold as a nano-carrier of antitumor peptides for cancer therapy.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30921731",
+      "title": "A lanthanide-peptide-derived bacterium-like nanotheranostic with high tumor-targeting, -imaging and -killing properties.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31298384",
+      "title": "LncRNA SNHG20 promoted the proliferation of glioma cells via sponging miR-4486 to regulate the MDM2-p53 pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31036564",
+      "title": "The histone demethylase JMJD2B is critical for p53-mediated autophagy and survival in Nutlin-treated cancer cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30536898",
+      "title": "Preclinical evaluation of the first intravenous small molecule MDM2 antagonist alone and in combination with temozolomide in neuroblastoma.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31092600",
+      "title": "Prolyl hydroxylase 3 stabilizes the p53 tumor suppressor by inhibiting the p53-MDM2 interaction in a hydroxylase-independent manner.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30981113",
+      "title": "Synthesis, and evaluation of in vitro and in vivo anticancer activity of 14-substituted oridonin analogs: A novel and potent cell cycle arrest and apoptosis inducer through the p53-MDM2 pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "30981936",
       "title": "Aryl-phosphorus-containing flame retardants induce oxidative stress, the p53-dependent DNA damage response and mitochondrial impairment in A549 cells.",
@@ -1198,60 +1246,12 @@
       "title": "Post-Translational Regulation of ARF: Perspective in Cancer.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "32850448",
-      "title": "Targeting MDMX for Cancer Therapy: Rationale, Strategies, and Challenges.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32554467",
-      "title": "The RAS-interacting chaperone UNC119 drives the RASSF6-MDM2-p53 axis and antagonizes RAS-mediated malignant transformation.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32904724",
-      "title": "MDM2-C Functions as an E3 Ubiquitin Ligase.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39061962",
-      "title": "RNA Sequencing Reveals Candidate Genes and Pathways Associated with Resistance to MDM2 Antagonist Idasanutlin in TP53 Wild-Type Chronic Lymphocytic Leukemia.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35053170",
-      "title": "MDM2-Driven Ubiquitination Rapidly Removes p53 from Its Cognate Promoters.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35155432",
-      "title": "It's Getting Complicated-A Fresh Look at p53-MDM2-ARF Triangle in Tumorigenesis and Cancer Therapy.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37153032",
-      "title": "Anticancer effect of involucrasin A on colorectal cancer cells by modulating the Akt/MDM2/p53 pathway.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32093809",
-      "title": "A Novel BCL-2 Inhibitor APG-2575 Exerts Synthetic Lethality With BTK or MDM2-p53 Inhibitor in Diffuse Large B-Cell Lymphoma.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T22:12:18+00:00",
-  "theory": "2026-12-31T22:00:01+00:00",
+  "crawl": "2026-12-31T22:42:20+00:00",
+  "theory": "2026-12-31T22:42:20+00:00",
   "verified": 101,
-  "proof": "2026-12-31T22:00:01+00:00",
+  "proof": "2026-12-31T22:42:20+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
