@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T02:30:17+00:00",
-  "heartbeat": "2026-12-31T02:30:15+00:00",
+  "exported": "2026-12-31T02:45:11+00:00",
+  "heartbeat": "2026-12-31T02:45:09+00:00",
   "state": "idle",
-  "blocked": 58,
+  "blocked": 62,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 956,
+    "done": 966,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T02:11:27+00:00",
+      "at": "2026-12-31T02:41:27+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35173534",
+      "title": "Flap endonuclease 1 Facilitated Hepatocellular Carcinoma Progression by Enhancing USP7/MDM2-mediated P53 Inactivation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35734447",
+      "title": "PROTAC Degraders with Ligands Recruiting MDM2 E3 Ubiquitin Ligase: An Updated Perspective.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35971329",
+      "title": "Treatment with b-AP15 to Inhibit UCHL5 and USP14 Deubiquitinating Activity and Enhance p27 and Cyclin E1 for Tumors with p53 Deficiency.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35008383",
+      "title": "Targeting Post-Translational Regulation of p53 in Colorectal Cancer by Exploiting Vulnerabilities in the p53-MDM2 Axis.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35073964",
+      "title": "Loss of RPS27a expression regulates the cell cycle, apoptosis, and proliferation via the RPL11-MDM2-p53 pathway in lung adenocarcinoma cells.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34562520",
+      "title": "Choline-induced SLC5A7 impairs colorectal cancer growth by stabilizing p53 protein.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32741700",
+      "title": "Targeting p53 for the treatment of cancer.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34465864",
+      "title": "PHF6 and JAK3 mutations cooperate to drive T-cell acute lymphoblastic leukemia progression.",
+      "year": 2022,
+      "source": "pubmed"
+    },
     {
       "pmid": "34990928",
       "title": "A new FGF1 variant protects against adriamycin-induced cardiotoxicity via modulating p53 activity.",
@@ -1198,60 +1246,12 @@
       "title": "SF3B1 Mutations Are Associated with Resistance to Non-Genotoxic MDM2 Inhibition in Chronic Lymphocytic Leukemia.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37468508",
-      "title": "Evaluation of the p53 pathway in polycystic ovarian syndrome pathogenesis and apoptosis enhancement in human granulosa cells through transcriptome data analysis.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37568720",
-      "title": "Interruption of p53-MDM2 Interaction by Nutlin-3a in Human Lymphoma Cell Models Initiates a Cell-Dependent Global Effect on Transcriptome and Proteome Level.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37071397",
-      "title": "MDM2 Inhibition Enhances Immune Checkpoint Inhibitor Efficacy by Increasing IL15 and MHC Class II Production.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37245583",
-      "title": "Prion protein-dependent regulation of p53-MDM2 crosstalk during endoplasmic reticulum stress and doxorubicin treatments might be essential for cell fate in human breast cancer cell line, MCF-7.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37291423",
-      "title": "Structure of nascent 5S RNPs at the crossroad between ribosome assembly and MDM2-p53 pathways.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37409874",
-      "title": "New insights into cancer: MDM2 binds to the citrullinating enzyme PADI4.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37382239",
-      "title": "LncRNA NRON promotes tumorigenesis by enhancing MDM2 activity toward tumor suppressor substrates.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37612280",
-      "title": "Deletion of ARGLU1 causes global defects in alternative splicing in vivo and mouse cortical malformations primarily via apoptosis.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T02:11:31+00:00",
-  "theory": "2026-12-31T02:11:31+00:00",
+  "crawl": "2026-12-31T02:41:32+00:00",
+  "theory": "2026-12-31T02:41:32+00:00",
   "verified": 101,
-  "proof": "2026-12-31T02:11:31+00:00",
+  "proof": "2026-12-31T02:41:32+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
