@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T14:30:29+00:00",
-  "heartbeat": "2026-12-31T14:30:28+00:00",
+  "exported": "2026-12-31T14:45:03+00:00",
+  "heartbeat": "2026-12-31T14:45:02+00:00",
   "state": "idle",
   "blocked": 111,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1302,
+    "done": 1311,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T14:11:52+00:00",
+      "at": "2026-12-31T14:41:54+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32169890",
+      "title": "Stromal-MDM2 Promotes Lung Cancer Cell Invasion through Tumor-Host Feedback Signaling.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32236588",
+      "title": "Triptolide interrupts rRNA synthesis and induces the RPL23‑MDM2‑p53 pathway to repress lung cancer cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32347017",
+      "title": "Triptolide prevents bone loss via suppressing osteoclastogenesis through inhibiting PI3K-AKT-NFATc1 pathway.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32497081",
+      "title": "S100A1 blocks the interaction between p53 and mdm2 and decreases cell proliferation activity.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32560270",
+      "title": "Inhibition of Transglutaminase 2 but Not of MDM2 Has a Significant Therapeutic Effect on Renal Cell Carcinoma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32636834",
+      "title": "Mouse Double Minute 2 Homolog-Mediated Ubiquitination Facilitates Forkhead Box P3 Stability and Positively Modulates Human Regulatory T Cell Function.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32571254",
+      "title": "Tumor suppressor OTUD3 induces growth inhibition and apoptosis by directly deubiquitinating and stabilizing p53 in invasive breast carcinoma cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32629830",
+      "title": "Chemopreventive Agent 3,3'-Diindolylmethane Inhibits MDM2 in Colorectal Cancer Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "32437695",
       "title": "Antiangiogenic and antitumoral activity of LQFM126 prototype against B16F10 melanoma cells.",
@@ -1198,57 +1246,9 @@
       "title": "Novel Allosteric Mechanism of Dual p53/MDM2 and p53/MDM4 Inhibition by a Small Molecule.",
       "year": 2022,
       "source": "europepmc"
-    },
-    {
-      "pmid": "38312638",
-      "title": "SIVA-1 enhances acquired chemotherapeutic drug resistance of gastric cancer in vivo by regulating the ARF/MDM2/p53 pathway.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42385103",
-      "title": "Frequency and Prognostic Significance of Genetic Abnormalities in a Subgroup of Patients With Intermediate-Risk Neuroblastoma: A SIOPEN Study.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34638383",
-      "title": "UBE2M Drives Hepatocellular Cancer Progression as a p53 Negative Regulator by Binding to MDM2 and Ribosomal Protein L11.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34257081",
-      "title": "Mice Deficient in the RNA-Binding Protein Zfp871 Are Prone to Early Death and Steatohepatitis in Part through the p53-Mdm2 Axis.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34271501",
-      "title": "Copper exposure induces hepatic G0/G1 cell-cycle arrest through suppressing the Ras/PI3K/Akt signaling pathway in mice.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34301750",
-      "title": "Phase 1 Trial of ALRN-6924, a Dual Inhibitor of MDMX and MDM2, in Patients with Solid Tumors and Lymphomas Bearing Wild-type TP53.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34319505",
-      "title": "Extract from Zanthoxylum piperitum Induces Apoptosis of AGS Gastric Cancer Cells Through Akt/MDM2/p53 Signaling Pathway.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34461110",
-      "title": "GRIM-19 inhibits proliferation and induces apoptosis in a p53-dependent manner in colorectal cancer cells through the SIRT7/PCAF/MDM2 axis.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T14:11:57+00:00",
+  "crawl": "2026-12-31T14:41:58+00:00",
   "theory": "2026-12-31T14:11:57+00:00",
   "verified": 101,
   "proof": "2026-12-31T14:11:57+00:00",
