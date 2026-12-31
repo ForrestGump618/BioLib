@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T06:00:20+00:00",
-  "heartbeat": "2026-12-31T06:00:17+00:00",
-  "state": "running",
+  "exported": "2026-12-31T06:15:01+00:00",
+  "heartbeat": "2026-12-31T06:15:01+00:00",
+  "state": "idle",
   "blocked": 70,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1053,
-    "pending": 1,
-    "running": 1,
+    "done": 1073,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T05:41:33+00:00",
+      "at": "2026-12-31T06:11:35+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T05:10:54+00:00",
+      "at": "2026-12-31T06:10:56+00:00",
       "status": "ok"
     },
     "signor": {
@@ -28,7 +28,7 @@
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-31T00:00:54+00:00",
+      "at": "2026-12-31T06:01:09+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "34193827",
+      "title": "Puma, noxa, p53, and p63 differentially mediate stress pathway induced apoptosis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34214637",
+      "title": "Aflatoxin B1 interferes with embryonic liver development: Involvement of p53 signaling and apoptosis in zebrafish.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33930714",
+      "title": "Development and structural characterisation of human scFv targeting MDM2 spliced variant MDM215kDa.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33952867",
+      "title": "Elaboration of Non-naturally Occurring Helical Tripeptides as p53-MDM2/MDMX Interaction Inhibitors.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34306137",
+      "title": "Berbamine Inhibits Cell Proliferation and Migration and Induces Cell Death of Lung Cancer Cells via Regulating c-Maf, PI3K/Akt, and MDM2-P53 Pathways.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33165811",
+      "title": "Sodium cantharidinate, a novel anti-pancreatic cancer agent that activates functional p53.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33974899",
+      "title": "Establishment of drug-resistant cell lines under the treatment with chemicals acting through different mechanisms.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34099490",
+      "title": "Valosin-Containing Protein Stabilizes Mutant p53 to Promote Pancreatic Cancer Growth.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38709242",
+      "title": "Transfected SARS-CoV-2 spike DNA for mammalian cell expression inhibits p53 activation of p21(WAF1), TRAIL Death Receptor DR5 and MDM2 proteins in cancer cells and increases cancer cell viability after chemotherapy exposure.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39649279",
+      "title": "CENPN contributes to pancreatic carcinoma progression through the MDM2-mediated p53 signaling pathway.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42507055",
+      "title": "Pleomorphic Adenoma of the Palate with Bizarre Ductal and Myoepithelial Cells: A Case Image.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41608334",
+      "title": "Evaluating murine double minute 2 status as a stratification tool for risk-adapted management in plasma cell neoplasms.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39215364",
+      "title": "Synthetic lethality of combined ULK1 defection and p53 restoration induce pyroptosis by directly upregulating GSDME transcription and cleavage activation through ROS/NLRP3 signaling.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "34348895",
       "title": "The exon-junction complex helicase eIF4A3 controls cell fate via coordinated regulation of ribosome biogenesis and translational output.",
@@ -1168,90 +1246,12 @@
       "title": "Inorganic arsenic induces MDM2, p53, and their phosphorylation and affects the MDM2/p53 complex in vitro.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "36007676",
-      "title": "Mechanism of apoptosis activation by Curcumin rescued mutant p53Y220C in human pancreatic cancer.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36348012",
-      "title": "EXOSC8 promotes colorectal cancer tumorigenesis via regulating ribosome biogenesis-related processes.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36456590",
-      "title": "PPM1D suppresses p53-dependent transactivation and cell death by inhibiting the Integrated Stress Response.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36471402",
-      "title": "p53 immunostaining pattern is a useful surrogate marker for TP53 gene mutations.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36473920",
-      "title": "MDMX elevation by a novel Mdmx-p53 interaction inhibitor mitigates neuronal damage after ischemic stroke.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36279969",
-      "title": "What does not kill mesangial cells makes it stronger? The response of the endoplasmic reticulum stress and the O-GlcNAc signaling to ATP depletion.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36528652",
-      "title": "USP5-Beclin 1 axis overrides p53-dependent senescence and drives Kras-induced tumorigenicity.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36678521",
-      "title": "Therapeutic Strategies to Activate p53.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35702782",
-      "title": "Comparative Dynamic Features of Apo and Bound MDM2 Protein Reveal the Mechanism of Inhibitor Recognition for Anti-Cancer Activity.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36404440",
-      "title": "Helicobacter pylori promotes epithelial-to-mesenchymal transition by downregulating CK2β in gastric cancer cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36435197",
-      "title": "Ribosomal protein RPL11 haploinsufficiency causes anemia in mice via activation of the RP-MDM2-p53 pathway.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37353565",
-      "title": "Tau protein binds to the P53 E3 ubiquitin ligase MDM2.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43201861",
-      "title": "Ferulic Acid Promotes Nucleus Pulposus Cell Autophagy and Apoptosis in a Rat Model of Ruptured Lumbar Disc Herniation via NPAS2 Regulation.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T05:41:37+00:00",
-  "theory": "2026-12-31T05:00:01+00:00",
+  "crawl": "2026-12-31T06:11:39+00:00",
+  "theory": "2026-12-31T06:11:39+00:00",
   "verified": 101,
-  "proof": "2026-12-31T05:00:01+00:00",
+  "proof": "2026-12-31T06:11:39+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
