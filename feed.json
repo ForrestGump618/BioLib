@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T03:30:15+00:00",
-  "heartbeat": "2026-12-31T03:30:12+00:00",
+  "exported": "2026-12-31T03:45:18+00:00",
+  "heartbeat": "2026-12-31T03:45:17+00:00",
   "state": "idle",
   "blocked": 66,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 985,
+    "done": 994,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T03:11:28+00:00",
+      "at": "2026-12-31T03:41:29+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "34592889",
+      "title": "Tumor suppressing role of serum-derived exosomal microRNA-15a in osteosarcoma cells through the GATA binding protein 2/murine double minute 2 axis and the p53 signaling pathway.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34797187",
+      "title": "Effect of nano zinc oxide on proliferation and toxicity of human gingival cells.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34893110",
+      "title": "[Effect of RITA on TP53 Mutant Human Mantle Cell Lymphoma Cell Line and Its Mechanism].",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34853727",
+      "title": "Tubule-specific deletion of LincRNA-p21ameliorates lipotoxic kidney injury.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34943974",
+      "title": "Killing by Degradation: Regulation of Apoptosis by the Ubiquitin-Proteasome-System.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34956872",
+      "title": "The Inhibitory Effects of 6-Thioguanine and 6-Mercaptopurine on the USP2a Target Fatty Acid Synthase in Human Submaxillary Carcinoma Cells.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34970530",
+      "title": "Design, Synthesis, Chemical and Biochemical Insights Into Novel Hybrid Spirooxindole-Based p53-MDM2 Inhibitors With Potential Bcl2 Signaling Attenuation.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34911439",
+      "title": "Resistance mechanisms to inhibitors of p53-MDM2 interactions in cancer therapy: can we overcome them?",
+      "year": 2021,
+      "source": "pubmed"
+    },
     {
       "pmid": "35018225",
       "title": "Therapeutic opportunities in cancer therapy: targeting the p53-MDM2/MDMX interactions.",
@@ -1198,57 +1246,9 @@
       "title": "Design, Synthesis and Antitumor Activity of 1H-indazole-3-amine Derivatives.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37179400",
-      "title": "Regorafenib inhibits EphA2 phosphorylation and leads to liver damage via the ERK/MDM2/p53 axis.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37293161",
-      "title": "NPM1 promotes nasopharyngeal carcinoma metastasis and stemness by recruiting Mdm2 to induce the ubiquitination-mediated degradation of p53.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36906190",
-      "title": "Endogenous production of ω-3 polyunsaturated fatty acids mitigates cisplatin-induced myelosuppression by regulating NRF2-MDM2-p53 signaling pathway.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37256374",
-      "title": "Anticancer efficacy of hirsuteine against colorectal cancer by opposite modulation of wild-type and mutant p53.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36309626",
-      "title": "1H, 15N and 13C backbone resonance assignments of the acidic domain of the human MDM2 protein.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36727260",
-      "title": "The miR-29 family members induce glioblastoma cell apoptosis by targeting cell division cycle 42 in a p53-dependent manner.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37062218",
-      "title": "Suppression of USP7 negatively regulates the stability of ETS proto-oncogene 2 protein.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37087976",
-      "title": "UTP11 deficiency suppresses cancer development via nucleolar stress and ferroptosis.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T03:11:32+00:00",
+  "crawl": "2026-12-31T03:41:34+00:00",
   "theory": "2026-12-31T03:10:52+00:00",
   "verified": 101,
   "proof": "2026-12-31T03:10:52+00:00",
