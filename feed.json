@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T23:00:18+00:00",
-  "heartbeat": "2026-12-31T23:00:18+00:00",
+  "exported": "2026-12-31T23:15:12+00:00",
+  "heartbeat": "2026-12-31T23:15:09+00:00",
   "state": "idle",
   "blocked": 166,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1536,
+    "done": 1554,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T22:42:15+00:00",
+      "at": "2026-12-31T23:12:15+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T22:11:12+00:00",
+      "at": "2026-12-31T23:11:14+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30226276",
+      "title": "Ras association domain family 1 isoform A suppresses colonic tumor cell growth through p21WAF1 activation in a p53-dependent manner.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30724592",
+      "title": "In Vitro Characterization of a Potent p53-MDM2 Inhibitor, RG7112 in Neuroblastoma Cancer Cell Lines.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30755442",
+      "title": "MDM2 and MDM4 Are Therapeutic Vulnerabilities in Malignant Rhabdoid Tumors.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30834688",
+      "title": "Increase in the nuclear localization of PTEN by the Toxoplasma GRA16 protein and subsequent induction of p53-dependent apoptosis and anticancer effect.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30879903",
+      "title": "MDM2 Integrates Cellular Respiration and Apoptotic Signaling through NDUFS1 and the Mitochondrial Network.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31083332",
+      "title": "MDM2-Mediated p21 Proteasomal Degradation Promotes Fluoride Toxicity in Ameloblasts.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31097688",
+      "title": "Thr55 phosphorylation of p21 by MPK38/MELK ameliorates defects in glucose, lipid, and energy metabolism in diet-induced obese mice.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31121972",
+      "title": "Synthesis, Biological Evaluation, and In Silico Studies of Novel Aminated Xanthones as Potential p53-Activating Agents.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37228401",
+      "title": "GADD34 activates p53 and may have utility as a marker of atherosclerosis.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34481841",
+      "title": "Inhibition of nonsense-mediated decay rescues p53β/γ isoform expression and activates the p53 pathway in MDM2-overexpressing and select p53-mutant cancers.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38811536",
+      "title": "Therapeutic targeting of ARID1A-deficient cancer cells with RITA (Reactivating p53 and inducing tumor apoptosis).",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34345306",
+      "title": "Slug promotes p53 and p21 protein degradation by inducing Mdm2 expression in HCT116 colon cancer cells.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37509223",
+      "title": "The Development of p53-Targeted Therapies for Human Cancers.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "30656973",
       "title": "MDM2 antagonist-loaded targeted micelles in combination with doxorubicin: effective synergism against human glioblastoma via p53 re-activation.",
@@ -1168,87 +1246,9 @@
       "title": "The MDM2-p53 Antagonist Brigimadlin (BI 907828) in Patients with Advanced or Metastatic Solid Tumors: Results of a Phase Ia, First-in-Human, Dose-Escalation Study.",
       "year": 2023,
       "source": "europepmc"
-    },
-    {
-      "pmid": "32234759",
-      "title": "Metastatic Melanoma Patient-Derived Xenografts Respond to MDM2 Inhibition as a Single Agent or in Combination with BRAF/MEK Inhibition.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32681102",
-      "title": "A combination of AZD5363 and FH5363 induces lethal autophagy in transformed hepatocytes.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32334023",
-      "title": "Characterization of porcine p53 and its regulation by porcine Mdm2.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32390036",
-      "title": "Diarylethene moiety as an enthalpy-entropy switch: photoisomerizable stapled peptides for modulating p53/MDM2 interaction.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32049643",
-      "title": "Small-molecule modulation of p53 protein-protein interactions.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32661168",
-      "title": "The pseudo-caspase FLIP(L) regulates cell fate following p53 activation.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32011031",
-      "title": "Small-molecule MDM2 inhibitor LQFM030-induced apoptosis in p53-null K562 chronic myeloid leukemia cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32404993",
-      "title": "p53: 800 million years of evolution and 40 years of discovery.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32447485",
-      "title": "SHCBP1 promotes tumor cell proliferation, migration, and invasion, and is associated with poor prostate cancer prognosis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32616888",
-      "title": "Melanoma stem cell maintenance and chemo-resistance are mediated by CD133 signal to PI3K-dependent pathways.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32869731",
-      "title": "Altered tumor suppressor genes expression in Egyptian pesticide applicators exposed to organophosphate insecticides.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32963945",
-      "title": "Rational drug design, synthesis, and biological evaluation of novel chiral tetrahydronaphthalene-fused spirooxindole as MDM2-CDK4 dual inhibitor against glioblastoma.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32759846",
-      "title": "Post-Translational Regulation of ARF: Perspective in Cancer.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T22:42:20+00:00",
+  "crawl": "2026-12-31T23:12:20+00:00",
   "theory": "2026-12-31T23:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-31T23:00:00+00:00",
