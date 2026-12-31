@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T09:30:04+00:00",
-  "heartbeat": "2026-12-31T09:30:03+00:00",
+  "exported": "2026-12-31T09:45:18+00:00",
+  "heartbeat": "2026-12-31T09:45:17+00:00",
   "state": "idle",
   "blocked": 81,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1158,
+    "done": 1167,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T09:11:46+00:00",
+      "at": "2026-12-31T09:41:48+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33722609",
+      "title": "A cross-nearest neighbor/Monte Carlo algorithm for single-molecule localization microscopy defines interactions between p53, Mdm2, and MEG3.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34485982",
+      "title": "Activation of P53 Via Nutlin-3a Reveals Role for P53 In ROS Signaling During Cardiac Differentiation of hiPSCs.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32737944",
+      "title": "Potency and Selectivity Optimization of Tryptophanol-Derived Oxazoloisoindolinones: Novel p53 Activators in Human Colorectal Cancer.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33431824",
+      "title": "BRD4-mediated repression of p53 is a target for combination therapy in AML.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32758579",
+      "title": "Ctnnb1 transcriptional upregulation compensates for Mdm2/p53-mediated β-catenin degradation in neutrophils following cardioembolic stroke.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33468664",
+      "title": "Mdm2 phosphorylation by Akt regulates the p53 response to oxidative stress to promote cell proliferation and tumorigenesis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33069768",
+      "title": "Angiogenic factor AGGF1 acts as a tumor suppressor by modulating p53 post-transcriptional modifications and stability via MDM2.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33573293",
+      "title": "The Effect of Neddylation Blockade on Slug-Dependent Cancer Cell Migration Is Regulated by p53 Mutation Status.",
+      "year": 2021,
+      "source": "pubmed"
+    },
     {
       "pmid": "32500444",
       "title": "CircTP53 promotes the proliferation of thyroid cancer via targeting miR-1233-3p/MDM2 axis.",
@@ -1198,57 +1246,9 @@
       "title": "MDM2 inhibitors in cancer immunotherapy: Current status and perspective.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "35436588",
-      "title": "Stapled peptides as scaffolds for developing radiotracers for intracellular targets: Preliminary evaluation of a radioiodinated MDM2-binding stapled peptide in the SJSA-1 osteosarcoma model.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35725485",
-      "title": "Metabolomics and integrated network pharmacology analysis reveal SNKAF decoction suppresses cell proliferation and induced cell apoptisis in hepatocellular carcinoma via PI3K/Akt/P53/FoxO signaling axis.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35774082",
-      "title": "High Expression of UPK3A Promotes the Progression of Gastric Cancer Cells by Inactivating p53 Pathway.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34937123",
-      "title": "Targeted β-catenin ubiquitination and degradation by multifunctional stapled peptides.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35266593",
-      "title": "Hsp90 inhibition protects brain endothelial cells against LPS-induced injury.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35524581",
-      "title": "Hepatic MDM2 Causes Metabolic Associated Fatty Liver Disease by Blocking Triglyceride-VLDL Secretion via ApoB Degradation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35605292",
-      "title": "Establishment of an experimental model of normal dog bladder organoid using a three-dimensional culture method.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36197780",
-      "title": "Nutlin-3 Promotes TRAIL-Induced Liver Cancer Cells Apoptosis by Activating p53 to Inhibit bcl-2 and Surviving Expression.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T09:11:50+00:00",
+  "crawl": "2026-12-31T09:41:53+00:00",
   "theory": "2026-12-31T09:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-31T09:00:02+00:00",
