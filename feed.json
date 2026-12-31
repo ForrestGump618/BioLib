@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T20:30:06+00:00",
-  "heartbeat": "2026-12-31T20:30:05+00:00",
+  "exported": "2026-12-31T20:45:22+00:00",
+  "heartbeat": "2026-12-31T20:45:21+00:00",
   "state": "idle",
   "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1470,
+    "done": 1479,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T20:12:06+00:00",
+      "at": "2026-12-31T20:42:07+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31397557",
+      "title": "Identification of p53 Activators in a Human Microarray Compendium.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31543703",
+      "title": "The Short N-Terminal Repeats of Transcription Termination Factor 1 Contain Semi-Redundant Nucleolar Localization Signals and P19-ARF Tumor Suppressor Binding Sites.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31557161",
+      "title": "Novel roles of ER stress in repressing neural activity and seizures through Mdm2- and p53-dependent protein translation.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31089812",
+      "title": "c-Myc induced the regulation of long non-coding RNA RHPN1-AS1 on breast cancer cell proliferation via inhibiting P53.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31256300",
+      "title": "Apoptosis regulation in the penumbra after ischemic stroke: expression of pro- and antiapoptotic proteins.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31313490",
+      "title": "Hsp90β interacts with MDM2 to suppress p53-dependent senescence during skeletal muscle regeneration.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31364731",
+      "title": "MicroRNA-26a targets the mdm2/p53 loop directly in response to liver regeneration.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31425749",
+      "title": "An oral 2-hydroxypropyl-β-cyclodextrin-loaded spirooxindole-pyrrolizidine derivative restores p53 activity via targeting MDM2 and JNK1/2 in hepatocellular carcinoma.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "31433961",
       "title": "Thymoquinone induces apoptosis of human epidermoid carcinoma A431 cells through ROS-mediated suppression of STAT3.",
@@ -1198,57 +1246,9 @@
       "title": "Insights into the Interaction Mechanisms of Peptide and Non-Peptide Inhibitors with MDM2 Using Gaussian-Accelerated Molecular Dynamics Simulations and Deep Learning.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "37492096",
-      "title": "Impact of supraphysiologic MDM2 expression on chromatin networks and therapeutic responses in sarcoma.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38318098",
-      "title": "MDMX in Cancer: A Partner of p53 and a p53-Independent Effector.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37821635",
-      "title": "MDM2 amplification is rare in gastric cancer.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33226963",
-      "title": "Identification of the novel Np17 oncogene in human leukemia.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31930662",
-      "title": "Long noncoding RNA TUG1 facilitates cell ovarian cancer progression through targeting MiR-29b-3p/MDM2 axis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32648086",
-      "title": "Lentivirus-Mediated Overexpression of SIVA-1 Reverses Cisplatin Resistance in Gastric Cancer in vitro.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32921524",
-      "title": "Caspase 2 and p53 Reunited in Tumor Control.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33039292",
-      "title": "Par-4 activation restrains EMT-induced chemoresistance in PDAC by attenuating MDM-2.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T20:12:11+00:00",
+  "crawl": "2026-12-31T20:42:12+00:00",
   "theory": "2026-12-31T20:12:11+00:00",
   "verified": 101,
   "proof": "2026-12-31T20:12:11+00:00",
