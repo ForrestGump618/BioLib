@@ -1,52 +1,112 @@
 {
   "version": 1,
-  "exported": "2026-12-31T00:00:02+00:00",
-  "heartbeat": "2026-12-31T00:00:01+00:00",
-  "state": "running",
+  "exported": "2026-12-31T00:15:10+00:00",
+  "heartbeat": "2026-12-31T00:15:07+00:00",
+  "state": "idle",
   "blocked": 49,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 881,
-    "pending": 1,
-    "running": 1,
+    "done": 899,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-30T23:41:19+00:00",
+      "at": "2026-12-31T00:11:19+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-30T23:10:46+00:00",
+      "at": "2026-12-31T00:10:47+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2026-12-30T18:00:05+00:00",
-      "success": "2026-12-30T18:00:05+00:00",
+      "at": "2026-12-31T00:00:03+00:00",
+      "success": "2026-12-31T00:00:03+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-30T18:01:11+00:00",
+      "at": "2026-12-31T00:00:54+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2026-12-30T18:00:03+00:00",
-      "success": "2026-12-30T18:00:03+00:00",
+      "at": "2026-12-31T00:00:02+00:00",
+      "success": "2026-12-31T00:00:02+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2026-12-30T18:00:06+00:00",
-      "success": "2026-12-30T18:00:06+00:00",
+      "at": "2026-12-31T00:00:06+00:00",
+      "success": "2026-12-31T00:00:06+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "35316214",
+      "title": "ZFP36L2 suppresses mTORc1 through a P53-dependent pathway to prevent peripartum cardiomyopathy in mice.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35585048",
+      "title": "A novel 3'tRNA-derived fragment tRF-Val promotes proliferation and inhibits apoptosis by targeting EEF1A1 in gastric cancer.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35588102",
+      "title": "MDM2 E3 ligase activity is essential for p53 regulation and cell cycle integrity.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35213076",
+      "title": "LncRNA PVT1 contributes to invasion and doxorubicin resistance of bladder cancer cells through promoting MDM2 expression and AURKB-mediated p53 ubiquitination.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35483139",
+      "title": "Environmental BPDE induced human trophoblast cell apoptosis by up-regulating lnc-HZ01/p53 positive feedback loop.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35641264",
+      "title": "Reactivation of p53 by RITA Induces Apoptosis in Human Oral Squamous Cell Carcinoma Cells.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35641284",
+      "title": "Murine Double Minute 2 Antagonist Nutlin-3 Enhanced Chemosensitivity in Esophageal Squamous Cell Carcinoma.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35680853",
+      "title": "Activation of CD44 signaling in leader cells induced by tumor-associated macrophages drives collective detachment in luminal breast carcinomas.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40113745",
+      "title": "MAGL targeted PROTAC degrader simultaneously enhances P53 for synergistic treatment of glioblastoma stem cell.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39263534",
+      "title": "MDM2 inhibitors in cancer immunotherapy: Current status and perspective.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "35436588",
       "title": "Stapled peptides as scaffolds for developing radiotracers for intracellular targets: Preliminary evaluation of a radioiodinated MDM2-binding stapled peptide in the SJSA-1 osteosarcoma model.",
@@ -380,12 +440,6 @@
     {
       "pmid": "36099437",
       "title": "p53 Pathway Inactivation Drives SMARCB1-deficient p53-wildtype Epithelioid Sarcoma Onset Indicating Therapeutic Vulnerability Through MDM2 Inhibition.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36439412",
-      "title": "Targeting the MDM2-p53 pathway in dedifferentiated liposarcoma.",
       "year": 2022,
       "source": "pubmed"
     },
@@ -1192,66 +1246,12 @@
       "title": "Research Progress of the Molecular Mechanism of Antithyroid Cancer Activity of Shikonin.",
       "year": 2024,
       "source": "pubmed"
-    },
-    {
-      "pmid": "42955887",
-      "title": "Correction: Molecular Mechanism of Mutant p53 Stabilization: The Role of HSP70 and MDM2.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40427096",
-      "title": "The Central Role of Ribosomal Proteins in p53 Regulation.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42074558",
-      "title": "lncRNA-803 Suppresses Apoptosis in DF-1 Cells via the miR-6555-3p/MDM4/p53 Axis.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42947920",
-      "title": "Preclinical Assessment of Ezetimibe Combined with Curcumin in Colorectal Cancer Models.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37963443",
-      "title": "The Pathology according to p53 Pathway.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37966267",
-      "title": "The Proteasome Inhibitor Bortezomib Induces p53-Dependent Apoptosis in Activated B Cells.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37987182",
-      "title": "Hydrogen sulfide inhibits alveolar type II cell senescence and limits pulmonary fibrosis via promoting MDM2-mediated p53 degradation.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38204258",
-      "title": "Design, Synthesis, and In vitro Anti-cervical Cancer Activity of a Novel MDM2-p53 Inhibitor Based on a Chalcone Scaffold.",
-      "year": 2024,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38214149",
-      "title": "Brightline-2: a phase IIa/IIb trial of brigimadlin (BI 907828) in advanced biliary tract cancer, pancreatic ductal adenocarcinoma or other solid tumors.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-30T23:41:24+00:00",
-  "theory": "2026-12-30T23:11:22+00:00",
+  "crawl": "2026-12-31T00:11:24+00:00",
+  "theory": "2026-12-31T00:00:54+00:00",
   "verified": 101,
-  "proof": "2026-12-30T23:11:22+00:00",
+  "proof": "2026-12-31T00:00:54+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
