@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T02:00:10+00:00",
-  "heartbeat": "2026-12-31T02:00:09+00:00",
+  "exported": "2026-12-31T02:15:24+00:00",
+  "heartbeat": "2026-12-31T02:15:23+00:00",
   "state": "idle",
-  "blocked": 55,
+  "blocked": 58,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 938,
+    "done": 956,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T01:41:25+00:00",
+      "at": "2026-12-31T02:11:27+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T01:10:49+00:00",
+      "at": "2026-12-31T02:10:50+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "34990928",
+      "title": "A new FGF1 variant protects against adriamycin-induced cardiotoxicity via modulating p53 activity.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35105861",
+      "title": "PPM1D mutations are oncogenic drivers of de novo diffuse midline glioma formation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34806333",
+      "title": "The Discovery of Potential MDM2 Inhibitors: A Combination of Pharmacophore Modeling, Virtual Screening, Molecular Docking Studies, and in vitro/in vivo Biological Evaluation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35177036",
+      "title": "Functional interaction between S100A1 and MDM2 may modulate p53 signaling in normal and malignant endometrial cells.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35078113",
+      "title": "Hinokiflavone, as a MDM2 inhibitor, activates p53 signaling pathway to induce apoptosis in human colon cancer HCT116 cells.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34798199",
+      "title": "MDM2 is involved in the regulation of p53 expression in the immune response of oyster Crassostrea hongkongensis.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34883204",
+      "title": "MALAT1 downregulation is associated with polycystic ovary syndrome via binding with MDM2 and repressing P53 degradation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35039991",
+      "title": "Functions and roles of IFIX, a member of the human HIN-200 family, in human diseases.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38426258",
+      "title": "A common cellular response to broad splicing perturbations is characterized by metabolic transcript downregulation driven by the Mdm2-p53 axis.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35831864",
+      "title": "Targeting p53-MDM2 interaction by small-molecule inhibitors: learning from MDM2 inhibitors in clinical trials.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42169594",
+      "title": "Sesamin Mitigates Gastric Carcinogenesis via Modulation of the PI3K/AKT/mTOR Signaling Pathway in AGS Cells and MNNG-Induced Rats.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "35128379",
       "title": "TNFAIP8 modulates the survival and immune activity of Th17 cells via p53/ p21/ MDM2 pathway after acute insult.",
@@ -1180,78 +1246,12 @@
       "title": "Deletion of ARGLU1 causes global defects in alternative splicing in vivo and mouse cortical malformations primarily via apoptosis.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "42316241",
-      "title": "Combined inhibition of PLK4 and PPM1D promotes cell death in cancer cells with 17q amplification.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40295432",
-      "title": "Natural products that target p53 for cancer therapy.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38519029",
-      "title": "FOXO1 promotes cancer cell growth through MDM2-mediated p53 degradation.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41360924",
-      "title": "Pharmacological activation of p53 induces dose-dependent changes in endothelial cell fate during angiogenic sprouting.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39222276",
-      "title": "BH3-mimetics or DNA-damaging agents in combination with RG7388 overcome p53 mutation-induced resistance to MDM2 inhibition.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37667747",
-      "title": "Chidamide and Oxaliplatin Synergistically Inhibit Colorectal Cancer Growth by Regulating the RPS27A-MDM2-P53 Axis.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37451662",
-      "title": "Small-molecular cyclic peptide exerts viability suppression effects on HepG2 cells via triggering p53 apoptotic pathways.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37473983",
-      "title": "Benzo[b]fluoranthene induces male reproductive toxicity and apoptosis via Akt-Mdm2-p53 signaling axis in mouse Leydig cells: Integrating computational toxicology and experimental approaches.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37674974",
-      "title": "DNA-dependent protein kinase catalytic subunit binds to the transactivation domain 1 of NF-κB p65.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37692215",
-      "title": "5-Methoxyisatin N(4)-Pyrrolidinyl Thiosemicarbazone (MeOIstPyrd) Restores Mutant p53 and Inhibits the Growth of Skin Cancer Cells, In Vitro.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37696858",
-      "title": "Tumor suppressor p53 mediates interleukin-6 expression to enable cancer cell evasion of genotoxic stress.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T01:41:29+00:00",
-  "theory": "2026-12-31T02:00:00+00:00",
+  "crawl": "2026-12-31T02:11:31+00:00",
+  "theory": "2026-12-31T02:11:31+00:00",
   "verified": 101,
-  "proof": "2026-12-31T02:00:00+00:00",
+  "proof": "2026-12-31T02:11:31+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
