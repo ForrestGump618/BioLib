@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T17:30:16+00:00",
-  "heartbeat": "2026-12-31T17:30:14+00:00",
+  "exported": "2026-12-31T17:45:19+00:00",
+  "heartbeat": "2026-12-31T17:45:19+00:00",
   "state": "idle",
   "blocked": 119,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1383,
+    "done": 1393,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T17:11:57+00:00",
+      "at": "2026-12-31T17:41:58+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31598806",
+      "title": "IL-6 deficiency attenuates p53 protein accumulation in aged male mouse hippocampus.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31625212",
+      "title": "The requirement of SUMO2/3 for SENP2 mediated extraembryonic and embryonic development.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31626714",
+      "title": "Voltage-gated sodium channels β3 subunit promotes tumorigenesis in hepatocellular carcinoma by facilitating p53 degradation.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31662450",
+      "title": "SRSF2 Regulation of MDM2 Reveals Splicing as a Therapeutic Vulnerability of the p53 Pathway.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31701691",
+      "title": "Fibroblast Growth Factor 21 Attenuates Diabetes-Induced Renal Fibrosis by Negatively Regulating TGF-β-p53-Smad2/3-Mediated Epithelial-to-Mesenchymal Transition via Activation of AKT.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31706019",
+      "title": "Regulation of cell cycle by MDM2 in prostate cancer cells through Aurora Kinase-B and p21WAF1/CIP1 mediated pathways.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31862444",
+      "title": "Synthesis and anti-cancer activity studies of dammarane-type triterpenoid derivatives.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31881227",
+      "title": "MDM2 inhibition-mediated autophagy contributes to the pro-apoptotic effect of berberine in p53-null leukemic cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "31907996",
       "title": "Mdm2 is a target and mediator of IRP2 in cell growth control.",
@@ -1198,60 +1246,12 @@
       "title": "CXCR4 antagonism sensitizes cancer cells to novel indole-based MDM2/4 inhibitors in glioblastoma multiforme.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "33948362",
-      "title": "BLM interaction with EZH2 regulates MDM2 expression and is a poor prognostic biomarker for prostate cancer.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33968713",
-      "title": "125I Seed Promotes Apoptosis in Non-small Lung Cancer Cells via the p38 MAPK-MDM2-p53 Signaling Pathway.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33924934",
-      "title": "The Role of p53 Signaling in Colorectal Cancer.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33760190",
-      "title": "LINC01116 promotes the proliferation and invasion of glioma by regulating the microRNA‑744‑5p‑MDM2‑p53 axis.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33870652",
-      "title": "De Novo Nano-Erythrocyte Structurally Braced by Biomimetic Au(I)-peptide Skeleton for MDM2/MDMX Predation toward Augmented Pulmonary Adenocarcinoma Immunotherapy.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33941774",
-      "title": "MDM2 inhibitor APG-115 exerts potent antitumor activity and synergizes with standard-of-care agents in preclinical acute myeloid leukemia models.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33725632",
-      "title": "Design, synthesis, and biological evaluation of nitroisoxazole-containing spiro[pyrrolidin-oxindole] derivatives as novel glutathione peroxidase 4/mouse double minute 2 dual inhibitors that inhibit breast adenocarcinoma cell proliferation.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33771522",
-      "title": "MiR-221-3p-mediated downregulation of MDM2 reverses the paclitaxel resistance of non-small cell lung cancer in vitro and in vivo.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T17:12:01+00:00",
-  "theory": "2026-12-31T17:00:02+00:00",
+  "crawl": "2026-12-31T17:42:03+00:00",
+  "theory": "2026-12-31T17:42:03+00:00",
   "verified": 101,
-  "proof": "2026-12-31T17:00:02+00:00",
+  "proof": "2026-12-31T17:42:03+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
