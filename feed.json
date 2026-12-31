@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T01:30:27+00:00",
-  "heartbeat": "2026-12-31T01:30:26+00:00",
+  "exported": "2026-12-31T01:45:26+00:00",
+  "heartbeat": "2026-12-31T01:45:24+00:00",
   "state": "idle",
   "blocked": 55,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 928,
+    "done": 937,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T01:11:24+00:00",
+      "at": "2026-12-31T01:41:25+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35128379",
+      "title": "TNFAIP8 modulates the survival and immune activity of Th17 cells via p53/ p21/ MDM2 pathway after acute insult.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35150860",
+      "title": "A small-molecule inhibitor of MDMX suppresses cervical cancer cells via the inhibition of E6-E6AP-p53 axis.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35260073",
+      "title": "ROR2 increases the chemoresistance of melanoma by regulating p53 and Bcl2-family proteins via ERK hyperactivation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35326742",
+      "title": "Targeting an MDM2/MYC Axis to Overcome Drug Resistance in Multiple Myeloma.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34188177",
+      "title": "Novel CDK9 inhibitor oroxylin A promotes wild-type P53 stability and prevents hepatocellular carcinoma progression by disrupting both MDM2 and SIRT1 signaling.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34954226",
+      "title": "Inhibition of p53 Sulfoconjugation Prevents Oxidative Hepatotoxicity and Acute Liver Failure.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34998788",
+      "title": "The roles of mouse double minute 2 (MDM2) oncoprotein in ocular diseases: A review.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35078816",
+      "title": "Alterations of the Mdm2 C-Terminus Differentially Impact Its Function In Vivo.",
+      "year": 2022,
+      "source": "pubmed"
+    },
     {
       "pmid": "35108639",
       "title": "Downregulation of CPT2 promotes proliferation and inhibits apoptosis through p53 pathway in colorectal cancer.",
@@ -1198,57 +1246,9 @@
       "title": "Tumor suppressor p53 mediates interleukin-6 expression to enable cancer cell evasion of genotoxic stress.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37759497",
-      "title": "High-Intensity Focused Ultrasound Increases Collagen and Elastin Fiber Synthesis by Modulating Caveolin-1 in Aging Skin.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37731691",
-      "title": "Hybrid molecules of protoflavones and spirooxindole derivatives with selective cytotoxicity against triple-negative breast cancer cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37339579",
-      "title": "Epichaperome inhibition targets TP53-mutant AML and AML stem/progenitor cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37833954",
-      "title": "Oryza sativa L. Indica Seed Coat Ameliorated Concanavalin A-Induced Acute Hepatitis in Mice via MDM2/p53 and PKCα/MAPK1 Signaling Pathways.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37540951",
-      "title": "New Schiff bases derived from dimethylpyridine-1,2,4-triazole hybrid as cytotoxic agents targeting gastrointestinal cancers: Design, synthesis, biological evaluation and molecular docking studies.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37600507",
-      "title": "Discovery of deoxyandrographolide and its novel effect on vascular senescence by targeting HDAC1.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37818252",
-      "title": "Advancements in MDM2 inhibition: Clinical and pre-clinical investigations of combination therapeutic regimens.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37480689",
-      "title": "Upregulation of USP25 promotes progression of human diffuse large B-cell lymphoma through blocking the ubiquitinated degradation of MDM2.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T01:11:28+00:00",
+  "crawl": "2026-12-31T01:41:29+00:00",
   "theory": "2026-12-31T01:11:28+00:00",
   "verified": 101,
   "proof": "2026-12-31T01:11:28+00:00",
