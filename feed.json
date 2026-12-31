@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T19:00:27+00:00",
-  "heartbeat": "2026-12-31T19:00:24+00:00",
+  "exported": "2026-12-31T19:15:08+00:00",
+  "heartbeat": "2026-12-31T19:15:05+00:00",
   "state": "idle",
   "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1425,
+    "done": 1442,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T18:42:01+00:00",
+      "at": "2026-12-31T19:12:03+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T18:11:10+00:00",
+      "at": "2026-12-31T19:11:10+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31779710",
+      "title": "MDM2 inhibitor APG-115 synergizes with PD-1 blockade through enhancing antitumor immunity in the tumor microenvironment.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31784573",
+      "title": "Simultaneous measurement of p53:Mdm2 and p53:Mdm4 protein-protein interactions in whole cells using fluorescence labelled foci.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31004033",
+      "title": "Non-genotoxic MDM2 inhibition selectively induces a pro-apoptotic p53 gene signature in chronic lymphocytic leukemia cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31439892",
+      "title": "Blockade of MDM2 with inactive Cas9 prevents epithelial to mesenchymal transition in retinal pigment epithelial cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31473433",
+      "title": "An integrated in silico screening strategy for identifying promising disruptors of p53-MDM2 interaction.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31533005",
+      "title": "LNX1 contributes to tumor growth by down-regulating p53 stability.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31568878",
+      "title": "Co-delivery of p53 and MDM2 inhibitor RG7388 using a hydroxyl terminal PAMAM dendrimer derivative for synergistic cancer therapy.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31619389",
+      "title": "Brain Distributional Kinetics of a Novel MDM2 Inhibitor SAR405838: Implications for Use in Brain Tumor Therapy.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42646471",
+      "title": "Cytotoxic Activity and In Silico Study of Secondary Metabolites Derived from <i>Dactylospongia elegans</i>.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40649216",
+      "title": "Anticancer Quinolinol Small Molecules Target Multiple Pathways to Promote Cell Death and Eliminate Melanoma Cells Resistant to BRAF Inhibitors.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42830869",
+      "title": "Envonalkib Versus Crizotinib in Treatment-Naive <i>ALK</i>-Positive Non-Small Cell Lung Cancer: Final Efficacy and Biomarker Analyses of the Randomized Phase III Study.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42621395",
+      "title": "Computational alanine scanning with GBSA and interaction entropy: a review of methodologies and applications in protein-protein and protein-ligand binding.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41482346",
+      "title": "Myxoid Pleomorphic Liposarcoma: A Review and Update.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "31885624",
       "title": "Palmitic Acid Methyl Ester Induces G2/M Arrest in Human Bone Marrow-Derived Mesenchymal Stem Cells via the p53/p21 Pathway.",
@@ -1168,87 +1246,9 @@
       "title": "BRD4-mediated repression of p53 is a target for combination therapy in AML.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "32758579",
-      "title": "Ctnnb1 transcriptional upregulation compensates for Mdm2/p53-mediated β-catenin degradation in neutrophils following cardioembolic stroke.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33468664",
-      "title": "Mdm2 phosphorylation by Akt regulates the p53 response to oxidative stress to promote cell proliferation and tumorigenesis.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33069768",
-      "title": "Angiogenic factor AGGF1 acts as a tumor suppressor by modulating p53 post-transcriptional modifications and stability via MDM2.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33573293",
-      "title": "The Effect of Neddylation Blockade on Slug-Dependent Cancer Cell Migration Is Regulated by p53 Mutation Status.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32500444",
-      "title": "CircTP53 promotes the proliferation of thyroid cancer via targeting miR-1233-3p/MDM2 axis.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33054537",
-      "title": "Estimation of mandarin peel oil-induced cytotoxicity and genotoxicity in human normal fibroblast and cancerous prostate cell lines.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33303573",
-      "title": "Nutlin-3a Enhances Natural Killer Cell-Mediated Killing of Neuroblastoma by Restoring p53-Dependent Expression of Ligands for NKG2D and DNAM-1 Receptors.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33433933",
-      "title": "p53-mediated regulation of mitochondrial dynamics plays a pivotal role in the senescence of various normal cells as well as cancer cells.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33554304",
-      "title": "Translational Modeling of Anticancer Efficacy to Predict Clinical Outcomes in a First-in-Human Phase 1 Study of MDM2 Inhibitor HDM201.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33767588",
-      "title": "miR-26b enhances the sensitivity of hepatocellular carcinoma to Doxorubicin via USP9X-dependent degradation of p53 and regulation of autophagy.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33277368",
-      "title": "MDMX Recruits UbcH5c to Facilitate MDM2 E3 Ligase Activity and Subsequent p53 Degradation In Vivo.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33680941",
-      "title": "Long Noncoding RNA Nuclear Paraspeckle Assembly Transcript 1 Promotes Progression and Angiogenesis of Esophageal Squamous Cell Carcinoma Through miR-590-3p/MDM2 Axis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39770487",
-      "title": "An Azomethine Derivative, BCS3, Targets XIAP and cIAP1/2 to Arrest Breast Cancer Progression Through MDM2-p53 and Bcl-2-Caspase Signaling Modulation.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T18:42:05+00:00",
+  "crawl": "2026-12-31T19:12:07+00:00",
   "theory": "2026-12-31T19:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-31T19:00:00+00:00",
