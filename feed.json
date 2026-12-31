@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T16:30:28+00:00",
-  "heartbeat": "2026-12-31T16:30:25+00:00",
+  "exported": "2026-12-31T16:45:28+00:00",
+  "heartbeat": "2026-12-31T16:45:27+00:00",
   "state": "idle",
   "blocked": 119,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1357,
+    "done": 1365,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T16:11:56+00:00",
+      "at": "2026-12-31T16:41:57+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,48 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32156064",
+      "title": "Recent Small-Molecule Inhibitors of the p53-MDM2 Protein-Protein Interaction.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32198344",
+      "title": "Dual regulation of p53 by the ribosome maturation factor SBDS.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32210275",
+      "title": "Selective USP7 inhibition elicits cancer cell killing through a p53-dependent mechanism.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32167760",
+      "title": "β-Sitosterol Reverses Multidrug Resistance via BCRP Suppression by Inhibiting the p53-MDM2 Interaction in Colorectal Cancer.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31988106",
+      "title": "Ipr1 Regulation by Cyclic GMP-AMP Synthase/Interferon Regulatory Factor 3 and Modulation of Irgm1 Expression via p53.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32235535",
+      "title": "Norhierridin B, a New Hierridin B-Based Hydroquinone with Improved Antiproliferative Activity.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31506606",
+      "title": "βarrestin-1 regulates DNA repair by acting as an E3-ubiquitin ligase adaptor for 53BP1.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "31812766",
       "title": "Combined cell death of co-exposure to aldehyde mixtures on human bronchial epithelial BEAS-2B cells: Molecular insights into the joint action.",
@@ -1204,51 +1246,9 @@
       "title": "Safety and pharmacokinetics of milademetan, a MDM2 inhibitor, in Japanese patients with solid tumors: A phase I study.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "34221872",
-      "title": "Homo-PROTAC mediated suicide of MDM2 to treat non-small cell lung cancer.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34316707",
-      "title": "A novel class of inhibitors that target SRSF10 and promote p53-mediated cytotoxicity on human colorectal cancer cells.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39959344",
-      "title": "Hsa-miR-637 inhibits human hepatocyte proliferation by targeting Med1-interacting proteins.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34117220",
-      "title": "PRDX2 promotes the proliferation of colorectal cancer cells by increasing the ubiquitinated degradation of p53.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34140005",
-      "title": "Long non-coding RNA MEG3 mediates the miR-149-3p/FOXP3 axis by reducing p53 ubiquitination to exert a suppressive effect on regulatory T cell differentiation and immune escape in esophageal cancer.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34168122",
-      "title": "Inverse and reciprocal regulation of p53/p21 and Bmi-1 modulates vasculogenic differentiation of dental pulp stem cells.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34193827",
-      "title": "Puma, noxa, p53, and p63 differentially mediate stress pathway induced apoptosis.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T16:12:00+00:00",
+  "crawl": "2026-12-31T16:42:02+00:00",
   "theory": "2026-12-31T16:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-31T16:00:01+00:00",
