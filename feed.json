@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T07:30:22+00:00",
-  "heartbeat": "2026-12-31T07:30:19+00:00",
+  "exported": "2026-12-31T07:45:12+00:00",
+  "heartbeat": "2026-12-31T07:45:10+00:00",
   "state": "idle",
   "blocked": 77,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1102,
+    "done": 1111,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T07:11:37+00:00",
+      "at": "2026-12-31T07:41:40+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33071125",
+      "title": "Changes in miR-222 expression, DNA repair capacity, and MDM2-p53 axis in association with low-dose benzene genotoxicity and hematotoxicity.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33581134",
+      "title": "CXCR4 antagonism sensitizes cancer cells to novel indole-based MDM2/4 inhibitors in glioblastoma multiforme.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33948362",
+      "title": "BLM interaction with EZH2 regulates MDM2 expression and is a poor prognostic biomarker for prostate cancer.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33968713",
+      "title": "125I Seed Promotes Apoptosis in Non-small Lung Cancer Cells via the p38 MAPK-MDM2-p53 Signaling Pathway.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33924934",
+      "title": "The Role of p53 Signaling in Colorectal Cancer.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33760190",
+      "title": "LINC01116 promotes the proliferation and invasion of glioma by regulating the microRNA‑744‑5p‑MDM2‑p53 axis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33870652",
+      "title": "De Novo Nano-Erythrocyte Structurally Braced by Biomimetic Au(I)-peptide Skeleton for MDM2/MDMX Predation toward Augmented Pulmonary Adenocarcinoma Immunotherapy.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33941774",
+      "title": "MDM2 inhibitor APG-115 exerts potent antitumor activity and synergizes with standard-of-care agents in preclinical acute myeloid leukemia models.",
+      "year": 2021,
+      "source": "pubmed"
+    },
     {
       "pmid": "33725632",
       "title": "Design, synthesis, and biological evaluation of nitroisoxazole-containing spiro[pyrrolidin-oxindole] derivatives as novel glutathione peroxidase 4/mouse double minute 2 dual inhibitors that inhibit breast adenocarcinoma cell proliferation.",
@@ -1198,57 +1246,9 @@
       "title": "The MDM2 Inhibitor Navtemadlin Arrests Mouse Melanoma Growth In Vivo and Potentiates Radiotherapy.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "41230869",
-      "title": "Reduced structural rigidity of MDMX protein enhances binding to TP53 mRNA.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40487439",
-      "title": "<i>p21</i>, <i>ccng1</i>, <i>foxo3b</i>, and <i>fbxw7</i> contribute to <i>p53</i>-dependent cell cycle arrest.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39990225",
-      "title": "OTUD7B is a new deubiquitinase targeting p53.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40468683",
-      "title": "Real-world survival outcomes and MDM2 prevalence in US patients with metastatic dedifferentiated liposarcoma.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41653631",
-      "title": "miRNA profiling reveals that gga-let-7i/COL1A2 axis induces cell cycle arrest and triggers cellular senescence to accelerate ovarian aging in laying hens by suppressing the PI3K/AKT/MDM2 pathway.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36180435",
-      "title": "Nonsense-mediated mRNA decay inhibition synergizes with MDM2 inhibition to suppress TP53 wild-type cancer cells in p53 isoform-dependent manner.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35672379",
-      "title": "Deletion of Smurf1 attenuates liver steatosis via stabilization of p53.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35688336",
-      "title": "Irf2bp2a regulates liver development via stabilizing P53 protein in zebrafish.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T07:11:43+00:00",
+  "crawl": "2026-12-31T07:41:45+00:00",
   "theory": "2026-12-31T07:11:01+00:00",
   "verified": 101,
   "proof": "2026-12-31T07:11:01+00:00",
