@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T14:00:09+00:00",
-  "heartbeat": "2026-12-31T14:00:06+00:00",
+  "exported": "2026-12-31T14:15:25+00:00",
+  "heartbeat": "2026-12-31T14:15:25+00:00",
   "state": "idle",
-  "blocked": 103,
+  "blocked": 111,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1284,
+    "done": 1302,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T13:41:52+00:00",
+      "at": "2026-12-31T14:11:52+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T13:11:05+00:00",
+      "at": "2026-12-31T14:11:06+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32437695",
+      "title": "Antiangiogenic and antitumoral activity of LQFM126 prototype against B16F10 melanoma cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32555331",
+      "title": "Inhibition of p53 DNA binding by a small molecule protects mice from radiation toxicity.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32630235",
+      "title": "Targeted Brain Tumor Therapy by Inhibiting the MDM2 Oncogene: In Vitro and In Vivo Antitumor Activity and Mechanism of Action.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32691963",
+      "title": "Proposing novel MDM2 inhibitors: Combined physics-driven high-throughput virtual screening and in vitro studies.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32655895",
+      "title": "AMG-232 sensitizes high MDM2-expressing tumor cells to T-cell-mediated killing.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32359398",
+      "title": "Identification of a Structural Determinant for Selective Targeting of HDMX.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32650545",
+      "title": "Potential Metabolite Nymphayol Isolated from Water Lily (Nymphaea stellata) Flower Inhibits MCF-7 Human Breast Cancer Cell Growth via Upregulation of Cdkn2a, pRb2, p53 and Downregulation of PCNA mRNA Expressions.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32475643",
+      "title": "Berberine-induced nucleolar stress response in a human breast cancer cell line.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37509518",
+      "title": "MDM2 Inhibition in the Treatment of Glioblastoma: From Concept to Clinical Investigation.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40551011",
+      "title": "WIP1 mutations suppress DNA damage triggered bypass of the mitotic timer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37269344",
+      "title": "The MDM2-p53 Antagonist Brigimadlin (BI 907828) in Patients with Advanced or Metastatic Solid Tumors: Results of a Phase Ia, First-in-Human, Dose-Escalation Study.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "32234759",
       "title": "Metastatic Melanoma Patient-Derived Xenografts Respond to MDM2 Inhibition as a Single Agent or in Combination with BRAF/MEK Inhibition.",
@@ -1180,78 +1246,12 @@
       "title": "GRIM-19 inhibits proliferation and induces apoptosis in a p53-dependent manner in colorectal cancer cells through the SIRT7/PCAF/MDM2 axis.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "34588918",
-      "title": "Cyclotrisiloxan and β-Sitosterol rich Cassia alata (L.) flower inhibit HT-115 human colon cancer cell growth via mitochondrial dependent apoptotic stimulation.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34916375",
-      "title": "The mouse double minute 2 polymorphism is associated with both decreased p53 expression and poor clinicopathological outcomes of gastric cancer.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34782045",
-      "title": "Ionizing Radiation-Induced RPL23a Reduction Regulates Apoptosis via RPL11-MDM2-p53 Pathway in Mouse Spermatogonia.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34695137",
-      "title": "Expression profile of tumour suppressor protein p53 and its regulator MDM2 in a cohort of breast cancer patients in a Tertiary Hospital in Ghana.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34343634",
-      "title": "Inhibition of ribosomal RNA processing 15 Homolog (RRP15), which is overexpressed in hepatocellular carcinoma, suppresses tumour growth via induction of senescence and apoptosis.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34474304",
-      "title": "Recent advances on the intervention sites targeting USP7-MDM2-p53 in cancer therapy.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34750429",
-      "title": "Adipose MDM2 regulates systemic insulin sensitivity.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34888311",
-      "title": "The Basally Expressed p53-Mediated Homeostatic Function.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34885154",
-      "title": "PPM1D Is a Therapeutic Target in Childhood Neural Tumors.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34900190",
-      "title": "RNF12 Promotes Glioblastoma Malignant Proliferation via Destructing RB1 and Regulating MAPK Pathway.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41592087",
-      "title": "Patients with AML with WT TP53 but defective TP53-mediated apoptosis have a dismal survival.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T13:41:57+00:00",
-  "theory": "2026-12-31T14:00:00+00:00",
+  "crawl": "2026-12-31T14:11:57+00:00",
+  "theory": "2026-12-31T14:11:57+00:00",
   "verified": 101,
-  "proof": "2026-12-31T14:00:00+00:00",
+  "proof": "2026-12-31T14:11:57+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
