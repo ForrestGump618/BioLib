@@ -19,6 +19,7 @@ const esc = (value) =>
   );
 const labels = {
   overview: "总览",
+  bookmarks: "我的收藏",
   graph: "证据链",
   candidates: "模型推论",
   theorems: "定理库",
@@ -280,9 +281,10 @@ function errorCard(e) {
 }
 let service = null, serviceError = false;
 const feedURL = "https://raw.githubusercontent.com/ForrestGump618/BioLib/public-feed/feed.json";
-let feedRequest = 0;
+let feedRequest = 0, lastFeedCheck = 0;
 async function updateService() {
   if (!db || activeBase) return;
+  lastFeedCheck = Date.now();
   const current = ++feedRequest;
   try {
     let value;
@@ -389,7 +391,7 @@ function study(full=false) {
 }
 
 function refreshVisibleService() {
-  if (!document.hidden) updateService();
+  if (!document.hidden && Date.now() - lastFeedCheck >= 60000) updateService();
 }
 setInterval(refreshVisibleService, 300000);
 document.addEventListener("visibilitychange", refreshVisibleService);
@@ -418,7 +420,9 @@ async function load() {
     if (token !== request) return;
     db = data;
     index = null;
+    feedRequest++;
     activeBase = live;
+    syncSaved();
     $("#origin").textContent = live ? "只读接口" : "数据快照";
     document.body.dataset.mode = live ? "live" : "snapshot";
     await draw();
@@ -443,7 +447,7 @@ function route() {
   const [page, q = ""] = location.hash.slice(2).split("?");
   const params = new URLSearchParams(q);
   const key = page === "evidence" ? (params.get("tab") === "claims" ? "claims" : "papers") : page;
-  const section = collections.includes(key) || key === "graph" ? key : "overview";
+  const section = collections.includes(key) || key === "graph" || key === "bookmarks" ? key : "overview";
   return { key: section, params };
 }
 function href(key, params = {}) {
@@ -956,10 +960,108 @@ function recordInfo(k, r) {
   }
   return facts(r.data || {});
 }
+// 收藏只保留本站记录的分类和标识，切换数据源时分别显示。
+function storageKey() {
+  return "biolib-bookmarks-v1:" + (activeBase || "snapshot");
+}
+let saved = new Set(), noticeTimer;
+function readSaved() {
+  const raw = localStorage.getItem(storageKey());
+  let rows;
+  try { rows = JSON.parse(raw || "[]"); } catch { return new Set(); }
+  return new Set(Array.isArray(rows) ? rows.filter(key => {
+    if (typeof key !== "string") return false;
+    const i = key.indexOf(":");
+    return i > 0 && key.length > i + 1 && collections.includes(key.slice(0, i));
+  }) : []);
+}
+function paintSaved() {
+  $("#saved-count").textContent = saved.size ? " " + saved.size : "";
+  for (const button of document.querySelectorAll('[data-action="save"]')) {
+    const on = saved.has(button.dataset.record);
+    button.setAttribute("aria-pressed", String(on));
+    button.textContent = on ? "已收藏" : "收藏";
+    button.title = on ? "取消收藏" : "加入收藏";
+  }
+}
+function syncSaved() {
+  try { saved = readSaved(); } catch { saved = new Set(); }
+  paintSaved();
+}
+function inform(message) {
+  const note = $("#saved-notice");
+  note.textContent = message;
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => { note.textContent = ""; }, 2400);
+}
+function splitKey(key) {
+  const i = key.indexOf(":");
+  return [key.slice(0, i), key.slice(i + 1)];
+}
+function savedList() {
+  return `<h1>我的收藏</h1><p class="note">${saved.size} 条 · 仅保存在本机浏览器，按数据来源分开显示</p>${
+    saved.size ? [...saved].map(key => {
+      const [k, code] = splitKey(key);
+      const record = find(k, code);
+      const heading = `<small>${text(k)} · ${esc(code)}</small>`;
+      const item = record
+        ? `<a href="${esc(href(k, {id:code}))}">${heading}${esc(title(k, record))} →</a>`
+        : `<span>${heading}当前数据未载入这条记录</span><button class="outline" data-action="retry-saved">重试</button>`;
+      return `<div class="saved-row">${item}<button class="outline" data-action="remove" data-record="${esc(key)}" aria-label="移除 ${esc(code)}">移除</button></div>`;
+    }).join("") : '<p>打开记录，点击「收藏」即可加入。</p><a class="ref" href="#/theorems">浏览定理库 →</a>'
+  }`;
+}
+function toggleSaved(button) {
+  const key = button.dataset.record;
+  const adding = button.dataset.action === "save" && button.getAttribute("aria-pressed") !== "true";
+  const position = [...saved].indexOf(key);
+  try {
+    const next = readSaved();
+    next.delete(key);
+    const rows = adding ? [key, ...next] : [...next];
+    localStorage.setItem(storageKey(), JSON.stringify(rows));
+    saved = new Set(rows);
+  } catch {
+    inform("本机存储不可用或空间不足，收藏未更改");
+    return;
+  }
+  paintSaved();
+  inform(adding ? "已加入收藏" : "已移出收藏");
+  if (route().key === "bookmarks") {
+    view.innerHTML = savedList();
+    const buttons = view.querySelectorAll('[data-action="remove"]');
+    (buttons[Math.min(position, buttons.length - 1)] || view.querySelector("a"))?.focus({preventScroll:true});
+  }
+}
+function refreshSaved() {
+  const previous = [...saved];
+  syncSaved();
+  if (route().key === "bookmarks" && (previous.length !== saved.size || previous.some(key => !saved.has(key)))) draw();
+}
+window.addEventListener("pageshow", e => { if (e.persisted) refreshSaved(); });
+
+// 同一历史条目保留列表筛选、已加载数与当前位置，不影响真实链接的新标签打开。
+function rememberEntry(event) {
+  const anchor = event.target.closest('a[href^="#/"]');
+  if (!anchor || anchor.hash === location.hash || event.defaultPrevented || event.button ||
+      event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const entry = { hash: location.hash || "#/overview", y: window.scrollY };
+  history.replaceState({ ...history.state, bioEntry: entry }, "");
+  const previous = route();
+  const dest = new URLSearchParams(anchor.hash.split("?")[1]);
+  if (dest.has("id") && !previous.params.has("id") && (previous.key === "bookmarks" ||
+      previous.key === "graph" || collections.includes(previous.key))) nextOrigin = entry;
+  else nextOrigin = null;
+}
+let nextOrigin = null;
 function detail(k, r) {
   if (!r) return `<h1>本次数据未包含此记录</h1><a class="ref" href="${href(k)}">返回${text(k)}</a>`;
-  return `<article class="detail"><div class="row"><a class="ref" href="${href(k)}">← ${text(k)}</a>
-    <button class="outline" data-action="copy">复制记录链接</button></div>
+  const origin = history.state?.bioOrigin;
+  const back = origin?.hash?.startsWith("#/") ? origin.hash : href(k);
+  const key = k + ":" + id(r);
+  return `<article class="detail"><div class="row"><a class="ref" data-list-back href="${esc(back)}">← ${origin ? "返回列表" : text(k)}</a>
+    <div class="save-actions"><button class="outline" data-action="save" data-record="${esc(key)}" aria-pressed="${saved.has(key)}">${saved.has(key) ? "已收藏" : "收藏"}</button>
+    <button class="outline" data-action="copy">复制记录链接</button></div></div>
     <p class="tag">${subtitle(k, r).join(" · ")} · ${esc(id(r))}</p>
     <h1>${esc(title(k, r))}</h1>${chainLink(k, r)}${recordInfo(k, r)}</article>`;
 }
@@ -967,6 +1069,12 @@ function detail(k, r) {
 async function draw() {
   const token = ++epoch;
   const { key: k, params } = route();
+  if (nextOrigin && params.has("id") && !history.state?.bioOrigin) {
+    history.replaceState({ ...history.state, bioOrigin: nextOrigin }, "");
+  }
+  nextOrigin = null;
+  const entry = history.state?.bioEntry;
+  const restore = entry?.hash === (location.hash || "#/overview") ? entry : null;
   const selected = $("#tabs a[aria-current]");
   selected?.removeAttribute("aria-current");
   const tab = $(`#tabs a[href="${href(k === "claims" ? "papers" : k)}"]`);
@@ -976,7 +1084,10 @@ async function draw() {
   try {
     network.open = false;
     if (dialog.open) dialog.close();
-    if (k !== "overview" && k !== "graph") {
+    if (k === "bookmarks") {
+      const groups = new Set([...saved].map(key => splitKey(key)[0]));
+      await Promise.allSettled([...groups].map(need));
+    } else if (k !== "overview" && k !== "graph") {
       if (!db[k]) view.innerHTML = '<div class="skeleton" role="status">正在读取记录…</div>';
       const keys = [k];
       if (params.has("id") && ["papers", "claims"].includes(k))
@@ -987,11 +1098,14 @@ async function draw() {
     const r = params.has("id") && collections.includes(k);
     const record = r && find(k, params.get("id"));
     document.title = (record ? title(k, record) : labels[k]) + " · BioLib";
-    view.innerHTML = k === "overview" ? overview() : k==="candidates" && params.get("study")==="geo" && db.research?.model ? study(true) : r ? detail(k, record) : collection(k, params);
-    if (k === "overview" && params.has("example")) {
+    view.innerHTML = k === "bookmarks" ? savedList() : k === "overview" ? overview() : k==="candidates" && params.get("study")==="geo" && db.research?.model ? study(true) : r ? detail(k, record) : collection(k, params);
+    if (restore) {
+      window.scrollTo({top:restore.y,behavior:"instant"});
+      requestAnimationFrame(() => { if (token === epoch) window.scrollTo({top:restore.y,behavior:"instant"}); });
+    } else if (k === "overview" && params.has("example")) {
       view.querySelector(".switch [aria-current]")?.focus({ preventScroll: true });
     } else {
-      window.scrollTo(0, 0);
+      window.scrollTo({top:0,behavior:"instant"});
       if (epoch > 1) view.focus({ preventScroll: true });
     }
     reveal();
@@ -1076,33 +1190,42 @@ async function search() {
   hits = [];
   cursor = -1;
   input.focus();
+  await matchRecords(input);
+}
+let matchRequest = 0, searchTimer;
+async function matchRecords(input) {
+  const requestId = ++matchRequest;
+  const source = db;
+  const groups = collections.filter(k => k !== "activity");
+  const full = Boolean(input.value.trim());
   try {
-    if (!index) {
-      const groups = collections.filter((k) => k !== "activity");
-      await Promise.all(groups.map(need));
-      if (!input.isConnected) return;
-      index = groups.flatMap((k) =>
-        list(k).map((r) => ({
-          k,
-          r,
-          name: norm(title(k, r)),
-          key: norm(id(r)),
-          refs: [r.pmid, r.doi, r.source_record_id, r.claim_id, r.lean_name]
-            .filter(Boolean)
-            .map(norm),
-        })),
-      );
+    if (!index || (full && !index.complete)) {
+      const keys = [];
+      let count = 0;
+      for (const key of groups) {
+        keys.push(key);
+        count += source.sizes[key];
+        if (!full && count >= 40) break;
+      }
+      await Promise.all(keys.map(need));
+      if (requestId !== matchRequest || source !== db || !dialog.open || !input.isConnected) return;
+      const entries = keys.flatMap(k => list(k).map(r => ({
+        k, r, name: norm(title(k, r)), key: norm(id(r)),
+        refs: [r.pmid, r.doi, r.source_record_id, r.claim_id, r.lean_name].filter(Boolean).map(norm)
+      })));
+      index = { entries, complete:keys.length === groups.length, count:groups.reduce((n,k)=>n+source.sizes[k],0) };
     }
     renderHits();
   } catch {
-    if (input.isConnected) $("#total").textContent = "部分索引未载入，请重试。";
+    if (requestId === matchRequest && input.isConnected) $("#total").textContent = "部分索引未载入，请重试。";
   }
 }
+dialog.addEventListener("close", () => { clearTimeout(searchTimer); matchRequest++; });
 function renderHits() {
   if (!index || !$("#search")) return;
   const query = norm($("#search").value);
   const q = tokens(query);
-  const rows = index.filter((r) => contains(r.r, q) || q.every((t) => r.name.includes(t)));
+  const rows = index.entries.filter((r) => contains(r.r, q) || q.every((t) => r.name.includes(t)));
   const score = (e) =>
     e.key === query || e.refs.includes(query)
       ? 6
@@ -1116,8 +1239,9 @@ function renderHits() {
   if (query) rows.sort((a, b) => score(b) - score(a));
   hits = rows.slice(0, 40);
   cursor = hits.length ? 0 : -1;
+  const total = query ? rows.length : index.count;
   $("#total").textContent =
-    `${rows.length} 条匹配${hits.length < rows.length ? " · 仅显示前 40 条，可增加关键词" : ""} · 含文献 ${db.sizes.papers} / ${db.sizes.papersTotal} 篇`;
+    `${total} 条匹配${hits.length < total ? " · 仅显示前 40 条，可增加关键词" : ""} · 含文献 ${db.sizes.papers} / ${db.sizes.papersTotal} 篇`;
   $("#hits").innerHTML = hits
     .map(
       ({ k, r }, i) =>
@@ -1132,18 +1256,33 @@ function theme(next) {
 }
 theme(document.documentElement.dataset.theme || "light");
 window.addEventListener("storage", (e) => {
+  if (e.key === null || e.key === storageKey()) refreshSaved();
   if (e.key === scheme && ["dark", "light"].includes(e.newValue)) theme(e.newValue);
 });
 document.addEventListener("click", async (e) => {
+  if (e.target.closest("[data-list-back]") && history.state?.bioOrigin && history.length > 1 &&
+      !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && !e.button) {
+    e.preventDefault();
+    history.back();
+    return;
+  }
+  rememberEntry(e);
   const button = e.target.closest("[data-action]");
   if (!network.contains(e.target) || e.target.closest("a")) network.open = false;
-  if (e.target === dialog || e.target.closest("#hits a")) dialog.close();
+  if (e.target === dialog || (e.target.closest("#hits a") && !e.metaKey && !e.ctrlKey && !e.shiftKey)) dialog.close();
   if (e.target.closest(".skip")) {
     e.preventDefault();
     view.focus();
   }
   if (!button) return;
   switch (button.dataset.action) {
+    case "save":
+    case "remove":
+      toggleSaved(button);
+      break;
+    case "retry-saved":
+      draw();
+      break;
     case "theme": {
       const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
       theme(next);
@@ -1190,7 +1329,18 @@ document.addEventListener("submit", (e) => {
 });
 function handleInput(e) {
   if (e.isComposing) return;
-  if (e.target.id === "search") renderHits();
+  if (e.target.id === "search") {
+    clearTimeout(searchTimer);
+    matchRequest++;
+    if (index?.complete) renderHits();
+    else {
+      hits = []; cursor = -1;
+      $("#hits").replaceChildren();
+      $("#total").textContent = "正在读取索引…";
+      const input = e.target;
+      searchTimer = setTimeout(() => matchRecords(input), 110);
+    }
+  }
   if (e.target.closest("#filters")) changeResults();
 }
 document.addEventListener("input", handleInput);

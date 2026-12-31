@@ -1,4 +1,27 @@
 /* Echo 站点配色与动效 */
+#saved-notice:not(:empty) {
+  position: fixed;
+  z-index: 20;
+  inset: auto auto max(1rem, env(safe-area-inset-bottom)) 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 88vw;
+  padding: .55rem 1rem;
+  background: var(--ink);
+  color: var(--bg);
+  pointer-events: none;
+}
+.saved-row, .save-actions {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+.saved-row { border-bottom: 1px solid var(--line); padding: .7rem 0; }
+.saved-row > a, .saved-row > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.saved-row small { display: block; color: var(--muted); }
+.saved-row .outline, .save-actions .outline { flex: none; min-height: 44px; }
+.save-actions .outline[aria-pressed="true"] { color: var(--data); border-color: currentColor; }
+.detail .row:has(.save-actions) { flex-wrap: wrap; gap: .6rem; }
 :root {
   color-scheme: light;
   --bg: #fff;
