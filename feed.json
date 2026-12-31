@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T04:30:22+00:00",
-  "heartbeat": "2026-12-31T04:30:20+00:00",
+  "exported": "2026-12-31T04:45:03+00:00",
+  "heartbeat": "2026-12-31T04:45:01+00:00",
   "state": "idle",
   "blocked": 70,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1015,
+    "done": 1025,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T04:11:30+00:00",
+      "at": "2026-12-31T04:41:31+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "34638383",
+      "title": "UBE2M Drives Hepatocellular Cancer Progression as a p53 Negative Regulator by Binding to MDM2 and Ribosomal Protein L11.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34257081",
+      "title": "Mice Deficient in the RNA-Binding Protein Zfp871 Are Prone to Early Death and Steatohepatitis in Part through the p53-Mdm2 Axis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34271501",
+      "title": "Copper exposure induces hepatic G0/G1 cell-cycle arrest through suppressing the Ras/PI3K/Akt signaling pathway in mice.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34301750",
+      "title": "Phase 1 Trial of ALRN-6924, a Dual Inhibitor of MDMX and MDM2, in Patients with Solid Tumors and Lymphomas Bearing Wild-type TP53.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34319505",
+      "title": "Extract from Zanthoxylum piperitum Induces Apoptosis of AGS Gastric Cancer Cells Through Akt/MDM2/p53 Signaling Pathway.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34461110",
+      "title": "GRIM-19 inhibits proliferation and induces apoptosis in a p53-dependent manner in colorectal cancer cells through the SIRT7/PCAF/MDM2 axis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34588918",
+      "title": "Cyclotrisiloxan and β-Sitosterol rich Cassia alata (L.) flower inhibit HT-115 human colon cancer cell growth via mitochondrial dependent apoptotic stimulation.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34916375",
+      "title": "The mouse double minute 2 polymorphism is associated with both decreased p53 expression and poor clinicopathological outcomes of gastric cancer.",
+      "year": 2021,
+      "source": "pubmed"
+    },
     {
       "pmid": "34782045",
       "title": "Ionizing Radiation-Induced RPL23a Reduction Regulates Apoptosis via RPL11-MDM2-p53 Pathway in Mouse Spermatogonia.",
@@ -1198,60 +1246,12 @@
       "title": "MDM2 inhibitors, nutlin-3a and navtemadelin, retain efficacy in human and mouse cancer cells cultured in hypoxia.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "36867535",
-      "title": "Tumor suppressor p53 regulates heat shock factor 1 protein degradation in Huntington's disease.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36940336",
-      "title": "Proteasome inhibitor bortezomib stabilizes and activates p53 in hematopoietic stem/progenitors and double-negative T cells in vivo.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36546586",
-      "title": "Reduced murine double minute 2 and 4 protein, but not messenger RNA, expression is associated with more severe disease in myelodysplastic syndromes and acute myeloblastic leukaemia.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36681780",
-      "title": "Cell differentiation modifies the p53 transcriptional program through a combination of gene silencing and constitutive transactivation.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36758667",
-      "title": "CopA3 peptide inhibits MDM2-p53 complex stability in colorectal cancers and activates p53 mediated cell death machinery.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36796718",
-      "title": "Attenuation of indoxyl sulfate-induced cell damage by cinchonidine-a Cinchona alkaloid-through the downregulation of p53 signaling pathway by promoting MDM2 cytoplasmic-nuclear shuttling in endothelial cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36602782",
-      "title": "Combination Therapies Targeting ALK-aberrant Neuroblastoma in Preclinical Models.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37024504",
-      "title": "Targeting USP2 regulation of VPRBP-mediated degradation of p53 and PD-L1 for cancer therapy.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T04:11:34+00:00",
-  "theory": "2026-12-31T04:11:35+00:00",
+  "crawl": "2026-12-31T04:41:39+00:00",
+  "theory": "2026-12-31T04:41:39+00:00",
   "verified": 101,
-  "proof": "2026-12-31T04:11:35+00:00",
+  "proof": "2026-12-31T04:41:39+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
