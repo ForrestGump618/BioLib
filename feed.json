@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T12:30:04+00:00",
-  "heartbeat": "2026-12-31T12:30:02+00:00",
+  "exported": "2026-12-31T12:45:08+00:00",
+  "heartbeat": "2026-12-31T12:45:06+00:00",
   "state": "idle",
   "blocked": 98,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1244,
+    "done": 1253,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T12:11:51+00:00",
+      "at": "2026-12-31T12:41:52+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32093809",
+      "title": "A Novel BCL-2 Inhibitor APG-2575 Exerts Synthetic Lethality With BTK or MDM2-p53 Inhibitor in Diffuse Large B-Cell Lymphoma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32464196",
+      "title": "Mdm4 controls ureteric bud branching via regulation of p53 activity.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32561413",
+      "title": "PLPP/CIN-mediated Mdm2 dephosphorylation increases seizure susceptibility via abrogating PSD95 ubiquitination.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32674955",
+      "title": "Rearranged ERG confers robustness to prostate cancer cells by subverting the function of p53.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32705219",
+      "title": "MDM2 as a target for ellagic acid‑mediated suppression of prostate cancer cells in vitro.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32738990",
+      "title": "Study on antitumor activities of the chrysin-chromene-spirooxindole on Lewis lung carcinoma C57BL/6 mice in vivo.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32807901",
+      "title": "UFMylation maintains tumour suppressor p53 stability by antagonizing its ubiquitination.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32878784",
+      "title": "Inhibition of Retinoblastoma Cell Growth by CEP1347 Through Activation of the P53 Pathway.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "32759502",
       "title": "Loss of Sbds in zebrafish leads to neutropenia and pancreas and liver atrophy.",
@@ -1198,57 +1246,9 @@
       "title": "Interference of p53:Twist1 interaction through competing nanobodies.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35099326",
-      "title": "Effect of nano zinc oxide on proliferation and toxicity of human gingival cells.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35100952",
-      "title": "Anticancer and Antimicrobial Evaluations on Alternative Reading Frame (ARF) Peptides and their Derivatives.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42177192",
-      "title": "USP7 inhibition perturbs proteostasis and tumorigenesis in triple-negative breast cancer.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39144622",
-      "title": "MDM2 inhibitor APG-115 synergizes with ABT-199 to induce cell apoptosis in chronic lymphocytic leukemia.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42828699",
-      "title": "Evaluation of novel targeted small-molecule therapeutics in desmoplastic small round cell tumor (DSRCT) cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37867720",
-      "title": "In Silico Study of a Small Bioactive Molecule Targeting Topoisomerase II and P53-MDM2 Complex in Triple-Negative Breast Cancer.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42387058",
-      "title": "Correction: SIRT7 activates p53 by enhancing PCAF-mediated MDM2 degradation to arrest the cell cycle.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35173534",
-      "title": "Flap endonuclease 1 Facilitated Hepatocellular Carcinoma Progression by Enhancing USP7/MDM2-mediated P53 Inactivation.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T12:11:55+00:00",
+  "crawl": "2026-12-31T12:41:57+00:00",
   "theory": "2026-12-31T12:11:55+00:00",
   "verified": 101,
   "proof": "2026-12-31T12:11:55+00:00",
