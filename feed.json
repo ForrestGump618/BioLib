@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T22:00:23+00:00",
-  "heartbeat": "2026-12-31T22:00:22+00:00",
+  "exported": "2026-12-31T22:15:11+00:00",
+  "heartbeat": "2026-12-31T22:15:10+00:00",
   "state": "idle",
   "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1508,
+    "done": 1525,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T21:42:11+00:00",
+      "at": "2026-12-31T22:12:13+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T21:11:12+00:00",
+      "at": "2026-12-31T22:11:12+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30981936",
+      "title": "Aryl-phosphorus-containing flame retardants induce oxidative stress, the p53-dependent DNA damage response and mitochondrial impairment in A549 cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31354907",
+      "title": "DpdtbA-Induced Growth Inhibition in Human Esophageal Cancer Cells Involved Inactivation of the p53/EGFR/AKT Pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30535334",
+      "title": "7-hydroxyfrullanolide, isolated from Sphaeranthus indicus, inhibits colorectal cancer cell growth by p53-dependent and -independent mechanism.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31066983",
+      "title": "Structural States of Hdm2 and HdmX: X-ray Elucidation of Adaptations and Binding Interactions for Different Chemical Compound Classes.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31152665",
+      "title": "Common genetic variants in the TP53 pathway and their impact on cancer.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31310659",
+      "title": "Inhibition of p53 inhibitors: progress, challenges and perspectives.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31178404",
+      "title": "The Spatiotemporal Pattern and Intensity of p53 Activation Dictates Phenotypic Diversity in p53-Driven Developmental Syndromes.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31366902",
+      "title": "Ru(II)-thymine complex causes DNA damage and apoptotic cell death in human colon carcinoma HCT116 cells mediated by JNK/p38/ERK1/2 via a p53-independent signaling.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39307047",
+      "title": "LncRNA-HMG incites colorectal cancer cells to chemoresistance via repressing p53-mediated ferroptosis.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35429966",
+      "title": "Therapeutic synergy of Triptolide and MDM2 inhibitor against acute myeloid leukemia through modulation of p53-dependent and -independent pathways.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41656296",
+      "title": "Development of a lactate metabolism signature for predicting homologous recombination repair status in breast cancer.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40455647",
+      "title": "APG-115 synergizes with bortezomib to induce apoptosis in cervical cancer cells.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39062022",
+      "title": "The Strong Activation of p53 Tumor Suppressor Drives the Synthesis of the Enigmatic Isoform of DUSP13 Protein.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36903622",
+      "title": "Ganoderic Acid A and Its Amide Derivatives as Potential Anti-Cancer Agents by Regulating the p53-MDM2 Pathway: Synthesis and Biological Evaluation.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "31110156",
       "title": "Identification of TP53RK-Binding Protein (TPRKB) Dependency in TP53-Deficient Cancers.",
@@ -1162,93 +1246,9 @@
       "title": "A Novel BCL-2 Inhibitor APG-2575 Exerts Synthetic Lethality With BTK or MDM2-p53 Inhibitor in Diffuse Large B-Cell Lymphoma.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "32464196",
-      "title": "Mdm4 controls ureteric bud branching via regulation of p53 activity.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32561413",
-      "title": "PLPP/CIN-mediated Mdm2 dephosphorylation increases seizure susceptibility via abrogating PSD95 ubiquitination.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32674955",
-      "title": "Rearranged ERG confers robustness to prostate cancer cells by subverting the function of p53.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32705219",
-      "title": "MDM2 as a target for ellagic acid‑mediated suppression of prostate cancer cells in vitro.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32738990",
-      "title": "Study on antitumor activities of the chrysin-chromene-spirooxindole on Lewis lung carcinoma C57BL/6 mice in vivo.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32807901",
-      "title": "UFMylation maintains tumour suppressor p53 stability by antagonizing its ubiquitination.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32878784",
-      "title": "Inhibition of Retinoblastoma Cell Growth by CEP1347 Through Activation of the P53 Pathway.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32759502",
-      "title": "Loss of Sbds in zebrafish leads to neutropenia and pancreas and liver atrophy.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32819562",
-      "title": "HIV-1 Nef promotes ubiquitination and proteasomal degradation of p53 tumor suppressor protein by using E6AP.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32894144",
-      "title": "Circular RNA CDR1as disrupts the p53/MDM2 complex to inhibit Gliomagenesis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32653500",
-      "title": "Resurrecting a p53 peptide activator - An enabling nanoengineering strategy for peptide therapeutics.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32535367",
-      "title": "Heavy ion radiation-induced DNA damage mediates apoptosis via the Rpl27a-Rpl5-MDM2-p53/E2F1 signaling pathway in mouse spermatogonia.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32934219",
-      "title": "CDK9 activity is critical for maintaining MDM4 overexpression in tumor cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33014050",
-      "title": "CEP131 Abrogates CHK1 Inhibitor-Induced Replication Defects and Is Associated with Unfavorable Outcome in Neuroblastoma.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T21:42:21+00:00",
+  "crawl": "2026-12-31T22:12:18+00:00",
   "theory": "2026-12-31T22:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-31T22:00:01+00:00",
