@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T15:00:03+00:00",
-  "heartbeat": "2026-12-31T15:00:02+00:00",
+  "exported": "2026-12-31T15:15:26+00:00",
+  "heartbeat": "2026-12-31T15:15:26+00:00",
   "state": "idle",
-  "blocked": 111,
+  "blocked": 119,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1312,
+    "done": 1330,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T14:41:54+00:00",
+      "at": "2026-12-31T15:11:54+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T14:11:06+00:00",
+      "at": "2026-12-31T15:11:07+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32423468",
+      "title": "Roles of DANCR/microRNA-518a-3p/MDMA ceRNA network in the growth and malignant behaviors of colon cancer cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32439850",
+      "title": "Holliday junction recognition protein promotes pancreatic cancer growth and metastasis via modulation of the MDM2/p53 signaling.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32171824",
+      "title": "Comparative genomic analysis of the 3' UTR of human MDM2 identifies multiple transposable elements, an RLP24 pseudogene and a cluster of novel repeat sequences that arose during primate evolution.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31177307",
+      "title": "Urolithin A induces prostate cancer cell death in p53-dependent and in p53-independent manner.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31240514",
+      "title": "Tetra-substituted pyrrole derivatives act as potent activators of p53 in melanoma cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31359240",
+      "title": "Phase 1 study of the MDM2 inhibitor AMG 232 in patients with advanced P53 wild-type solid tumors or multiple myeloma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31734308",
+      "title": "Acute alcohol consumption-induced let-7a inhibition exacerbates hepatic apoptosis by regulating Rb1 in mice.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32066565",
+      "title": "Hypomethylation-Linked Activation of PLCE1 Impedes Autophagy and Promotes Tumorigenesis through MDM2-Mediated Ubiquitination and Destabilization of p53.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34502494",
+      "title": "Impact of Reactive Oxygen and Nitrogen Species Produced by Plasma on Mdm2-p53 Complex.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39667498",
+      "title": "Dynamic O-GlcNAcylation coordinates etoposide-triggered tumor cell pyroptosis by regulating p53 stability.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37764441",
+      "title": "Molecular Docking and Molecular Dynamics Studies Reveal the Anticancer Potential of Medicinal-Plant-Derived Lignans as MDM2-P53 Interaction Inhibitors.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39207452",
+      "title": "RPL22L1 is a novel biomarker for prognosis and immune infiltration in lung adenocarcinoma, promoting the growth and metastasis of LUAD cells by inhibiting the MDM2/P53 signaling pathway.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "32169890",
       "title": "Stromal-MDM2 Promotes Lung Cancer Cell Invasion through Tumor-Host Feedback Signaling.",
@@ -1174,84 +1246,12 @@
       "title": "p53 regulation by MDM2 contributes to self-renewal and differentiation of basal stem cells in mouse and human airway epithelium.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "34425169",
-      "title": "Time-dependent genomic response in primary human uroepithelial cells exposed to arsenite for up to 60 days.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34697748",
-      "title": "Andrographolide Induces Apoptosis in Gastric Cancer Cells through Reactivation of p53 and Inhibition of Mdm-2.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34502536",
-      "title": "Fe-N Co-Doped Titanium Dioxide Nanoparticles Induce Cell Death in Human Lung Fibroblasts in a p53-Independent Manner.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34511432",
-      "title": "FOXN3 inhibits cell proliferation and invasion via modulating the AKT/MDM2/p53 axis in human glioma.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34573428",
-      "title": "p53 mRNA Metabolism Links with the DNA Damage Response.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34551723",
-      "title": "MDMX is essential for the regulation of p53 protein levels in the absence of a functional MDM2 C-terminal tail.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34379507",
-      "title": "The Balance between p53 Isoforms Modulates the Efficiency of HIV-1 Infection in Macrophages.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34638320",
-      "title": "Metabolic Plasticity and Combinatorial Radiosensitisation Strategies in Human Papillomavirus-Positive Squamous Cell Carcinoma of the Head and Neck Cell Lines.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37710348",
-      "title": "Hexarelin alleviates apoptosis on ischemic acute kidney injury via MDM2/p53 pathway.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37353528",
-      "title": "Mdm2/p53 levels in bone marrow mesenchymal stromal cells are essential for maintaining the hematopoietic niche in response to DNA damage.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42231803",
-      "title": "EXPRESSION OF CONCERN: DIMP53-1: A Novel Small-Molecule Dual Inhibitor of p53-MDM2/X Interactions with Multifunctional p53-Dependent Anticancer Properties.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35720128",
-      "title": "Novel Allosteric Mechanism of Dual p53/MDM2 and p53/MDM4 Inhibition by a Small Molecule.",
-      "year": 2022,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T14:41:58+00:00",
-  "theory": "2026-12-31T15:00:02+00:00",
+  "crawl": "2026-12-31T15:11:58+00:00",
+  "theory": "2026-12-31T15:11:58+00:00",
   "verified": 101,
-  "proof": "2026-12-31T15:00:02+00:00",
+  "proof": "2026-12-31T15:11:58+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
