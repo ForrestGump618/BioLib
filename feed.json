@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T15:30:30+00:00",
-  "heartbeat": "2026-12-31T15:30:29+00:00",
+  "exported": "2026-12-31T15:45:17+00:00",
+  "heartbeat": "2026-12-31T15:45:16+00:00",
   "state": "idle",
   "blocked": 119,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1330,
+    "done": 1339,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T15:11:54+00:00",
+      "at": "2026-12-31T15:41:55+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31371419",
+      "title": "Combined inhibition of MDM2 and BCR-ABL1 tyrosine kinase targets chronic myeloid leukemia stem/progenitor cells in a murine model.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31587329",
+      "title": "Targeting MDM2 for novel molecular therapy: Beyond oncology.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32062693",
+      "title": "LincRNA-p21 knockdown reversed tumor-associated macrophages function by promoting MDM2 to antagonize* p53 activation and alleviate breast cancer development.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32168400",
+      "title": "A CD24-p53 axis contributes to African American prostate cancer disparities.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32370049",
+      "title": "USP47 Promotes Tumorigenesis by Negative Regulation of p53 through Deubiquitinating Ribosomal Protein S2.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32405340",
+      "title": "Nutlin-3a suppresses poly (ADP-ribose) polymerase 1 by mechanisms different from conventional PARP1 suppressors in a human breast cancer cell line.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32477121",
+      "title": "Targeting Mouse Double Minute 2: Current Concepts in DNA Damage Repair and Therapeutic Approaches in Cancer.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32391793",
+      "title": "AirID, a novel proximity biotinylation enzyme, for analysis of protein-protein interactions.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "32423468",
       "title": "Roles of DANCR/microRNA-518a-3p/MDMA ceRNA network in the growth and malignant behaviors of colon cancer cells.",
@@ -1198,57 +1246,9 @@
       "title": "Synthetic lethality of combined ULK1 defection and p53 restoration induce pyroptosis by directly upregulating GSDME transcription and cleavage activation through ROS/NLRP3 signaling.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "34348895",
-      "title": "The exon-junction complex helicase eIF4A3 controls cell fate via coordinated regulation of ribosome biogenesis and translational output.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33794285",
-      "title": "Effect of pharmacodynamical interaction between nutlin-3a and aspirin in the activation of p53.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34386548",
-      "title": "New insight into the role of MDMX in MDM2-mediated p53 degradation and anti-cancer drug development.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34445495",
-      "title": "Gain-of-Function Mutant TP53 R248Q Overexpressed in Epithelial Ovarian Carcinoma Alters AKT-Dependent Regulation of Intercellular Trafficking in Responses to EGFR/MDM2 Inhibitor.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33974965",
-      "title": "Senescence-associated secretory phenotype and activation of NF-κB in splenocytes of old mice exposed to irradiation at a young age.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34166715",
-      "title": "PICT1 is critical for regulating the Rps27a-Mdm2-p53 pathway by microtubule polymerization inhibitor against cervical cancer.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34277005",
-      "title": "Tumor protein p53 mutation in archived tumor samples from a 12-year survivor of stage 4 pancreatic ductal adenocarcinoma may predict long-term survival with DeltaRex-G: A case report and literature review.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34396583",
-      "title": "p53 regulation by MDM2 contributes to self-renewal and differentiation of basal stem cells in mouse and human airway epithelium.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T15:11:58+00:00",
+  "crawl": "2026-12-31T15:42:00+00:00",
   "theory": "2026-12-31T15:11:58+00:00",
   "verified": 101,
   "proof": "2026-12-31T15:11:58+00:00",
