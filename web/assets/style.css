@@ -230,6 +230,10 @@ body[data-mode="error"] #origin:before {
 #network {
   position: relative;
 }
+#network[open] {
+  /* Keep the site links above the following, positioned category tabs. */
+  z-index: 1;
+}
 #network nav {
   position: absolute;
   right: 0;

@@ -8,6 +8,13 @@ def check(browser, url, width):
     context = browser.new_context(viewport={"width": width, "height": 820})
     page = context.new_page()
     page.goto(url + "#/authority")
+    expect(page.locator('[data-action="more"]')).to_be_visible()
+    page.locator("#network summary").click()
+    sites = page.locator("#network nav a[href^='https:']")
+    expect(sites).to_have_count(3)
+    for link in sites.all():
+        link.click(trial=True)  # Includes browser hit testing without leaving the fixture.
+    page.locator("#network summary").click()
     page.locator('[data-action="more"]').click()
     row = page.locator(".record").nth(15)
     row.evaluate("el=>el.scrollIntoView({block:'center',behavior:'instant'})")
