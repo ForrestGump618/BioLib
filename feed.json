@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T08:00:09+00:00",
-  "heartbeat": "2026-12-31T08:00:07+00:00",
+  "exported": "2026-12-31T08:15:08+00:00",
+  "heartbeat": "2026-12-31T08:15:06+00:00",
   "state": "idle",
   "blocked": 77,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1112,
+    "done": 1129,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T07:41:40+00:00",
+      "at": "2026-12-31T08:11:42+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T07:10:58+00:00",
+      "at": "2026-12-31T08:11:00+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33785035",
+      "title": "Targeting AKT with costunolide suppresses the growth of colorectal cancer cells and induces apoptosis in vitro and in vivo.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34027038",
+      "title": "The complex role of SIRT7 in p53 stabilization: nucleophosmin joins the debate.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32820269",
+      "title": "PRC2 insufficiency causes p53-dependent dyserythropoiesis in myelodysplastic syndrome.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33660365",
+      "title": "A novel p53 regulator, C16ORF72/TAPR1, buffers against telomerase inhibition.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33686550",
+      "title": "MiR-6838-5p facilitates the proliferation and invasion of renal cell carcinoma cells through inhibiting the DMTF1/ARF-p53 axis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33767425",
+      "title": "The ubiquitin ligase MDM2 sustains STAT5 stability to control T cell-mediated antitumor immunity.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33916029",
+      "title": "Targeting p53 for Melanoma Treatment: Counteracting Tumour Proliferation, Dissemination and Therapeutic Resistance.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34003788",
+      "title": "Mdm2 and MdmX: Partners in p53 Destruction.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35792674",
+      "title": "The Elephant Evolved p53 Isoforms that Escape MDM2-Mediated Repression and Cancer.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39450547",
+      "title": "SHARPIN is a novel gene of colorectal cancer that promotes tumor growth potentially via inhibition of p53 expression.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38540160",
+      "title": "New Insights into Chemoresistance Mediated by Mdm2 Inhibitors: The Benefits of Targeted Therapy over Common Cytostatics.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "33071125",
       "title": "Changes in miR-222 expression, DNA repair capacity, and MDM2-p53 axis in association with low-dose benzene genotoxicity and hematotoxicity.",
@@ -984,12 +1050,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "35588102",
-      "title": "MDM2 E3 ligase activity is essential for p53 regulation and cell cycle integrity.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
       "pmid": "35213076",
       "title": "LncRNA PVT1 contributes to invasion and doxorubicin resistance of bladder cancer cells through promoting MDM2 expression and AURKB-mediated p53 ubiquitination.",
       "year": 2022,
@@ -1186,69 +1246,9 @@
       "title": "Bivalent binding of p14ARF to MDM2 RING and acidic domains inhibits E3 ligase function.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35691827",
-      "title": "Discovery of a Potent and Selective Degrader for USP7.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35696550",
-      "title": "Constitutive Activation of the Tumor Suppressor p53 in Hepatocytes Paradoxically Promotes Non-Cell Autonomous Liver Carcinogenesis.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35896951",
-      "title": "Transcriptional Repression of Aerobic Glycolysis by OVOL2 in Breast Cancer.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35946055",
-      "title": "p53 as a unique target of action of cisplatin in acute leukaemia cells.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36120600",
-      "title": "Qishen Granule Protects against Doxorubicin-Induced Cardiotoxicity by Coordinating MDM2-p53-Mediated Mitophagy and Mitochondrial Biogenesis.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36071402",
-      "title": "Identification of a small-molecule RPL11 mimetic that inhibits tumor growth by targeting MDM2-p53 pathway.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35853161",
-      "title": "Targeting MDM2 enhances antileukemia immunity after allogeneic transplantation via MHC-II and TRAIL-R1/2 upregulation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36225643",
-      "title": "In vitro and in vivo study of GSK2830371 and RG7388 combination in liver adenocarcinoma.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36232374",
-      "title": "MDM2-Based Proteolysis-Targeting Chimeras (PROTACs): An Innovative Drug Strategy for Cancer Treatment.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36922937",
-      "title": "The MDM2 Inhibitor Navtemadlin Arrests Mouse Melanoma Growth In Vivo and Potentiates Radiotherapy.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T07:41:45+00:00",
+  "crawl": "2026-12-31T08:11:47+00:00",
   "theory": "2026-12-31T08:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-31T08:00:01+00:00",
