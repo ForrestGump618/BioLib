@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T01:00:09+00:00",
-  "heartbeat": "2026-12-31T01:00:08+00:00",
+  "exported": "2026-12-31T01:15:26+00:00",
+  "heartbeat": "2026-12-31T01:15:23+00:00",
   "state": "idle",
-  "blocked": 49,
+  "blocked": 55,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 909,
+    "done": 928,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T00:41:21+00:00",
+      "at": "2026-12-31T01:11:24+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T00:10:47+00:00",
+      "at": "2026-12-31T01:10:49+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35108639",
+      "title": "Downregulation of CPT2 promotes proliferation and inhibits apoptosis through p53 pathway in colorectal cancer.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35131878",
+      "title": "Small-Molecule MMRi62 Induces Ferroptosis and Inhibits Metastasis in Pancreatic Cancer via Degradation of Ferritin Heavy Chain and Mutant p53.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35166067",
+      "title": "A Bionic-Homodimerization Strategy for Optimizing Modulators of Protein-Protein Interactions: From Statistical Mechanics Theory to Potential Clinical Translation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35359247",
+      "title": "1H, 15N and 13C backbone resonance assignments of the acidic domain of the human MDMX protein.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35409289",
+      "title": "MicroRNA 3928 Suppresses Glioblastoma through Downregulation of Several Oncogenes and Upregulation of p53.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35455441",
+      "title": "Synthetic Design and Biological Evaluation of New p53-MDM2 Interaction Inhibitors Based on Imidazoline Core.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35468881",
+      "title": "JMJD2C mediates the MDM2/p53/IL5RA axis to promote CDDP resistance in uveal melanoma.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35548335",
+      "title": "Novel MDM2 Inhibitor XR-2 Exerts Potent Anti-Tumor Efficacy and Overcomes Enzalutamide Resistance in Prostate Cancer.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38567193",
+      "title": "Efficacy and Safety of the MDM2-p53 Antagonist Brigimadlin (BI 907828) in Patients with Advanced Biliary Tract Cancer: A Case Series.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39755758",
+      "title": "ATRX loss inhibits DDR to strengthen radio-sensitization in p53-deficent HCT116 cells.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40699737",
+      "title": "Mechanistic Insights into the Anti-Hepatocellular Carcinoma Effects of ACY-1215: p53 Acetylation and Ubiquitination Regulation.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36612117",
+      "title": "p90RSK Regulates p53 Pathway by MDM2 Phosphorylation in Thyroid Tumors.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "35625571",
       "title": "Hinokiflavone Inhibits MDM2 Activity by Targeting the MDM2-MDMX RING Domain.",
@@ -996,12 +1068,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "37211711",
-      "title": "Evolution of affinity between p53 transactivation domain and MDM2 across the animal kingdom demonstrates high plasticity of motif-mediated interactions.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
       "pmid": "37130471",
       "title": "Synthesis and biological evaluation of dual MDM2/XIAP inhibitors based on the tetrahydroquinoline scaffold.",
       "year": 2023,
@@ -1180,78 +1246,12 @@
       "title": "Upregulation of USP25 promotes progression of human diffuse large B-cell lymphoma through blocking the ubiquitinated degradation of MDM2.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "39525665",
-      "title": "Therapy-relevant MDM2 amplification in cholangiocarcinomas in Caucasian patients.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42940173",
-      "title": "Computational Analysis of the Homologous Mouse Double RINGs Interface for Targeted Anticancer Drug Design.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38473360",
-      "title": "Jun Dimerization Protein 2 (JDP2) Increases p53 Transactivation by Decreasing MDM2.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37894939",
-      "title": "Proximal Tubular Lats2 Ablation Exacerbates Ischemia/Reperfusion Injury (IRI)-Induced Renal Maladaptive Repair through the Upregulation of P53.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37347719",
-      "title": "TP53/p53 Facilitates Stress-Induced Exosome and Protein Secretion by Adipocytes.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37586625",
-      "title": "Inhibition of human cervical cancer development through p53-dependent pathways induced by the specified triple helical β-glucan.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37700392",
-      "title": "ZNF500 abolishes breast cancer proliferation and sensitizes chemotherapy by stabilizing P53 via competing with MDM2.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37749958",
-      "title": "Senolytic treatment reduces oxidative protein stress in an aging male murine model of post-traumatic osteoarthritis.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37542992",
-      "title": "METTL3-mediated N6-methyladenosine modification stimulates mitochondrial damage and ferroptosis of kidney tubular epithelial cells following acute kidney injury by modulating the stabilization of MDM2-p53-LMNB1 axis.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37731306",
-      "title": "Tetrahydrobiopterin from cyanide-degrading bacterium Bacillus pumilus strain SVD06 induces apoptosis in human lung adenocarcinoma cell (A549).",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37804415",
-      "title": "Death-associated protein kinase 1 phosphorylates MDM2 and inhibits its protein stability and function.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T00:41:25+00:00",
-  "theory": "2026-12-31T01:00:02+00:00",
+  "crawl": "2026-12-31T01:11:28+00:00",
+  "theory": "2026-12-31T01:11:28+00:00",
   "verified": 101,
-  "proof": "2026-12-31T01:00:02+00:00",
+  "proof": "2026-12-31T01:11:28+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
