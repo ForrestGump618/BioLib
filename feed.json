@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T20:00:18+00:00",
-  "heartbeat": "2026-12-31T20:00:17+00:00",
+  "exported": "2026-12-31T20:15:12+00:00",
+  "heartbeat": "2026-12-31T20:15:11+00:00",
   "state": "idle",
   "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1452,
+    "done": 1470,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T19:42:04+00:00",
+      "at": "2026-12-31T20:12:06+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T19:11:10+00:00",
+      "at": "2026-12-31T20:11:10+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31433961",
+      "title": "Thymoquinone induces apoptosis of human epidermoid carcinoma A431 cells through ROS-mediated suppression of STAT3.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31578445",
+      "title": "Human amniotic membrane conditioned medium inhibits proliferation and modulates related microRNAs expression in hepatocarcinoma cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31434609",
+      "title": "JAB1/COPS5 is a putative oncogene that controls critical oncoproteins deregulated in prostate cancer.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31483066",
+      "title": "Residual apoptotic activity of a tumorigenic p53 mutant improves cancer therapy responses.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31527309",
+      "title": "DNA replication in progenitor cells and epithelial regeneration after lung injury requires the oncoprotein MDM2.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31467081",
+      "title": "Phosphoinositide 3-kinase δ inactivation prevents vitreous-induced activation of AKT/MDM2/p53 and migration of retinal pigment epithelial cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31628385",
+      "title": "Lignan enriched fraction (LRF) of Phyllanthus amarus promotes apoptotic cell death in human cervical cancer cells in vitro.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31653912",
+      "title": "Antitumor immunity augments the therapeutic effects of p53 activation on acute myeloid leukemia.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41595195",
+      "title": "Marrow Microenvironmental Pathobiology and Therapeutic Opportunities for <i>TP53</i>-Mutated Myelodysplastic Syndrome/Acute Myeloid Leukemia.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35371302",
+      "title": "BRD7 Stabilizes P53 via Dephosphorylation of MDM2 to Inhibit Tumor Growth in Breast Cancer Harboring Wild-type P53.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41003765",
+      "title": "Big data analysis reveals miR-874 as a suppressor and therapeutic target in the progression from endometriosis to ovarian cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38334409",
+      "title": "Nanoencapsulation of MDM2 Inhibitor RG7388 and Class-I HDAC Inhibitor Entinostat Enhances their Therapeutic Potential Through Synergistic Antitumor Effects and Reduction of Systemic Toxicity.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "31611375",
       "title": "Loss of p53 function at late stages of tumorigenesis confers ARF-dependent vulnerability to p53 reactivation therapy.",
@@ -1174,84 +1246,12 @@
       "title": "Par-4 activation restrains EMT-induced chemoresistance in PDAC by attenuating MDM-2.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "33205684",
-      "title": "Apoptosis targeted therapies in acute myeloid leukemia: an update.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34458771",
-      "title": "Cyclic peptide scaffold with ability to stabilize and deliver a helical cell-impermeable cargo across membranes of cultured cancer cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33291373",
-      "title": "Targeting MDM2 for Neuroblastoma Therapy: In Vitro and In Vivo Anticancer Activity and Mechanism of Action.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33317560",
-      "title": "Tripeptidyl peptidase I promotes human endometrial epithelial cell adhesive capacity implying a role in receptivity.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33396576",
-      "title": "Molecular and Biochemical Techniques for Deciphering p53-MDM2 Regulatory Mechanisms.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32880469",
-      "title": "CacyBP/SIP protein reduces p53 stability by enhancing Mdm2 activity in p53 mutant glioma cells.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33007410",
-      "title": "Targeting the p53-MDM2 pathway for neuroblastoma therapy: Rays of hope.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33303641",
-      "title": "mTOR inhibition acts as an unexpected checkpoint in p53-mediated tumor suppression.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33334825",
-      "title": "Differential requirements for MDM2 E3 activity during embryogenesis and in adult mice.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33641653",
-      "title": "Arsenic Dispensing Powder Promotes Erythropoiesis in Myelodysplastic Syndromes via Downregulation of HIF1A and Upregulation of GATA Factors.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33676897",
-      "title": "β-TrCP1 facilitates cell cycle checkpoint activation, DNA repair, and cell survival through ablation of β-TrCP2 in response to genotoxic stress.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38005300",
-      "title": "Conformational Stability of the N-Terminal Region of MDM2.",
-      "year": 2023,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T19:42:08+00:00",
-  "theory": "2026-12-31T20:00:02+00:00",
+  "crawl": "2026-12-31T20:12:11+00:00",
+  "theory": "2026-12-31T20:12:11+00:00",
   "verified": 101,
-  "proof": "2026-12-31T20:00:02+00:00",
+  "proof": "2026-12-31T20:12:11+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
