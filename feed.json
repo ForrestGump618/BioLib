@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T13:00:31+00:00",
-  "heartbeat": "2026-12-31T13:00:30+00:00",
+  "exported": "2026-12-31T13:15:28+00:00",
+  "heartbeat": "2026-12-31T13:15:27+00:00",
   "state": "idle",
-  "blocked": 98,
+  "blocked": 99,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1254,
+    "done": 1273,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T12:41:52+00:00",
+      "at": "2026-12-31T13:11:52+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T12:11:04+00:00",
+      "at": "2026-12-31T13:11:05+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32447485",
+      "title": "SHCBP1 promotes tumor cell proliferation, migration, and invasion, and is associated with poor prostate cancer prognosis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32616888",
+      "title": "Melanoma stem cell maintenance and chemo-resistance are mediated by CD133 signal to PI3K-dependent pathways.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32869731",
+      "title": "Altered tumor suppressor genes expression in Egyptian pesticide applicators exposed to organophosphate insecticides.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32963945",
+      "title": "Rational drug design, synthesis, and biological evaluation of novel chiral tetrahydronaphthalene-fused spirooxindole as MDM2-CDK4 dual inhibitor against glioblastoma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32759846",
+      "title": "Post-Translational Regulation of ARF: Perspective in Cancer.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32850448",
+      "title": "Targeting MDMX for Cancer Therapy: Rationale, Strategies, and Challenges.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32554467",
+      "title": "The RAS-interacting chaperone UNC119 drives the RASSF6-MDM2-p53 axis and antagonizes RAS-mediated malignant transformation.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32904724",
+      "title": "MDM2-C Functions as an E3 Ubiquitin Ligase.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39061962",
+      "title": "RNA Sequencing Reveals Candidate Genes and Pathways Associated with Resistance to MDM2 Antagonist Idasanutlin in TP53 Wild-Type Chronic Lymphocytic Leukemia.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35053170",
+      "title": "MDM2-Driven Ubiquitination Rapidly Removes p53 from Its Cognate Promoters.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35155432",
+      "title": "It's Getting Complicated-A Fresh Look at p53-MDM2-ARF Triangle in Tumorigenesis and Cancer Therapy.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37153032",
+      "title": "Anticancer effect of involucrasin A on colorectal cancer cells by modulating the Akt/MDM2/p53 pathway.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "32093809",
       "title": "A Novel BCL-2 Inhibitor APG-2575 Exerts Synthetic Lethality With BTK or MDM2-p53 Inhibitor in Diffuse Large B-Cell Lymphoma.",
@@ -1174,84 +1246,12 @@
       "title": "Effect of nano zinc oxide on proliferation and toxicity of human gingival cells.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "34893110",
-      "title": "[Effect of RITA on TP53 Mutant Human Mantle Cell Lymphoma Cell Line and Its Mechanism].",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34853727",
-      "title": "Tubule-specific deletion of LincRNA-p21ameliorates lipotoxic kidney injury.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34943974",
-      "title": "Killing by Degradation: Regulation of Apoptosis by the Ubiquitin-Proteasome-System.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34956872",
-      "title": "The Inhibitory Effects of 6-Thioguanine and 6-Mercaptopurine on the USP2a Target Fatty Acid Synthase in Human Submaxillary Carcinoma Cells.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34970530",
-      "title": "Design, Synthesis, Chemical and Biochemical Insights Into Novel Hybrid Spirooxindole-Based p53-MDM2 Inhibitors With Potential Bcl2 Signaling Attenuation.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34911439",
-      "title": "Resistance mechanisms to inhibitors of p53-MDM2 interactions in cancer therapy: can we overcome them?",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35018225",
-      "title": "Therapeutic opportunities in cancer therapy: targeting the p53-MDM2/MDMX interactions.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34581802",
-      "title": "Parkin interacting substrate phosphorylation by c-Abl drives dopaminergic neurodegeneration.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33988074",
-      "title": "Targeting p53-MDM2 interactions to identify small molecule inhibitors for cancer therapy: beyond \"Failure to rescue\".",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34820006",
-      "title": "Tanshinone IIA potentiates the efficacy of imatinib by regulating the AKT-MDM2-P53 signaling pathway in Philadelphia chromosome-positive acute lymphoblastic leukemia.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34826438",
-      "title": "Anticancer effects of veratramine via the phosphatidylinositol-3-kinase/serine-threonine kinase/mechanistic target of rapamycin and its downstream signaling pathways in human glioblastoma cell lines.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34863830",
-      "title": "Interference of p53:Twist1 interaction through competing nanobodies.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T12:41:57+00:00",
-  "theory": "2026-12-31T13:00:00+00:00",
+  "crawl": "2026-12-31T13:11:57+00:00",
+  "theory": "2026-12-31T13:11:57+00:00",
   "verified": 101,
-  "proof": "2026-12-31T13:00:00+00:00",
+  "proof": "2026-12-31T13:11:57+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
