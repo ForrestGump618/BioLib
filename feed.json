@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T05:00:10+00:00",
-  "heartbeat": "2026-12-31T05:00:07+00:00",
+  "exported": "2026-12-31T05:15:07+00:00",
+  "heartbeat": "2026-12-31T05:15:04+00:00",
   "state": "idle",
   "blocked": 70,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1026,
+    "done": 1044,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T04:41:31+00:00",
+      "at": "2026-12-31T05:11:32+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T04:10:52+00:00",
+      "at": "2026-12-31T05:10:54+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "34425169",
+      "title": "Time-dependent genomic response in primary human uroepithelial cells exposed to arsenite for up to 60 days.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34697748",
+      "title": "Andrographolide Induces Apoptosis in Gastric Cancer Cells through Reactivation of p53 and Inhibition of Mdm-2.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34502536",
+      "title": "Fe-N Co-Doped Titanium Dioxide Nanoparticles Induce Cell Death in Human Lung Fibroblasts in a p53-Independent Manner.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34511432",
+      "title": "FOXN3 inhibits cell proliferation and invasion via modulating the AKT/MDM2/p53 axis in human glioma.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34573428",
+      "title": "p53 mRNA Metabolism Links with the DNA Damage Response.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34551723",
+      "title": "MDMX is essential for the regulation of p53 protein levels in the absence of a functional MDM2 C-terminal tail.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34379507",
+      "title": "The Balance between p53 Isoforms Modulates the Efficiency of HIV-1 Infection in Macrophages.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34638320",
+      "title": "Metabolic Plasticity and Combinatorial Radiosensitisation Strategies in Human Papillomavirus-Positive Squamous Cell Carcinoma of the Head and Neck Cell Lines.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37710348",
+      "title": "Hexarelin alleviates apoptosis on ischemic acute kidney injury via MDM2/p53 pathway.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37353528",
+      "title": "Mdm2/p53 levels in bone marrow mesenchymal stromal cells are essential for maintaining the hematopoietic niche in response to DNA damage.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42231803",
+      "title": "EXPRESSION OF CONCERN: DIMP53-1: A Novel Small-Molecule Dual Inhibitor of p53-MDM2/X Interactions with Multifunctional p53-Dependent Anticancer Properties.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35720128",
+      "title": "Novel Allosteric Mechanism of Dual p53/MDM2 and p53/MDM4 Inhibition by a Small Molecule.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38312638",
+      "title": "SIVA-1 enhances acquired chemotherapeutic drug resistance of gastric cancer in vivo by regulating the ARF/MDM2/p53 pathway.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42385103",
+      "title": "Frequency and Prognostic Significance of Genetic Abnormalities in a Subgroup of Patients With Intermediate-Risk Neuroblastoma: A SIOPEN Study.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "34638383",
       "title": "UBE2M Drives Hepatocellular Cancer Progression as a p53 Negative Regulator by Binding to MDM2 and Ribosomal Protein L11.",
@@ -1162,93 +1246,9 @@
       "title": "Splicing Modulation Results in Aberrant Isoforms and Protein Products of p53 Pathway Genes and the Sensitization of B Cells to Non-Genotoxic MDM2 Inhibition.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "36168817",
-      "title": "Rapeseed peptide inhibits HepG2 cell proliferation by regulating the mitochondrial and P53 signaling pathways.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36342355",
-      "title": "Nutlin-3 acts as a DNA methyltransferase inhibitor to sensitize esophageal cancer to chemoradiation.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36585955",
-      "title": "Cyclo-glycylproline attenuates hydrogen peroxide-induced cellular damage mediated by the MDM2-p53 pathway in human neural stem cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36831221",
-      "title": "Caveolin-1-Related Intervention for Fibrotic Lung Diseases.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36638791",
-      "title": "Ribosomal proteins regulate 2-cell-stage transcriptome in mouse embryonic stem cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36837574",
-      "title": "Expression and Clinical Significance of MDM2 in Non-Functioning PitNETs.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36727434",
-      "title": "P-TEFb promotes cell survival upon p53 activation by suppressing intrinsic apoptosis pathway.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35995868",
-      "title": "p52-ZER6: a determinant of tumor cell sensitivity to MDM2-p53 binding inhibitors.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36416364",
-      "title": "Blockage of MDM2-mediated p53 ubiquitination by yuanhuacine restrains the carcinogenesis of prostate carcinoma cells by suppressing LncRNA LINC00665.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40523886",
-      "title": "Repurposing MDM2 inhibitor RG7388 for TP53-mutant NSCLC: a p53-independent pyroptotic mechanism via ROS/p-p38/NOXA/caspase-3/GSDME axis.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40308267",
-      "title": "Computational identification of potential natural terpenoid inhibitors of MDM2 for breast cancer therapy: molecular docking, molecular dynamics simulation, and ADMET analysis.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39047034",
-      "title": "Induction of the Mdm2 gene and protein by kinase signaling pathways is repressed by the pVHL tumor suppressor.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42788365",
-      "title": "[Retracted] CALB1 enhances the interaction between p53 and MDM2, and inhibits the senescence of ovarian cancer cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36941277",
-      "title": "MDM2 inhibitors, nutlin-3a and navtemadelin, retain efficacy in human and mouse cancer cells cultured in hypoxia.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T04:41:39+00:00",
+  "crawl": "2026-12-31T05:11:36+00:00",
   "theory": "2026-12-31T05:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-31T05:00:01+00:00",
