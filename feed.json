@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T11:30:06+00:00",
-  "heartbeat": "2026-12-31T11:30:04+00:00",
+  "exported": "2026-12-31T11:45:29+00:00",
+  "heartbeat": "2026-12-31T11:45:27+00:00",
   "state": "idle",
-  "blocked": 86,
+  "blocked": 94,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1214,
+    "done": 1224,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T11:11:50+00:00",
+      "at": "2026-12-31T11:41:51+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32900967",
+      "title": "p53 drives a transcriptional program that elicits a non-cell-autonomous response and alters cell state in vivo.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32971841",
+      "title": "The Undervalued Avenue to Reinstate Tumor Suppressor Functionality of the p53 Protein Family for Improved Cancer Therapy-Drug Repurposing.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33061576",
+      "title": "The Anti-Apoptotic Role of EBV-LMP1 in Lymphoma Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32727874",
+      "title": "Murine Cytomegalovirus M25 Proteins Sequester the Tumor Suppressor Protein p53 in Nuclear Accumulations.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32945383",
+      "title": "Resveratrol modulates the apoptosis and autophagic death of human lung adenocarcinoma A549 cells via a p53‑dependent pathway: Integrated bioinformatics analysis and experimental validation.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33020477",
+      "title": "c-Myc inactivation of p53 through the pan-cancer lncRNA MILIP drives cancer pathogenesis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32800832",
+      "title": "F-box protein FBXO31 modulates apoptosis and epithelial-mesenchymal transition of cervical cancer via inactivation of the PI3K/AKT-mediated MDM2/p53 axis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33116627",
+      "title": "MDM2-P53 Signaling Pathway-Mediated Upregulation of CDC20 Promotes Progression of Human Diffuse Large B-Cell Lymphoma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "33081324",
       "title": "Deferasirox-Dependent Iron Chelation Enhances Mitochondrial Dysfunction and Restores p53 Signaling by Stabilization of p53 Family Members in Leukemic Cells.",
@@ -1198,60 +1246,12 @@
       "title": "Functional interaction between S100A1 and MDM2 may modulate p53 signaling in normal and malignant endometrial cells.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35078113",
-      "title": "Hinokiflavone, as a MDM2 inhibitor, activates p53 signaling pathway to induce apoptosis in human colon cancer HCT116 cells.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34798199",
-      "title": "MDM2 is involved in the regulation of p53 expression in the immune response of oyster Crassostrea hongkongensis.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34883204",
-      "title": "MALAT1 downregulation is associated with polycystic ovary syndrome via binding with MDM2 and repressing P53 degradation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35039991",
-      "title": "Functions and roles of IFIX, a member of the human HIN-200 family, in human diseases.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38426258",
-      "title": "A common cellular response to broad splicing perturbations is characterized by metabolic transcript downregulation driven by the Mdm2-p53 axis.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35831864",
-      "title": "Targeting p53-MDM2 interaction by small-molecule inhibitors: learning from MDM2 inhibitors in clinical trials.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42169594",
-      "title": "Sesamin Mitigates Gastric Carcinogenesis via Modulation of the PI3K/AKT/mTOR Signaling Pathway in AGS Cells and MNNG-Induced Rats.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35128379",
-      "title": "TNFAIP8 modulates the survival and immune activity of Th17 cells via p53/ p21/ MDM2 pathway after acute insult.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T11:11:54+00:00",
-  "theory": "2026-12-31T11:11:55+00:00",
+  "crawl": "2026-12-31T11:41:56+00:00",
+  "theory": "2026-12-31T11:41:56+00:00",
   "verified": 101,
-  "proof": "2026-12-31T11:11:54+00:00",
+  "proof": "2026-12-31T11:41:56+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
