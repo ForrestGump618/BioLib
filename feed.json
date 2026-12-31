@@ -1,52 +1,142 @@
 {
   "version": 1,
-  "exported": "2026-12-31T18:00:26+00:00",
-  "heartbeat": "2026-12-31T18:00:16+00:00",
-  "state": "running",
-  "blocked": 119,
+  "exported": "2026-12-31T18:15:07+00:00",
+  "heartbeat": "2026-12-31T18:15:05+00:00",
+  "state": "idle",
+  "blocked": 123,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1393,
-    "pending": 1,
-    "running": 1,
+    "done": 1414,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T17:41:58+00:00",
+      "at": "2026-12-31T18:12:00+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T17:11:10+00:00",
+      "at": "2026-12-31T18:11:10+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2026-12-31T12:00:05+00:00",
-      "success": "2026-12-31T12:00:05+00:00",
+      "at": "2026-12-31T18:01:07+00:00",
+      "success": "2026-12-31T18:01:07+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-31T12:00:53+00:00",
+      "at": "2026-12-31T18:01:56+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2026-12-31T12:00:03+00:00",
-      "success": "2026-12-31T12:00:03+00:00",
+      "at": "2026-12-31T18:01:05+00:00",
+      "success": "2026-12-31T18:01:05+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2026-12-31T12:00:07+00:00",
-      "success": "2026-12-31T12:00:07+00:00",
+      "at": "2026-12-31T18:01:08+00:00",
+      "success": "2026-12-31T18:01:08+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "31736210",
+      "title": "Amelioration of age-related brain function decline by Bruton's tyrosine kinase inhibition.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31749402",
+      "title": "Inactivation of Mdm2 restores apoptosis proficiency of cooperativity mutant p53 in vivo.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32013837",
+      "title": "Pisosterol Induces G2/M Cell Cycle Arrest and Apoptosis via the ATM/ATR Signaling Pathway in Human Glioma Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32148392",
+      "title": "Inhibitory effect of Korean Red Ginseng extract on DNA damage response and apoptosis in Helicobacter pylori-infected gastric epithelial cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32797477",
+      "title": "MDM2 promotes the proliferation and inhibits the apoptosis of pituitary adenoma cells by directly interacting with p53.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31968249",
+      "title": "The Mitochondrial Protein MAVS Stabilizes p53 to Suppress Tumorigenesis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31979361",
+      "title": "The Antiproliferative Activity of Oxypeucedanin via Induction of G2/M Phase Cell Cycle Arrest and p53-Dependent MDM2/p21 Expression in Human Hepatoma Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31707831",
+      "title": "Inhibition of mTOR Signaling Enhances Maturation of Cardiomyocytes Derived From Human-Induced Pluripotent Stem Cells via p53-Induced Quiescence.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41097767",
+      "title": "Association of TP53 with Defective Long Chain 3-Hydroxy acyl-CoA Dehydrogenase Induced Non-Cirrhotic Hepatocellular Carcinoma.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35369583",
+      "title": "Correlation between p53 and Mdm2 expression with histopathological parameters in cattle squamous cell carcinomas.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41660279",
+      "title": "Ribosome biogenesis rate, a parameter of sensitivity to chemotherapeutic drugs inhibiting rRNA synthesis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40727760",
+      "title": "APG-115 Induces SLC7A11-Mediated Ferroptosis and Upregulates PD-L1 Expression in Thyroid Cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37794795",
+      "title": "Susceptibility of pediatric acute lymphoblastic leukemia to STAT3 inhibition depends on p53 induction.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34992144",
+      "title": "Small-Molecule NSC59984 Induces Mutant p53 Degradation through a ROS-ERK2-MDM2 Axis in Cancer Cells.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40177537",
+      "title": "Exploring recent advances in signaling pathways and hallmarks of uveal melanoma: a comprehensive review.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "31598806",
       "title": "IL-6 deficiency attenuates p53 protein accumulation in aged male mouse hippocampus.",
@@ -1156,102 +1246,12 @@
       "title": "Identification of a Catalytic Active but Non-Aggregating MDM2 RING Domain Variant.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "33661277",
-      "title": "Eukaryotic protein uS19: a component of the decoding site of ribosomes and a player in human diseases.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33765973",
-      "title": "Icaritin promotes apoptosis and inhibits proliferation by down-regulating AFP gene expression in hepatocellular carcinoma.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33785035",
-      "title": "Targeting AKT with costunolide suppresses the growth of colorectal cancer cells and induces apoptosis in vitro and in vivo.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34027038",
-      "title": "The complex role of SIRT7 in p53 stabilization: nucleophosmin joins the debate.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32820269",
-      "title": "PRC2 insufficiency causes p53-dependent dyserythropoiesis in myelodysplastic syndrome.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33660365",
-      "title": "A novel p53 regulator, C16ORF72/TAPR1, buffers against telomerase inhibition.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33686550",
-      "title": "MiR-6838-5p facilitates the proliferation and invasion of renal cell carcinoma cells through inhibiting the DMTF1/ARF-p53 axis.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33767425",
-      "title": "The ubiquitin ligase MDM2 sustains STAT5 stability to control T cell-mediated antitumor immunity.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33916029",
-      "title": "Targeting p53 for Melanoma Treatment: Counteracting Tumour Proliferation, Dissemination and Therapeutic Resistance.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34003788",
-      "title": "Mdm2 and MdmX: Partners in p53 Destruction.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35792674",
-      "title": "The Elephant Evolved p53 Isoforms that Escape MDM2-Mediated Repression and Cancer.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39450547",
-      "title": "SHARPIN is a novel gene of colorectal cancer that promotes tumor growth potentially via inhibition of p53 expression.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38540160",
-      "title": "New Insights into Chemoresistance Mediated by Mdm2 Inhibitors: The Benefits of Targeted Therapy over Common Cytostatics.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33071125",
-      "title": "Changes in miR-222 expression, DNA repair capacity, and MDM2-p53 axis in association with low-dose benzene genotoxicity and hematotoxicity.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33581134",
-      "title": "CXCR4 antagonism sensitizes cancer cells to novel indole-based MDM2/4 inhibitors in glioblastoma multiforme.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T17:42:03+00:00",
-  "theory": "2026-12-31T17:42:03+00:00",
+  "crawl": "2026-12-31T18:12:04+00:00",
+  "theory": "2026-12-31T18:12:04+00:00",
   "verified": 101,
-  "proof": "2026-12-31T17:42:03+00:00",
+  "proof": "2026-12-31T18:12:04+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
