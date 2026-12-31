@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T16:00:27+00:00",
-  "heartbeat": "2026-12-31T16:00:25+00:00",
+  "exported": "2026-12-31T16:15:31+00:00",
+  "heartbeat": "2026-12-31T16:15:28+00:00",
   "state": "idle",
   "blocked": 119,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1340,
+    "done": 1357,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T15:41:55+00:00",
+      "at": "2026-12-31T16:11:56+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T15:11:07+00:00",
+      "at": "2026-12-31T16:11:09+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31812766",
+      "title": "Combined cell death of co-exposure to aldehyde mixtures on human bronchial epithelial BEAS-2B cells: Molecular insights into the joint action.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31931413",
+      "title": "N6-methyladenosine mediates arsenite-induced human keratinocyte transformation by suppressing p53 activation.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32034661",
+      "title": "Advances and Perspectives in the Treatment of T-PLL.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35117630",
+      "title": "Metallothionein 1M (MT1M) inhibits lung adenocarcinoma cell viability, migration, and expression of cell mobility-related proteins through MDM2/p53/MT1M signaling.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32300595",
+      "title": "Targeting USP7-Mediated Deubiquitination of MDM2/MDMX-p53 Pathway for Cancer Therapy: Are We There Yet?",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32276266",
+      "title": "Inhibition of esophageal-carcinoma cell proliferation by genistein via suppression of JAK1/2-STAT3 and AKT/MDM2/p53 signaling pathways.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32372973",
+      "title": "A Systems Biology Approach Identifies Hidden Regulatory Connections Between the Circadian and Cell-Cycle Checkpoints.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32337406",
+      "title": "Computational Investigation on the p53-MDM2 Interaction Using the Potential of Mean Force Study.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39909906",
+      "title": "The molecular impact of miR-326 in acute lymphoblastic leukemia and its cross talk with P53.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43194634",
+      "title": "Integrated Clinical Pharmacology, Exposure-Response, and Dose-Reduction Modeling of Brigimadlin to Support Dose Optimization in the Project Optimus Era.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41514580",
+      "title": "DNA Damage Sensing and TP53 Function as Modulators of Sensitivity to Calicheamicin-Based Antibody-Drug Conjugates for Acute Leukemia.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42778648",
+      "title": "AI-enabled multi-omics pharmacogenomic modeling guides resistance-aware multitarget optimization of venetoclax therapy in acute myeloid leukemia.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "31371419",
       "title": "Combined inhibition of MDM2 and BCR-ABL1 tyrosine kinase targets chronic myeloid leukemia stem/progenitor cells in a murine model.",
@@ -1174,81 +1246,9 @@
       "title": "Puma, noxa, p53, and p63 differentially mediate stress pathway induced apoptosis.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "34214637",
-      "title": "Aflatoxin B1 interferes with embryonic liver development: Involvement of p53 signaling and apoptosis in zebrafish.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33930714",
-      "title": "Development and structural characterisation of human scFv targeting MDM2 spliced variant MDM215kDa.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33952867",
-      "title": "Elaboration of Non-naturally Occurring Helical Tripeptides as p53-MDM2/MDMX Interaction Inhibitors.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34306137",
-      "title": "Berbamine Inhibits Cell Proliferation and Migration and Induces Cell Death of Lung Cancer Cells via Regulating c-Maf, PI3K/Akt, and MDM2-P53 Pathways.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33165811",
-      "title": "Sodium cantharidinate, a novel anti-pancreatic cancer agent that activates functional p53.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33974899",
-      "title": "Establishment of drug-resistant cell lines under the treatment with chemicals acting through different mechanisms.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34099490",
-      "title": "Valosin-Containing Protein Stabilizes Mutant p53 to Promote Pancreatic Cancer Growth.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38709242",
-      "title": "Transfected SARS-CoV-2 spike DNA for mammalian cell expression inhibits p53 activation of p21(WAF1), TRAIL Death Receptor DR5 and MDM2 proteins in cancer cells and increases cancer cell viability after chemotherapy exposure.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39649279",
-      "title": "CENPN contributes to pancreatic carcinoma progression through the MDM2-mediated p53 signaling pathway.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42507055",
-      "title": "Pleomorphic Adenoma of the Palate with Bizarre Ductal and Myoepithelial Cells: A Case Image.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41608334",
-      "title": "Evaluating murine double minute 2 status as a stratification tool for risk-adapted management in plasma cell neoplasms.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39215364",
-      "title": "Synthetic lethality of combined ULK1 defection and p53 restoration induce pyroptosis by directly upregulating GSDME transcription and cleavage activation through ROS/NLRP3 signaling.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T15:42:00+00:00",
+  "crawl": "2026-12-31T16:12:00+00:00",
   "theory": "2026-12-31T16:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-31T16:00:01+00:00",
