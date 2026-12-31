@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T12:00:17+00:00",
-  "heartbeat": "2026-12-31T12:00:03+00:00",
-  "state": "running",
-  "blocked": 94,
+  "exported": "2026-12-31T12:15:02+00:00",
+  "heartbeat": "2026-12-31T12:14:59+00:00",
+  "state": "idle",
+  "blocked": 98,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1224,
-    "pending": 1,
-    "running": 1,
+    "done": 1244,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T11:41:51+00:00",
+      "at": "2026-12-31T12:11:51+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T11:11:03+00:00",
+      "at": "2026-12-31T12:11:04+00:00",
       "status": "ok"
     },
     "signor": {
@@ -28,7 +28,7 @@
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-31T06:01:09+00:00",
+      "at": "2026-12-31T12:00:53+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32759502",
+      "title": "Loss of Sbds in zebrafish leads to neutropenia and pancreas and liver atrophy.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32819562",
+      "title": "HIV-1 Nef promotes ubiquitination and proteasomal degradation of p53 tumor suppressor protein by using E6AP.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32894144",
+      "title": "Circular RNA CDR1as disrupts the p53/MDM2 complex to inhibit Gliomagenesis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32653500",
+      "title": "Resurrecting a p53 peptide activator - An enabling nanoengineering strategy for peptide therapeutics.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32535367",
+      "title": "Heavy ion radiation-induced DNA damage mediates apoptosis via the Rpl27a-Rpl5-MDM2-p53/E2F1 signaling pathway in mouse spermatogonia.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32934219",
+      "title": "CDK9 activity is critical for maintaining MDM4 overexpression in tumor cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33014050",
+      "title": "CEP131 Abrogates CHK1 Inhibitor-Induced Replication Defects and Is Associated with Unfavorable Outcome in Neuroblastoma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32947864",
+      "title": "RBM10, a New Regulator of p53.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38640125",
+      "title": "Xinnaotongluo liquid protects H9c2 cells from H/R-induced damage by regulating MDM2/STEAP3.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35927984",
+      "title": "The Dual Roles of MAGE-C2 in p53 Ubiquitination and Cell Proliferation Through E3 Ligases MDM2 and TRIM28.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35744849",
+      "title": "Synthesis and Biological Evaluation of Novel Synthetic Indolone Derivatives as Anti-Tumor Agents Targeting p53-MDM2 and p53-MDMX.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "32900967",
       "title": "p53 drives a transcriptional program that elicits a non-cell-autonomous response and alters cell state in vivo.",
@@ -1180,78 +1246,12 @@
       "title": "Flap endonuclease 1 Facilitated Hepatocellular Carcinoma Progression by Enhancing USP7/MDM2-mediated P53 Inactivation.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35734447",
-      "title": "PROTAC Degraders with Ligands Recruiting MDM2 E3 Ubiquitin Ligase: An Updated Perspective.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35971329",
-      "title": "Treatment with b-AP15 to Inhibit UCHL5 and USP14 Deubiquitinating Activity and Enhance p27 and Cyclin E1 for Tumors with p53 Deficiency.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35008383",
-      "title": "Targeting Post-Translational Regulation of p53 in Colorectal Cancer by Exploiting Vulnerabilities in the p53-MDM2 Axis.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35073964",
-      "title": "Loss of RPS27a expression regulates the cell cycle, apoptosis, and proliferation via the RPL11-MDM2-p53 pathway in lung adenocarcinoma cells.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34562520",
-      "title": "Choline-induced SLC5A7 impairs colorectal cancer growth by stabilizing p53 protein.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32741700",
-      "title": "Targeting p53 for the treatment of cancer.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34465864",
-      "title": "PHF6 and JAK3 mutations cooperate to drive T-cell acute lymphoblastic leukemia progression.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34990928",
-      "title": "A new FGF1 variant protects against adriamycin-induced cardiotoxicity via modulating p53 activity.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35105861",
-      "title": "PPM1D mutations are oncogenic drivers of de novo diffuse midline glioma formation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34806333",
-      "title": "The Discovery of Potential MDM2 Inhibitors: A Combination of Pharmacophore Modeling, Virtual Screening, Molecular Docking Studies, and in vitro/in vivo Biological Evaluation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35177036",
-      "title": "Functional interaction between S100A1 and MDM2 may modulate p53 signaling in normal and malignant endometrial cells.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T11:41:56+00:00",
-  "theory": "2026-12-31T11:41:56+00:00",
+  "crawl": "2026-12-31T12:11:55+00:00",
+  "theory": "2026-12-31T12:11:55+00:00",
   "verified": 101,
-  "proof": "2026-12-31T11:41:56+00:00",
+  "proof": "2026-12-31T12:11:55+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
