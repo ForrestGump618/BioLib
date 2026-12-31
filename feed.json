@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T00:30:12+00:00",
-  "heartbeat": "2026-12-31T00:30:10+00:00",
+  "exported": "2026-12-31T00:45:19+00:00",
+  "heartbeat": "2026-12-31T00:45:17+00:00",
   "state": "idle",
   "blocked": 49,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 899,
+    "done": 908,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T00:11:19+00:00",
+      "at": "2026-12-31T00:41:21+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35625571",
+      "title": "Hinokiflavone Inhibits MDM2 Activity by Targeting the MDM2-MDMX RING Domain.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35563397",
+      "title": "Therapeutics Targeting p53-MDM2 Interaction to Induce Cancer Cell Death.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35034103",
+      "title": "Non-coding small nucleolar RNA SNORD17 promotes the progression of hepatocellular carcinoma through a positive feedback loop upon p53 inactivation.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35347542",
+      "title": "Farnesoid X receptor functions in cervical cancer via the p14ARF-mouse double minute 2-p53 pathway.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35383292",
+      "title": "The genotypes and phenotypes of missense mutations in the proline domain of the p53 protein.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35444234",
+      "title": "p53 at the crossroad of DNA replication and ribosome biogenesis stress pathways.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35693277",
+      "title": "Triptolide promotes degradation of the unfolded gain-of-function Tp53R175H/Y220C mutant protein by initiating heat shock protein 70 transcription in non-small cell lung cancer.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35646981",
+      "title": "A Network Pharmacology Study: Reveal the Mechanisms of Palovarotene Against Heterotopic Ossification.",
+      "year": 2022,
+      "source": "pubmed"
+    },
     {
       "pmid": "35316214",
       "title": "ZFP36L2 suppresses mTORc1 through a P53-dependent pathway to prevent peripartum cardiomyopathy in mice.",
@@ -1198,57 +1246,9 @@
       "title": "Death-associated protein kinase 1 phosphorylates MDM2 and inhibits its protein stability and function.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37864286",
-      "title": "Inorganic arsenic-mediated upregulation of TUG1 promotes apoptosis in human bronchial epithelial cells by activating the p53 signaling pathway.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38081931",
-      "title": "Gankyrin inhibits ferroptosis through the p53/SLC7A11/GPX4 axis in triple-negative breast cancer cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38028203",
-      "title": "A CRISPR-Cas9 library screening identifies CARM1 as a critical inhibitor of ferroptosis in hepatocellular carcinoma cells.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38093368",
-      "title": "Nutlin-3a induces KRAS mutant/p53 wild type lung cancer specific methuosis-like cell death that is dependent on GFPT2.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38062557",
-      "title": "Discovery of JN122, a Spiroindoline-Containing Molecule that Inhibits MDM2/p53 Protein-Protein Interaction and Exerts Robust In Vivo Antitumor Efficacy.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38159247",
-      "title": "SRSF7 downregulation induces cellular senescence through generation of MDM2 variants.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38192254",
-      "title": "SP-8356: A Novel Verbenone Derivative Exerts In Vitro Anti-Non-Small Cell Lung Cancer Effects, Promotes Apoptosis via The P53/MDM2 Axis and Inhibits Tumor Formation in Mice.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37670707",
-      "title": "Research Progress of the Molecular Mechanism of Antithyroid Cancer Activity of Shikonin.",
-      "year": 2024,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T00:11:24+00:00",
+  "crawl": "2026-12-31T00:41:25+00:00",
   "theory": "2026-12-31T00:00:54+00:00",
   "verified": 101,
   "proof": "2026-12-31T00:00:54+00:00",
