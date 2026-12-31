@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T03:00:27+00:00",
-  "heartbeat": "2026-12-31T03:00:27+00:00",
+  "exported": "2026-12-31T03:15:11+00:00",
+  "heartbeat": "2026-12-31T03:15:09+00:00",
   "state": "idle",
-  "blocked": 62,
+  "blocked": 66,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 967,
+    "done": 985,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T02:41:27+00:00",
+      "at": "2026-12-31T03:11:28+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T02:10:50+00:00",
+      "at": "2026-12-31T03:10:50+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "35018225",
+      "title": "Therapeutic opportunities in cancer therapy: targeting the p53-MDM2/MDMX interactions.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34581802",
+      "title": "Parkin interacting substrate phosphorylation by c-Abl drives dopaminergic neurodegeneration.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33988074",
+      "title": "Targeting p53-MDM2 interactions to identify small molecule inhibitors for cancer therapy: beyond \"Failure to rescue\".",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34820006",
+      "title": "Tanshinone IIA potentiates the efficacy of imatinib by regulating the AKT-MDM2-P53 signaling pathway in Philadelphia chromosome-positive acute lymphoblastic leukemia.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34826438",
+      "title": "Anticancer effects of veratramine via the phosphatidylinositol-3-kinase/serine-threonine kinase/mechanistic target of rapamycin and its downstream signaling pathways in human glioblastoma cell lines.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34863830",
+      "title": "Interference of p53:Twist1 interaction through competing nanobodies.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35099326",
+      "title": "Effect of nano zinc oxide on proliferation and toxicity of human gingival cells.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35100952",
+      "title": "Anticancer and Antimicrobial Evaluations on Alternative Reading Frame (ARF) Peptides and their Derivatives.",
+      "year": 2022,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42177192",
+      "title": "USP7 inhibition perturbs proteostasis and tumorigenesis in triple-negative breast cancer.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39144622",
+      "title": "MDM2 inhibitor APG-115 synergizes with ABT-199 to induce cell apoptosis in chronic lymphocytic leukemia.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42828699",
+      "title": "Evaluation of novel targeted small-molecule therapeutics in desmoplastic small round cell tumor (DSRCT) cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37867720",
+      "title": "In Silico Study of a Small Bioactive Molecule Targeting Topoisomerase II and P53-MDM2 Complex in Triple-Negative Breast Cancer.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42387058",
+      "title": "Correction: SIRT7 activates p53 by enhancing PCAF-mediated MDM2 degradation to arrest the cell cycle.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "35173534",
       "title": "Flap endonuclease 1 Facilitated Hepatocellular Carcinoma Progression by Enhancing USP7/MDM2-mediated P53 Inactivation.",
@@ -1168,90 +1246,12 @@
       "title": "UTP11 deficiency suppresses cancer development via nucleolar stress and ferroptosis.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37099958",
-      "title": "Environmental toxin chlorpyrifos induces liver injury by activating P53-mediated ferroptosis via GSDMD-mtROS.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37203180",
-      "title": "Fenpropathrin Induces GLT-1 Ubiquitination and Increases IL-6 Secretion through the Mdm2-p53 Pathway.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41331036",
-      "title": "O-GlcNAcylation of DDB1 at Ser-764 by OGT promotes cancer cell stemness in colorectal cancer through increased polyubiquitination of p53.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39313097",
-      "title": "Activation of the Snail transcription factor induces Mdm2 gene expression.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41203614",
-      "title": "Cellular activity upregulation of the thermolabile p53 cancer mutant Y220C by small molecule indazole derivatives.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39830683",
-      "title": "Raman active diyne-girder conformationally constrained p53 stapled peptides bind to MDM2 for visualisation without fluorophores.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40046748",
-      "title": "Dual inhibitor of MDM2 and NFAT1 for experimental therapy of breast cancer: <i>in vitro</i> and <i>in vivo</i> anticancer activities and newly discovered effects on cancer metabolic pathways.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37291112",
-      "title": "hMOF induces cisplatin resistance of ovarian cancer by regulating the stability and expression of MDM2.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37294480",
-      "title": "The crosstalk between ubiquitin-conjugating enzyme E2Q1 and p53 in colorectal cancer: An in vitro analysis.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36881716",
-      "title": "hCINAP alleviates senescence by regulating MDM2 via p14ARF and the HDAC1/CoREST complex.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37130471",
-      "title": "Synthesis and biological evaluation of dual MDM2/XIAP inhibitors based on the tetrahydroquinoline scaffold.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37509605",
-      "title": "The Novel MDM4 Inhibitor CEP-1347 Activates the p53 Pathway and Blocks Malignant Meningioma Growth In Vitro and In Vivo.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37511096",
-      "title": "SF3B1 Mutations Are Associated with Resistance to Non-Genotoxic MDM2 Inhibition in Chronic Lymphocytic Leukemia.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T02:41:32+00:00",
-  "theory": "2026-12-31T03:00:00+00:00",
+  "crawl": "2026-12-31T03:11:32+00:00",
+  "theory": "2026-12-31T03:10:52+00:00",
   "verified": 101,
-  "proof": "2026-12-31T03:00:00+00:00",
+  "proof": "2026-12-31T03:10:52+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
