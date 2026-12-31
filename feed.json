@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T07:00:31+00:00",
-  "heartbeat": "2026-12-31T07:00:29+00:00",
+  "exported": "2026-12-31T07:15:15+00:00",
+  "heartbeat": "2026-12-31T07:15:13+00:00",
   "state": "idle",
-  "blocked": 70,
+  "blocked": 77,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1084,
+    "done": 1102,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T06:41:36+00:00",
+      "at": "2026-12-31T07:11:37+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T06:10:56+00:00",
+      "at": "2026-12-31T07:10:58+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33725632",
+      "title": "Design, synthesis, and biological evaluation of nitroisoxazole-containing spiro[pyrrolidin-oxindole] derivatives as novel glutathione peroxidase 4/mouse double minute 2 dual inhibitors that inhibit breast adenocarcinoma cell proliferation.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33771522",
+      "title": "MiR-221-3p-mediated downregulation of MDM2 reverses the paclitaxel resistance of non-small cell lung cancer in vitro and in vivo.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34065345",
+      "title": "Mechanisms of TP53 Pathway Inactivation in Embryonic and Somatic Cells-Relevance for Understanding (Germ Cell) Tumorigenesis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33905247",
+      "title": "Solution-State Preorganization of Cyclic β-Hairpin Ligands Determines Binding Mechanism and Affinities for MDM2.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34044759",
+      "title": "miR-29a sensitizes the response of glioma cells to temozolomide by modulating the P53/MDM2 feedback loop.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33601405",
+      "title": "Mutation in Eftud2 causes craniofacial defects in mice via mis-splicing of Mdm2 and increased P53.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33823233",
+      "title": "Susceptibility to DNA damage caused by abrogation of Rad54 homolog B: A putative mechanism for chemically induced cleft palate.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33504557",
+      "title": "Inhibition of MDM2 Promotes Antitumor Responses in p53 Wild-Type Cancer Cells through Their Interaction with the Immune and Stromal Microenvironment.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40959275",
+      "title": "Increased CAPG inhibits ferroptosis to drive tumor proliferation and sorafenib resistance in hepatocellular carcinoma via the WDR74-p53-SLC7A11 pathway.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39097584",
+      "title": "A testis-specific lncRNA functions as a post-transcriptional regulator of MDM2 and stimulates apoptosis of testicular germ cell tumor cells.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "43135302",
+      "title": "Ribociclib plus siremadlin in patients with molecularly selected advanced solid tumors (MegaMOST): a multicentre, open-label, phase 2 platform trial.",
+      "year": 2027,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42105150",
+      "title": "The role of e3 ubiquitin ligases and deubiquitinating enzymes in hepatocellular carcinoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "33575875",
       "title": "Role of TSC1 in physiology and diseases.",
@@ -1174,84 +1246,12 @@
       "title": "Irf2bp2a regulates liver development via stabilizing P53 protein in zebrafish.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35730240",
-      "title": "Transcription factor YY1 contributes to human melanoma cell growth through modulating the p53 signalling pathway.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35752348",
-      "title": "A common pathway to cancer: Oncogenic mutations abolish p53 oscillations.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36381321",
-      "title": "CKB affects human osteosarcoma progression by regulating the p53 pathway.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36291909",
-      "title": "Association between Dysfunction of the Nucleolar Stress Response and Multidrug Resistance in Pediatric Acute Lymphoblastic Leukemia.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36267915",
-      "title": "MiRNA-103 downmodulates CCR5 expression reducing human immunodeficiency virus type-1 entry and impacting latency establishment in CD4+ T cells.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36358645",
-      "title": "ZFP14 Regulates Cancer Cell Growth and Migration by Modulating p53 Protein Stability as Part of the MDM2 E3 Ubiquitin Ligase Complex.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36358925",
-      "title": "Inhibition of Wdr5 Attenuates Ang-II-Induced Fibroblast-to-Myofibroblast Transition in Cardiac Fibrosis by Regulating Mdm2/P53/P21 Pathway.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35895384",
-      "title": "Quantitation of navtemadlin in human plasma and brain tissue by liquid chromatography-tandem mass spectrometry.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36054965",
-      "title": "RANKL down-regulates the mast cell proliferation through inducing senescence.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36182968",
-      "title": "CRISPR-based kinome-screening revealed MINK1 as a druggable player to rewire 5FU-resistance in OSCC through AKT/MDM2/p53 axis.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36322626",
-      "title": "TRIM35-mediated degradation of nuclear PKM2 destabilizes GATA4/6 and induces P53 in cardiomyocytes to promote heart failure.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36099437",
-      "title": "p53 Pathway Inactivation Drives SMARCB1-deficient p53-wildtype Epithelioid Sarcoma Onset Indicating Therapeutic Vulnerability Through MDM2 Inhibition.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T06:41:40+00:00",
-  "theory": "2026-12-31T07:00:02+00:00",
+  "crawl": "2026-12-31T07:11:43+00:00",
+  "theory": "2026-12-31T07:11:01+00:00",
   "verified": 101,
-  "proof": "2026-12-31T07:00:02+00:00",
+  "proof": "2026-12-31T07:11:01+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
