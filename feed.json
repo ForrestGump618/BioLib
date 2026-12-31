@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T18:30:13+00:00",
-  "heartbeat": "2026-12-31T18:30:11+00:00",
+  "exported": "2026-12-31T18:45:27+00:00",
+  "heartbeat": "2026-12-31T18:45:24+00:00",
   "state": "idle",
-  "blocked": 123,
+  "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1414,
+    "done": 1424,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T18:12:00+00:00",
+      "at": "2026-12-31T18:42:01+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31885624",
+      "title": "Palmitic Acid Methyl Ester Induces G2/M Arrest in Human Bone Marrow-Derived Mesenchymal Stem Cells via the p53/p21 Pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31691804",
+      "title": "Splicing factor DHX15 affects tp53 and mdm2 expression via alternate splicing and promoter usage.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31969497",
+      "title": "[THAP11 mediates the proliferation and apoptosis of esophageal cancer cells via inhibiting ubiquitination of p53].",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31149840",
+      "title": "Ethanolic Extract of Lagerstroemia Speciosa (L.) Pers., Induces Apoptosis and Cell Cycle Arrest in HepG2 Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31383135",
+      "title": "Nanopore Analysis on the Drug-Induced Conformation Change of a p53-Linker-Mouse Double Minute 2 Protein Complex.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31545368",
+      "title": "GRWD1 directly interacts with p53 and negatively regulates p53 transcriptional activity.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31573955",
+      "title": "Identification of FES as a Novel Radiosensitizing Target in Human Cancers.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31591476",
+      "title": "RNA-binding motif protein 10 induces apoptosis and suppresses proliferation by activating p53.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "31736210",
       "title": "Amelioration of age-related brain function decline by Bruton's tyrosine kinase inhibition.",
@@ -1198,60 +1246,12 @@
       "title": "An Azomethine Derivative, BCS3, Targets XIAP and cIAP1/2 to Arrest Breast Cancer Progression Through MDM2-p53 and Bcl-2-Caspase Signaling Modulation.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "42934724",
-      "title": "The evolving role of TP53 mutation in hepatocellular carcinoma (HCC).",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39333141",
-      "title": "SURF2 is a MDM2 antagonist in triggering the nucleolar stress response.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33668835",
-      "title": "Pharmacological Activation of p53 during Human Monocyte to Macrophage Differentiation Attenuates Their Pro-Inflammatory Activation by TLR4, TLR7 and TLR8 Agonists.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33569547",
-      "title": "Hsp90 inhibition protects the brain microvascular endothelium against oxidative stress.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33574930",
-      "title": "CD90 affects the biological behavior and energy metabolism level of gastric cancer cells by targeting the PI3K/AKT/HIF-1α signaling pathway.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33678118",
-      "title": "TP53/miR-129/MDM2/4/TP53 feedback loop modulates cell proliferation and apoptosis in retinoblastoma.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33788740",
-      "title": "MDM4 as a Prognostic Factor for Patients With Gastric Cancer With Low Expression of p53.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33450248",
-      "title": "Identification of a Catalytic Active but Non-Aggregating MDM2 RING Domain Variant.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T18:12:04+00:00",
-  "theory": "2026-12-31T18:12:04+00:00",
+  "crawl": "2026-12-31T18:42:05+00:00",
+  "theory": "2026-12-31T18:42:05+00:00",
   "verified": 101,
-  "proof": "2026-12-31T18:12:04+00:00",
+  "proof": "2026-12-31T18:42:05+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
