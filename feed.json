@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T17:00:05+00:00",
-  "heartbeat": "2026-12-31T17:00:02+00:00",
+  "exported": "2026-12-31T17:15:22+00:00",
+  "heartbeat": "2026-12-31T17:15:20+00:00",
   "state": "idle",
   "blocked": 119,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1366,
+    "done": 1383,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T16:41:57+00:00",
+      "at": "2026-12-31T17:11:57+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T16:11:09+00:00",
+      "at": "2026-12-31T17:11:10+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31907996",
+      "title": "Mdm2 is a target and mediator of IRP2 in cell growth control.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32062612",
+      "title": "Berberine promotes XIAP-mediated cells apoptosis by upregulation of miR-24-3p in acute lymphoblastic leukemia.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32075226",
+      "title": "Mdm2 and MdmX RING Domains Play Distinct Roles in the Regulation of p53 Responses: A Comparative Study of Mdm2 and MdmX RING Domains in U2OS Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31847675",
+      "title": "Mdm2 Promotes Odontoblast-like Differentiation by Ubiquitinating Dlx3 and p53.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31866490",
+      "title": "CDK9 inhibitors reactivate p53 by downregulating iASPP.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32064756",
+      "title": "Inhibition of USP7 activity selectively eliminates senescent cells in part via restoration of p53 activity.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32066912",
+      "title": "miR-4711-5p regulates cancer stemness and cell cycle progression via KLF5, MDM2 and TFDP1 in colon cancer cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32521839",
+      "title": "mdm2 oncogene in laryngeal squamous cell carcinoma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39802403",
+      "title": "Targeting the MYCN-MDM2 pathways for cancer therapy: Are they druggable?",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41355704",
+      "title": "ACSL5 Regulates Glucose Metabolism and Chemotherapy Sensitivity in Colorectal Cancer Cells under Glutamine Deficiency.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36852267",
+      "title": "UBE2J1 knockdown promotes cell apoptosis in endometrial cancer via regulating PI3K/AKT and MDM2/p53 signaling.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35735670",
+      "title": "Ubiquitin receptors play redundant roles in the proteasomal degradation of the p53 repressor MDM2.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "32156064",
       "title": "Recent Small-Molecule Inhibitors of the p53-MDM2 Protein-Protein Interaction.",
@@ -1174,81 +1246,9 @@
       "title": "MiR-221-3p-mediated downregulation of MDM2 reverses the paclitaxel resistance of non-small cell lung cancer in vitro and in vivo.",
       "year": 2021,
       "source": "pubmed"
-    },
-    {
-      "pmid": "34065345",
-      "title": "Mechanisms of TP53 Pathway Inactivation in Embryonic and Somatic Cells-Relevance for Understanding (Germ Cell) Tumorigenesis.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33905247",
-      "title": "Solution-State Preorganization of Cyclic β-Hairpin Ligands Determines Binding Mechanism and Affinities for MDM2.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34044759",
-      "title": "miR-29a sensitizes the response of glioma cells to temozolomide by modulating the P53/MDM2 feedback loop.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33601405",
-      "title": "Mutation in Eftud2 causes craniofacial defects in mice via mis-splicing of Mdm2 and increased P53.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33823233",
-      "title": "Susceptibility to DNA damage caused by abrogation of Rad54 homolog B: A putative mechanism for chemically induced cleft palate.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33504557",
-      "title": "Inhibition of MDM2 Promotes Antitumor Responses in p53 Wild-Type Cancer Cells through Their Interaction with the Immune and Stromal Microenvironment.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40959275",
-      "title": "Increased CAPG inhibits ferroptosis to drive tumor proliferation and sorafenib resistance in hepatocellular carcinoma via the WDR74-p53-SLC7A11 pathway.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39097584",
-      "title": "A testis-specific lncRNA functions as a post-transcriptional regulator of MDM2 and stimulates apoptosis of testicular germ cell tumor cells.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43135302",
-      "title": "Ribociclib plus siremadlin in patients with molecularly selected advanced solid tumors (MegaMOST): a multicentre, open-label, phase 2 platform trial.",
-      "year": 2027,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42105150",
-      "title": "The role of e3 ubiquitin ligases and deubiquitinating enzymes in hepatocellular carcinoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33575875",
-      "title": "Role of TSC1 in physiology and diseases.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33686772",
-      "title": "Safety and pharmacokinetics of milademetan, a MDM2 inhibitor, in Japanese patients with solid tumors: A phase I study.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T16:42:02+00:00",
+  "crawl": "2026-12-31T17:12:01+00:00",
   "theory": "2026-12-31T17:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-31T17:00:02+00:00",
