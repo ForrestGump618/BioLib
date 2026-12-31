@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T13:30:08+00:00",
-  "heartbeat": "2026-12-31T13:30:06+00:00",
+  "exported": "2026-12-31T13:45:05+00:00",
+  "heartbeat": "2026-12-31T13:45:04+00:00",
   "state": "idle",
-  "blocked": 99,
+  "blocked": 103,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1273,
+    "done": 1283,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T13:11:52+00:00",
+      "at": "2026-12-31T13:41:52+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32234759",
+      "title": "Metastatic Melanoma Patient-Derived Xenografts Respond to MDM2 Inhibition as a Single Agent or in Combination with BRAF/MEK Inhibition.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32681102",
+      "title": "A combination of AZD5363 and FH5363 induces lethal autophagy in transformed hepatocytes.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32334023",
+      "title": "Characterization of porcine p53 and its regulation by porcine Mdm2.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32390036",
+      "title": "Diarylethene moiety as an enthalpy-entropy switch: photoisomerizable stapled peptides for modulating p53/MDM2 interaction.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32049643",
+      "title": "Small-molecule modulation of p53 protein-protein interactions.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32661168",
+      "title": "The pseudo-caspase FLIP(L) regulates cell fate following p53 activation.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32011031",
+      "title": "Small-molecule MDM2 inhibitor LQFM030-induced apoptosis in p53-null K562 chronic myeloid leukemia cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32404993",
+      "title": "p53: 800 million years of evolution and 40 years of discovery.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "32447485",
       "title": "SHCBP1 promotes tumor cell proliferation, migration, and invasion, and is associated with poor prostate cancer prognosis.",
@@ -1198,60 +1246,12 @@
       "title": "Patients with AML with WT TP53 but defective TP53-mediated apoptosis have a dismal survival.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "38803221",
-      "title": "NFAT activation by FKBP52 promotes cancer cell proliferation by suppressing p53.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42510940",
-      "title": "Between Chemical Simplicity and Biological Complexity: In Silico Profiling of Butyrolactones I and III as Potential Multi-Target Drug Candidates.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41422545",
-      "title": "Receptor-Mediated Shuttling of a D-Amino Acid Peptide Achieves High Nanomolar Cytosolic Concentrations.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38059334",
-      "title": "Searching for novel MDM2/MDMX dual inhibitors through a drug repurposing approach.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37963859",
-      "title": "LASS2 enhances p53 protein stability and nuclear import to suppress liver cancer progression through interaction with MDM2/MDMX.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40315418",
-      "title": "Characterization and Clinical Implications of p53 Dysfunction in Patients With Myelodysplastic Syndromes.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34592889",
-      "title": "Tumor suppressing role of serum-derived exosomal microRNA-15a in osteosarcoma cells through the GATA binding protein 2/murine double minute 2 axis and the p53 signaling pathway.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34797187",
-      "title": "Effect of nano zinc oxide on proliferation and toxicity of human gingival cells.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T13:11:57+00:00",
-  "theory": "2026-12-31T13:11:57+00:00",
+  "crawl": "2026-12-31T13:41:57+00:00",
+  "theory": "2026-12-31T13:41:57+00:00",
   "verified": 101,
-  "proof": "2026-12-31T13:11:57+00:00",
+  "proof": "2026-12-31T13:41:57+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
