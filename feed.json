@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T21:30:26+00:00",
-  "heartbeat": "2026-12-31T21:30:24+00:00",
+  "exported": "2026-12-31T21:45:07+00:00",
+  "heartbeat": "2026-12-31T21:45:07+00:00",
   "state": "idle",
   "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1498,
+    "done": 1507,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T21:12:09+00:00",
+      "at": "2026-12-31T21:42:11+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31110156",
+      "title": "Identification of TP53RK-Binding Protein (TPRKB) Dependency in TP53-Deficient Cancers.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31128101",
+      "title": "Age-related distribution and potential role of SNCB in topographically different retinal areas of the common marmoset Callithrix jacchus, including the macula.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31183995",
+      "title": "Modulated electro-hyperthermia induced p53 driven apoptosis and cell cycle arrest additively support doxorubicin chemotherapy of colorectal cancer in vitro.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31189611",
+      "title": "Targeting Mitochondrial Proline Dehydrogenase with a Suicide Inhibitor to Exploit Synthetic Lethal Interactions with p53 Upregulation and Glutaminase Inhibition.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31394868",
+      "title": "Basal Level p53 Suppresses Antiviral Immunity against Foot-and-Mouth Disease Virus.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31405162",
+      "title": "Synthesis, Biological and In Silico Evaluation of Pure Nucleobase-Containing Spiro (Indane-Isoxazolidine) Derivatives as Potential Inhibitors of MDM2-p53 Interaction.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31239268",
+      "title": "TRIM67 Activates p53 to Suppress Colorectal Cancer Initiation and Progression.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31489110",
+      "title": "Contemplations on MDMX (MDM4) driving triple negative breast cancer circulating tumor cells and metastasis.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "31440117",
       "title": "The role of MDM2 amplification and overexpression in therapeutic resistance of malignant tumors.",
@@ -1198,57 +1246,9 @@
       "title": "CEP131 Abrogates CHK1 Inhibitor-Induced Replication Defects and Is Associated with Unfavorable Outcome in Neuroblastoma.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "32947864",
-      "title": "RBM10, a New Regulator of p53.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38640125",
-      "title": "Xinnaotongluo liquid protects H9c2 cells from H/R-induced damage by regulating MDM2/STEAP3.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35927984",
-      "title": "The Dual Roles of MAGE-C2 in p53 Ubiquitination and Cell Proliferation Through E3 Ligases MDM2 and TRIM28.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35744849",
-      "title": "Synthesis and Biological Evaluation of Novel Synthetic Indolone Derivatives as Anti-Tumor Agents Targeting p53-MDM2 and p53-MDMX.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32900967",
-      "title": "p53 drives a transcriptional program that elicits a non-cell-autonomous response and alters cell state in vivo.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32971841",
-      "title": "The Undervalued Avenue to Reinstate Tumor Suppressor Functionality of the p53 Protein Family for Improved Cancer Therapy-Drug Repurposing.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33061576",
-      "title": "The Anti-Apoptotic Role of EBV-LMP1 in Lymphoma Cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32727874",
-      "title": "Murine Cytomegalovirus M25 Proteins Sequester the Tumor Suppressor Protein p53 in Nuclear Accumulations.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T21:12:15+00:00",
+  "crawl": "2026-12-31T21:42:21+00:00",
   "theory": "2026-12-31T21:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-31T21:00:00+00:00",
