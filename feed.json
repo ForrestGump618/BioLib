@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T09:00:10+00:00",
-  "heartbeat": "2026-12-31T09:00:08+00:00",
+  "exported": "2026-12-31T09:15:17+00:00",
+  "heartbeat": "2026-12-31T09:15:15+00:00",
   "state": "idle",
   "blocked": 81,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1140,
+    "done": 1158,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T08:41:44+00:00",
+      "at": "2026-12-31T09:11:46+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T08:11:00+00:00",
+      "at": "2026-12-31T09:11:01+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "32500444",
+      "title": "CircTP53 promotes the proliferation of thyroid cancer via targeting miR-1233-3p/MDM2 axis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33054537",
+      "title": "Estimation of mandarin peel oil-induced cytotoxicity and genotoxicity in human normal fibroblast and cancerous prostate cell lines.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33303573",
+      "title": "Nutlin-3a Enhances Natural Killer Cell-Mediated Killing of Neuroblastoma by Restoring p53-Dependent Expression of Ligands for NKG2D and DNAM-1 Receptors.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33433933",
+      "title": "p53-mediated regulation of mitochondrial dynamics plays a pivotal role in the senescence of various normal cells as well as cancer cells.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33554304",
+      "title": "Translational Modeling of Anticancer Efficacy to Predict Clinical Outcomes in a First-in-Human Phase 1 Study of MDM2 Inhibitor HDM201.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33767588",
+      "title": "miR-26b enhances the sensitivity of hepatocellular carcinoma to Doxorubicin via USP9X-dependent degradation of p53 and regulation of autophagy.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33277368",
+      "title": "MDMX Recruits UbcH5c to Facilitate MDM2 E3 Ligase Activity and Subsequent p53 Degradation In Vivo.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33680941",
+      "title": "Long Noncoding RNA Nuclear Paraspeckle Assembly Transcript 1 Promotes Progression and Angiogenesis of Esophageal Squamous Cell Carcinoma Through miR-590-3p/MDM2 Axis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39770487",
+      "title": "An Azomethine Derivative, BCS3, Targets XIAP and cIAP1/2 to Arrest Breast Cancer Progression Through MDM2-p53 and Bcl-2-Caspase Signaling Modulation.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42934724",
+      "title": "The evolving role of TP53 mutation in hepatocellular carcinoma (HCC).",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39333141",
+      "title": "SURF2 is a MDM2 antagonist in triggering the nucleolar stress response.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "33668835",
       "title": "Pharmacological Activation of p53 during Human Monocyte to Macrophage Differentiation Attenuates Their Pro-Inflammatory Activation by TLR4, TLR7 and TLR8 Agonists.",
@@ -1044,12 +1110,6 @@
       "source": "pubmed"
     },
     {
-      "pmid": "35563397",
-      "title": "Therapeutics Targeting p53-MDM2 Interaction to Induce Cancer Cell Death.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
       "pmid": "35034103",
       "title": "Non-coding small nucleolar RNA SNORD17 promotes the progression of hepatocellular carcinoma through a positive feedback loop upon p53 inactivation.",
       "year": 2022,
@@ -1186,69 +1246,9 @@
       "title": "Nutlin-3 Promotes TRAIL-Induced Liver Cancer Cells Apoptosis by Activating p53 to Inhibit bcl-2 and Surviving Expression.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35780125",
-      "title": "LIN28B inhibition sensitizes cells to p53-restoring PPI therapy through unleashed translational suppression.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35802572",
-      "title": "Model-based translation of DNA damage signaling dynamics across cell types.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35850611",
-      "title": "Tolfenamic acid inhibits ROS-generating oxidase Nox1-regulated p53 activity in intrastriatal injection of malonic acid rats.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35851102",
-      "title": "Cytoplasmic sequestration of p53 by lncRNA-CIRPILalleviates myocardial ischemia/reperfusion injury.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35967339",
-      "title": "DNAM-1-chimeric receptor-engineered NK cells, combined with Nutlin-3a, more effectively fight neuroblastoma cells in vitro: a proof-of-concept study.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35220830",
-      "title": "Dlx3 Ubiquitination by Nuclear Mdm2 Is Essential for Dentinogenesis in Mice.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35477814",
-      "title": "Exportin-1 is critical for cell proliferation and survival in adult T cell leukemia.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35900024",
-      "title": "Structural studies of antitumor compounds that target the RING domain of MDM2.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "43135820",
-      "title": "Novel ursolic acid derivatives as potential anti-NSCLC agents: design, synthesis, biological evaluation, and <i>in silico</i> studies.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42192448",
-      "title": "Molecular mechanisms underlying liposarcoma subtype transition and proteasome-associated targeted interventions.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T08:41:49+00:00",
+  "crawl": "2026-12-31T09:11:50+00:00",
   "theory": "2026-12-31T09:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-31T09:00:02+00:00",
