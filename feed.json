@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T06:30:11+00:00",
-  "heartbeat": "2026-12-31T06:30:10+00:00",
+  "exported": "2026-12-31T06:45:15+00:00",
+  "heartbeat": "2026-12-31T06:45:14+00:00",
   "state": "idle",
   "blocked": 70,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1073,
+    "done": 1083,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T06:11:35+00:00",
+      "at": "2026-12-31T06:41:36+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33575875",
+      "title": "Role of TSC1 in physiology and diseases.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33686772",
+      "title": "Safety and pharmacokinetics of milademetan, a MDM2 inhibitor, in Japanese patients with solid tumors: A phase I study.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34221872",
+      "title": "Homo-PROTAC mediated suicide of MDM2 to treat non-small cell lung cancer.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34316707",
+      "title": "A novel class of inhibitors that target SRSF10 and promote p53-mediated cytotoxicity on human colorectal cancer cells.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39959344",
+      "title": "Hsa-miR-637 inhibits human hepatocyte proliferation by targeting Med1-interacting proteins.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34117220",
+      "title": "PRDX2 promotes the proliferation of colorectal cancer cells by increasing the ubiquitinated degradation of p53.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34140005",
+      "title": "Long non-coding RNA MEG3 mediates the miR-149-3p/FOXP3 axis by reducing p53 ubiquitination to exert a suppressive effect on regulatory T cell differentiation and immune escape in esophageal cancer.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34168122",
+      "title": "Inverse and reciprocal regulation of p53/p21 and Bmi-1 modulates vasculogenic differentiation of dental pulp stem cells.",
+      "year": 2021,
+      "source": "pubmed"
+    },
     {
       "pmid": "34193827",
       "title": "Puma, noxa, p53, and p63 differentially mediate stress pathway induced apoptosis.",
@@ -1198,60 +1246,12 @@
       "title": "p53 Pathway Inactivation Drives SMARCB1-deficient p53-wildtype Epithelioid Sarcoma Onset Indicating Therapeutic Vulnerability Through MDM2 Inhibition.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "40115185",
-      "title": "Affinity-based protein profiling of MDM2 inhibitor Navtemadlin.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38203613",
-      "title": "The Antiproliferative and Proapoptotic Effects of Cucurbitacin B on BPH-1 Cells via the p53/MDM2 Axis.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40108539",
-      "title": "Fc fragment of IgG binding protein suppresses tumor growth by stabilizing wild type P53 in colorectal cancer cells.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36339265",
-      "title": "Single-cell RNA sequencing reveals different signatures of mesenchymal stromal cell pluripotent-like and multipotent populations.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36430918",
-      "title": "Ononitol Monohydrate-A Glycoside Potentially Inhibit HT-115 Human Colorectal Cancer Cell Proliferation through COX-2/PGE-2 Inflammatory Axis Regulations.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36375063",
-      "title": "PAHSAs reduce cellular senescence and protect pancreatic beta cells from metabolic stress through regulation of Mdm2/p53.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34986508",
-      "title": "Canopy Homolog 2 contributes to liver oncogenesis by promoting unfolded protein response-dependent destabilization of tumor protein P53.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35829882",
-      "title": "Inorganic arsenic induces MDM2, p53, and their phosphorylation and affects the MDM2/p53 complex in vitro.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T06:11:39+00:00",
-  "theory": "2026-12-31T06:11:39+00:00",
+  "crawl": "2026-12-31T06:41:40+00:00",
+  "theory": "2026-12-31T06:41:40+00:00",
   "verified": 101,
-  "proof": "2026-12-31T06:11:39+00:00",
+  "proof": "2026-12-31T06:41:40+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
