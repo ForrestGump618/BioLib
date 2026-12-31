@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T05:30:23+00:00",
-  "heartbeat": "2026-12-31T05:30:22+00:00",
+  "exported": "2026-12-31T05:45:30+00:00",
+  "heartbeat": "2026-12-31T05:45:29+00:00",
   "state": "idle",
   "blocked": 70,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1044,
+    "done": 1053,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T05:11:32+00:00",
+      "at": "2026-12-31T05:41:33+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "34348895",
+      "title": "The exon-junction complex helicase eIF4A3 controls cell fate via coordinated regulation of ribosome biogenesis and translational output.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33794285",
+      "title": "Effect of pharmacodynamical interaction between nutlin-3a and aspirin in the activation of p53.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34386548",
+      "title": "New insight into the role of MDMX in MDM2-mediated p53 degradation and anti-cancer drug development.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34445495",
+      "title": "Gain-of-Function Mutant TP53 R248Q Overexpressed in Epithelial Ovarian Carcinoma Alters AKT-Dependent Regulation of Intercellular Trafficking in Responses to EGFR/MDM2 Inhibitor.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33974965",
+      "title": "Senescence-associated secretory phenotype and activation of NF-κB in splenocytes of old mice exposed to irradiation at a young age.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34166715",
+      "title": "PICT1 is critical for regulating the Rps27a-Mdm2-p53 pathway by microtubule polymerization inhibitor against cervical cancer.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34277005",
+      "title": "Tumor protein p53 mutation in archived tumor samples from a 12-year survivor of stage 4 pancreatic ductal adenocarcinoma may predict long-term survival with DeltaRex-G: A case report and literature review.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34396583",
+      "title": "p53 regulation by MDM2 contributes to self-renewal and differentiation of basal stem cells in mouse and human airway epithelium.",
+      "year": 2021,
+      "source": "pubmed"
+    },
     {
       "pmid": "34425169",
       "title": "Time-dependent genomic response in primary human uroepithelial cells exposed to arsenite for up to 60 days.",
@@ -1198,57 +1246,9 @@
       "title": "Ferulic Acid Promotes Nucleus Pulposus Cell Autophagy and Apoptosis in a Rat Model of Ruptured Lumbar Disc Herniation via NPAS2 Regulation.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "39857778",
-      "title": "Ezetimibe Anticancer Activity via the p53/Mdm2 Pathway.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36578176",
-      "title": "Characterisation of a novel transcript LNPPS acting as tumour suppressor in bladder cancer via PDCD5-mediated p53 degradation blockage.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37259935",
-      "title": "Dysregulation of Transfer RNA-derived Small RNAs that Regulate Cell Activity and its Related Signaling Pathways in Human Cancers.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36672146",
-      "title": "Aglianico Grape Seed Semi-Polar Extract Exerts Anticancer Effects by Modulating MDM2 Expression and Metabolic Pathways.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36609449",
-      "title": "Helicobacter pylori-induced NAT10 stabilizes MDM2 mRNA via RNA acetylation to facilitate gastric cancer progression.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36672267",
-      "title": "The Multitasker Protein: A Look at the Multiple Capabilities of NUMB.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36997335",
-      "title": "Murine herpesvirus-68-related growth factors treatment correlates with decrease of p53 and HIF-1α protein levels.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36768733",
-      "title": "Splicing Modulation Results in Aberrant Isoforms and Protein Products of p53 Pathway Genes and the Sensitization of B Cells to Non-Genotoxic MDM2 Inhibition.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T05:11:36+00:00",
+  "crawl": "2026-12-31T05:41:37+00:00",
   "theory": "2026-12-31T05:00:01+00:00",
   "verified": 101,
   "proof": "2026-12-31T05:00:01+00:00",
