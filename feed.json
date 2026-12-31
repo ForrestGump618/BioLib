@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T10:00:28+00:00",
-  "heartbeat": "2026-12-31T10:00:26+00:00",
+  "exported": "2026-12-31T10:15:02+00:00",
+  "heartbeat": "2026-12-31T10:15:00+00:00",
   "state": "idle",
   "blocked": 81,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1168,
+    "done": 1185,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T09:41:48+00:00",
+      "at": "2026-12-31T10:11:48+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T09:11:01+00:00",
+      "at": "2026-12-31T10:11:01+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33317560",
+      "title": "Tripeptidyl peptidase I promotes human endometrial epithelial cell adhesive capacity implying a role in receptivity.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33396576",
+      "title": "Molecular and Biochemical Techniques for Deciphering p53-MDM2 Regulatory Mechanisms.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32880469",
+      "title": "CacyBP/SIP protein reduces p53 stability by enhancing Mdm2 activity in p53 mutant glioma cells.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33007410",
+      "title": "Targeting the p53-MDM2 pathway for neuroblastoma therapy: Rays of hope.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33303641",
+      "title": "mTOR inhibition acts as an unexpected checkpoint in p53-mediated tumor suppression.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33334825",
+      "title": "Differential requirements for MDM2 E3 activity during embryogenesis and in adult mice.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33641653",
+      "title": "Arsenic Dispensing Powder Promotes Erythropoiesis in Myelodysplastic Syndromes via Downregulation of HIF1A and Upregulation of GATA Factors.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33676897",
+      "title": "β-TrCP1 facilitates cell cycle checkpoint activation, DNA repair, and cell survival through ablation of β-TrCP2 in response to genotoxic stress.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38005300",
+      "title": "Conformational Stability of the N-Terminal Region of MDM2.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42985604",
+      "title": "Long-lived azobispyrazole stapled peptides for light-activated inhibition of protein-protein interactions.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41254178",
+      "title": "Antineoplastic 4-piperidone-1-phosphonothioates with potential multi-targeted inhibitory properties.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37156796",
+      "title": "Optimized spirooxindole-pyrazole hybrids targeting the p53-MDM2 interplay induce apoptosis and synergize with doxorubicin in A549 cells.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37297833",
+      "title": "MDM2 Implications for Potential Molecular Pathogenic Therapies of Soft-Tissue Tumors.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "33722609",
       "title": "A cross-nearest neighbor/Monte Carlo algorithm for single-molecule localization microscopy defines interactions between p53, Mdm2, and MEG3.",
@@ -1168,87 +1246,9 @@
       "title": "Farnesoid X receptor functions in cervical cancer via the p14ARF-mouse double minute 2-p53 pathway.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35383292",
-      "title": "The genotypes and phenotypes of missense mutations in the proline domain of the p53 protein.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35444234",
-      "title": "p53 at the crossroad of DNA replication and ribosome biogenesis stress pathways.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35693277",
-      "title": "Triptolide promotes degradation of the unfolded gain-of-function Tp53R175H/Y220C mutant protein by initiating heat shock protein 70 transcription in non-small cell lung cancer.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35646981",
-      "title": "A Network Pharmacology Study: Reveal the Mechanisms of Palovarotene Against Heterotopic Ossification.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35316214",
-      "title": "ZFP36L2 suppresses mTORc1 through a P53-dependent pathway to prevent peripartum cardiomyopathy in mice.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35585048",
-      "title": "A novel 3'tRNA-derived fragment tRF-Val promotes proliferation and inhibits apoptosis by targeting EEF1A1 in gastric cancer.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35213076",
-      "title": "LncRNA PVT1 contributes to invasion and doxorubicin resistance of bladder cancer cells through promoting MDM2 expression and AURKB-mediated p53 ubiquitination.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35483139",
-      "title": "Environmental BPDE induced human trophoblast cell apoptosis by up-regulating lnc-HZ01/p53 positive feedback loop.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35641264",
-      "title": "Reactivation of p53 by RITA Induces Apoptosis in Human Oral Squamous Cell Carcinoma Cells.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35641284",
-      "title": "Murine Double Minute 2 Antagonist Nutlin-3 Enhanced Chemosensitivity in Esophageal Squamous Cell Carcinoma.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35680853",
-      "title": "Activation of CD44 signaling in leader cells induced by tumor-associated macrophages drives collective detachment in luminal breast carcinomas.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40113745",
-      "title": "MAGL targeted PROTAC degrader simultaneously enhances P53 for synergistic treatment of glioblastoma stem cell.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39263534",
-      "title": "MDM2 inhibitors in cancer immunotherapy: Current status and perspective.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T09:41:53+00:00",
+  "crawl": "2026-12-31T10:11:53+00:00",
   "theory": "2026-12-31T10:00:02+00:00",
   "verified": 101,
   "proof": "2026-12-31T10:00:02+00:00",
