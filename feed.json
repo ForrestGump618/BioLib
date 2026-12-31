@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T19:30:08+00:00",
-  "heartbeat": "2026-12-31T19:30:08+00:00",
+  "exported": "2026-12-31T19:45:15+00:00",
+  "heartbeat": "2026-12-31T19:45:12+00:00",
   "state": "idle",
   "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1442,
+    "done": 1451,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T19:12:03+00:00",
+      "at": "2026-12-31T19:42:04+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31611375",
+      "title": "Loss of p53 function at late stages of tumorigenesis confers ARF-dependent vulnerability to p53 reactivation therapy.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31322742",
+      "title": "Intratumour heterogeneity of p53 expression; causes and consequences.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31493899",
+      "title": "Anti-tumor activity of dual inhibition of phosphatidylinositol 3-kinase and MDM2 against clear cell ovarian carcinoma.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31541927",
+      "title": "Characterization of a head and neck cancer-derived cell line panel confirms the distinct TP53-proficient copy number-silent subclass.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31545441",
+      "title": "Effect of electroacupuncture at the ST36 and GB39 acupoints on apoptosis by regulating the p53 signaling pathway in adjuvant arthritis rats.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31689961",
+      "title": "The Association and Significance of p53 in Gynecologic Cancers: The Potential of Targeted Therapy.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31807077",
+      "title": "miR-1305 Inhibits The Progression Of Non-Small Cell Lung Cancer By Regulating MDM2.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31732712",
+      "title": "MT1G serves as a tumor suppressor in hepatocellular carcinoma by interacting with p53.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "31779710",
       "title": "MDM2 inhibitor APG-115 synergizes with PD-1 blockade through enhancing antitumor immunity in the tumor microenvironment.",
@@ -1198,57 +1246,9 @@
       "title": "Conformational Stability of the N-Terminal Region of MDM2.",
       "year": 2023,
       "source": "europepmc"
-    },
-    {
-      "pmid": "42985604",
-      "title": "Long-lived azobispyrazole stapled peptides for light-activated inhibition of protein-protein interactions.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41254178",
-      "title": "Antineoplastic 4-piperidone-1-phosphonothioates with potential multi-targeted inhibitory properties.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37156796",
-      "title": "Optimized spirooxindole-pyrazole hybrids targeting the p53-MDM2 interplay induce apoptosis and synergize with doxorubicin in A549 cells.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37297833",
-      "title": "MDM2 Implications for Potential Molecular Pathogenic Therapies of Soft-Tissue Tumors.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33722609",
-      "title": "A cross-nearest neighbor/Monte Carlo algorithm for single-molecule localization microscopy defines interactions between p53, Mdm2, and MEG3.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34485982",
-      "title": "Activation of P53 Via Nutlin-3a Reveals Role for P53 In ROS Signaling During Cardiac Differentiation of hiPSCs.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32737944",
-      "title": "Potency and Selectivity Optimization of Tryptophanol-Derived Oxazoloisoindolinones: Novel p53 Activators in Human Colorectal Cancer.",
-      "year": 2021,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33431824",
-      "title": "BRD4-mediated repression of p53 is a target for combination therapy in AML.",
-      "year": 2021,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T19:12:07+00:00",
+  "crawl": "2026-12-31T19:42:08+00:00",
   "theory": "2026-12-31T19:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-31T19:00:00+00:00",
