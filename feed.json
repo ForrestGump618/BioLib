@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T10:30:25+00:00",
-  "heartbeat": "2026-12-31T10:30:24+00:00",
+  "exported": "2026-12-31T10:45:15+00:00",
+  "heartbeat": "2026-12-31T10:45:13+00:00",
   "state": "idle",
-  "blocked": 81,
+  "blocked": 85,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1185,
+    "done": 1195,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T10:11:48+00:00",
+      "at": "2026-12-31T10:41:50+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33226963",
+      "title": "Identification of the novel Np17 oncogene in human leukemia.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31930662",
+      "title": "Long noncoding RNA TUG1 facilitates cell ovarian cancer progression through targeting MiR-29b-3p/MDM2 axis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32648086",
+      "title": "Lentivirus-Mediated Overexpression of SIVA-1 Reverses Cisplatin Resistance in Gastric Cancer in vitro.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32921524",
+      "title": "Caspase 2 and p53 Reunited in Tumor Control.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33039292",
+      "title": "Par-4 activation restrains EMT-induced chemoresistance in PDAC by attenuating MDM-2.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33205684",
+      "title": "Apoptosis targeted therapies in acute myeloid leukemia: an update.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34458771",
+      "title": "Cyclic peptide scaffold with ability to stabilize and deliver a helical cell-impermeable cargo across membranes of cultured cancer cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33291373",
+      "title": "Targeting MDM2 for Neuroblastoma Therapy: In Vitro and In Vivo Anticancer Activity and Mechanism of Action.",
+      "year": 2020,
+      "source": "pubmed"
+    },
     {
       "pmid": "33317560",
       "title": "Tripeptidyl peptidase I promotes human endometrial epithelial cell adhesive capacity implying a role in receptivity.",
@@ -1198,60 +1246,12 @@
       "title": "JMJD2C mediates the MDM2/p53/IL5RA axis to promote CDDP resistance in uveal melanoma.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35548335",
-      "title": "Novel MDM2 Inhibitor XR-2 Exerts Potent Anti-Tumor Efficacy and Overcomes Enzalutamide Resistance in Prostate Cancer.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "38567193",
-      "title": "Efficacy and Safety of the MDM2-p53 Antagonist Brigimadlin (BI 907828) in Patients with Advanced Biliary Tract Cancer: A Case Series.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39755758",
-      "title": "ATRX loss inhibits DDR to strengthen radio-sensitization in p53-deficent HCT116 cells.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40699737",
-      "title": "Mechanistic Insights into the Anti-Hepatocellular Carcinoma Effects of ACY-1215: p53 Acetylation and Ubiquitination Regulation.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36612117",
-      "title": "p90RSK Regulates p53 Pathway by MDM2 Phosphorylation in Thyroid Tumors.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35625571",
-      "title": "Hinokiflavone Inhibits MDM2 Activity by Targeting the MDM2-MDMX RING Domain.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35034103",
-      "title": "Non-coding small nucleolar RNA SNORD17 promotes the progression of hepatocellular carcinoma through a positive feedback loop upon p53 inactivation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35347542",
-      "title": "Farnesoid X receptor functions in cervical cancer via the p14ARF-mouse double minute 2-p53 pathway.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T10:11:53+00:00",
-  "theory": "2026-12-31T10:00:02+00:00",
+  "crawl": "2026-12-31T10:41:54+00:00",
+  "theory": "2026-12-31T10:41:55+00:00",
   "verified": 101,
-  "proof": "2026-12-31T10:00:02+00:00",
+  "proof": "2026-12-31T10:41:55+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
