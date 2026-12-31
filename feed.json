@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T04:00:15+00:00",
-  "heartbeat": "2026-12-31T04:00:14+00:00",
+  "exported": "2026-12-31T04:15:07+00:00",
+  "heartbeat": "2026-12-31T04:15:05+00:00",
   "state": "idle",
-  "blocked": 66,
+  "blocked": 70,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 995,
+    "done": 1015,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T03:41:29+00:00",
+      "at": "2026-12-31T04:11:30+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T03:10:50+00:00",
+      "at": "2026-12-31T04:10:52+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,96 @@
     }
   },
   "papers": [
+    {
+      "pmid": "34782045",
+      "title": "Ionizing Radiation-Induced RPL23a Reduction Regulates Apoptosis via RPL11-MDM2-p53 Pathway in Mouse Spermatogonia.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34695137",
+      "title": "Expression profile of tumour suppressor protein p53 and its regulator MDM2 in a cohort of breast cancer patients in a Tertiary Hospital in Ghana.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34343634",
+      "title": "Inhibition of ribosomal RNA processing 15 Homolog (RRP15), which is overexpressed in hepatocellular carcinoma, suppresses tumour growth via induction of senescence and apoptosis.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34474304",
+      "title": "Recent advances on the intervention sites targeting USP7-MDM2-p53 in cancer therapy.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34750429",
+      "title": "Adipose MDM2 regulates systemic insulin sensitivity.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34888311",
+      "title": "The Basally Expressed p53-Mediated Homeostatic Function.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34885154",
+      "title": "PPM1D Is a Therapeutic Target in Childhood Neural Tumors.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34900190",
+      "title": "RNF12 Promotes Glioblastoma Malignant Proliferation via Destructing RB1 and Regulating MAPK Pathway.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41592087",
+      "title": "Patients with AML with WT TP53 but defective TP53-mediated apoptosis have a dismal survival.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38803221",
+      "title": "NFAT activation by FKBP52 promotes cancer cell proliferation by suppressing p53.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42510940",
+      "title": "Between Chemical Simplicity and Biological Complexity: In Silico Profiling of Butyrolactones I and III as Potential Multi-Target Drug Candidates.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41422545",
+      "title": "Receptor-Mediated Shuttling of a D-Amino Acid Peptide Achieves High Nanomolar Cytosolic Concentrations.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38059334",
+      "title": "Searching for novel MDM2/MDMX dual inhibitors through a drug repurposing approach.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37963859",
+      "title": "LASS2 enhances p53 protein stability and nuclear import to suppress liver cancer progression through interaction with MDM2/MDMX.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40315418",
+      "title": "Characterization and Clinical Implications of p53 Dysfunction in Patients With Myelodysplastic Syndromes.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "34592889",
       "title": "Tumor suppressing role of serum-derived exosomal microRNA-15a in osteosarcoma cells through the GATA binding protein 2/murine double minute 2 axis and the p53 signaling pathway.",
@@ -1156,102 +1246,12 @@
       "title": "Targeting USP2 regulation of VPRBP-mediated degradation of p53 and PD-L1 for cancer therapy.",
       "year": 2023,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37095494",
-      "title": "Prevalence, causes and impact of TP53-loss phenocopying events in human tumors.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37128274",
-      "title": "Synthesis of Amino Acids Bearing Halodifluoromethyl Moieties and Their Application to p53-Derived Peptides Binding to Mdm2/Mdm4.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37162959",
-      "title": "p53 promotes revival stem cells in the regenerating intestine after severe radiation injury.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36515454",
-      "title": "Downregulation of MDM2 by small interference RNA induces apoptosis and sensitizes MCF-7 breast cells to resveratrol.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36898827",
-      "title": "MDM2 for the practicing pathologist: a primer.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36964053",
-      "title": "Small-molecule correctors and stabilizers to target p53.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "40799434",
-      "title": "Prognostic implications of MDM2 expression in surgically resected epidermal growth factor receptor mutant lung cancer with pathological lymph node metastasis.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42610546",
-      "title": "Photobiomodulation‑Engineered Extracellular Vesicles Enhance Neural Differentiation via UFL1‑Mediated UFMylation in Spinal Cord Injury.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39081544",
-      "title": "Synthesis, characterization, and anti-cancer potential of novel p53-mediated Mdm2 and Pirh2 modulators: an integrated In silico and In vitro approach.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37052262",
-      "title": "Epigenetic silencing of ZCCHC10 by the lncRNA SNHG1 promotes progression and venetoclax resistance of acute myeloid leukemia.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36521007",
-      "title": "BI-907828, a novel potent MDM2 inhibitor, inhibits glioblastoma brain tumor stem cells in vitro and prolongs survival in orthotopic xenograft mouse models.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36734633",
-      "title": "Targeted MDM2 Degradation Reveals a New Vulnerability for p53-Inactivated Triple-Negative Breast Cancer.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37175323",
-      "title": "Synthesis and Antineoplastic Activity of a Dimer, Spiroindolinone Pyrrolidinecarboxamide.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37165174",
-      "title": "Heat shock factor 1 is a promising therapeutic target against adult T-cell leukemia.",
-      "year": 2023,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37240028",
-      "title": "Design, Synthesis and Antitumor Activity of 1H-indazole-3-amine Derivatives.",
-      "year": 2023,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T03:41:34+00:00",
-  "theory": "2026-12-31T04:00:02+00:00",
+  "crawl": "2026-12-31T04:11:34+00:00",
+  "theory": "2026-12-31T04:11:35+00:00",
   "verified": 101,
-  "proof": "2026-12-31T04:00:02+00:00",
+  "proof": "2026-12-31T04:11:35+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
