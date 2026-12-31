@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2026-12-31T08:30:23+00:00",
-  "heartbeat": "2026-12-31T08:30:20+00:00",
+  "exported": "2026-12-31T08:45:07+00:00",
+  "heartbeat": "2026-12-31T08:45:05+00:00",
   "state": "idle",
-  "blocked": 77,
+  "blocked": 81,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1129,
+    "done": 1139,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T08:11:42+00:00",
+      "at": "2026-12-31T08:41:44+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33668835",
+      "title": "Pharmacological Activation of p53 during Human Monocyte to Macrophage Differentiation Attenuates Their Pro-Inflammatory Activation by TLR4, TLR7 and TLR8 Agonists.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33569547",
+      "title": "Hsp90 inhibition protects the brain microvascular endothelium against oxidative stress.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33574930",
+      "title": "CD90 affects the biological behavior and energy metabolism level of gastric cancer cells by targeting the PI3K/AKT/HIF-1α signaling pathway.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33678118",
+      "title": "TP53/miR-129/MDM2/4/TP53 feedback loop modulates cell proliferation and apoptosis in retinoblastoma.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33788740",
+      "title": "MDM4 as a Prognostic Factor for Patients With Gastric Cancer With Low Expression of p53.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33450248",
+      "title": "Identification of a Catalytic Active but Non-Aggregating MDM2 RING Domain Variant.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33661277",
+      "title": "Eukaryotic protein uS19: a component of the decoding site of ribosomes and a player in human diseases.",
+      "year": 2021,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33765973",
+      "title": "Icaritin promotes apoptosis and inhibits proliferation by down-regulating AFP gene expression in hepatocellular carcinoma.",
+      "year": 2021,
+      "source": "pubmed"
+    },
     {
       "pmid": "33785035",
       "title": "Targeting AKT with costunolide suppresses the growth of colorectal cancer cells and induces apoptosis in vitro and in vivo.",
@@ -1198,60 +1246,12 @@
       "title": "Molecular mechanisms underlying liposarcoma subtype transition and proteasome-associated targeted interventions.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "39858058",
-      "title": "Targeting the MDM2-p53 Interaction with Siremadlin: A Promising Therapeutic Strategy for Treating TP53 Wild-Type Chronic Lymphocytic Leukemia.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38902430",
-      "title": "Fibronectin and vitronectin alleviate adipose-derived stem cells senescence during long-term culture through the AKT/MDM2/P53 pathway.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35928802",
-      "title": "HS-1793 inhibits cell proliferation in lung cancer by interfering with the interaction between p53 and MDM2.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35881792",
-      "title": "Dynamic regulation and requirement for ribosomal RNA transcription during mammalian development.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35927226",
-      "title": "Long noncoding RNA CERS6-AS1 modulates glucose metabolism and tumor progression in hepatocellular carcinoma by promoting the MDM2/p53 signaling pathway.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35955808",
-      "title": "Kaposi's Sarcoma-Associated Herpesvirus ORF50 Protein Represses Cellular MDM2 Expression via Suppressing the Sp1- and p53-Mediated Transactivation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35941392",
-      "title": "Emerging role of tumor suppressor p53 in acute and chronic kidney diseases.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35944929",
-      "title": "Bivalent binding of p14ARF to MDM2 RING and acidic domains inhibits E3 ligase function.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T08:11:47+00:00",
-  "theory": "2026-12-31T08:00:01+00:00",
+  "crawl": "2026-12-31T08:41:49+00:00",
+  "theory": "2026-12-31T08:41:49+00:00",
   "verified": 101,
-  "proof": "2026-12-31T08:00:01+00:00",
+  "proof": "2026-12-31T08:41:49+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
