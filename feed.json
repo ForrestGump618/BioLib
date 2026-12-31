@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T11:00:06+00:00",
-  "heartbeat": "2026-12-31T11:00:04+00:00",
+  "exported": "2026-12-31T11:15:09+00:00",
+  "heartbeat": "2026-12-31T11:15:07+00:00",
   "state": "idle",
-  "blocked": 85,
+  "blocked": 86,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1196,
+    "done": 1214,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T10:41:50+00:00",
+      "at": "2026-12-31T11:11:50+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T10:11:01+00:00",
+      "at": "2026-12-31T11:11:03+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "33081324",
+      "title": "Deferasirox-Dependent Iron Chelation Enhances Mitochondrial Dysfunction and Restores p53 Signaling by Stabilization of p53 Family Members in Leukemic Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32633026",
+      "title": "A Slug-dependent mechanism is responsible for tumor suppression of p53-stabilizing compound CP-31398 in p53-mutated endometrial carcinoma.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32651541",
+      "title": "MDM2 inhibition: an important step forward in cancer therapy.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32768595",
+      "title": "Loss of HIF1A From Pancreatic Cancer Cells Increases Expression of PPP1R1B and Degradation of p53 to Promote Invasion and Metastasis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32901866",
+      "title": "TOPK inhibition accelerates oxidative stress‑induced granulosa cell apoptosis via the p53/SIRT1 axis.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33109543",
+      "title": "In Vitro Effect and Mechanism of Action of Ergot Alkaloid Dihydroergocristine in Chemoresistant Prostate Cancer Cells.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33157015",
+      "title": "Zmat3 Is a Key Splicing Regulator in the p53 Tumor Suppression Program.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33202864",
+      "title": "The 40bp Indel Polymorphism rs150550023 in the MDM2 Promoter is Associated with Intriguing Shifts in Gene Expression in the p53-MDM2 Regulatory Hub.",
+      "year": 2020,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41476592",
+      "title": "Case Report: Recurrent phyllodes tumor of the breast with progressive malignant transformation.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36043494",
+      "title": "Upregulation of p53 through induction of MDM2 degradation: improved potency through the introduction of an alkylketone sidechain on the anthraquinone core.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39064955",
+      "title": "Insights into the Interaction Mechanisms of Peptide and Non-Peptide Inhibitors with MDM2 Using Gaussian-Accelerated Molecular Dynamics Simulations and Deep Learning.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37492096",
+      "title": "Impact of supraphysiologic MDM2 expression on chromatin networks and therapeutic responses in sarcoma.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38318098",
+      "title": "MDMX in Cancer: A Partner of p53 and a p53-Independent Effector.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37821635",
+      "title": "MDM2 amplification is rare in gastric cancer.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "33226963",
       "title": "Identification of the novel Np17 oncogene in human leukemia.",
@@ -1162,96 +1246,12 @@
       "title": "TNFAIP8 modulates the survival and immune activity of Th17 cells via p53/ p21/ MDM2 pathway after acute insult.",
       "year": 2022,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35150860",
-      "title": "A small-molecule inhibitor of MDMX suppresses cervical cancer cells via the inhibition of E6-E6AP-p53 axis.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35260073",
-      "title": "ROR2 increases the chemoresistance of melanoma by regulating p53 and Bcl2-family proteins via ERK hyperactivation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35326742",
-      "title": "Targeting an MDM2/MYC Axis to Overcome Drug Resistance in Multiple Myeloma.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34188177",
-      "title": "Novel CDK9 inhibitor oroxylin A promotes wild-type P53 stability and prevents hepatocellular carcinoma progression by disrupting both MDM2 and SIRT1 signaling.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34954226",
-      "title": "Inhibition of p53 Sulfoconjugation Prevents Oxidative Hepatotoxicity and Acute Liver Failure.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34998788",
-      "title": "The roles of mouse double minute 2 (MDM2) oncoprotein in ocular diseases: A review.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35078816",
-      "title": "Alterations of the Mdm2 C-Terminus Differentially Impact Its Function In Vivo.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35108639",
-      "title": "Downregulation of CPT2 promotes proliferation and inhibits apoptosis through p53 pathway in colorectal cancer.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35131878",
-      "title": "Small-Molecule MMRi62 Induces Ferroptosis and Inhibits Metastasis in Pancreatic Cancer via Degradation of Ferritin Heavy Chain and Mutant p53.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35166067",
-      "title": "A Bionic-Homodimerization Strategy for Optimizing Modulators of Protein-Protein Interactions: From Statistical Mechanics Theory to Potential Clinical Translation.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35359247",
-      "title": "1H, 15N and 13C backbone resonance assignments of the acidic domain of the human MDMX protein.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35409289",
-      "title": "MicroRNA 3928 Suppresses Glioblastoma through Downregulation of Several Oncogenes and Upregulation of p53.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35455441",
-      "title": "Synthetic Design and Biological Evaluation of New p53-MDM2 Interaction Inhibitors Based on Imidazoline Core.",
-      "year": 2022,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35468881",
-      "title": "JMJD2C mediates the MDM2/p53/IL5RA axis to promote CDDP resistance in uveal melanoma.",
-      "year": 2022,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T10:41:54+00:00",
-  "theory": "2026-12-31T11:00:01+00:00",
+  "crawl": "2026-12-31T11:11:54+00:00",
+  "theory": "2026-12-31T11:11:55+00:00",
   "verified": 101,
-  "proof": "2026-12-31T11:00:01+00:00",
+  "proof": "2026-12-31T11:11:54+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
