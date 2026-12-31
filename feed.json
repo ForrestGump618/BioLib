@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2026-12-31T21:00:26+00:00",
-  "heartbeat": "2026-12-31T21:00:24+00:00",
+  "exported": "2026-12-31T21:15:26+00:00",
+  "heartbeat": "2026-12-31T21:15:25+00:00",
   "state": "idle",
   "blocked": 127,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1480,
+    "done": 1498,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T20:42:07+00:00",
+      "at": "2026-12-31T21:12:09+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T20:11:10+00:00",
+      "at": "2026-12-31T21:11:12+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,96 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31440117",
+      "title": "The role of MDM2 amplification and overexpression in therapeutic resistance of malignant tumors.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31409715",
+      "title": "Transient enhancement of p53 activity protects from radiation-induced gastrointestinal toxicity.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31299263",
+      "title": "Coated cationic lipid-nanoparticles entrapping miR-660 inhibit tumor growth in patient-derived xenografts lung cancer models.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31462218",
+      "title": "Human embryonic stem cells display a pronounced sensitivity to the cyclin dependent kinase inhibitor Roscovitine.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31462222",
+      "title": "Ethanol extract of asiasari radix preferentially induces apoptosis in G361 human melanoma cells by differential regulation of p53.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31227645",
+      "title": "Antileukemia Effects of Notch-Mediated Inhibition of Oncogenic PLK1 in B-Cell Acute Lymphoblastic Leukemia.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31278903",
+      "title": "Inactive Cas9 blocks vitreous-induced expression of Mdm2 and proliferation and survival of retinal pigment epithelial cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31227395",
+      "title": "MicroRNA-215-5p Treatment Suppresses Mesothelioma Progression via the MDM2-p53-Signaling Axis.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38002053",
+      "title": "The Analysis of Selected miRNAs and Target MDM2 Gene Expression in Oral Squamous Cell Carcinoma.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38263180",
+      "title": "The DNA damage sensor ATM kinase interacts with the p53 mRNA and guides the DNA damage response pathway.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42404217",
+      "title": "From ribosomopathies to therapeutic targets: ribosomal alterations in pediatric leukemogenesis and tumorigenesis.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33888565",
+      "title": "The roles and regulation of MDM2 and MDMX: it is not just about p53.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36897777",
+      "title": "FAM193A is a positive regulator of p53 activity.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42653632",
+      "title": "Novel Triazole-Diquinothiazine Hybrids Modulating Apoptosis and Stress Pathways in Colorectal Cancer Cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36338723",
+      "title": "MDM2 inhibitors-mediated disruption of mitochondrial metabolism: A novel therapeutic strategy for retinoblastoma.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "31397557",
       "title": "Identification of p53 Activators in a Human Microarray Compendium.",
@@ -1156,99 +1246,9 @@
       "title": "Murine Cytomegalovirus M25 Proteins Sequester the Tumor Suppressor Protein p53 in Nuclear Accumulations.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "32945383",
-      "title": "Resveratrol modulates the apoptosis and autophagic death of human lung adenocarcinoma A549 cells via a p53‑dependent pathway: Integrated bioinformatics analysis and experimental validation.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33020477",
-      "title": "c-Myc inactivation of p53 through the pan-cancer lncRNA MILIP drives cancer pathogenesis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32800832",
-      "title": "F-box protein FBXO31 modulates apoptosis and epithelial-mesenchymal transition of cervical cancer via inactivation of the PI3K/AKT-mediated MDM2/p53 axis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33116627",
-      "title": "MDM2-P53 Signaling Pathway-Mediated Upregulation of CDC20 Promotes Progression of Human Diffuse Large B-Cell Lymphoma.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33081324",
-      "title": "Deferasirox-Dependent Iron Chelation Enhances Mitochondrial Dysfunction and Restores p53 Signaling by Stabilization of p53 Family Members in Leukemic Cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32633026",
-      "title": "A Slug-dependent mechanism is responsible for tumor suppression of p53-stabilizing compound CP-31398 in p53-mutated endometrial carcinoma.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32651541",
-      "title": "MDM2 inhibition: an important step forward in cancer therapy.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32768595",
-      "title": "Loss of HIF1A From Pancreatic Cancer Cells Increases Expression of PPP1R1B and Degradation of p53 to Promote Invasion and Metastasis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32901866",
-      "title": "TOPK inhibition accelerates oxidative stress‑induced granulosa cell apoptosis via the p53/SIRT1 axis.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33109543",
-      "title": "In Vitro Effect and Mechanism of Action of Ergot Alkaloid Dihydroergocristine in Chemoresistant Prostate Cancer Cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33157015",
-      "title": "Zmat3 Is a Key Splicing Regulator in the p53 Tumor Suppression Program.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33202864",
-      "title": "The 40bp Indel Polymorphism rs150550023 in the MDM2 Promoter is Associated with Intriguing Shifts in Gene Expression in the p53-MDM2 Regulatory Hub.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41476592",
-      "title": "Case Report: Recurrent phyllodes tumor of the breast with progressive malignant transformation.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36043494",
-      "title": "Upregulation of p53 through induction of MDM2 degradation: improved potency through the introduction of an alkylketone sidechain on the anthraquinone core.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39064955",
-      "title": "Insights into the Interaction Mechanisms of Peptide and Non-Peptide Inhibitors with MDM2 Using Gaussian-Accelerated Molecular Dynamics Simulations and Deep Learning.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2026-12-31T20:42:12+00:00",
+  "crawl": "2026-12-31T21:12:15+00:00",
   "theory": "2026-12-31T21:00:00+00:00",
   "verified": 101,
   "proof": "2026-12-31T21:00:00+00:00",
