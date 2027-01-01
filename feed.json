@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T07:00:29+00:00",
-  "heartbeat": "2027-01-01T07:00:29+00:00",
+  "exported": "2027-01-01T07:15:10+00:00",
+  "heartbeat": "2027-01-01T07:15:08+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1762,
+    "done": 1779,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T06:42:29+00:00",
+      "at": "2027-01-01T07:12:30+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T06:11:23+00:00",
+      "at": "2027-01-01T07:11:24+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29708431",
+      "title": "Synthesis and evaluation of thiazolidinone-pyrazole conjugates as anticancer and antimicrobial agents.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29808713",
+      "title": "Age-related Beta-synuclein Alters the p53/Mdm2 Pathway and Induces the Apoptosis of Brain Microvascular Endothelial Cells In Vitro.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29716622",
+      "title": "A novel small molecule inhibitor of MDM2-p53 (APG-115) enhances radiosensitivity of gastric adenocarcinoma.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29476592",
+      "title": "Chemical Features Important for Activity in a Class of Inhibitors Targeting the Wip1 Flap Subdomain.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29632240",
+      "title": "Acute HSF1 depletion induces cellular senescence through the MDM2-p53-p21 pathway in human diploid fibroblasts.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29750782",
+      "title": "Hey1- and p53-dependent TrkC proapoptotic activity controls neuroblastoma growth.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29278686",
+      "title": "LQFM030 reduced Ehrlich ascites tumor cell proliferation and VEGF levels.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29490944",
+      "title": "Predictive Gene Signatures Determine Tumor Sensitivity to MDM2 Inhibition.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35760783",
+      "title": "IDO1 plays a tumor-promoting role via MDM2-mediated suppression of the p53 pathway in diffuse large B-cell lymphoma.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32595984",
+      "title": "The role of MDM2-p53 axis dysfunction in the hepatocellular carcinoma transformation.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40247376",
+      "title": "SAP30 promotes clear cell renal cell carcinoma proliferation and inhibits apoptosis through the MT1G axis.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34589387",
+      "title": "Design of ultrahigh-affinity and dual-specificity peptide antagonists of MDM2 and MDMX for P53 activation and tumor suppression.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37257061",
+      "title": "Association of rs1570360 and rs2010963 in VEGF and rs2279744 in the MDM2 gene with Recurrent Implantation Failure in Iranian Women.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "29665672",
       "title": "Regulatory Network of ARF in Cancer Development.",
@@ -1168,87 +1246,9 @@
       "title": "Modulated electro-hyperthermia induced p53 driven apoptosis and cell cycle arrest additively support doxorubicin chemotherapy of colorectal cancer in vitro.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31189611",
-      "title": "Targeting Mitochondrial Proline Dehydrogenase with a Suicide Inhibitor to Exploit Synthetic Lethal Interactions with p53 Upregulation and Glutaminase Inhibition.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31394868",
-      "title": "Basal Level p53 Suppresses Antiviral Immunity against Foot-and-Mouth Disease Virus.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31405162",
-      "title": "Synthesis, Biological and In Silico Evaluation of Pure Nucleobase-Containing Spiro (Indane-Isoxazolidine) Derivatives as Potential Inhibitors of MDM2-p53 Interaction.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31239268",
-      "title": "TRIM67 Activates p53 to Suppress Colorectal Cancer Initiation and Progression.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31489110",
-      "title": "Contemplations on MDMX (MDM4) driving triple negative breast cancer circulating tumor cells and metastasis.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31440117",
-      "title": "The role of MDM2 amplification and overexpression in therapeutic resistance of malignant tumors.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31409715",
-      "title": "Transient enhancement of p53 activity protects from radiation-induced gastrointestinal toxicity.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31299263",
-      "title": "Coated cationic lipid-nanoparticles entrapping miR-660 inhibit tumor growth in patient-derived xenografts lung cancer models.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31462218",
-      "title": "Human embryonic stem cells display a pronounced sensitivity to the cyclin dependent kinase inhibitor Roscovitine.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31462222",
-      "title": "Ethanol extract of asiasari radix preferentially induces apoptosis in G361 human melanoma cells by differential regulation of p53.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31227645",
-      "title": "Antileukemia Effects of Notch-Mediated Inhibition of Oncogenic PLK1 in B-Cell Acute Lymphoblastic Leukemia.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31278903",
-      "title": "Inactive Cas9 blocks vitreous-induced expression of Mdm2 and proliferation and survival of retinal pigment epithelial cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31227395",
-      "title": "MicroRNA-215-5p Treatment Suppresses Mesothelioma Progression via the MDM2-p53-Signaling Axis.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T06:42:34+00:00",
+  "crawl": "2027-01-01T07:12:35+00:00",
   "theory": "2027-01-01T07:00:01+00:00",
   "verified": 101,
   "proof": "2027-01-01T07:00:01+00:00",
