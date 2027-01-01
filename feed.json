@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T14:30:30+00:00",
-  "heartbeat": "2027-01-01T14:30:29+00:00",
+  "exported": "2027-01-01T14:45:17+00:00",
+  "heartbeat": "2027-01-01T14:45:17+00:00",
   "state": "idle",
   "blocked": 231,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1981,
+    "done": 1990,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T14:12:45+00:00",
+      "at": "2027-01-01T14:42:45+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28408319",
+      "title": "Deriving and testing of dysplastic murine hepatocytes: A new platform in liver cancer research.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28436570",
+      "title": "Bre Enhances Osteoblastic Differentiation by Promoting the Mdm2-Mediated Degradation of p53.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28535015",
+      "title": "The circadian clock gene PER2 plays an important role in tumor suppression through regulating tumor-associated genes in human oral squamous cell carcinoma.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28560439",
+      "title": "Isoliquiritigenin inhibits the proliferation of human renal carcinoma Caki cells through the ROS-mediated regulation of the Jak2/STAT3 pathway.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28605833",
+      "title": "PIG3 Regulates p53 Stability by Suppressing Its MDM2-Mediated Ubiquitination.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28562336",
+      "title": "Synergistic targeting of malignant pleural mesothelioma cells by MDM2 inhibitors and TRAIL agonists.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28468838",
+      "title": "HIV-1 Tat potently stabilises Mdm2 and enhances viral replication.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28652370",
+      "title": "Small mitochondrial Arf (smArf) protein corrects p53-independent developmental defects of Arf tumor suppressor-deficient mice.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "28576884",
       "title": "Mdm2 Is Required for Survival and Growth of p53-Deficient Cancer Cells.",
@@ -1198,57 +1246,9 @@
       "title": "The RASSF6 Tumor Suppressor Protein Regulates Apoptosis and Cell Cycle Progression via Retinoblastoma Protein.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30005830",
-      "title": "Overexpression of GRIM-19 accelerates radiation-induced osteosarcoma cells apoptosis by p53 stabilization.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30031170",
-      "title": "Selective anti-tumor activity of wogonin targeting the Warburg effect through stablizing p53.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30320185",
-      "title": "Natural products targeting the p53-MDM2 pathway and mutant p53: Recent advances and implications in cancer medicine.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42466368",
-      "title": "Investigation of the Molecular Signature of Senescence in Mesenchymal Stem Cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38132337",
-      "title": "Expanding Roles of the E2F-RB-p53 Pathway in Tumor Suppression.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36431769",
-      "title": "Dual Targeting of MDM4 and FTH1 by MMRi71 for Induced Protein Degradation and p53-Independent Apoptosis in Leukemia Cells.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30334411",
-      "title": "PIG3 suppresses gastric cancer proliferation by regulating p53- mediated apoptosis.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30176896",
-      "title": "RBM38 plays a tumor-suppressor role via stabilizing the p53-mdm2 loop function in hepatocellular carcinoma.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T14:12:50+00:00",
+  "crawl": "2027-01-01T14:42:50+00:00",
   "theory": "2027-01-01T14:12:50+00:00",
   "verified": 101,
   "proof": "2027-01-01T14:12:50+00:00",
