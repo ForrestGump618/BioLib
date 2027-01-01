@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T22:00:18+00:00",
-  "heartbeat": "2027-01-01T22:00:15+00:00",
+  "exported": "2027-01-01T22:15:15+00:00",
+  "heartbeat": "2027-01-01T22:15:14+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2192,
+    "done": 2209,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T21:43:01+00:00",
+      "at": "2027-01-01T22:13:03+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T21:11:37+00:00",
+      "at": "2027-01-01T22:11:38+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27557515",
+      "title": "Therapeutic dosages of aspirin counteract the IL-6 induced pro-tumorigenic effects by slowing down the ribosome biogenesis rate.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27703839",
+      "title": "Formal modeling and analysis of the hexosamine biosynthetic pathway: role of O-linked N-acetylglucosamine transferase in oncogenesis and cancer progression.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27678309",
+      "title": "Functional characterization of p53 pathway components in the ancient metazoan Trichoplax adhaerens.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26113559",
+      "title": "Overexpression of TRIM25 in Lung Cancer Regulates Tumor Cell Progression.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27130667",
+      "title": "Long non-coding RNA LOC572558 inhibits bladder cancer cell proliferation and tumor growth by regulating the AKT-MDM2-p53 signaling axis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27447121",
+      "title": "Polyporus umbellatus inhibited tumor cell proliferation and promoted tumor cell apoptosis by down-regulating AKT in breast cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27499479",
+      "title": "Upregulation of microRNA-370 promotes cell apoptosis and inhibits proliferation by targeting PTEN in human gastric cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27567443",
+      "title": "Zinc enhances CDKN2A, pRb1 expression and regulates functional apoptosis via upregulation of p53 and p21 expression in human breast cancer MCF-7 cell.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30946310",
+      "title": "A research on the protein expression of p53, p16, and MDM2 in endometriosis.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34804982",
+      "title": "MDM2 as a Rational Target for Intervention in CDK4/6 Inhibitor Resistant, Hormone Receptor Positive Breast Cancer.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39843434",
+      "title": "Tp53 determines the spatial dynamics of M1/M2 tumor-associated macrophages and M1-driven tumoricidal effects.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40611205",
+      "title": "The non-metabolic function of 6PGD coordinates CCNA2 and HMGA2 expression to drive colorectal cancer progression and drug response.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36931700",
+      "title": "LIM domain-containing protein Ajuba inhibits chemotherapy-induced apoptosis by negatively regulating p53 stability in colorectal cancer cells.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "27694836",
       "title": "The Zn-finger domain of MdmX suppresses cancer progression by promoting genome stability in p53-mutant cells.",
@@ -1168,87 +1246,9 @@
       "title": "The involvement of E6, p53, p16, MDM2 and Gal-3 in the clinical outcome of patients with cervical cancer.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28619518",
-      "title": "In vitro cytotoxic potential of friedelin in human MCF-7 breast cancer cell: Regulate early expression of Cdkn2a and pRb1, neutralize mdm2-p53 amalgamation and functional stabilization of p53.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28846075",
-      "title": "Dysfunction of the MDM2/p53 axis is linked to premature aging.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28984199",
-      "title": "Roles of alternative splicing in modulating transcriptional regulation.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28993697",
-      "title": "N-terminal gelsolin fragment potentiates TRAIL mediated death in resistant hepatoma cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29156743",
-      "title": "Hepatitis C virus Core overcomes all-trans retinoic acid-induced apoptosis in human hepatoma cells by inhibiting p14 expression via DNA methylation.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29156828",
-      "title": "The β-glucan from Lentinus edodes suppresses cell proliferation and promotes apoptosis in estrogen receptor positive breast cancers.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29057323",
-      "title": "Identification of XBP1-u as a novel regulator of the MDM2/p53 axis using an shRNA library.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29065514",
-      "title": "The Role of MDM2 in Promoting Genome Stability versus Instability.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29179447",
-      "title": "The tumor suppressor RASSF1A induces the YAP1 target gene ANKRD1 that is epigenetically inactivated in human cancers and inhibits tumor growth.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29055670",
-      "title": "Conservation and Divergence of p53 Oscillation Dynamics across Species.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29045389",
-      "title": "Molecular basis of USP7 inhibition by selective small-molecule inhibitors.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29072699",
-      "title": "CITED2 affects leukemic cell survival by interfering with p53 activation.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29207594",
-      "title": "Cancer-mutated ribosome protein L22 (RPL22/eL22) suppresses cancer cell survival by blocking p53-MDM2 circuit.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T21:43:05+00:00",
+  "crawl": "2027-01-01T22:13:07+00:00",
   "theory": "2027-01-01T22:00:00+00:00",
   "verified": 101,
   "proof": "2027-01-01T22:00:00+00:00",
