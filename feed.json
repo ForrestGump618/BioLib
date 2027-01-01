@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T14:00:26+00:00",
-  "heartbeat": "2027-01-01T14:00:23+00:00",
+  "exported": "2027-01-01T14:15:23+00:00",
+  "heartbeat": "2027-01-01T14:15:20+00:00",
   "state": "idle",
-  "blocked": 225,
+  "blocked": 231,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1962,
+    "done": 1981,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T13:42:45+00:00",
+      "at": "2027-01-01T14:12:45+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T13:11:29+00:00",
+      "at": "2027-01-01T14:11:31+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,96 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28576884",
+      "title": "Mdm2 Is Required for Survival and Growth of p53-Deficient Cancer Cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28775961",
+      "title": "An Integrative Analysis Reveals a Central Role of P53 Activation via MDM2 in Zika Virus Infection Induced Cell Death.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28746345",
+      "title": "Cisplatin resistance in non-small cell lung cancer cells is associated with an abrogation of cisplatin-induced G2/M cell cycle arrest.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28577302",
+      "title": "IP6K1 Reduces Mesenchymal Stem/Stromal Cell Fitness and Potentiates High Fat Diet-Induced Skeletal Involution.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28611469",
+      "title": "Antimicrobial sulfonamides clear latent Kaposi sarcoma herpesvirus infection and impair MDM2-p53 complex formation.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28640363",
+      "title": "Small-molecule stabilization of the p53 - 14-3-3 protein-protein interaction.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28652394",
+      "title": "Lack of Both Nucleotide-Binding Oligomerization Domain-Containing Proteins 1 and 2 Primes T Cells for Activation-Induced Cell Death.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28722511",
+      "title": "GRWD1, a new player among oncogenesis-related ribosomal/nucleolar proteins.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34307171",
+      "title": "MDM2/X Inhibitors as Radiosensitizers for Glioblastoma Targeted Therapy.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "31795143",
+      "title": "The Dual Interactions of p53 with MDM2 and p300: Implications for the Design of MDM2 Inhibitors.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37762082",
+      "title": "USP7 Inhibition Suppresses Neuroblastoma Growth via Induction of p53-Mediated Apoptosis and EZH2 and N-Myc Downregulation.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42519554",
+      "title": "Targeting the Hippo/YAP-TAZ pathway increases X-ray sensitivity in chondrosarcoma spheroids and is associated with autophagic disruption.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41097328",
+      "title": "Multi-Step Synthesis of Chimeric Nutlin-DCA Compounds Targeting Dual Pathways for Treatment of Cancer.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35801592",
+      "title": "Milademetan is a highly potent MDM2 inhibitor in Merkel cell carcinoma.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41793151",
+      "title": "POIESIS: a phase III study of add-on navtemadlin in JAK inhibitor-naïve myelofibrosis patients with a suboptimal response to ruxolitinib.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "28785074",
       "title": "Low dose arsenite confers resistance to UV induced apoptosis via p53-MDM2 pathway in ketatinocytes.",
@@ -1156,102 +1246,12 @@
       "title": "RBM38 plays a tumor-suppressor role via stabilizing the p53-mdm2 loop function in hepatocellular carcinoma.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30271790",
-      "title": "Advanced Glycation End Products Increase MDM2 Expression via Transcription Factor KLF5.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30146256",
-      "title": "Generation of ubiquitin-based binder with an inserted active peptide.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30146162",
-      "title": "Small Molecules Co-targeting CKIα and the Transcriptional Kinases CDK7/9 Control AML in Preclinical Models.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28864908",
-      "title": "Antitumor activity and expression profiles of genes induced by sulforaphane in human melanoma cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29932882",
-      "title": "p53 inhibition by MDM2 in human pterygium.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30076608",
-      "title": "Improving anticancer activity towards colon cancer cells with a new p53-activating agent.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30099009",
-      "title": "Promising new therapeutic targets for regulation of inflammation and immunity: RING-type E3 ubiquitin ligases.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30348972",
-      "title": "miR-29s function as tumor suppressors in gliomas by targeting TRAF4 and predict patient prognosis.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30115703",
-      "title": "Targeting the MTF2-MDM2 Axis Sensitizes Refractory Acute Myeloid Leukemia to Chemotherapy.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30131393",
-      "title": "The Dysfunctional MDM2-p53 Axis in Adipocytes Contributes to Aging-Related Metabolic Complications by Induction of Lipodystrophy.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30135191",
-      "title": "Dose and Schedule Determine Distinct Molecular Mechanisms Underlying the Efficacy of the p53-MDM2 Inhibitor HDM201.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30181579",
-      "title": "The oncoprotein HBXIP promotes human breast cancer growth through down-regulating p53 via miR-18b/MDM2 and pAKT/MDM2 pathways.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30216333",
-      "title": "The Evolving Story of Pterygium.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30226785",
-      "title": "Human Serum Albumin and the p53-Derived Peptide Fusion Protein Promotes Cytotoxicity Irrespective of p53 Status in Cancer Cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35911386",
-      "title": "Therapeutic potential of the MDM2 inhibitor Nutlin-3 in counteracting SARS-CoV-2 infection of the eye through p53 activation.",
-      "year": 2022,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T13:42:49+00:00",
-  "theory": "2027-01-01T14:00:02+00:00",
+  "crawl": "2027-01-01T14:12:50+00:00",
+  "theory": "2027-01-01T14:12:50+00:00",
   "verified": 101,
-  "proof": "2027-01-01T14:00:02+00:00",
+  "proof": "2027-01-01T14:12:50+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
