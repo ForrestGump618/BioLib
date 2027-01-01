@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T11:30:07+00:00",
-  "heartbeat": "2027-01-01T11:30:05+00:00",
+  "exported": "2027-01-01T11:45:24+00:00",
+  "heartbeat": "2027-01-01T11:45:22+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1893,
+    "done": 1902,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T11:12:39+00:00",
+      "at": "2027-01-01T11:42:41+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28784612",
+      "title": "Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28837860",
+      "title": "Pomegranate peel extract attenuates D-galactose-induced oxidative stress and hearing loss by regulating PNUTS/PP1 activity in the mouse cochlea.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28849107",
+      "title": "GATA4 is highly expressed in childhood acute lymphoblastic leukemia, promotes cell proliferation and inhibits apoptosis by activating BCL2 and MDM2.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28867193",
+      "title": "TRIM25 is associated with cisplatin resistance in non-small-cell lung carcinoma A549 cell line via downregulation of 14-3-3σ.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29123181",
+      "title": "Carnosol controls the human glioblastoma stemness features through the epithelial-mesenchymal transition modulation and the induction of cancer stem cell apoptosis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29158891",
+      "title": "Overexpression of hypoxia-inducible factor and metabolic pathways: possible targets of cancer.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28842295",
+      "title": "Macrophage heme oxygenase-1-SIRT1-p53 axis regulates sterile inflammation in liver ischemia-reperfusion injury.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29032337",
+      "title": "MiR-758-3p suppresses proliferation, migration and invasion of hepatocellular carcinoma cells via targeting MDM2 and mTOR.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "29211796",
       "title": "Reprogramming pancreatic stellate cells via p53 activation: A putative target for pancreatic cancer therapy.",
@@ -1198,57 +1246,9 @@
       "title": "Context-dependent roles of MDMX (MDM4) and MDM2 in breast cancer proliferation and circulating tumor cells.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30679904",
-      "title": "YB-1 modulates the drug resistance of glioma cells by activation of MDM2/p53 pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39451196",
-      "title": "Enhanced Anti-Melanoma Activity of Nutlin-3a Delivered via Ethosomes: Targeting p53-Mediated Apoptosis in HT144 Cells.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39120980",
-      "title": "CircUGP2 Suppresses Intrahepatic Cholangiocarcinoma Progression via p53 Signaling Through Interacting With PURB to Regulate ADGRB1 Transcription and Sponging miR-3191-5p.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35154467",
-      "title": "The m 6 A RNA methyltransferase METTL3/METTL14 promotes leukemogenesis through the mdm2/p53 pathway in acute myeloid leukemia.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35070121",
-      "title": "Juvenile trabecular ossifying fibroma: Immunohistochemical expression of MDM2, CDK4 and p53 compared to conventional ossifying fibroma.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30598450",
-      "title": "Dual inhibition of MDM2 and MDM4 in virus-positive Merkel cell carcinoma enhances the p53 response.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29718116",
-      "title": "Interleukin 6 Knockout Inhibits Aging-Related Accumulation of p53 in the Mouse Myocardium.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30525597",
-      "title": "Discovery of MD-224 as a First-in-Class, Highly Potent, and Efficacious Proteolysis Targeting Chimera Murine Double Minute 2 Degrader Capable of Achieving Complete and Durable Tumor Regression.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T11:12:44+00:00",
+  "crawl": "2027-01-01T11:42:45+00:00",
   "theory": "2027-01-01T11:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-01T11:00:02+00:00",
