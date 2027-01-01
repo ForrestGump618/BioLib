@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T11:00:26+00:00",
-  "heartbeat": "2027-01-01T11:00:26+00:00",
+  "exported": "2027-01-01T11:15:27+00:00",
+  "heartbeat": "2027-01-01T11:15:24+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1875,
+    "done": 1893,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T10:42:37+00:00",
+      "at": "2027-01-01T11:12:39+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T10:11:27+00:00",
+      "at": "2027-01-01T11:11:29+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29211796",
+      "title": "Reprogramming pancreatic stellate cells via p53 activation: A putative target for pancreatic cancer therapy.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29153842",
+      "title": "Stress-Activated NRF2-MDM2 Cascade Controls Neoplastic Progression in Pancreas.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29232553",
+      "title": "Synthetic Lethality of Combined Bcl-2 Inhibition and p53 Activation in AML: Mechanisms and Superior Antileukemic Efficacy.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29242407",
+      "title": "Central role of the p53 pathway in the noncoding-RNA response to oxidative stress.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29311926",
+      "title": "Targeting the NFAT1-MDM2-MDMX Network Inhibits the Proliferation and Invasion of Prostate Cancer Cells, Independent of p53 and Androgen.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29267372",
+      "title": "Cardiac-specific ablation of the E3 ubiquitin ligase Mdm2 leads to oxidative stress, broad mitochondrial deficiency and early death.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29272311",
+      "title": "Genomic alterations during p53-dependent apoptosis induced by γ-irradiation of Molt-4 leukemia cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29270591",
+      "title": "Caveolin-1 is involved in DNA damage and repair signaling in X-irradiated Chang liver cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31665549",
+      "title": "Regulation of the MDM2-p53 pathway by the ubiquitin ligase HERC2.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36172677",
+      "title": "Alterations in p53 Influence hTERT, VEGF and MMPs Expression in Oral Cancer Patients.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34230456",
+      "title": "An MDM2 inhibitor achieves synergistic cytotoxic effects with adenoviruses lacking E1B55kDa gene on mesothelioma with the wild-type p53 through augmenting NFI expression.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40439821",
+      "title": "Genomic and proteomic profiling of GATA3 mutant metastatic hormone receptor-positive breast cancer and impact on clinical outcomes.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "29123033",
       "title": "Inactivation of the MDM2 RING domain enhances p53 transcriptional activity in mice.",
@@ -1174,81 +1246,9 @@
       "title": "Discovery of MD-224 as a First-in-Class, Highly Potent, and Efficacious Proteolysis Targeting Chimera Murine Double Minute 2 Degrader Capable of Achieving Complete and Durable Tumor Regression.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30679555",
-      "title": "Kinetic and thermodynamic effects of phosphorylation on p53 binding to MDM2.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30132214",
-      "title": "Chlamydia trachomatis plasmid-encoded protein Pgp3 inhibits apoptosis via the PI3K-AKT-mediated MDM2-p53 axis.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30211660",
-      "title": "Mesencephalic astrocyte-derived neurotrophic factor affords neuroprotection to early brain injury induced by subarachnoid hemorrhage via activating Akt-dependent prosurvival pathway and defending blood-brain barrier integrity.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30260703",
-      "title": "Mdm2-p53-SF1 pathway in ovarian granulosa cells directs ovulation and fertilization by conditioning oocyte quality.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30272249",
-      "title": "Nicotine Promotes Human Papillomavirus (HPV)-Immortalized Cervical Epithelial Cells (H8) Proliferation by Activating RPS27a-Mdm2-P53 Pathway In Vitro.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30419262",
-      "title": "A novel uORF-based regulatory mechanism controls translation of the human MDM2 and eIF2D mRNAs during stress.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30472223",
-      "title": "Pifithrin-α enhancing anticancer effect of topotecan on p53-expressing cancer cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30488540",
-      "title": "Augmented antitumor activity of 5-fluorouracil by double knockdown of MDM4 and MDM2 in colon and gastric cancer cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30562542",
-      "title": "Genotoxic effects of the cyanobacterial pentapeptide nodularin in HepG2 cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30565387",
-      "title": "FAM3B promotes progression of oesophageal carcinoma via regulating the AKT-MDM2-p53 signalling axis and the epithelial-mesenchymal transition.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30774444",
-      "title": "Rhein shows potent efficacy against non-small-cell lung cancer through inhibiting the STAT3 pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30799331",
-      "title": "Renal Epithelioid Angiomyolipoma Undergoing Aggressive Clinical Outcome: The MDM2 Expression in Tumor Cells of Two Cases.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T10:42:41+00:00",
+  "crawl": "2027-01-01T11:12:44+00:00",
   "theory": "2027-01-01T11:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-01T11:00:02+00:00",
