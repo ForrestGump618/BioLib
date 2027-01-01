@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T21:00:20+00:00",
-  "heartbeat": "2027-01-01T21:00:17+00:00",
+  "exported": "2027-01-01T21:15:07+00:00",
+  "heartbeat": "2027-01-01T21:15:07+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2164,
+    "done": 2182,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T20:43:00+00:00",
+      "at": "2027-01-01T21:13:00+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T20:11:35+00:00",
+      "at": "2027-01-01T21:11:37+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27543608",
+      "title": "Dual targeting of MDM2 with a novel small-molecule inhibitor overcomes TRAIL resistance in cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27708244",
+      "title": "Hypoxia pathway and hypoxia-mediated extensive extramedullary hematopoiesis are involved in ursolic acid's anti-metastatic effect in 4T1 tumor bearing mice.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27748879",
+      "title": "Quercetin-induced apoptosis of HT-29 colon cancer cells via inhibition of the Akt-CSN6-Myc signaling axis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27807478",
+      "title": "A novel mutant p53 binding partner BAG5 stabilizes mutant p53 and promotes mutant p53 GOFs in tumorigenesis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27882102",
+      "title": "Inhibition of antiviral drug cidofovir on proliferation of human papillomavirus-infected cervical cancer cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28741501",
+      "title": "Retinoblastoma Binding Protein 6, Another p53 Monitor.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27065327",
+      "title": "Distinct downstream targets manifest p53-dependent pathologies in mice.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27829155",
+      "title": "p53 Activity Results in DNA Replication Fork Processivity.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41511301",
+      "title": "Hinokiflavone as a Potential Antitumor Agent: From Pharmacology to Pharmaceutics.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40825567",
+      "title": "Sublytic Activity of a Pore-Forming Protein From Commensal Bacteria Causes Epigenetic Modulation of Tumour-Affiliated Protein Expression.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34050122",
+      "title": "Silencing Ribosomal Protein L22 Promotes Proliferation and Migration, and Inhibits Apoptosis of Gastric Cancer Cells by Regulating the Murine Double Minute 2-Protein 53 (MDM2-p53) Signaling Pathway.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36297369",
+      "title": "Indole-3-Carbinol Stabilizes p53 to Induce miR-34a, Which Targets LDHA to Block Aerobic Glycolysis in Liver Cancer Cells.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "27846394",
       "title": "Restoring p53 Function in Human Melanoma Cells by Inhibiting MDM2 and Cyclin B1/CDK1-Phosphorylated Nuclear iASPP.",
@@ -1174,84 +1246,12 @@
       "title": "Molecularly Targeted Therapies in Oncology: Mechanisms, Resistance, and Combination Strategies.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "28784612",
-      "title": "Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28837860",
-      "title": "Pomegranate peel extract attenuates D-galactose-induced oxidative stress and hearing loss by regulating PNUTS/PP1 activity in the mouse cochlea.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28849107",
-      "title": "GATA4 is highly expressed in childhood acute lymphoblastic leukemia, promotes cell proliferation and inhibits apoptosis by activating BCL2 and MDM2.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28867193",
-      "title": "TRIM25 is associated with cisplatin resistance in non-small-cell lung carcinoma A549 cell line via downregulation of 14-3-3σ.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29123181",
-      "title": "Carnosol controls the human glioblastoma stemness features through the epithelial-mesenchymal transition modulation and the induction of cancer stem cell apoptosis.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29158891",
-      "title": "Overexpression of hypoxia-inducible factor and metabolic pathways: possible targets of cancer.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28842295",
-      "title": "Macrophage heme oxygenase-1-SIRT1-p53 axis regulates sterile inflammation in liver ischemia-reperfusion injury.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29032337",
-      "title": "MiR-758-3p suppresses proliferation, migration and invasion of hepatocellular carcinoma cells via targeting MDM2 and mTOR.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29211796",
-      "title": "Reprogramming pancreatic stellate cells via p53 activation: A putative target for pancreatic cancer therapy.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29153842",
-      "title": "Stress-Activated NRF2-MDM2 Cascade Controls Neoplastic Progression in Pancreas.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29232553",
-      "title": "Synthetic Lethality of Combined Bcl-2 Inhibition and p53 Activation in AML: Mechanisms and Superior Antileukemic Efficacy.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29242407",
-      "title": "Central role of the p53 pathway in the noncoding-RNA response to oxidative stress.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T20:43:05+00:00",
-  "theory": "2027-01-01T21:00:02+00:00",
+  "crawl": "2027-01-01T21:13:04+00:00",
+  "theory": "2027-01-01T21:13:04+00:00",
   "verified": 101,
-  "proof": "2027-01-01T21:00:02+00:00",
+  "proof": "2027-01-01T21:13:04+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
