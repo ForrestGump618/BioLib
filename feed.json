@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T05:00:17+00:00",
-  "heartbeat": "2027-01-01T05:00:17+00:00",
+  "exported": "2027-01-01T05:15:11+00:00",
+  "heartbeat": "2027-01-01T05:15:11+00:00",
   "state": "idle",
   "blocked": 197,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1704,
+    "done": 1723,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T04:42:26+00:00",
+      "at": "2027-01-01T05:12:27+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T04:11:20+00:00",
+      "at": "2027-01-01T05:11:21+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30041135",
+      "title": "Targeting the MDM2-p53 protein-protein interaction with prenylchalcones: Synthesis of a small library and evaluation of potential antitumor activity.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30045945",
+      "title": "Genome-scale CRISPR-Cas9 screen identifies druggable dependencies in TP53 wild-type Ewing sarcoma.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30225000",
+      "title": "Loss of miR-143 and miR-145 in condyloma acuminatum promotes cellular proliferation and inhibits apoptosis by targeting NRAS.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29775409",
+      "title": "Transactivation domain of p53 regulates DNA repair and integrity in human iPS cells.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29891515",
+      "title": "The RASSF6 Tumor Suppressor Protein Regulates Apoptosis and Cell Cycle Progression via Retinoblastoma Protein.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30005830",
+      "title": "Overexpression of GRIM-19 accelerates radiation-induced osteosarcoma cells apoptosis by p53 stabilization.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30031170",
+      "title": "Selective anti-tumor activity of wogonin targeting the Warburg effect through stablizing p53.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30320185",
+      "title": "Natural products targeting the p53-MDM2 pathway and mutant p53: Recent advances and implications in cancer medicine.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42466368",
+      "title": "Investigation of the Molecular Signature of Senescence in Mesenchymal Stem Cells.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38132337",
+      "title": "Expanding Roles of the E2F-RB-p53 Pathway in Tumor Suppression.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36431769",
+      "title": "Dual Targeting of MDM4 and FTH1 by MMRi71 for Induced Protein Degradation and p53-Independent Apoptosis in Leukemia Cells.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "30334411",
       "title": "PIG3 suppresses gastric cancer proliferation by regulating p53- mediated apoptosis.",
@@ -1180,78 +1246,12 @@
       "title": "Loss of p53 function at late stages of tumorigenesis confers ARF-dependent vulnerability to p53 reactivation therapy.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31322742",
-      "title": "Intratumour heterogeneity of p53 expression; causes and consequences.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31493899",
-      "title": "Anti-tumor activity of dual inhibition of phosphatidylinositol 3-kinase and MDM2 against clear cell ovarian carcinoma.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31541927",
-      "title": "Characterization of a head and neck cancer-derived cell line panel confirms the distinct TP53-proficient copy number-silent subclass.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31545441",
-      "title": "Effect of electroacupuncture at the ST36 and GB39 acupoints on apoptosis by regulating the p53 signaling pathway in adjuvant arthritis rats.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31689961",
-      "title": "The Association and Significance of p53 in Gynecologic Cancers: The Potential of Targeted Therapy.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31807077",
-      "title": "miR-1305 Inhibits The Progression Of Non-Small Cell Lung Cancer By Regulating MDM2.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31732712",
-      "title": "MT1G serves as a tumor suppressor in hepatocellular carcinoma by interacting with p53.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31779710",
-      "title": "MDM2 inhibitor APG-115 synergizes with PD-1 blockade through enhancing antitumor immunity in the tumor microenvironment.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31784573",
-      "title": "Simultaneous measurement of p53:Mdm2 and p53:Mdm4 protein-protein interactions in whole cells using fluorescence labelled foci.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31004033",
-      "title": "Non-genotoxic MDM2 inhibition selectively induces a pro-apoptotic p53 gene signature in chronic lymphocytic leukemia cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31439892",
-      "title": "Blockade of MDM2 with inactive Cas9 prevents epithelial to mesenchymal transition in retinal pigment epithelial cells.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T04:42:31+00:00",
-  "theory": "2027-01-01T05:00:02+00:00",
+  "crawl": "2027-01-01T05:12:31+00:00",
+  "theory": "2027-01-01T05:12:32+00:00",
   "verified": 101,
-  "proof": "2027-01-01T05:00:02+00:00",
+  "proof": "2027-01-01T05:12:32+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
