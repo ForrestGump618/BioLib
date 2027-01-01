@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T02:30:21+00:00",
-  "heartbeat": "2027-01-01T02:30:19+00:00",
+  "exported": "2027-01-01T02:45:05+00:00",
+  "heartbeat": "2027-01-01T02:45:05+00:00",
   "state": "idle",
   "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1636,
+    "done": 1645,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T02:12:21+00:00",
+      "at": "2027-01-01T02:42:21+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30274984",
+      "title": "Targeting Resistance against the MDM2 Inhibitor RG7388 in Glioblastoma Cells by the MEK Inhibitor Trametinib.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30389549",
+      "title": "The combination of Nutlin-3 and Tanshinone IIA promotes synergistic cytotoxicity in acute leukemic cells expressing wild-type p53 by co-regulating MDM2-P53 and the AKT/mTOR pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30393117",
+      "title": "Primate-specific miR-944 activates p53-dependent tumor suppression in human colorectal cancers.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30551517",
+      "title": "Reactivation of p53 gene by MDM2 inhibitors: A novel therapy for cancer treatment.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30560724",
+      "title": "Interaction with AEG-1 and MDM2 is associated with glioma development and progression and correlates with poor prognosis.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30816677",
+      "title": "The Regulation of Trophoblastic p53 Homeostasis by the p38-Wip1 Feedback Loop is Disturbed in Placentas from Pregnancies Complicated by Preeclampsia.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30947669",
+      "title": "Targeting p53-MDM2 Interaction Using Small Molecule Inhibitors and the Challenges Needed to be Addressed.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31089360",
+      "title": "N-Terminal Domain of Fragile Histidine Triad Exerts Potent Cytotoxic Effect in HT1080 Cells and Increases Doxorubicin Cytotoxicity.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "31258040",
       "title": "Combination treatment with auranofin and nutlin-3a induces synergistic cytotoxicity in breast cancer cells.",
@@ -1198,57 +1246,9 @@
       "title": "Berberine promotes XIAP-mediated cells apoptosis by upregulation of miR-24-3p in acute lymphoblastic leukemia.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "32075226",
-      "title": "Mdm2 and MdmX RING Domains Play Distinct Roles in the Regulation of p53 Responses: A Comparative Study of Mdm2 and MdmX RING Domains in U2OS Cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31847675",
-      "title": "Mdm2 Promotes Odontoblast-like Differentiation by Ubiquitinating Dlx3 and p53.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31866490",
-      "title": "CDK9 inhibitors reactivate p53 by downregulating iASPP.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32064756",
-      "title": "Inhibition of USP7 activity selectively eliminates senescent cells in part via restoration of p53 activity.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32066912",
-      "title": "miR-4711-5p regulates cancer stemness and cell cycle progression via KLF5, MDM2 and TFDP1 in colon cancer cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32521839",
-      "title": "mdm2 oncogene in laryngeal squamous cell carcinoma.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39802403",
-      "title": "Targeting the MYCN-MDM2 pathways for cancer therapy: Are they druggable?",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41355704",
-      "title": "ACSL5 Regulates Glucose Metabolism and Chemotherapy Sensitivity in Colorectal Cancer Cells under Glutamine Deficiency.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T02:12:25+00:00",
+  "crawl": "2027-01-01T02:42:25+00:00",
   "theory": "2027-01-01T02:12:25+00:00",
   "verified": 101,
   "proof": "2027-01-01T02:12:25+00:00",
