@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T01:30:20+00:00",
-  "heartbeat": "2027-01-01T01:30:18+00:00",
+  "exported": "2027-01-01T01:45:24+00:00",
+  "heartbeat": "2027-01-01T01:45:22+00:00",
   "state": "idle",
   "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1608,
+    "done": 1617,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T01:12:19+00:00",
+      "at": "2027-01-01T01:42:20+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30598450",
+      "title": "Dual inhibition of MDM2 and MDM4 in virus-positive Merkel cell carcinoma enhances the p53 response.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29718116",
+      "title": "Interleukin 6 Knockout Inhibits Aging-Related Accumulation of p53 in the Mouse Myocardium.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30525597",
+      "title": "Discovery of MD-224 as a First-in-Class, Highly Potent, and Efficacious Proteolysis Targeting Chimera Murine Double Minute 2 Degrader Capable of Achieving Complete and Durable Tumor Regression.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30679555",
+      "title": "Kinetic and thermodynamic effects of phosphorylation on p53 binding to MDM2.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30132214",
+      "title": "Chlamydia trachomatis plasmid-encoded protein Pgp3 inhibits apoptosis via the PI3K-AKT-mediated MDM2-p53 axis.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30211660",
+      "title": "Mesencephalic astrocyte-derived neurotrophic factor affords neuroprotection to early brain injury induced by subarachnoid hemorrhage via activating Akt-dependent prosurvival pathway and defending blood-brain barrier integrity.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30260703",
+      "title": "Mdm2-p53-SF1 pathway in ovarian granulosa cells directs ovulation and fertilization by conditioning oocyte quality.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30272249",
+      "title": "Nicotine Promotes Human Papillomavirus (HPV)-Immortalized Cervical Epithelial Cells (H8) Proliferation by Activating RPS27a-Mdm2-P53 Pathway In Vitro.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "30419262",
       "title": "A novel uORF-based regulatory mechanism controls translation of the human MDM2 and eIF2D mRNAs during stress.",
@@ -1198,57 +1246,9 @@
       "title": "Advances and Perspectives in the Treatment of T-PLL.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35117630",
-      "title": "Metallothionein 1M (MT1M) inhibits lung adenocarcinoma cell viability, migration, and expression of cell mobility-related proteins through MDM2/p53/MT1M signaling.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32300595",
-      "title": "Targeting USP7-Mediated Deubiquitination of MDM2/MDMX-p53 Pathway for Cancer Therapy: Are We There Yet?",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32276266",
-      "title": "Inhibition of esophageal-carcinoma cell proliferation by genistein via suppression of JAK1/2-STAT3 and AKT/MDM2/p53 signaling pathways.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32372973",
-      "title": "A Systems Biology Approach Identifies Hidden Regulatory Connections Between the Circadian and Cell-Cycle Checkpoints.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32337406",
-      "title": "Computational Investigation on the p53-MDM2 Interaction Using the Potential of Mean Force Study.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39909906",
-      "title": "The molecular impact of miR-326 in acute lymphoblastic leukemia and its cross talk with P53.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "43194634",
-      "title": "Integrated Clinical Pharmacology, Exposure-Response, and Dose-Reduction Modeling of Brigimadlin to Support Dose Optimization in the Project Optimus Era.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41514580",
-      "title": "DNA Damage Sensing and TP53 Function as Modulators of Sensitivity to Calicheamicin-Based Antibody-Drug Conjugates for Acute Leukemia.",
-      "year": 2025,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T01:12:24+00:00",
+  "crawl": "2027-01-01T01:42:24+00:00",
   "theory": "2027-01-01T01:00:00+00:00",
   "verified": 101,
   "proof": "2027-01-01T01:00:00+00:00",
