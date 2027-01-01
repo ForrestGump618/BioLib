@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T03:00:25+00:00",
-  "heartbeat": "2027-01-01T03:00:22+00:00",
+  "exported": "2027-01-01T03:15:09+00:00",
+  "heartbeat": "2027-01-01T03:15:07+00:00",
   "state": "idle",
   "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1646,
+    "done": 1665,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T02:42:21+00:00",
+      "at": "2027-01-01T03:12:23+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T02:11:17+00:00",
+      "at": "2027-01-01T03:11:18+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30175854",
+      "title": "HMGA2 promotes intestinal tumorigenesis by facilitating MDM2-mediated ubiquitination and degradation of p53.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30290033",
+      "title": "Urea transport B gene induces melanoma B16 cell death via activation of p53 and mitochondrial apoptosis.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30320499",
+      "title": "Functional role of RRS1 in breast cancer cell proliferation.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30545932",
+      "title": "Zinc deficiency causes neural tube defects through attenuation of p53 ubiquitylation.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30194936",
+      "title": "Sparstolonin B (SsnB) attenuates liver fibrosis via a parallel conjugate pathway involving P53-P21 axis, TGF-beta signaling and focal adhesion that is TLR4 dependent.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30332611",
+      "title": "Ferulic Acid exerts concentration-dependent anti-apoptotic and neuronal differentiation-inducing effects in PC12 and mouse neural stem cells.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30603043",
+      "title": "Reactivation of TAp73 tumor suppressor by protoporphyrin IX, a metabolite of aminolevulinic acid, induces apoptosis in TP53-deficient cancer cells.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30224541",
+      "title": "p53 Function Is Compromised by Inhibitor 2 of Phosphatase 2A in Sonic Hedgehog Medulloblastoma.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42201242",
+      "title": "Adenosine Receptor Functionality and Desensitization Machinery in a Neuronal Cell Model of Angelman Syndrome.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38481290",
+      "title": "p53 biology and reactivation for improved therapy in MDS and AML.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35008180",
+      "title": "Tipping Growth Inhibition into Apoptosis by Combining Treatment with MDM2 and WIP1 Inhibitors in p53 WT Uterine Leiomyosarcoma.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37304923",
+      "title": "Role of p53 suppression in the pathogenesis of hepatocellular carcinoma.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38600316",
+      "title": "Combination p53 activation and BCL-x<sub>L</sub>/BCL-2 inhibition as a therapeutic strategy in high-risk and relapsed acute lymphoblastic leukemia.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34298892",
+      "title": "Preconditioning-Activated AKT Controls Neuronal Tolerance to Ischemia through the MDM2-p53 Pathway.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "30274984",
       "title": "Targeting Resistance against the MDM2 Inhibitor RG7388 in Glioblastoma Cells by the MEK Inhibitor Trametinib.",
@@ -1162,96 +1246,12 @@
       "title": "Ribosome biogenesis rate, a parameter of sensitivity to chemotherapeutic drugs inhibiting rRNA synthesis.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "40727760",
-      "title": "APG-115 Induces SLC7A11-Mediated Ferroptosis and Upregulates PD-L1 Expression in Thyroid Cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37794795",
-      "title": "Susceptibility of pediatric acute lymphoblastic leukemia to STAT3 inhibition depends on p53 induction.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34992144",
-      "title": "Small-Molecule NSC59984 Induces Mutant p53 Degradation through a ROS-ERK2-MDM2 Axis in Cancer Cells.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40177537",
-      "title": "Exploring recent advances in signaling pathways and hallmarks of uveal melanoma: a comprehensive review.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "31598806",
-      "title": "IL-6 deficiency attenuates p53 protein accumulation in aged male mouse hippocampus.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31625212",
-      "title": "The requirement of SUMO2/3 for SENP2 mediated extraembryonic and embryonic development.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31626714",
-      "title": "Voltage-gated sodium channels β3 subunit promotes tumorigenesis in hepatocellular carcinoma by facilitating p53 degradation.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31662450",
-      "title": "SRSF2 Regulation of MDM2 Reveals Splicing as a Therapeutic Vulnerability of the p53 Pathway.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31701691",
-      "title": "Fibroblast Growth Factor 21 Attenuates Diabetes-Induced Renal Fibrosis by Negatively Regulating TGF-β-p53-Smad2/3-Mediated Epithelial-to-Mesenchymal Transition via Activation of AKT.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31706019",
-      "title": "Regulation of cell cycle by MDM2 in prostate cancer cells through Aurora Kinase-B and p21WAF1/CIP1 mediated pathways.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31862444",
-      "title": "Synthesis and anti-cancer activity studies of dammarane-type triterpenoid derivatives.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31881227",
-      "title": "MDM2 inhibition-mediated autophagy contributes to the pro-apoptotic effect of berberine in p53-null leukemic cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31907996",
-      "title": "Mdm2 is a target and mediator of IRP2 in cell growth control.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32062612",
-      "title": "Berberine promotes XIAP-mediated cells apoptosis by upregulation of miR-24-3p in acute lymphoblastic leukemia.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T02:42:25+00:00",
-  "theory": "2027-01-01T03:00:01+00:00",
+  "crawl": "2027-01-01T03:12:27+00:00",
+  "theory": "2027-01-01T03:11:20+00:00",
   "verified": 101,
-  "proof": "2027-01-01T03:00:01+00:00",
+  "proof": "2027-01-01T03:11:20+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
