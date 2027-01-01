@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T23:30:13+00:00",
-  "heartbeat": "2027-01-01T23:30:13+00:00",
+  "exported": "2027-01-01T23:45:16+00:00",
+  "heartbeat": "2027-01-01T23:45:15+00:00",
   "state": "idle",
   "blocked": 268,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2238,
+    "done": 2247,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T23:13:05+00:00",
+      "at": "2027-01-01T23:43:06+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27246850",
+      "title": "The Clustered, Regularly Interspaced, Short Palindromic Repeats-associated Endonuclease 9 (CRISPR/Cas9)-created MDM2 T309G Mutation Enhances Vitreous-induced Expression of MDM2 and Proliferation and Survival of Cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26586447",
+      "title": "Investigating the effect of autoinduction in cynomolgus monkeys of a novel anticancer MDM2 antagonist, idasanutlin, and relevance to humans.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26661925",
+      "title": "Genomic aberrations of MDM2, MDM4, FGFR1 and FGFR3 are associated with poor outcome in patients with salivary gland cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27157929",
+      "title": "MDM2 antagonist nutlin-3a sensitizes tumors to V-ATPase inhibition.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27255381",
+      "title": "Mechanisms of Doxorubicin Toxicity in Pancreatic β-Cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27329033",
+      "title": "Attenuating the p53 Pathway in Human Cancers: Many Means to the Same End.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27364741",
+      "title": "Loss of oocytes due to conditional ablation of Murine double minute 2 (Mdm2) gene is p53-dependent and results in female sterility.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27509133",
+      "title": "Integrin-Associated Focal Adhesion Kinase Protects Human Embryonic Stem Cells from Apoptosis, Detachment, and Differentiation.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "27509024",
       "title": "Exercise Activates p53 and Negatively Regulates IGF-1 Pathway in Epidermis within a Skin Cancer Model.",
@@ -1198,57 +1246,9 @@
       "title": "Lack of Both Nucleotide-Binding Oligomerization Domain-Containing Proteins 1 and 2 Primes T Cells for Activation-Induced Cell Death.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28722511",
-      "title": "GRWD1, a new player among oncogenesis-related ribosomal/nucleolar proteins.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34307171",
-      "title": "MDM2/X Inhibitors as Radiosensitizers for Glioblastoma Targeted Therapy.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "31795143",
-      "title": "The Dual Interactions of p53 with MDM2 and p300: Implications for the Design of MDM2 Inhibitors.",
-      "year": 2019,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37762082",
-      "title": "USP7 Inhibition Suppresses Neuroblastoma Growth via Induction of p53-Mediated Apoptosis and EZH2 and N-Myc Downregulation.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42519554",
-      "title": "Targeting the Hippo/YAP-TAZ pathway increases X-ray sensitivity in chondrosarcoma spheroids and is associated with autophagic disruption.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41097328",
-      "title": "Multi-Step Synthesis of Chimeric Nutlin-DCA Compounds Targeting Dual Pathways for Treatment of Cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35801592",
-      "title": "Milademetan is a highly potent MDM2 inhibitor in Merkel cell carcinoma.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41793151",
-      "title": "POIESIS: a phase III study of add-on navtemadlin in JAK inhibitor-naïve myelofibrosis patients with a suboptimal response to ruxolitinib.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T23:13:09+00:00",
+  "crawl": "2027-01-01T23:43:11+00:00",
   "theory": "2027-01-01T23:13:09+00:00",
   "verified": 101,
   "proof": "2027-01-01T23:13:09+00:00",
