@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T10:00:09+00:00",
-  "heartbeat": "2027-01-01T10:00:07+00:00",
+  "exported": "2027-01-01T10:15:13+00:00",
+  "heartbeat": "2027-01-01T10:15:10+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1847,
+    "done": 1865,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T09:42:35+00:00",
+      "at": "2027-01-01T10:12:35+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T09:11:26+00:00",
+      "at": "2027-01-01T10:11:27+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29115375",
+      "title": "Persistent STAT5-mediated ROS production and involvement of aberrant p53 apoptotic signaling in the resistance of chronic myeloid leukemia to imatinib.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29115437",
+      "title": "Simvastatin enhances the radiosensitivity of p53‑deficient cells via inhibition of mouse double minute 2 homolog.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29129511",
+      "title": "DMXAA-pyranoxanthone hybrids enhance inhibition activities against human cancer cells with multi-target functions.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29143558",
+      "title": "Perturbation of RNA Polymerase I transcription machinery by ablation of HEATR1 triggers the RPL5/RPL11-MDM2-p53 ribosome biogenesis stress checkpoint pathway in human cells.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29175211",
+      "title": "Nutlin sensitizes lung carcinoma cells to interferon-alpha treatment in MDM2-dependent but p53-independent manner.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29192902",
+      "title": "Relevance of the p53-MDM2 axis to aging.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29614506",
+      "title": "Inhibition of SIRT2 Alleviates Fibroblast Activation and Renal Tubulointerstitial Fibrosis via MDM2.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29616860",
+      "title": "Targeting HAUSP in both p53 wildtype and p53-mutant tumors.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33889298",
+      "title": "Prognostic and therapeutic value of the Hippo pathway, RABL6A, and p53-MDM2 axes in sarcomas.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35859155",
+      "title": "Amplification of CDK4 and MDM2: a detailed study of a high-risk neuroblastoma subgroup.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33579943",
+      "title": "EGCG binds intrinsically disordered N-terminal domain of p53 and disrupts p53-MDM2 interaction.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42958372",
+      "title": "Synergistic efficacy of the EGFR inhibitor osimertinib with the XPO1 inhibitor selinexor in T-cell acute lymphoblastic leukemia.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "29866007",
       "title": "An Update on MDMX and Dual MDM2/X Inhibitors.",
@@ -1174,81 +1246,9 @@
       "title": "mTOR kinase leads to PTEN-loss-induced cellular senescence by phosphorylating p53.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30338379",
-      "title": "Leptin protects placental cells from apoptosis induced by acidic stress.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30498096",
-      "title": "Ablation of Cancer Stem Cells by Therapeutic Inhibition of the MDM2-p53 Interaction in Mucoepidermoid Carcinoma.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30624728",
-      "title": "The role of p53 in developmental syndromes.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30689920",
-      "title": "The long and the short of it: the MDM4 tail so far.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30842655",
-      "title": "p53 regulation of ammonia metabolism through urea cycle controls polyamine biosynthesis.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30832340",
-      "title": "p53 Phosphomimetics Preserve Transient Secondary Structure but Reduce Binding to Mdm2 and MdmX.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30867411",
-      "title": "The LXR-623-induced long non-coding RNA LINC01125 suppresses the proliferation of breast cancer cells via PTEN/AKT/p53 signaling pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29687302",
-      "title": "The Neuronal Ischemic Tolerance Is Conditioned by the Tp53 Arg72Pro Polymorphism.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30320919",
-      "title": "Retinoic acid-induced survival effects in SH-SY5Y neuroblastoma cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30532073",
-      "title": "MDM2-mediated degradation of WRN promotes cellular senescence in a p53-independent manner.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30674627",
-      "title": "Expression of MDM2 in Macrophages Promotes the Early Postentry Steps of HIV-1 Infection through Inhibition of p53.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30715803",
-      "title": "A fluorinated indole-based MDM2 antagonist selectively inhibits the growth of p53wt osteosarcoma cells.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T09:42:40+00:00",
+  "crawl": "2027-01-01T10:12:40+00:00",
   "theory": "2027-01-01T10:00:01+00:00",
   "verified": 101,
   "proof": "2027-01-01T10:00:01+00:00",
