@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T13:00:19+00:00",
-  "heartbeat": "2027-01-01T13:00:18+00:00",
+  "exported": "2027-01-01T13:15:12+00:00",
+  "heartbeat": "2027-01-01T13:15:09+00:00",
   "state": "idle",
-  "blocked": 213,
+  "blocked": 219,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1932,
+    "done": 1951,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T12:42:43+00:00",
+      "at": "2027-01-01T13:12:43+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T12:11:29+00:00",
+      "at": "2027-01-01T13:11:29+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,66 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28663058",
+      "title": "The induction of tumour suppressor protein P53 limits the entry of cells into the pluripotent inner cell mass lineage in the mouse embryo.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28749206",
+      "title": "Small-molecule CB002 restores p53 pathway signaling and represses colorectal cancer cell growth.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28627468",
+      "title": "A novel chalcone derivative, LQFM064, induces breast cancer cells death via p53, p21, KIT and PDGFRA.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28544069",
+      "title": "CD38 enhances the proliferation and inhibits the apoptosis of cervical cancer cells by affecting the mitochondria functions.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28582730",
+      "title": "RITA plus 3-MA overcomes chemoresistance of head and neck cancer cells via dual inhibition of autophagy and antioxidant systems.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28798142",
+      "title": "Accumulation of Smooth Muscle 22α Protein Accelerates Senescence of Vascular Smooth Muscle Cells via Stabilization of p53 In Vitro and In Vivo.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29030058",
+      "title": "MDM2 Antagonists Counteract Drug-Induced DNA Damage.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29049737",
+      "title": "Introduction of the MDM2 T309G Mutation in Primary Human Retinal Epithelial Cells Enhances Experimental Proliferative Vitreoretinopathy.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36582523",
+      "title": "Cell cycle block by p53 activation reduces SARS-CoV-2 release in infected alveolar basal epithelial A549-hACE2 cells.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42122166",
+      "title": "The Path Forward in MF: Small Molecules in the Limelight.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "29085443",
       "title": "The involvement of E6, p53, p16, MDM2 and Gal-3 in the clinical outcome of patients with cervical cancer.",
@@ -1186,72 +1246,12 @@
       "title": "MNAT1 is overexpressed in colorectal cancer and mediates p53 ubiquitin-degradation to promote colorectal cancer malignance.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30487471",
-      "title": "Development and In Vitro Evaluation of Linear PEI-Shelled Heparin/Berberine Nanoparticles in Human Osteosarcoma U-2 OS Cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30454706",
-      "title": "Combinatory inhibition of TRIM65 and MDM2 in lung cancer cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30031694",
-      "title": "Involvement of S100A4/Mts1 and associated proteins in the protective effect of fluoxetine against MCT - Induced pulmonary hypertension in rats.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30175854",
-      "title": "HMGA2 promotes intestinal tumorigenesis by facilitating MDM2-mediated ubiquitination and degradation of p53.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30290033",
-      "title": "Urea transport B gene induces melanoma B16 cell death via activation of p53 and mitochondrial apoptosis.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30320499",
-      "title": "Functional role of RRS1 in breast cancer cell proliferation.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30545932",
-      "title": "Zinc deficiency causes neural tube defects through attenuation of p53 ubiquitylation.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30194936",
-      "title": "Sparstolonin B (SsnB) attenuates liver fibrosis via a parallel conjugate pathway involving P53-P21 axis, TGF-beta signaling and focal adhesion that is TLR4 dependent.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30332611",
-      "title": "Ferulic Acid exerts concentration-dependent anti-apoptotic and neuronal differentiation-inducing effects in PC12 and mouse neural stem cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30603043",
-      "title": "Reactivation of TAp73 tumor suppressor by protoporphyrin IX, a metabolite of aminolevulinic acid, induces apoptosis in TP53-deficient cancer cells.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T12:42:48+00:00",
-  "theory": "2027-01-01T13:00:00+00:00",
+  "crawl": "2027-01-01T13:12:48+00:00",
+  "theory": "2027-01-01T13:12:48+00:00",
   "verified": 101,
-  "proof": "2027-01-01T13:00:00+00:00",
+  "proof": "2027-01-01T13:12:48+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
