@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T09:30:18+00:00",
-  "heartbeat": "2027-01-01T09:30:18+00:00",
+  "exported": "2027-01-01T09:45:25+00:00",
+  "heartbeat": "2027-01-01T09:45:22+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1837,
+    "done": 1846,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T09:12:34+00:00",
+      "at": "2027-01-01T09:42:35+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29866007",
+      "title": "An Update on MDMX and Dual MDM2/X Inhibitors.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30109812",
+      "title": "Novel isatin-derived molecules activate p53 via interference with Mdm2 to promote apoptosis.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30419554",
+      "title": "MALAT1 Activates the P53 Signaling Pathway by Regulating MDM2 to Promote Ischemic Stroke.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30537743",
+      "title": "Sodium Fluoride Arrests Renal G2/M Phase Cell-Cycle Progression by Activating ATM-Chk2-P53/Cdc25C Signaling Pathway in Mice.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31023026",
+      "title": "HDM2 and HDMX Proteins in Human Cancer.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28892044",
+      "title": "A novel mouse model of rhabdomyosarcoma underscores the dichotomy of MDM2-ALT1 function in vivo.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29354595",
+      "title": "Synergistic Rescue of Nonsense Mutant Tumor Suppressor p53 by Combination Treatment with Aminoglycosides and Mdm2 Inhibitors.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29387014",
+      "title": "Inhibiting β-Catenin by β-Carboline-Type MDM2 Inhibitor for Pancreatic Cancer Therapy.",
+      "year": 2018,
+      "source": "pubmed"
+    },
     {
       "pmid": "28925402",
       "title": "Contrasting effects of an Mdm2 functional polymorphism on tumor phenotypes.",
@@ -1198,57 +1246,9 @@
       "title": "A fluorinated indole-based MDM2 antagonist selectively inhibits the growth of p53wt osteosarcoma cells.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30790589",
-      "title": "p53 plays a crucial role in endothelial dysfunction associated with hyperglycemia and ischemia.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30906432",
-      "title": "Changes in expression of p53 and inflammatory factors in patients with ulcerative colitis.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37049742",
-      "title": "Study of MDM2 as Prognostic Biomarker in Brain-LGG Cancer and Bioactive Phytochemicals Inhibit the p53-MDM2 Pathway: A Computational Drug Development Approach.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39911252",
-      "title": "Dual EMCV-IRES-integrated dengue virus can express an exogenous gene and cellular Mdm2 integration suppresses the dengue viral replication.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39715281",
-      "title": "Multicellular model of neuroblastoma proposes unconventional therapy based on multiple roles of p53.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30936423",
-      "title": "Increased expression of NAF1 contributes to malignant phenotypes of glioma cells through promoting protein synthesis and associates with poor patient survival.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30966857",
-      "title": "Comparison of genotoxic versus nongenotoxic stabilization of p53 provides insight into parallel stress-responsive transcriptional networks.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31081101",
-      "title": "Research on miR-126 in glioma targeted regulation of PTEN/PI3K/Akt and MDM2-p53 pathways.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T09:12:39+00:00",
+  "crawl": "2027-01-01T09:42:40+00:00",
   "theory": "2027-01-01T09:12:39+00:00",
   "verified": 101,
   "proof": "2027-01-01T09:12:39+00:00",
