@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T21:30:17+00:00",
-  "heartbeat": "2027-01-01T21:30:16+00:00",
+  "exported": "2027-01-01T21:45:05+00:00",
+  "heartbeat": "2027-01-01T21:45:03+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2182,
+    "done": 2191,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T21:13:00+00:00",
+      "at": "2027-01-01T21:43:01+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27694836",
+      "title": "The Zn-finger domain of MdmX suppresses cancer progression by promoting genome stability in p53-mutant cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27556187",
+      "title": "p53, a potential predictor of Helicobacter pylori infection-associated gastric carcinogenesis?",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27705786",
+      "title": "Acetylation Is Crucial for p53-Mediated Ferroptosis and Tumor Suppression.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27666947",
+      "title": "Discovery of Dual Inhibitors of MDM2 and XIAP for Cancer Treatment.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27634879",
+      "title": "Large variety in a panel of human colon cancer organoids in response to EZH2 inhibition.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27661115",
+      "title": "Ibrutinib synergizes with MDM-2 inhibitors in promoting cytotoxicity in B chronic lymphocytic leukemia.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27302319",
+      "title": "The liver-specific microRNA-122*, the complementary strand of microRNA-122, acts as a tumor suppressor by modulating the p53/mouse double minute 2 homolog circuitry.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27470213",
+      "title": "Dynamics of ARF regulation that control senescence and cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "27543608",
       "title": "Dual targeting of MDM2 with a novel small-molecule inhibitor overcomes TRAIL resistance in cancer.",
@@ -1198,57 +1246,9 @@
       "title": "Cancer-mutated ribosome protein L22 (RPL22/eL22) suppresses cancer cell survival by blocking p53-MDM2 circuit.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28387973",
-      "title": "Fusaric Acid Induces DNA Damage and Post-Translational Modifications of p53 in Human Hepatocellular Carcinoma (HepG2 ) Cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28762569",
-      "title": "GA-Binding Protein Alpha Is Involved in the Survival of Mouse Embryonic Stem Cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35992795",
-      "title": "Small molecule MMRi62 targets MDM4 for degradation and induces leukemic cell apoptosis regardless of p53 status.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40533738",
-      "title": "Baicalin targets YTHDC2 and alleviates male reproductive toxicity caused by co-exposure to nanoplastics and manganese through m<sup>6</sup>A-dependent pathway.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34433556",
-      "title": "Genomic gain of RRS1 promotes hepatocellular carcinoma through reducing the RPL11-MDM2-p53 signaling.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36923534",
-      "title": "Role of p53 in breast cancer progression: An insight into p53 targeted therapy.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36624687",
-      "title": "A New Insight Into p53-Inhibiting Genes in Epstein–Barr Virus-Associated Gastric Adenocarcinoma",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41976235",
-      "title": "Molecularly Targeted Therapies in Oncology: Mechanisms, Resistance, and Combination Strategies.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T21:13:04+00:00",
+  "crawl": "2027-01-01T21:43:05+00:00",
   "theory": "2027-01-01T21:13:04+00:00",
   "verified": 101,
   "proof": "2027-01-01T21:13:04+00:00",
