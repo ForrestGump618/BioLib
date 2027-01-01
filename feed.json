@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T17:00:26+00:00",
-  "heartbeat": "2027-01-01T17:00:25+00:00",
+  "exported": "2027-01-01T17:15:07+00:00",
+  "heartbeat": "2027-01-01T17:15:05+00:00",
   "state": "idle",
-  "blocked": 237,
+  "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2048,
+    "done": 2068,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T16:42:50+00:00",
+      "at": "2027-01-01T17:12:50+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T16:11:33+00:00",
+      "at": "2027-01-01T17:11:33+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28233861",
+      "title": "Ubiquitin-specific peptidase 48 regulates Mdm2 protein levels independent of its deubiquitinase activity.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28147328",
+      "title": "Autoantibody to MDM2: A potential serological marker of primary Sjogren's syndrome.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27617574",
+      "title": "Disruption of the RP-MDM2-p53 pathway accelerates APC loss-induced colorectal tumorigenesis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27750399",
+      "title": "Genomic landscape of retinoblastoma in Rb-/- p130-/- mice resembles human retinoblastoma.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28013216",
+      "title": "Diesel Exhaust Particles Contribute to Endothelia Apoptosis via Autophagy Pathway.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28031409",
+      "title": "Functional Activation of Mutant p53 by Platinum Analogues in Cisplatin-Resistant Cells Is Dependent on Phosphorylation.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28068628",
+      "title": "Epoxy clerodane diterpene inhibits MCF-7 human breast cancer cell growth by regulating the expression of the functional apoptotic genes Cdkn2A, Rb1, mdm2 and p53.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28118981",
+      "title": "Monitoring p53 by MDM2 and MDMX is required for endocrine pancreas development and function in a spatio-temporal manner.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35228542",
+      "title": "Leveraging the multivalent p53 peptide-MdmX interaction to guide the improvement of small molecule inhibitors.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37186864",
+      "title": "Activation of P53 pathway contributes to Xenopus hybrid inviability.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39632659",
+      "title": "Cardioprotective effect of <i>Saussurea involucrata</i> injection against Doxorubicin-induced cardiotoxicity by network pharmacology analysis and experimental verification.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38019903",
+      "title": "Enhanced <i>TP53</i> reactivation disrupts <i>MYC</i> transcriptional program and overcomes venetoclax resistance in acute myeloid leukemias.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33612481",
+      "title": "Overexpression of hsa_circ_0002874 promotes resistance of non-small cell lung cancer to paclitaxel by modulating miR-1273f/MDM2/p53 pathway.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37081989",
+      "title": "Identification of p53-target genes in human papillomavirus-associated head and neck cancer by integrative bioinformatics analysis.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "28017829",
       "title": "12-Chloracetyl-PPD, a novel dammarane derivative, shows anti-cancer activity via delay the progression of cell cycle G2/M phase and reactive oxygen species-mediate cell apoptosis.",
@@ -1162,96 +1246,12 @@
       "title": "Activation of p53 signaling and regression of breast and prostate carcinoma cells by spirooxindole-benzimidazole small molecules.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "29532999",
-      "title": "Nutlin-3a as a novel anticancer agent for adrenocortical carcinoma with CTNNB1 mutation.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29581288",
-      "title": "Small proline-rich protein 2B drives stress-dependent p53 degradation and fibroblast proliferation in heart failure.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29581299",
-      "title": "MDMX acidic domain inhibits p53 DNA binding in vivo and regulates tumorigenesis.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29643228",
-      "title": "Dual inhibition of MDMX and MDM2 as a therapeutic strategy in leukemia.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28938844",
-      "title": "MCUR1-Mediated Mitochondrial Calcium Signaling Facilitates Cell Survival of Hepatocellular Carcinoma via Reactive Oxygen Species-Dependent P53 Degradation.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29616245",
-      "title": "Octahydrocurcumin, a final hydrogenated metabolite of curcumin, possesses superior anti-tumor activity through induction of cellular apoptosis.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29637949",
-      "title": "Sensitive and simultaneous surface plasmon resonance detection of free and p53-bound MDM2 proteins from human sarcomas.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29706626",
-      "title": "Long non-coding RNA Lnc-Tim3 exacerbates CD8 T cell exhaustion via binding to Tim-3 and inducing nuclear translocation of Bat3 in HCC.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29708431",
-      "title": "Synthesis and evaluation of thiazolidinone-pyrazole conjugates as anticancer and antimicrobial agents.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29808713",
-      "title": "Age-related Beta-synuclein Alters the p53/Mdm2 Pathway and Induces the Apoptosis of Brain Microvascular Endothelial Cells In Vitro.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29716622",
-      "title": "A novel small molecule inhibitor of MDM2-p53 (APG-115) enhances radiosensitivity of gastric adenocarcinoma.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29476592",
-      "title": "Chemical Features Important for Activity in a Class of Inhibitors Targeting the Wip1 Flap Subdomain.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29632240",
-      "title": "Acute HSF1 depletion induces cellular senescence through the MDM2-p53-p21 pathway in human diploid fibroblasts.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29750782",
-      "title": "Hey1- and p53-dependent TrkC proapoptotic activity controls neuroblastoma growth.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T16:42:54+00:00",
-  "theory": "2027-01-01T17:00:01+00:00",
+  "crawl": "2027-01-01T17:12:55+00:00",
+  "theory": "2027-01-01T17:12:55+00:00",
   "verified": 101,
-  "proof": "2027-01-01T17:00:01+00:00",
+  "proof": "2027-01-01T17:12:55+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
