@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T20:30:20+00:00",
-  "heartbeat": "2027-01-01T20:30:19+00:00",
+  "exported": "2027-01-01T20:45:23+00:00",
+  "heartbeat": "2027-01-01T20:45:20+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2154,
+    "done": 2163,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T20:12:58+00:00",
+      "at": "2027-01-01T20:43:00+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27846394",
+      "title": "Restoring p53 Function in Human Melanoma Cells by Inhibiting MDM2 and Cyclin B1/CDK1-Phosphorylated Nuclear iASPP.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27882940",
+      "title": "MDM2 prevents spontaneous tubular epithelial cell death and acute kidney injury.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27897991",
+      "title": "The Double Role of p53 in Cancer and Autoimmunity and Its Potential as Therapeutic Target.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27916892",
+      "title": "Molecular Mechanisms of p53 Deregulation in Cancer: An Overview in Multiple Myeloma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27041565",
+      "title": "MDM2 oligomers: antagonizers of the guardian of the genome.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27778235",
+      "title": "The long non-coding RNA maternally expressed gene 3 activates p53 and is downregulated in esophageal squamous cell cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27792410",
+      "title": "Regulation of expression of the p21CIP1 gene by the transcription factor ZNF217 and MDM2.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27993876",
+      "title": "Emerging Role of MDM2 as Target for Anti-Cancer Therapy: A Review.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "27741518",
       "title": "Acrolein preferentially damages nucleolus eliciting ribosomal stress and apoptosis in human cancer cells.",
@@ -1198,57 +1246,9 @@
       "title": "Central role of the p53 pathway in the noncoding-RNA response to oxidative stress.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29311926",
-      "title": "Targeting the NFAT1-MDM2-MDMX Network Inhibits the Proliferation and Invasion of Prostate Cancer Cells, Independent of p53 and Androgen.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29267372",
-      "title": "Cardiac-specific ablation of the E3 ubiquitin ligase Mdm2 leads to oxidative stress, broad mitochondrial deficiency and early death.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29272311",
-      "title": "Genomic alterations during p53-dependent apoptosis induced by γ-irradiation of Molt-4 leukemia cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29270591",
-      "title": "Caveolin-1 is involved in DNA damage and repair signaling in X-irradiated Chang liver cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31665549",
-      "title": "Regulation of the MDM2-p53 pathway by the ubiquitin ligase HERC2.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36172677",
-      "title": "Alterations in p53 Influence hTERT, VEGF and MMPs Expression in Oral Cancer Patients.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34230456",
-      "title": "An MDM2 inhibitor achieves synergistic cytotoxic effects with adenoviruses lacking E1B55kDa gene on mesothelioma with the wild-type p53 through augmenting NFI expression.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40439821",
-      "title": "Genomic and proteomic profiling of GATA3 mutant metastatic hormone receptor-positive breast cancer and impact on clinical outcomes.",
-      "year": 2025,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T20:13:03+00:00",
+  "crawl": "2027-01-01T20:43:05+00:00",
   "theory": "2027-01-01T20:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-01T20:00:02+00:00",
