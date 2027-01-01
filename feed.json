@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T23:00:16+00:00",
-  "heartbeat": "2027-01-01T23:00:13+00:00",
+  "exported": "2027-01-01T23:15:09+00:00",
+  "heartbeat": "2027-01-01T23:15:07+00:00",
   "state": "idle",
-  "blocked": 255,
+  "blocked": 268,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2220,
+    "done": 2238,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T22:43:04+00:00",
+      "at": "2027-01-01T23:13:05+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T22:11:38+00:00",
+      "at": "2027-01-01T23:11:39+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27509024",
+      "title": "Exercise Activates p53 and Negatively Regulates IGF-1 Pathway in Epidermis within a Skin Cancer Model.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27528756",
+      "title": "The importance of ribosome production, and the 5S RNP-MDM2 pathway, in health and disease.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27527552",
+      "title": "Structurally novel steroidal spirooxindole by241 potently inhibits tumor growth mainly through ROS-mediated mechanisms.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27528230",
+      "title": "The HERC2 ubiquitin ligase is essential for embryonic development and regulates motor coordination.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27576846",
+      "title": "TP53 mutations emerge with HDM2 inhibitor SAR405838 treatment in de-differentiated liposarcoma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27630565",
+      "title": "Flavonoid C-glucosides Derived from Flax Straw Extracts Reduce Human Breast Cancer Cell Growth In vitro and Induce Apoptosis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27302609",
+      "title": "Medicinal Chemistry Strategies to Disrupt the p53-MDM2/MDMX Interaction.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27327543",
+      "title": "Pharmacological activation of wild-type p53 in the therapy of leukemia.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36139642",
+      "title": "MDMX Regulates Transcriptional Activity of p53 and FOXO Proteins to Stimulate Proliferation of Melanoma Cells.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35440675",
+      "title": "GATA3 and MDM2 are synthetic lethal in estrogen receptor-positive breast cancers.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36707053",
+      "title": "Transcription factor AP-2α activates RNA polymerase III-directed transcription and tumor cell proliferation by controlling expression of c-MYC and p53.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "27402081",
       "title": "RPL23 Links Oncogenic RAS Signaling to p53-Mediated Tumor Suppression.",
@@ -1180,78 +1246,12 @@
       "title": "POIESIS: a phase III study of add-on navtemadlin in JAK inhibitor-naïve myelofibrosis patients with a suboptimal response to ruxolitinib.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "28785074",
-      "title": "Low dose arsenite confers resistance to UV induced apoptosis via p53-MDM2 pathway in ketatinocytes.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28811661",
-      "title": "Myst2/Kat7 histone acetyltransferase interaction proteomics reveals tumour-suppressor Niam as a novel binding partner in embryonic stem cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28394340",
-      "title": "Selective targeting p53WT lung cancer cells harboring homozygous p53 Arg72 by an inhibitor of CypA.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28820908",
-      "title": "Ribosomopathy-like properties of murine and human cancers.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28855652",
-      "title": "XWL-1-48 exerts antitumor activity via targeting topoisomerase II and enhancing degradation of Mdm2 in human hepatocellular carcinoma.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28859621",
-      "title": "NAT10 is upregulated in hepatocellular carcinoma and enhances mutant p53 activity.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28871126",
-      "title": "MDM2 Contributes to High Glucose-Induced Glomerular Mesangial Cell Proliferation and Extracellular Matrix Accumulation via Notch1.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28878120",
-      "title": "Mdm2 regulates cardiac contractility by inhibiting GRK2-mediated desensitization of β-adrenergic receptor signaling.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28663058",
-      "title": "The induction of tumour suppressor protein P53 limits the entry of cells into the pluripotent inner cell mass lineage in the mouse embryo.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28749206",
-      "title": "Small-molecule CB002 restores p53 pathway signaling and represses colorectal cancer cell growth.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28627468",
-      "title": "A novel chalcone derivative, LQFM064, induces breast cancer cells death via p53, p21, KIT and PDGFRA.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T22:43:09+00:00",
-  "theory": "2027-01-01T23:00:01+00:00",
+  "crawl": "2027-01-01T23:13:09+00:00",
+  "theory": "2027-01-01T23:13:09+00:00",
   "verified": 101,
-  "proof": "2027-01-01T23:00:01+00:00",
+  "proof": "2027-01-01T23:13:09+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
