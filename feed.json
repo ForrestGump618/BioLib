@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T08:30:01+00:00",
-  "heartbeat": "2027-01-01T08:30:00+00:00",
+  "exported": "2027-01-01T08:45:18+00:00",
+  "heartbeat": "2027-01-01T08:45:15+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1808,
+    "done": 1817,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T08:12:31+00:00",
+      "at": "2027-01-01T08:42:32+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29402901",
+      "title": "Small-molecule MDM2 antagonists attenuate the senescence-associated secretory phenotype.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29452639",
+      "title": "Mitochondrial MDM2 Regulates Respiratory Complex I Activity Independently of p53.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28847363",
+      "title": "Mouse double minute homologue 2 (MDM2) downregulation by miR-661 impairs human endometrial epithelial cell adhesive capacity.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29301793",
+      "title": "O-GlcNAcylation of the Tumor Suppressor FOXO3 Triggers Aberrant Cancer Cell Growth.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29323264",
+      "title": "Orai3 calcium channel and resistance to chemotherapy in breast cancer cells: the p53 connection.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29393340",
+      "title": "Characterisation of the p53 pathway in cell lines established from TH-MYCN transgenic mouse tumours.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29421308",
+      "title": "HMGB1-mediated DNA bending: Distinct roles in increasing p53 binding to DNA and the transactivation of p53-responsive gene promoters.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29565482",
+      "title": "The expression of TP53 pathway-related proteins in ovarian carcinoma transplanted subcutaneously in nude mice.",
+      "year": 2018,
+      "source": "pubmed"
+    },
     {
       "pmid": "29600984",
       "title": "Clinical implications of p53 alterations in oral cancer progression: a review from India.",
@@ -1198,57 +1246,9 @@
       "title": "Synthesis, Biological Evaluation, and In Silico Studies of Novel Aminated Xanthones as Potential p53-Activating Agents.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37228401",
-      "title": "GADD34 activates p53 and may have utility as a marker of atherosclerosis.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34481841",
-      "title": "Inhibition of nonsense-mediated decay rescues p53β/γ isoform expression and activates the p53 pathway in MDM2-overexpressing and select p53-mutant cancers.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38811536",
-      "title": "Therapeutic targeting of ARID1A-deficient cancer cells with RITA (Reactivating p53 and inducing tumor apoptosis).",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34345306",
-      "title": "Slug promotes p53 and p21 protein degradation by inducing Mdm2 expression in HCT116 colon cancer cells.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37509223",
-      "title": "The Development of p53-Targeted Therapies for Human Cancers.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30656973",
-      "title": "MDM2 antagonist-loaded targeted micelles in combination with doxorubicin: effective synergism against human glioblastoma via p53 re-activation.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30861422",
-      "title": "A tetrameric protein scaffold as a nano-carrier of antitumor peptides for cancer therapy.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30921731",
-      "title": "A lanthanide-peptide-derived bacterium-like nanotheranostic with high tumor-targeting, -imaging and -killing properties.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T08:12:36+00:00",
+  "crawl": "2027-01-01T08:42:36+00:00",
   "theory": "2027-01-01T08:12:36+00:00",
   "verified": 101,
   "proof": "2027-01-01T08:12:36+00:00",
