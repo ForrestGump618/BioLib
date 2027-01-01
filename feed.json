@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T05:30:15+00:00",
-  "heartbeat": "2027-01-01T05:30:14+00:00",
+  "exported": "2027-01-01T05:45:28+00:00",
+  "heartbeat": "2027-01-01T05:45:26+00:00",
   "state": "idle",
-  "blocked": 197,
+  "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1723,
+    "done": 1733,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T05:12:27+00:00",
+      "at": "2027-01-01T05:42:28+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30254823",
+      "title": "Re-expression of the p53 Gene by Inhibiting the Mdm-2 Receptor in Wild-type p53 Tumors for the Treatment of Glioblastoma: A Mini Review.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29762656",
+      "title": "Prevention of prostate cancer by natural product MDM2 inhibitor GS25: in vitro and in vivo activities and molecular mechanisms.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28647685",
+      "title": "IRTKS is correlated with progression and survival time of patients with gastric cancer.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29702115",
+      "title": "Germline Duplication of SNORA18L5 Increases Risk for HBV-related Hepatocellular Carcinoma by Altering Localization of Ribosomal Proteins and Decreasing Levels of p53.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29704532",
+      "title": "MDM2 controls NRF2 antioxidant activity in prevention of diabetic kidney disease.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29739873",
+      "title": "p16 Controls p53 Protein Expression Through miR-dependent Destabilization of MDM2.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29890190",
+      "title": "Dysregulation and restoration of homeostatic network plasticity in fragile X syndrome mice.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30012555",
+      "title": "Dysregulation of Mdm2 and Mdm4 alternative splicing underlies motor neuron death in spinal muscular atrophy.",
+      "year": 2018,
+      "source": "pubmed"
+    },
     {
       "pmid": "30041135",
       "title": "Targeting the MDM2-p53 protein-protein interaction with prenylchalcones: Synthesis of a small library and evaluation of potential antitumor activity.",
@@ -1198,60 +1246,12 @@
       "title": "DNA replication in progenitor cells and epithelial regeneration after lung injury requires the oncoprotein MDM2.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31467081",
-      "title": "Phosphoinositide 3-kinase δ inactivation prevents vitreous-induced activation of AKT/MDM2/p53 and migration of retinal pigment epithelial cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31628385",
-      "title": "Lignan enriched fraction (LRF) of Phyllanthus amarus promotes apoptotic cell death in human cervical cancer cells in vitro.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31653912",
-      "title": "Antitumor immunity augments the therapeutic effects of p53 activation on acute myeloid leukemia.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41595195",
-      "title": "Marrow Microenvironmental Pathobiology and Therapeutic Opportunities for <i>TP53</i>-Mutated Myelodysplastic Syndrome/Acute Myeloid Leukemia.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35371302",
-      "title": "BRD7 Stabilizes P53 via Dephosphorylation of MDM2 to Inhibit Tumor Growth in Breast Cancer Harboring Wild-type P53.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41003765",
-      "title": "Big data analysis reveals miR-874 as a suppressor and therapeutic target in the progression from endometriosis to ovarian cancer.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38334409",
-      "title": "Nanoencapsulation of MDM2 Inhibitor RG7388 and Class-I HDAC Inhibitor Entinostat Enhances their Therapeutic Potential Through Synergistic Antitumor Effects and Reduction of Systemic Toxicity.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "31611375",
-      "title": "Loss of p53 function at late stages of tumorigenesis confers ARF-dependent vulnerability to p53 reactivation therapy.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T05:12:31+00:00",
-  "theory": "2027-01-01T05:12:32+00:00",
+  "crawl": "2027-01-01T05:42:32+00:00",
+  "theory": "2027-01-01T05:42:32+00:00",
   "verified": 101,
-  "proof": "2027-01-01T05:12:32+00:00",
+  "proof": "2027-01-01T05:42:32+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
