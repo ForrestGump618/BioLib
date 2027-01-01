@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T09:00:08+00:00",
-  "heartbeat": "2027-01-01T09:00:06+00:00",
+  "exported": "2027-01-01T09:15:18+00:00",
+  "heartbeat": "2027-01-01T09:15:15+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1818,
+    "done": 1837,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T08:42:32+00:00",
+      "at": "2027-01-01T09:12:34+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T08:11:26+00:00",
+      "at": "2027-01-01T09:11:26+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28925402",
+      "title": "Contrasting effects of an Mdm2 functional polymorphism on tumor phenotypes.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29464049",
+      "title": "Inhibition of IAP's and activation of p53 leads to caspase-dependent apoptosis in gastric cancer cells treated with Scutellarein.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29484110",
+      "title": "Inhibition of Mdmx (Mdm4) in vivo induces anti-obesity effects.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29193730",
+      "title": "The 3p14.2 tumour suppressor ADAMTS9 is inactivated by promoter CpG methylation and inhibits tumour cell growth in breast cancer.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29282301",
+      "title": "Inhibition of MDM2 by a Rhein-Derived Compound AQ-101 Suppresses Cancer Development in SCID Mice.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29324237",
+      "title": "DNA induction of MDM2 promotes proliferation of human renal mesangial cells and alters peripheral B cells subsets in pediatric systemic lupus erythematosus.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29434890",
+      "title": "MEG3 inhibits proliferation and invasion and promotes apoptosis of human osteosarcoma cells.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29396424",
+      "title": "Inactivation of ribosomal protein S27-like confers radiosensitivity via the Mdm2-p53 and Mdm2-MRN-ATM axes.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41298345",
+      "title": "SKA3-mediated hypoxia tolerance and metabolic reprogramming promote liver metastasis in lung adenocarcinoma.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34703648",
+      "title": "circNUDT21 promotes bladder cancer progression by modulating the miR-16-1-3p/MDM2/p53 axis.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40909943",
+      "title": "<i>TP53</i>-mutated MDS and AML: immune dysregulation, tumor microenvironment, and emerging therapeutic strategies.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40276769",
+      "title": "Downregulation of rRNA synthesis by BCL-2 induces chemoresistance in diffuse large B cell lymphoma.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35410346",
+      "title": "RPL15 promotes hepatocellular carcinoma progression via regulation of RPs-MDM2-p53 signaling pathway.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "29402901",
       "title": "Small-molecule MDM2 antagonists attenuate the senescence-associated secretory phenotype.",
@@ -1168,90 +1246,12 @@
       "title": "Research on miR-126 in glioma targeted regulation of PTEN/PI3K/Akt and MDM2-p53 pathways.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30948704",
-      "title": "Mad1 destabilizes p53 by preventing PML from sequestering MDM2.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31024344",
-      "title": "A Single Conserved Amino Acid Residue as a Critical Context-Specific Determinant of the Differential Ability of Mdm2 and MdmX RING Domains to Dimerize.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30995479",
-      "title": "Lethal Poisoning of Cancer Cells by Respiratory Chain Inhibition plus Dimethyl α-Ketoglutarate.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30794402",
-      "title": "Discovering Putative Protein Targets of Small Molecules: A Study of the p53 Activator Nutlin.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31023317",
-      "title": "Fn14 overcomes cisplatin resistance of high-grade serous ovarian cancer by promoting Mdm2-mediated p53-R248Q ubiquitination and degradation.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30226276",
-      "title": "Ras association domain family 1 isoform A suppresses colonic tumor cell growth through p21WAF1 activation in a p53-dependent manner.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30724592",
-      "title": "In Vitro Characterization of a Potent p53-MDM2 Inhibitor, RG7112 in Neuroblastoma Cancer Cell Lines.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30755442",
-      "title": "MDM2 and MDM4 Are Therapeutic Vulnerabilities in Malignant Rhabdoid Tumors.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30834688",
-      "title": "Increase in the nuclear localization of PTEN by the Toxoplasma GRA16 protein and subsequent induction of p53-dependent apoptosis and anticancer effect.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30879903",
-      "title": "MDM2 Integrates Cellular Respiration and Apoptotic Signaling through NDUFS1 and the Mitochondrial Network.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31083332",
-      "title": "MDM2-Mediated p21 Proteasomal Degradation Promotes Fluoride Toxicity in Ameloblasts.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31097688",
-      "title": "Thr55 phosphorylation of p21 by MPK38/MELK ameliorates defects in glucose, lipid, and energy metabolism in diet-induced obese mice.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31121972",
-      "title": "Synthesis, Biological Evaluation, and In Silico Studies of Novel Aminated Xanthones as Potential p53-Activating Agents.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T08:42:36+00:00",
-  "theory": "2027-01-01T09:00:00+00:00",
+  "crawl": "2027-01-01T09:12:39+00:00",
+  "theory": "2027-01-01T09:12:39+00:00",
   "verified": 101,
-  "proof": "2027-01-01T09:00:00+00:00",
+  "proof": "2027-01-01T09:12:39+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
