@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T08:00:10+00:00",
-  "heartbeat": "2027-01-01T08:00:09+00:00",
+  "exported": "2027-01-01T08:15:27+00:00",
+  "heartbeat": "2027-01-01T08:15:24+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1789,
+    "done": 1808,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T07:42:31+00:00",
+      "at": "2027-01-01T08:12:31+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T07:11:24+00:00",
+      "at": "2027-01-01T08:11:26+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,90 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29600984",
+      "title": "Clinical implications of p53 alterations in oral cancer progression: a review from India.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29547122",
+      "title": "SPIN1 promotes tumorigenesis by blocking the uL18 (universal large ribosomal subunit protein 18)-MDM2-p53 pathway in human cancer.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29568233",
+      "title": "The long non-coding RNA AK001796 contributes to tumor growth via regulating expression of p53 in esophageal squamous cell carcinoma.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29540569",
+      "title": "An EZH2-mediated epigenetic mechanism behind p53-dependent tissue sensitivity to DNA damage.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29584707",
+      "title": "MDM2-p53 Interactions in Human Hepatocellular Carcinoma: What Is the Role of Nutlins and New Therapeutic Options?",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29168185",
+      "title": "YY1 suppresses proliferation and migration of pancreatic ductal adenocarcinoma by regulating the CDKN3/MdM2/P53/P21 signaling pathway.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29343584",
+      "title": "Human Herpesvirus 8 Interferon Regulatory Factors 1 and 3 Mediate Replication and Latency Activities via Interactions with USP7 Deubiquitinase.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29484412",
+      "title": "Melatonin induces the apoptosis and inhibits the proliferation of human gastric cancer cells via blockade of the AKT/MDM2 pathway.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35008477",
+      "title": "A Quantitative Systems Approach to Define Novel Effects of Tumour p53 Mutations on Binding Oncoprotein MDM2.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36777618",
+      "title": "Decoding the Role of MDM2 as a Potential Ubiquitin E3 Ligase and Identifying the Therapeutic Efficiency of Alkaloids against MDM2 in Combating Glioblastoma.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36355491",
+      "title": "Identification of a Novel p53 Modulator Endowed with Antitumoural and Antibacterial Activity through a Scaffold Repurposing Approach.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36675264",
+      "title": "Scd1 Deficiency in Early Embryos Affects Blastocyst ICM Formation through RPs-Mdm2-p53 Pathway.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37132262",
+      "title": "MicroRNA-215-5p promotes proliferation, invasion, and inhibits apoptosis in liposarcoma cells by targeting MDM2.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38650632",
+      "title": "Activation of p53 signaling and regression of breast and prostate carcinoma cells by spirooxindole-benzimidazole small molecules.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "29532999",
       "title": "Nutlin-3a as a novel anticancer agent for adrenocortical carcinoma with CTNNB1 mutation.",
@@ -1162,96 +1246,12 @@
       "title": "A lanthanide-peptide-derived bacterium-like nanotheranostic with high tumor-targeting, -imaging and -killing properties.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31298384",
-      "title": "LncRNA SNHG20 promoted the proliferation of glioma cells via sponging miR-4486 to regulate the MDM2-p53 pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31036564",
-      "title": "The histone demethylase JMJD2B is critical for p53-mediated autophagy and survival in Nutlin-treated cancer cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30536898",
-      "title": "Preclinical evaluation of the first intravenous small molecule MDM2 antagonist alone and in combination with temozolomide in neuroblastoma.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31092600",
-      "title": "Prolyl hydroxylase 3 stabilizes the p53 tumor suppressor by inhibiting the p53-MDM2 interaction in a hydroxylase-independent manner.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30981113",
-      "title": "Synthesis, and evaluation of in vitro and in vivo anticancer activity of 14-substituted oridonin analogs: A novel and potent cell cycle arrest and apoptosis inducer through the p53-MDM2 pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30981936",
-      "title": "Aryl-phosphorus-containing flame retardants induce oxidative stress, the p53-dependent DNA damage response and mitochondrial impairment in A549 cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31354907",
-      "title": "DpdtbA-Induced Growth Inhibition in Human Esophageal Cancer Cells Involved Inactivation of the p53/EGFR/AKT Pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30535334",
-      "title": "7-hydroxyfrullanolide, isolated from Sphaeranthus indicus, inhibits colorectal cancer cell growth by p53-dependent and -independent mechanism.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31066983",
-      "title": "Structural States of Hdm2 and HdmX: X-ray Elucidation of Adaptations and Binding Interactions for Different Chemical Compound Classes.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31152665",
-      "title": "Common genetic variants in the TP53 pathway and their impact on cancer.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31310659",
-      "title": "Inhibition of p53 inhibitors: progress, challenges and perspectives.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31178404",
-      "title": "The Spatiotemporal Pattern and Intensity of p53 Activation Dictates Phenotypic Diversity in p53-Driven Developmental Syndromes.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31366902",
-      "title": "Ru(II)-thymine complex causes DNA damage and apoptotic cell death in human colon carcinoma HCT116 cells mediated by JNK/p38/ERK1/2 via a p53-independent signaling.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "39307047",
-      "title": "LncRNA-HMG incites colorectal cancer cells to chemoresistance via repressing p53-mediated ferroptosis.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T07:42:35+00:00",
-  "theory": "2027-01-01T08:00:00+00:00",
+  "crawl": "2027-01-01T08:12:36+00:00",
+  "theory": "2027-01-01T08:12:36+00:00",
   "verified": 101,
-  "proof": "2027-01-01T08:00:00+00:00",
+  "proof": "2027-01-01T08:12:36+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
