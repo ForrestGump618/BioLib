@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T13:30:16+00:00",
-  "heartbeat": "2027-01-01T13:30:15+00:00",
+  "exported": "2027-01-01T13:45:29+00:00",
+  "heartbeat": "2027-01-01T13:45:26+00:00",
   "state": "idle",
-  "blocked": 219,
+  "blocked": 225,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1951,
+    "done": 1961,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T13:12:43+00:00",
+      "at": "2027-01-01T13:42:45+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28785074",
+      "title": "Low dose arsenite confers resistance to UV induced apoptosis via p53-MDM2 pathway in ketatinocytes.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28811661",
+      "title": "Myst2/Kat7 histone acetyltransferase interaction proteomics reveals tumour-suppressor Niam as a novel binding partner in embryonic stem cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28394340",
+      "title": "Selective targeting p53WT lung cancer cells harboring homozygous p53 Arg72 by an inhibitor of CypA.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28820908",
+      "title": "Ribosomopathy-like properties of murine and human cancers.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28855652",
+      "title": "XWL-1-48 exerts antitumor activity via targeting topoisomerase II and enhancing degradation of Mdm2 in human hepatocellular carcinoma.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28859621",
+      "title": "NAT10 is upregulated in hepatocellular carcinoma and enhances mutant p53 activity.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28871126",
+      "title": "MDM2 Contributes to High Glucose-Induced Glomerular Mesangial Cell Proliferation and Extracellular Matrix Accumulation via Notch1.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28878120",
+      "title": "Mdm2 regulates cardiac contractility by inhibiting GRK2-mediated desensitization of β-adrenergic receptor signaling.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "28663058",
       "title": "The induction of tumour suppressor protein P53 limits the entry of cells into the pluripotent inner cell mass lineage in the mouse embryo.",
@@ -1198,60 +1246,12 @@
       "title": "Therapeutic potential of the MDM2 inhibitor Nutlin-3 in counteracting SARS-CoV-2 infection of the eye through p53 activation.",
       "year": 2022,
       "source": "europepmc"
-    },
-    {
-      "pmid": "36032359",
-      "title": "Synthesis of MDM2-p53 Inhibitor BI-0282 via a Dipolar Cycloaddition and Late-Stage Davis-Beirut Reaction.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40603406",
-      "title": "Investigation of the mechanism of euphornin against cervical cancer using network pharmacology.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41748577",
-      "title": "Dynamic control of IDP interaction network via diverse binding pathways.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30409962",
-      "title": "Silencing of Xeroderma Pigmentosum Group D Gene Promotes Hepatoma Cell Growth by Reducing P53 Expression.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30354111",
-      "title": "Induction of Apoptosis and Cell-Cycle Arrest in Human Colon-Cancer Cells by Whole-Grain Alkylresorcinols via Activation of the p53 Pathway.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30462771",
-      "title": "Oridonin induces growth inhibition and apoptosis in human gastric carcinoma cells by enhancement of p53 expression and function.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30262665",
-      "title": "Protein phosphatase 5 and the tumor suppressor p53 down-regulate each other's activities in mice.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30477538",
-      "title": "MNAT1 is overexpressed in colorectal cancer and mediates p53 ubiquitin-degradation to promote colorectal cancer malignance.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T13:12:48+00:00",
-  "theory": "2027-01-01T13:12:48+00:00",
+  "crawl": "2027-01-01T13:42:49+00:00",
+  "theory": "2027-01-01T13:42:50+00:00",
   "verified": 101,
-  "proof": "2027-01-01T13:12:48+00:00",
+  "proof": "2027-01-01T13:42:50+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
