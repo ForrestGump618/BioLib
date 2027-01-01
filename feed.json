@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T18:30:14+00:00",
-  "heartbeat": "2027-01-01T18:30:12+00:00",
+  "exported": "2027-01-01T18:45:15+00:00",
+  "heartbeat": "2027-01-01T18:45:14+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2097,
+    "done": 2106,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T18:12:52+00:00",
+      "at": "2027-01-01T18:42:53+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28049824",
+      "title": "p53 pathway is involved in cell competition during mouse embryogenesis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28124991",
+      "title": "mir-660-p53-mir-486 Network: A New Key Regulatory Pathway in Lung Tumorigenesis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27791982",
+      "title": "ErbB2 inhibition by lapatinib promotes degradation of mutant p53 protein in cancer cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28122227",
+      "title": "Protection against High-Fat-Diet-Induced Obesity in MDM2C305F Mice Due to Reduced p53 Activity and Enhanced Energy Expenditure.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28027532",
+      "title": "Discovery of novel polycyclic spiro-fused carbocyclicoxindole-based anticancer agents.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27888811",
+      "title": "The role of p53 in cancer drug resistance and targeted chemotherapy.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27999193",
+      "title": "The novel anticancer agent JNJ-26854165 is active in chronic myeloid leukemic cells with unmutated BCR/ABL and T315I mutant BCR/ABL through promoting proteosomal degradation of BCR/ABL proteins.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27177180",
+      "title": "Combination therapy in a xenograft model of glioblastoma: enhancement of the antitumor activity of temozolomide by an MDM2 antagonist.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "27387714",
       "title": "Polyvinyl pyrrolidone-coated silver nanoparticles in a human lung cancer cells: time- and dose-dependent influence over p53 and caspase-3 protein expression and epigenetic effects.",
@@ -1198,57 +1246,9 @@
       "title": "SKA3-mediated hypoxia tolerance and metabolic reprogramming promote liver metastasis in lung adenocarcinoma.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "34703648",
-      "title": "circNUDT21 promotes bladder cancer progression by modulating the miR-16-1-3p/MDM2/p53 axis.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40909943",
-      "title": "<i>TP53</i>-mutated MDS and AML: immune dysregulation, tumor microenvironment, and emerging therapeutic strategies.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40276769",
-      "title": "Downregulation of rRNA synthesis by BCL-2 induces chemoresistance in diffuse large B cell lymphoma.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35410346",
-      "title": "RPL15 promotes hepatocellular carcinoma progression via regulation of RPs-MDM2-p53 signaling pathway.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "29402901",
-      "title": "Small-molecule MDM2 antagonists attenuate the senescence-associated secretory phenotype.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29452639",
-      "title": "Mitochondrial MDM2 Regulates Respiratory Complex I Activity Independently of p53.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28847363",
-      "title": "Mouse double minute homologue 2 (MDM2) downregulation by miR-661 impairs human endometrial epithelial cell adhesive capacity.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29301793",
-      "title": "O-GlcNAcylation of the Tumor Suppressor FOXO3 Triggers Aberrant Cancer Cell Growth.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T18:12:56+00:00",
+  "crawl": "2027-01-01T18:42:58+00:00",
   "theory": "2027-01-01T18:02:28+00:00",
   "verified": 101,
   "proof": "2027-01-01T18:02:28+00:00",
