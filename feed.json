@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T01:00:01+00:00",
-  "heartbeat": "2027-01-01T01:00:00+00:00",
+  "exported": "2027-01-01T01:15:02+00:00",
+  "heartbeat": "2027-01-01T01:15:01+00:00",
   "state": "idle",
   "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1591,
+    "done": 1608,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T00:42:18+00:00",
+      "at": "2027-01-01T01:12:19+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T00:11:16+00:00",
+      "at": "2027-01-01T01:11:17+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30419262",
+      "title": "A novel uORF-based regulatory mechanism controls translation of the human MDM2 and eIF2D mRNAs during stress.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30472223",
+      "title": "Pifithrin-α enhancing anticancer effect of topotecan on p53-expressing cancer cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30488540",
+      "title": "Augmented antitumor activity of 5-fluorouracil by double knockdown of MDM4 and MDM2 in colon and gastric cancer cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30562542",
+      "title": "Genotoxic effects of the cyanobacterial pentapeptide nodularin in HepG2 cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30565387",
+      "title": "FAM3B promotes progression of oesophageal carcinoma via regulating the AKT-MDM2-p53 signalling axis and the epithelial-mesenchymal transition.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30774444",
+      "title": "Rhein shows potent efficacy against non-small-cell lung cancer through inhibiting the STAT3 pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30799331",
+      "title": "Renal Epithelioid Angiomyolipoma Undergoing Aggressive Clinical Outcome: The MDM2 Expression in Tumor Cells of Two Cases.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29992578",
+      "title": "GPRC5A deficiency leads to dysregulated MDM2 via activated EGFR signaling for lung tumor development.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37736568",
+      "title": "Reinvestigation of Passerini and Ugi scaffolds as multistep apoptotic inducers via dual modulation of caspase 3/7 and P53-MDM2 signaling for halting breast cancer.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39030997",
+      "title": "Phase 1 dose escalation study of the MDM2 inhibitor milademetan as monotherapy and in combination with azacitidine in patients with myeloid malignancies.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39198399",
+      "title": "GRK2-mediated AKT activation controls cell cycle progression and G2 checkpoint in a p53-dependent manner.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38684550",
+      "title": "ARTS and small-molecule ARTS mimetics upregulate p53 levels by promoting the degradation of XIAP.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42640367",
+      "title": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "30578299",
       "title": "Hyperglycemia induces vascular smooth muscle cell dedifferentiation by suppressing insulin receptor substrate-1-mediated p53/KLF4 complex stabilization.",
@@ -1168,87 +1246,9 @@
       "title": "DNA Damage Sensing and TP53 Function as Modulators of Sensitivity to Calicheamicin-Based Antibody-Drug Conjugates for Acute Leukemia.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "42778648",
-      "title": "AI-enabled multi-omics pharmacogenomic modeling guides resistance-aware multitarget optimization of venetoclax therapy in acute myeloid leukemia.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "31371419",
-      "title": "Combined inhibition of MDM2 and BCR-ABL1 tyrosine kinase targets chronic myeloid leukemia stem/progenitor cells in a murine model.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31587329",
-      "title": "Targeting MDM2 for novel molecular therapy: Beyond oncology.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32062693",
-      "title": "LincRNA-p21 knockdown reversed tumor-associated macrophages function by promoting MDM2 to antagonize* p53 activation and alleviate breast cancer development.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32168400",
-      "title": "A CD24-p53 axis contributes to African American prostate cancer disparities.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32370049",
-      "title": "USP47 Promotes Tumorigenesis by Negative Regulation of p53 through Deubiquitinating Ribosomal Protein S2.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32405340",
-      "title": "Nutlin-3a suppresses poly (ADP-ribose) polymerase 1 by mechanisms different from conventional PARP1 suppressors in a human breast cancer cell line.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32477121",
-      "title": "Targeting Mouse Double Minute 2: Current Concepts in DNA Damage Repair and Therapeutic Approaches in Cancer.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32391793",
-      "title": "AirID, a novel proximity biotinylation enzyme, for analysis of protein-protein interactions.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32423468",
-      "title": "Roles of DANCR/microRNA-518a-3p/MDMA ceRNA network in the growth and malignant behaviors of colon cancer cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32439850",
-      "title": "Holliday junction recognition protein promotes pancreatic cancer growth and metastasis via modulation of the MDM2/p53 signaling.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32171824",
-      "title": "Comparative genomic analysis of the 3' UTR of human MDM2 identifies multiple transposable elements, an RLP24 pseudogene and a cluster of novel repeat sequences that arose during primate evolution.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31177307",
-      "title": "Urolithin A induces prostate cancer cell death in p53-dependent and in p53-independent manner.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T00:42:31+00:00",
+  "crawl": "2027-01-01T01:12:24+00:00",
   "theory": "2027-01-01T01:00:00+00:00",
   "verified": 101,
   "proof": "2027-01-01T01:00:00+00:00",
