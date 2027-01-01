@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T02:00:05+00:00",
-  "heartbeat": "2027-01-01T02:00:03+00:00",
+  "exported": "2027-01-01T02:15:18+00:00",
+  "heartbeat": "2027-01-01T02:15:17+00:00",
   "state": "idle",
   "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1618,
+    "done": 1636,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T01:42:20+00:00",
+      "at": "2027-01-01T02:12:21+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T01:11:17+00:00",
+      "at": "2027-01-01T02:11:17+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "31258040",
+      "title": "Combination treatment with auranofin and nutlin-3a induces synergistic cytotoxicity in breast cancer cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31311404",
+      "title": "MDM2 inhibitor RG7388 potently inhibits tumors by activating p53 pathway in nasopharyngeal carcinoma.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31474710",
+      "title": "Cinobufagin Promotes Cell Cycle Arrest and Apoptosis to Block Human Esophageal Squamous Cell Carcinoma Cells Growth via the p73 Signalling Pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31642413",
+      "title": "MDM2-p53 Interaction Inhibitors: The Current State-of-Art and Updated Patent Review (2010-Present).",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34368440",
+      "title": "A novel therapy, using Ghrelin with pegylated G-CSF, inhibits brain hemorrhage from ionizing radiation or combined radiation injury.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30458062",
+      "title": "Targeted Synthesis of Complex Spiro[3H-indole-3,2'-pyrrolidin]-2(1H)-ones by Intramolecular Cyclization of Azomethine Ylides: Highly Potent MDM2-p53 Inhibitors.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30642351",
+      "title": "Context-dependent roles of MDMX (MDM4) and MDM2 in breast cancer proliferation and circulating tumor cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30679904",
+      "title": "YB-1 modulates the drug resistance of glioma cells by activation of MDM2/p53 pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39451196",
+      "title": "Enhanced Anti-Melanoma Activity of Nutlin-3a Delivered via Ethosomes: Targeting p53-Mediated Apoptosis in HT144 Cells.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39120980",
+      "title": "CircUGP2 Suppresses Intrahepatic Cholangiocarcinoma Progression via p53 Signaling Through Interacting With PURB to Regulate ADGRB1 Transcription and Sponging miR-3191-5p.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35154467",
+      "title": "The m 6 A RNA methyltransferase METTL3/METTL14 promotes leukemogenesis through the mdm2/p53 pathway in acute myeloid leukemia.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35070121",
+      "title": "Juvenile trabecular ossifying fibroma: Immunohistochemical expression of MDM2, CDK4 and p53 compared to conventional ossifying fibroma.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "30598450",
       "title": "Dual inhibition of MDM2 and MDM4 in virus-positive Merkel cell carcinoma enhances the p53 response.",
@@ -1174,84 +1246,12 @@
       "title": "ACSL5 Regulates Glucose Metabolism and Chemotherapy Sensitivity in Colorectal Cancer Cells under Glutamine Deficiency.",
       "year": 2026,
       "source": "europepmc"
-    },
-    {
-      "pmid": "36852267",
-      "title": "UBE2J1 knockdown promotes cell apoptosis in endometrial cancer via regulating PI3K/AKT and MDM2/p53 signaling.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35735670",
-      "title": "Ubiquitin receptors play redundant roles in the proteasomal degradation of the p53 repressor MDM2.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32156064",
-      "title": "Recent Small-Molecule Inhibitors of the p53-MDM2 Protein-Protein Interaction.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32198344",
-      "title": "Dual regulation of p53 by the ribosome maturation factor SBDS.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32210275",
-      "title": "Selective USP7 inhibition elicits cancer cell killing through a p53-dependent mechanism.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32167760",
-      "title": "β-Sitosterol Reverses Multidrug Resistance via BCRP Suppression by Inhibiting the p53-MDM2 Interaction in Colorectal Cancer.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31988106",
-      "title": "Ipr1 Regulation by Cyclic GMP-AMP Synthase/Interferon Regulatory Factor 3 and Modulation of Irgm1 Expression via p53.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32235535",
-      "title": "Norhierridin B, a New Hierridin B-Based Hydroquinone with Improved Antiproliferative Activity.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31506606",
-      "title": "βarrestin-1 regulates DNA repair by acting as an E3-ubiquitin ligase adaptor for 53BP1.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31812766",
-      "title": "Combined cell death of co-exposure to aldehyde mixtures on human bronchial epithelial BEAS-2B cells: Molecular insights into the joint action.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31931413",
-      "title": "N6-methyladenosine mediates arsenite-induced human keratinocyte transformation by suppressing p53 activation.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32034661",
-      "title": "Advances and Perspectives in the Treatment of T-PLL.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T01:42:24+00:00",
-  "theory": "2027-01-01T02:00:00+00:00",
+  "crawl": "2027-01-01T02:12:25+00:00",
+  "theory": "2027-01-01T02:12:25+00:00",
   "verified": 101,
-  "proof": "2027-01-01T02:00:00+00:00",
+  "proof": "2027-01-01T02:12:25+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
