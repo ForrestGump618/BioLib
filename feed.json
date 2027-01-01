@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T20:00:26+00:00",
-  "heartbeat": "2027-01-01T20:00:23+00:00",
+  "exported": "2027-01-01T20:15:23+00:00",
+  "heartbeat": "2027-01-01T20:15:22+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2136,
+    "done": 2154,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T19:42:56+00:00",
+      "at": "2027-01-01T20:12:58+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T19:11:34+00:00",
+      "at": "2027-01-01T20:11:35+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27741518",
+      "title": "Acrolein preferentially damages nucleolus eliciting ribosomal stress and apoptosis in human cancer cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27929429",
+      "title": "The Regulation of Tumor Suppressor p63 by the Ubiquitin-Proteasome System.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27994519",
+      "title": "Anticancer Effects of a New SIRT Inhibitor, MHY2256, against Human Breast Cancer MCF-7 Cells via Regulation of MDM2-p53 Binding.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27924072",
+      "title": "P53 and Murine Double Mimute 2 (MDM2) Expression Changes and Significance in Different Types of Endometrial Lesions.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27777309",
+      "title": "Human epidermal growth factor receptor 4 (Her4) Suppresses p53 Protein via Targeting the MDMX-MDM2 Protein Complex: IMPLICATION OF A NOVEL MDMX SER-314 PHOSPHOSITE.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27764791",
+      "title": "Novel MDM2 inhibitor SAR405838 (MI-773) induces p53-mediated apoptosis in neuroblastoma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28008906",
+      "title": "Pleckstrin homology domain-containing protein PHLDB3 supports cancer growth via a negative feedback loop involving p53.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27956626",
+      "title": "Phosphorylation of the Mdm2 oncoprotein by the c-Abl tyrosine kinase regulates p53 tumor suppression and the radiosensitivity of mice.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31971801",
+      "title": "α-Helix-Mimicking Sulfono-γ-AApeptide Inhibitors for p53-MDM2/MDMX Protein-Protein Interactions.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35158979",
+      "title": "Early-Stage Lung Adenocarcinoma MDM2 Genomic Amplification Predicts Clinical Outcome and Response to Targeted Therapy.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33799733",
+      "title": "MDM2 Amplified Sarcomas: A Literature Review.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37345045",
+      "title": "Sex-Specific Associations of <i>MDM2</i> and <i>MDM4</i> Variants with Risk of Multiple Primary Melanomas and Melanoma Survival in Non-Hispanic Whites.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35888186",
+      "title": "Role of p53 in Regulating Radiation Responses.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "27721021",
       "title": "Targeting NF-κB RelA/p65 phosphorylation overcomes RITA resistance.",
@@ -1168,87 +1246,9 @@
       "title": "Genomic and proteomic profiling of GATA3 mutant metastatic hormone receptor-positive breast cancer and impact on clinical outcomes.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "29123033",
-      "title": "Inactivation of the MDM2 RING domain enhances p53 transcriptional activity in mice.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27871087",
-      "title": "The HDM2 (MDM2) Inhibitor NVP-CGM097 Inhibits Tumor Cell Proliferation and Shows Additive Effects with 5-Fluorouracil on the p53-p21-Rb-E2F1 Cascade in the p53wild type Neuroendocrine Tumor Cell Line GOT1.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28341911",
-      "title": "Nutlin-3, an Antagonist of MDM2, Enhances the Radiosensitivity of Esophageal Squamous Cancer with Wild-Type p53.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28484902",
-      "title": "The Molecular Mechanisms of Protective Role of Se on the G2/M Phase Arrest of Jejunum Caused by AFB1.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28669344",
-      "title": "p53-Mdm2 Interaction Inhibitors as Novel Nongenotoxic Anticancer Agents.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28960612",
-      "title": "Triggering p53 activation is essential in ziyuglycoside I-induced human retinoblastoma WERI-Rb-1 cell apoptosis.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29065837",
-      "title": "USP7: Target Validation and Drug Discovery for Cancer Therapy.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29079355",
-      "title": "DGKζ ablation engenders upregulation of p53 level in the spleen upon whole-body ionizing radiation.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29115375",
-      "title": "Persistent STAT5-mediated ROS production and involvement of aberrant p53 apoptotic signaling in the resistance of chronic myeloid leukemia to imatinib.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29115437",
-      "title": "Simvastatin enhances the radiosensitivity of p53‑deficient cells via inhibition of mouse double minute 2 homolog.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29129511",
-      "title": "DMXAA-pyranoxanthone hybrids enhance inhibition activities against human cancer cells with multi-target functions.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29143558",
-      "title": "Perturbation of RNA Polymerase I transcription machinery by ablation of HEATR1 triggers the RPL5/RPL11-MDM2-p53 ribosome biogenesis stress checkpoint pathway in human cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29175211",
-      "title": "Nutlin sensitizes lung carcinoma cells to interferon-alpha treatment in MDM2-dependent but p53-independent manner.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T19:43:02+00:00",
+  "crawl": "2027-01-01T20:13:03+00:00",
   "theory": "2027-01-01T20:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-01T20:00:02+00:00",
