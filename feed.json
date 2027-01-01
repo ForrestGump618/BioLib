@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T06:30:12+00:00",
-  "heartbeat": "2027-01-01T06:30:12+00:00",
+  "exported": "2027-01-01T06:45:22+00:00",
+  "heartbeat": "2027-01-01T06:45:20+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1752,
+    "done": 1761,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T06:12:28+00:00",
+      "at": "2027-01-01T06:42:29+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29665672",
+      "title": "Regulatory Network of ARF in Cancer Development.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29147811",
+      "title": "C-terminal region of human p53 attenuates buffalo p53 N-terminal-specific transactivation of p21 promoter by modulating tetramerization of the protein.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29436749",
+      "title": "HOXA13 contributes to gastric carcinogenesis through DHRS2 interacting with MDM2 and confers 5-FU resistance by a p53-dependent pathway.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29523541",
+      "title": "Peli1 Modulates the Subcellular Localization and Activity of Mdmx.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29571049",
+      "title": "Lanthanide-doped nanoparticles conjugated with an anti-CD33 antibody and a p53-activating peptide for acute myeloid leukemia therapy.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29655550",
+      "title": "Proteomic investigating the cooperative lethal effect of EGFR and MDM2 inhibitors on ovarian carcinoma.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29668347",
+      "title": "Hypothermia modulates the DNA damage response to ionizing radiation in human peripheral blood lymphocytes.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29734849",
+      "title": "Antiproliferative and apoptosis-induction studies of 5-hydroxy 3',4',7-trimethoxyflavone in human breast cancer cells MCF-7: an in vitro and in silico approach.",
+      "year": 2018,
+      "source": "pubmed"
+    },
     {
       "pmid": "29743291",
       "title": "PTEN deletion in luminal cells of mature prostate induces replication stress and senescence in vivo.",
@@ -1198,57 +1246,9 @@
       "title": "MicroRNA-215-5p Treatment Suppresses Mesothelioma Progression via the MDM2-p53-Signaling Axis.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "38002053",
-      "title": "The Analysis of Selected miRNAs and Target MDM2 Gene Expression in Oral Squamous Cell Carcinoma.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38263180",
-      "title": "The DNA damage sensor ATM kinase interacts with the p53 mRNA and guides the DNA damage response pathway.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42404217",
-      "title": "From ribosomopathies to therapeutic targets: ribosomal alterations in pediatric leukemogenesis and tumorigenesis.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33888565",
-      "title": "The roles and regulation of MDM2 and MDMX: it is not just about p53.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36897777",
-      "title": "FAM193A is a positive regulator of p53 activity.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42653632",
-      "title": "Novel Triazole-Diquinothiazine Hybrids Modulating Apoptosis and Stress Pathways in Colorectal Cancer Cells.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36338723",
-      "title": "MDM2 inhibitors-mediated disruption of mitochondrial metabolism: A novel therapeutic strategy for retinoblastoma.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "31397557",
-      "title": "Identification of p53 Activators in a Human Microarray Compendium.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T06:12:33+00:00",
+  "crawl": "2027-01-01T06:42:34+00:00",
   "theory": "2027-01-01T06:01:34+00:00",
   "verified": 101,
   "proof": "2027-01-01T06:01:34+00:00",
