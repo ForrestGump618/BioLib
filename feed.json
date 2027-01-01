@@ -1,52 +1,136 @@
 {
   "version": 1,
-  "exported": "2027-01-01T12:00:24+00:00",
-  "heartbeat": "2027-01-01T12:00:16+00:00",
-  "state": "running",
+  "exported": "2027-01-01T12:15:28+00:00",
+  "heartbeat": "2027-01-01T12:15:26+00:00",
+  "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1902,
-    "pending": 1,
-    "running": 1,
+    "done": 1922,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T11:42:41+00:00",
+      "at": "2027-01-01T12:12:41+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T11:11:29+00:00",
+      "at": "2027-01-01T12:11:29+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2027-01-01T06:00:44+00:00",
-      "success": "2027-01-01T06:00:44+00:00",
+      "at": "2027-01-01T12:00:50+00:00",
+      "success": "2027-01-01T12:00:50+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2027-01-01T06:01:34+00:00",
+      "at": "2027-01-01T12:01:39+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2027-01-01T06:00:41+00:00",
-      "success": "2027-01-01T06:00:41+00:00",
+      "at": "2027-01-01T12:00:48+00:00",
+      "success": "2027-01-01T12:00:48+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2027-01-01T06:00:45+00:00",
-      "success": "2027-01-01T06:00:45+00:00",
+      "at": "2027-01-01T12:00:51+00:00",
+      "success": "2027-01-01T12:00:51+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "29065514",
+      "title": "The Role of MDM2 in Promoting Genome Stability versus Instability.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29179447",
+      "title": "The tumor suppressor RASSF1A induces the YAP1 target gene ANKRD1 that is epigenetically inactivated in human cancers and inhibits tumor growth.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29055670",
+      "title": "Conservation and Divergence of p53 Oscillation Dynamics across Species.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29045389",
+      "title": "Molecular basis of USP7 inhibition by selective small-molecule inhibitors.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29072699",
+      "title": "CITED2 affects leukemic cell survival by interfering with p53 activation.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29207594",
+      "title": "Cancer-mutated ribosome protein L22 (RPL22/eL22) suppresses cancer cell survival by blocking p53-MDM2 circuit.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28387973",
+      "title": "Fusaric Acid Induces DNA Damage and Post-Translational Modifications of p53 in Human Hepatocellular Carcinoma (HepG2 ) Cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28762569",
+      "title": "GA-Binding Protein Alpha Is Involved in the Survival of Mouse Embryonic Stem Cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35992795",
+      "title": "Small molecule MMRi62 targets MDM4 for degradation and induces leukemic cell apoptosis regardless of p53 status.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40533738",
+      "title": "Baicalin targets YTHDC2 and alleviates male reproductive toxicity caused by co-exposure to nanoplastics and manganese through m<sup>6</sup>A-dependent pathway.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34433556",
+      "title": "Genomic gain of RRS1 promotes hepatocellular carcinoma through reducing the RPL11-MDM2-p53 signaling.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36923534",
+      "title": "Role of p53 in breast cancer progression: An insight into p53 targeted therapy.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36624687",
+      "title": "A New Insight Into p53-Inhibiting Genes in Epstein–Barr Virus-Associated Gastric Adenocarcinoma",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41976235",
+      "title": "Molecularly Targeted Therapies in Oncology: Mechanisms, Resistance, and Combination Strategies.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "28784612",
       "title": "Early-Stage Metastasis Requires Mdm2 and Not p53 Gain of Function.",
@@ -1162,96 +1246,12 @@
       "title": "Targeting Resistance against the MDM2 Inhibitor RG7388 in Glioblastoma Cells by the MEK Inhibitor Trametinib.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30389549",
-      "title": "The combination of Nutlin-3 and Tanshinone IIA promotes synergistic cytotoxicity in acute leukemic cells expressing wild-type p53 by co-regulating MDM2-P53 and the AKT/mTOR pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30393117",
-      "title": "Primate-specific miR-944 activates p53-dependent tumor suppression in human colorectal cancers.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30551517",
-      "title": "Reactivation of p53 gene by MDM2 inhibitors: A novel therapy for cancer treatment.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30560724",
-      "title": "Interaction with AEG-1 and MDM2 is associated with glioma development and progression and correlates with poor prognosis.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30816677",
-      "title": "The Regulation of Trophoblastic p53 Homeostasis by the p38-Wip1 Feedback Loop is Disturbed in Placentas from Pregnancies Complicated by Preeclampsia.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30947669",
-      "title": "Targeting p53-MDM2 Interaction Using Small Molecule Inhibitors and the Challenges Needed to be Addressed.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31089360",
-      "title": "N-Terminal Domain of Fragile Histidine Triad Exerts Potent Cytotoxic Effect in HT1080 Cells and Increases Doxorubicin Cytotoxicity.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31258040",
-      "title": "Combination treatment with auranofin and nutlin-3a induces synergistic cytotoxicity in breast cancer cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31311404",
-      "title": "MDM2 inhibitor RG7388 potently inhibits tumors by activating p53 pathway in nasopharyngeal carcinoma.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31474710",
-      "title": "Cinobufagin Promotes Cell Cycle Arrest and Apoptosis to Block Human Esophageal Squamous Cell Carcinoma Cells Growth via the p73 Signalling Pathway.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31642413",
-      "title": "MDM2-p53 Interaction Inhibitors: The Current State-of-Art and Updated Patent Review (2010-Present).",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34368440",
-      "title": "A novel therapy, using Ghrelin with pegylated G-CSF, inhibits brain hemorrhage from ionizing radiation or combined radiation injury.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30458062",
-      "title": "Targeted Synthesis of Complex Spiro[3H-indole-3,2'-pyrrolidin]-2(1H)-ones by Intramolecular Cyclization of Azomethine Ylides: Highly Potent MDM2-p53 Inhibitors.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30642351",
-      "title": "Context-dependent roles of MDMX (MDM4) and MDM2 in breast cancer proliferation and circulating tumor cells.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T11:42:45+00:00",
-  "theory": "2027-01-01T11:00:02+00:00",
+  "crawl": "2027-01-01T12:12:46+00:00",
+  "theory": "2027-01-01T12:01:39+00:00",
   "verified": 101,
-  "proof": "2027-01-01T11:00:02+00:00",
+  "proof": "2027-01-01T12:01:39+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
