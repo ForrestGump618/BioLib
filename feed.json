@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T15:00:08+00:00",
-  "heartbeat": "2027-01-01T15:00:06+00:00",
+  "exported": "2027-01-01T15:15:08+00:00",
+  "heartbeat": "2027-01-01T15:15:05+00:00",
   "state": "idle",
   "blocked": 231,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1991,
+    "done": 2009,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T14:42:45+00:00",
+      "at": "2027-01-01T15:12:46+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T14:11:31+00:00",
+      "at": "2027-01-01T15:11:32+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28440085",
+      "title": "Actinomycin D synergistically enhances the cytotoxicity of CDDP on KB cells by activating P53 via decreasing P53-MDM2 complex.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28618923",
+      "title": "Serum autoantibodies against a panel of 15 tumor-associated antigens in the detection of ovarian cancer.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28322991",
+      "title": "Thyroid hormone induce a p53-dependent DNA damage through PI3K/Akt activation in sperm.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28092675",
+      "title": "Unbalancing p53/Mdm2/IGF-1R axis by Mdm2 activation restrains the IGF-1-dependent invasive phenotype of skin melanoma.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28533414",
+      "title": "Manipulating DNA damage-response signaling for the treatment of immune-mediated diseases.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28483982",
+      "title": "Akt3 is responsible for the survival and proliferation of embryonic stem cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28498808",
+      "title": "Restoration of p53 using the novel MDM2-p53 antagonist APG115 suppresses dedifferentiated papillary thyroid cancer cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28315337",
+      "title": "p53 Signaling Pathway Polymorphisms Associated With Emphysematous Changes in Patients With COPD.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37805657",
+      "title": "URI alleviates tyrosine kinase inhibitors-induced ferroptosis by reprogramming lipid metabolism in p53 wild-type liver cancers.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41518587",
+      "title": "CMLPS-N1: a novel preclinical cell line model for canine mammary tumor and its application in therapeutic screening.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32982771",
+      "title": "Pinning Control for the p53-Mdm2 Network Dynamics Regulated by p14ARF.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42738349",
+      "title": "High Histological Skeletonization as a Measure of Heterogeneity Is Associated with Poor Overall Survival and Death Within 2 Years of Diffuse Large B-Cell Lymphoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "28408319",
       "title": "Deriving and testing of dysplastic murine hepatocytes: A new platform in liver cancer research.",
@@ -1174,81 +1246,9 @@
       "title": "Re-expression of the p53 Gene by Inhibiting the Mdm-2 Receptor in Wild-type p53 Tumors for the Treatment of Glioblastoma: A Mini Review.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29762656",
-      "title": "Prevention of prostate cancer by natural product MDM2 inhibitor GS25: in vitro and in vivo activities and molecular mechanisms.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28647685",
-      "title": "IRTKS is correlated with progression and survival time of patients with gastric cancer.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29702115",
-      "title": "Germline Duplication of SNORA18L5 Increases Risk for HBV-related Hepatocellular Carcinoma by Altering Localization of Ribosomal Proteins and Decreasing Levels of p53.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29704532",
-      "title": "MDM2 controls NRF2 antioxidant activity in prevention of diabetic kidney disease.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29739873",
-      "title": "p16 Controls p53 Protein Expression Through miR-dependent Destabilization of MDM2.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29890190",
-      "title": "Dysregulation and restoration of homeostatic network plasticity in fragile X syndrome mice.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30012555",
-      "title": "Dysregulation of Mdm2 and Mdm4 alternative splicing underlies motor neuron death in spinal muscular atrophy.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30041135",
-      "title": "Targeting the MDM2-p53 protein-protein interaction with prenylchalcones: Synthesis of a small library and evaluation of potential antitumor activity.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30045945",
-      "title": "Genome-scale CRISPR-Cas9 screen identifies druggable dependencies in TP53 wild-type Ewing sarcoma.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30225000",
-      "title": "Loss of miR-143 and miR-145 in condyloma acuminatum promotes cellular proliferation and inhibits apoptosis by targeting NRAS.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29775409",
-      "title": "Transactivation domain of p53 regulates DNA repair and integrity in human iPS cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29891515",
-      "title": "The RASSF6 Tumor Suppressor Protein Regulates Apoptosis and Cell Cycle Progression via Retinoblastoma Protein.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T14:42:50+00:00",
+  "crawl": "2027-01-01T15:12:50+00:00",
   "theory": "2027-01-01T15:00:00+00:00",
   "verified": 101,
   "proof": "2027-01-01T15:00:00+00:00",
