@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T04:30:20+00:00",
-  "heartbeat": "2027-01-01T04:30:18+00:00",
+  "exported": "2027-01-01T04:45:20+00:00",
+  "heartbeat": "2027-01-01T04:45:20+00:00",
   "state": "idle",
   "blocked": 197,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1694,
+    "done": 1703,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T04:12:25+00:00",
+      "at": "2027-01-01T04:42:26+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30334411",
+      "title": "PIG3 suppresses gastric cancer proliferation by regulating p53- mediated apoptosis.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30176896",
+      "title": "RBM38 plays a tumor-suppressor role via stabilizing the p53-mdm2 loop function in hepatocellular carcinoma.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30271790",
+      "title": "Advanced Glycation End Products Increase MDM2 Expression via Transcription Factor KLF5.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30146256",
+      "title": "Generation of ubiquitin-based binder with an inserted active peptide.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30146162",
+      "title": "Small Molecules Co-targeting CKIα and the Transcriptional Kinases CDK7/9 Control AML in Preclinical Models.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28864908",
+      "title": "Antitumor activity and expression profiles of genes induced by sulforaphane in human melanoma cells.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29932882",
+      "title": "p53 inhibition by MDM2 in human pterygium.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30076608",
+      "title": "Improving anticancer activity towards colon cancer cells with a new p53-activating agent.",
+      "year": 2018,
+      "source": "pubmed"
+    },
     {
       "pmid": "30099009",
       "title": "Promising new therapeutic targets for regulation of inflammation and immunity: RING-type E3 ubiquitin ligases.",
@@ -1198,57 +1246,9 @@
       "title": "Blockade of MDM2 with inactive Cas9 prevents epithelial to mesenchymal transition in retinal pigment epithelial cells.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31473433",
-      "title": "An integrated in silico screening strategy for identifying promising disruptors of p53-MDM2 interaction.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31533005",
-      "title": "LNX1 contributes to tumor growth by down-regulating p53 stability.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31568878",
-      "title": "Co-delivery of p53 and MDM2 inhibitor RG7388 using a hydroxyl terminal PAMAM dendrimer derivative for synergistic cancer therapy.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31619389",
-      "title": "Brain Distributional Kinetics of a Novel MDM2 Inhibitor SAR405838: Implications for Use in Brain Tumor Therapy.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42646471",
-      "title": "Cytotoxic Activity and In Silico Study of Secondary Metabolites Derived from <i>Dactylospongia elegans</i>.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40649216",
-      "title": "Anticancer Quinolinol Small Molecules Target Multiple Pathways to Promote Cell Death and Eliminate Melanoma Cells Resistant to BRAF Inhibitors.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42830869",
-      "title": "Envonalkib Versus Crizotinib in Treatment-Naive <i>ALK</i>-Positive Non-Small Cell Lung Cancer: Final Efficacy and Biomarker Analyses of the Randomized Phase III Study.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42621395",
-      "title": "Computational alanine scanning with GBSA and interaction entropy: a review of methodologies and applications in protein-protein and protein-ligand binding.",
-      "year": 2026,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T04:12:30+00:00",
+  "crawl": "2027-01-01T04:42:31+00:00",
   "theory": "2027-01-01T04:00:00+00:00",
   "verified": 101,
   "proof": "2027-01-01T04:00:00+00:00",
