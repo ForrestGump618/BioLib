@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T16:00:28+00:00",
-  "heartbeat": "2027-01-01T16:00:26+00:00",
+  "exported": "2027-01-01T16:15:28+00:00",
+  "heartbeat": "2027-01-01T16:15:26+00:00",
   "state": "idle",
   "blocked": 237,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2020,
+    "done": 2038,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T15:42:47+00:00",
+      "at": "2027-01-01T16:12:48+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T15:11:32+00:00",
+      "at": "2027-01-01T16:11:33+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28415963",
+      "title": "Impact of the MDM2 splice-variants MDM2-A, MDM2-B and MDM2-C on cytotoxic stress response in breast cancer cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28460439",
+      "title": "Tumorigenesis promotes Mdm4-S overexpression.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28108672",
+      "title": "Stromal interaction molecule 1 regulates growth, cell cycle, and apoptosis of human tongue squamous carcinoma cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28070015",
+      "title": "Inhaled resveratrol treatments slow ageing-related degenerative changes in mouse lung.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28216017",
+      "title": "USP7 inhibitor P5091 inhibits Wnt signaling and colorectal tumor growth.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28270530",
+      "title": "Targeting the MDM2-p53 Protein-Protein Interaction for New Cancer Therapy: Progress and Challenges.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28324749",
+      "title": "A phase I study of SAR405838, a novel human double minute 2 (HDM2) antagonist, in patients with solid tumours.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28667027",
+      "title": "Synergy between Paclitaxel and Anti-Cancer Peptide PNC-27 in the Treatment of Ovarian Cancer.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35082997",
+      "title": "p53 p.Pro72Arg (rs1042522) and Mouse Double Minute 2 (MDM2) Single-Nucleotide Polymorphism (SNP) 309 Variants and Their Interaction in Chronic Lymphocytic Leukemia(CLL): A Survey in CLL Patients from Western Iran.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35745671",
+      "title": "Application of In Silico Filtering and Isothermal Titration Calorimetry for the Discovery of Small Molecule Inhibitors of MDM2.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32651397",
+      "title": "Structure-based designing efficient peptides based on p53 binding site residues to disrupt p53-MDM2/X interaction.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35992773",
+      "title": "Discovery of spirooxindole-derived small-molecule compounds as novel HDAC/MDM2 dual inhibitors and investigation of their anticancer activity.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "29404458",
       "title": "Interferon-alpha-induced hepatitis C virus clearance restores p53 tumor suppressor more than direct-acting antivirals.",
@@ -1174,81 +1246,9 @@
       "title": "Regulatory Network of ARF in Cancer Development.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29147811",
-      "title": "C-terminal region of human p53 attenuates buffalo p53 N-terminal-specific transactivation of p21 promoter by modulating tetramerization of the protein.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29436749",
-      "title": "HOXA13 contributes to gastric carcinogenesis through DHRS2 interacting with MDM2 and confers 5-FU resistance by a p53-dependent pathway.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29523541",
-      "title": "Peli1 Modulates the Subcellular Localization and Activity of Mdmx.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29571049",
-      "title": "Lanthanide-doped nanoparticles conjugated with an anti-CD33 antibody and a p53-activating peptide for acute myeloid leukemia therapy.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29655550",
-      "title": "Proteomic investigating the cooperative lethal effect of EGFR and MDM2 inhibitors on ovarian carcinoma.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29668347",
-      "title": "Hypothermia modulates the DNA damage response to ionizing radiation in human peripheral blood lymphocytes.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29734849",
-      "title": "Antiproliferative and apoptosis-induction studies of 5-hydroxy 3',4',7-trimethoxyflavone in human breast cancer cells MCF-7: an in vitro and in silico approach.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29743291",
-      "title": "PTEN deletion in luminal cells of mature prostate induces replication stress and senescence in vivo.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30026863",
-      "title": "HUWE1 controls the development of non-small cell lung cancer through down-regulation of p53.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28800790",
-      "title": "miR-641 Functions as a Tumor Suppressor by Targeting MDM2 in Human Lung Cancer.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29894688",
-      "title": "BAI1 Suppresses Medulloblastoma Formation by Protecting p53 from Mdm2-Mediated Degradation.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29567411",
-      "title": "Abnormal nuclear morphology is independent of longevity in a zmpste24-deficient fish model of Hutchinson-Gilford progeria syndrome (HGPS).",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T15:42:51+00:00",
+  "crawl": "2027-01-01T16:12:53+00:00",
   "theory": "2027-01-01T16:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-01T16:00:02+00:00",
