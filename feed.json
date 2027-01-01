@@ -1,52 +1,124 @@
 {
   "version": 1,
-  "exported": "2027-01-01T06:00:28+00:00",
-  "heartbeat": "2027-01-01T06:00:17+00:00",
-  "state": "running",
+  "exported": "2027-01-01T06:15:22+00:00",
+  "heartbeat": "2027-01-01T06:15:21+00:00",
+  "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1733,
-    "pending": 1,
-    "running": 1,
+    "done": 1752,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T05:42:28+00:00",
+      "at": "2027-01-01T06:12:28+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T05:11:21+00:00",
+      "at": "2027-01-01T06:11:23+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2027-01-01T00:00:08+00:00",
-      "success": "2027-01-01T00:00:08+00:00",
+      "at": "2027-01-01T06:00:44+00:00",
+      "success": "2027-01-01T06:00:44+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2027-01-01T00:00:58+00:00",
+      "at": "2027-01-01T06:01:34+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2027-01-01T00:00:06+00:00",
-      "success": "2027-01-01T00:00:06+00:00",
+      "at": "2027-01-01T06:00:41+00:00",
+      "success": "2027-01-01T06:00:41+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2027-01-01T00:00:10+00:00",
-      "success": "2027-01-01T00:00:10+00:00",
+      "at": "2027-01-01T06:00:45+00:00",
+      "success": "2027-01-01T06:00:45+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "29743291",
+      "title": "PTEN deletion in luminal cells of mature prostate induces replication stress and senescence in vivo.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30026863",
+      "title": "HUWE1 controls the development of non-small cell lung cancer through down-regulation of p53.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28800790",
+      "title": "miR-641 Functions as a Tumor Suppressor by Targeting MDM2 in Human Lung Cancer.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29894688",
+      "title": "BAI1 Suppresses Medulloblastoma Formation by Protecting p53 from Mdm2-Mediated Degradation.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29567411",
+      "title": "Abnormal nuclear morphology is independent of longevity in a zmpste24-deficient fish model of Hutchinson-Gilford progeria syndrome (HGPS).",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29691476",
+      "title": "Lymphomas driven by Epstein-Barr virus nuclear antigen-1 (EBNA1) are dependant upon Mdm2.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29696695",
+      "title": "Mimicking a p53-MDM2 interaction based on a stable immunoglobulin-like domain scaffold.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29737431",
+      "title": "Mycoplasma hyorhinis reduces sensitivity of human lung carcinoma cells to Nutlin-3 and promotes their malignant phenotype.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42145907",
+      "title": "Erratum: [Corrigendum] Proliferation, migration and invasion of triple negative breast cancer cells are suppressed by berbamine via the PI3K/Akt/MDM2/p53 and PI3K/Akt/mTOR signaling pathways.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36865087",
+      "title": "The SWIB/MDM2 motif of UBE4B activates the p53 pathway.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "42145873",
+      "title": "A methylome-based score to predict survival after regorafenib in recurrent glioblastoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33790647",
+      "title": "High Expression of MDM2 and the p53 Protein is Predictive Biomarkers for Poor Prognosis of Oesophageal Squamous Cell Carcinoma.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "30254823",
       "title": "Re-expression of the p53 Gene by Inhibiting the Mdm-2 Receptor in Wild-type p53 Tumors for the Treatment of Glioblastoma: A Mini Review.",
@@ -1174,84 +1246,12 @@
       "title": "Identification of p53 Activators in a Human Microarray Compendium.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31543703",
-      "title": "The Short N-Terminal Repeats of Transcription Termination Factor 1 Contain Semi-Redundant Nucleolar Localization Signals and P19-ARF Tumor Suppressor Binding Sites.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31557161",
-      "title": "Novel roles of ER stress in repressing neural activity and seizures through Mdm2- and p53-dependent protein translation.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31089812",
-      "title": "c-Myc induced the regulation of long non-coding RNA RHPN1-AS1 on breast cancer cell proliferation via inhibiting P53.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31256300",
-      "title": "Apoptosis regulation in the penumbra after ischemic stroke: expression of pro- and antiapoptotic proteins.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31313490",
-      "title": "Hsp90β interacts with MDM2 to suppress p53-dependent senescence during skeletal muscle regeneration.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31364731",
-      "title": "MicroRNA-26a targets the mdm2/p53 loop directly in response to liver regeneration.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31425749",
-      "title": "An oral 2-hydroxypropyl-β-cyclodextrin-loaded spirooxindole-pyrrolizidine derivative restores p53 activity via targeting MDM2 and JNK1/2 in hepatocellular carcinoma.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31433961",
-      "title": "Thymoquinone induces apoptosis of human epidermoid carcinoma A431 cells through ROS-mediated suppression of STAT3.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31578445",
-      "title": "Human amniotic membrane conditioned medium inhibits proliferation and modulates related microRNAs expression in hepatocarcinoma cells.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31434609",
-      "title": "JAB1/COPS5 is a putative oncogene that controls critical oncoproteins deregulated in prostate cancer.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31483066",
-      "title": "Residual apoptotic activity of a tumorigenic p53 mutant improves cancer therapy responses.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31527309",
-      "title": "DNA replication in progenitor cells and epithelial regeneration after lung injury requires the oncoprotein MDM2.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T05:42:32+00:00",
-  "theory": "2027-01-01T05:42:32+00:00",
+  "crawl": "2027-01-01T06:12:33+00:00",
+  "theory": "2027-01-01T06:01:34+00:00",
   "verified": 101,
-  "proof": "2027-01-01T05:42:32+00:00",
+  "proof": "2027-01-01T06:01:34+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
