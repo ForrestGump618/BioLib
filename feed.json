@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T19:00:21+00:00",
-  "heartbeat": "2027-01-01T19:00:20+00:00",
+  "exported": "2027-01-01T19:15:15+00:00",
+  "heartbeat": "2027-01-01T19:15:15+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2107,
+    "done": 2126,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T18:42:53+00:00",
+      "at": "2027-01-01T19:12:54+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T18:11:33+00:00",
+      "at": "2027-01-01T19:11:34+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,102 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28477117",
+      "title": "Studies of ATM Kinase Activity Using Engineered ATM Sensitive to ATP Analogues (ATM-AS).",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28721806",
+      "title": "L-Tetrahydropalmatine Induces Apoptosis in EU-4 Leukemia Cells by Down-Regulating X-Linked Inhibitor of Apoptosis Protein and Increases the Sensitivity Towards Doxorubicin.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28745540",
+      "title": "p53 and Mdm2 act synergistically to maintain cardiac homeostasis and mediate cardiomyocyte cell cycle arrest through a network of microRNAs.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29096894",
+      "title": "Experimental Therapy of Advanced Breast Cancer: Targeting NFAT1-MDM2-p53 Pathway.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29283338",
+      "title": "Aqueous Extract of Smokeless Tobacco (gutkha) Deregulates Tumor Suppressor and DNA Repair Response in a Murine Model of Smokeless Tobacco Use.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28052121",
+      "title": "Molecular Characteristics of High-Dose Melphalan Associated Oral Mucositis in Patients with Multiple Myeloma: A Gene Expression Study on Human Mucosa.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28071670",
+      "title": "Benzyl Isothiocyanate potentiates p53 signaling and antitumor effects against breast cancer through activation of p53-LKB1 and p73-LKB1 axes.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28085118",
+      "title": "Ribosomal Proteins Control or Bypass p53 during Nucleolar Stress.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37454155",
+      "title": "miR-221/222 induce instability of p53 By downregulating deubiquitinase YOD1 in acute myeloid leukemia.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34040386",
+      "title": "Urolithin A Inhibits Epithelial-Mesenchymal Transition in Lung Cancer Cells via P53-Mdm2-Snail Pathway.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34977581",
+      "title": "Discovery, X-ray structure and CPP-conjugation enabled uptake of p53/MDM2 macrocyclic peptide inhibitors.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41463019",
+      "title": "Pandora's Box of AML: How <i>TP53</i> Mutations Defy Therapy and Hint at New Hope.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39443474",
+      "title": "Cheminformatics-aided discovery of potential allosteric site modulators of ubiquitin-specific protease 7.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33880579",
+      "title": "Germacrone induces lung cancer cell apoptosis and cell cycle arrest via the Akt/MDM2/p53 signaling pathway.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37781202",
+      "title": "De novo dedifferentiated SDH-deficient gastrointestinal stromal tumor with MDM2 amplification: case report and literature review.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33675124",
+      "title": "RPL34-AS1-induced RPL34 inhibits cervical cancer cell tumorigenesis via the MDM2-P53 pathway.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "28049824",
       "title": "p53 pathway is involved in cell competition during mouse embryogenesis.",
@@ -1150,108 +1246,12 @@
       "title": "An Update on MDMX and Dual MDM2/X Inhibitors.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30109812",
-      "title": "Novel isatin-derived molecules activate p53 via interference with Mdm2 to promote apoptosis.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30419554",
-      "title": "MALAT1 Activates the P53 Signaling Pathway by Regulating MDM2 to Promote Ischemic Stroke.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30537743",
-      "title": "Sodium Fluoride Arrests Renal G2/M Phase Cell-Cycle Progression by Activating ATM-Chk2-P53/Cdc25C Signaling Pathway in Mice.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31023026",
-      "title": "HDM2 and HDMX Proteins in Human Cancer.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28892044",
-      "title": "A novel mouse model of rhabdomyosarcoma underscores the dichotomy of MDM2-ALT1 function in vivo.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29354595",
-      "title": "Synergistic Rescue of Nonsense Mutant Tumor Suppressor p53 by Combination Treatment with Aminoglycosides and Mdm2 Inhibitors.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29387014",
-      "title": "Inhibiting β-Catenin by β-Carboline-Type MDM2 Inhibitor for Pancreatic Cancer Therapy.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28925402",
-      "title": "Contrasting effects of an Mdm2 functional polymorphism on tumor phenotypes.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29464049",
-      "title": "Inhibition of IAP's and activation of p53 leads to caspase-dependent apoptosis in gastric cancer cells treated with Scutellarein.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29484110",
-      "title": "Inhibition of Mdmx (Mdm4) in vivo induces anti-obesity effects.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29193730",
-      "title": "The 3p14.2 tumour suppressor ADAMTS9 is inactivated by promoter CpG methylation and inhibits tumour cell growth in breast cancer.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29282301",
-      "title": "Inhibition of MDM2 by a Rhein-Derived Compound AQ-101 Suppresses Cancer Development in SCID Mice.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29324237",
-      "title": "DNA induction of MDM2 promotes proliferation of human renal mesangial cells and alters peripheral B cells subsets in pediatric systemic lupus erythematosus.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29434890",
-      "title": "MEG3 inhibits proliferation and invasion and promotes apoptosis of human osteosarcoma cells.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29396424",
-      "title": "Inactivation of ribosomal protein S27-like confers radiosensitivity via the Mdm2-p53 and Mdm2-MRN-ATM axes.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "41298345",
-      "title": "SKA3-mediated hypoxia tolerance and metabolic reprogramming promote liver metastasis in lung adenocarcinoma.",
-      "year": 2025,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T18:42:58+00:00",
-  "theory": "2027-01-01T19:00:02+00:00",
+  "crawl": "2027-01-01T19:12:59+00:00",
+  "theory": "2027-01-01T19:12:59+00:00",
   "verified": 101,
-  "proof": "2027-01-01T19:00:02+00:00",
+  "proof": "2027-01-01T19:12:59+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
