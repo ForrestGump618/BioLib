@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T10:30:10+00:00",
-  "heartbeat": "2027-01-01T10:30:07+00:00",
+  "exported": "2027-01-01T10:45:20+00:00",
+  "heartbeat": "2027-01-01T10:45:17+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1865,
+    "done": 1874,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T10:12:35+00:00",
+      "at": "2027-01-01T10:42:37+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29123033",
+      "title": "Inactivation of the MDM2 RING domain enhances p53 transcriptional activity in mice.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27871087",
+      "title": "The HDM2 (MDM2) Inhibitor NVP-CGM097 Inhibits Tumor Cell Proliferation and Shows Additive Effects with 5-Fluorouracil on the p53-p21-Rb-E2F1 Cascade in the p53wild type Neuroendocrine Tumor Cell Line GOT1.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28341911",
+      "title": "Nutlin-3, an Antagonist of MDM2, Enhances the Radiosensitivity of Esophageal Squamous Cancer with Wild-Type p53.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28484902",
+      "title": "The Molecular Mechanisms of Protective Role of Se on the G2/M Phase Arrest of Jejunum Caused by AFB1.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28669344",
+      "title": "p53-Mdm2 Interaction Inhibitors as Novel Nongenotoxic Anticancer Agents.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28960612",
+      "title": "Triggering p53 activation is essential in ziyuglycoside I-induced human retinoblastoma WERI-Rb-1 cell apoptosis.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29065837",
+      "title": "USP7: Target Validation and Drug Discovery for Cancer Therapy.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29079355",
+      "title": "DGKζ ablation engenders upregulation of p53 level in the spleen upon whole-body ionizing radiation.",
+      "year": 2018,
+      "source": "pubmed"
+    },
     {
       "pmid": "29115375",
       "title": "Persistent STAT5-mediated ROS production and involvement of aberrant p53 apoptotic signaling in the resistance of chronic myeloid leukemia to imatinib.",
@@ -1198,57 +1246,9 @@
       "title": "Renal Epithelioid Angiomyolipoma Undergoing Aggressive Clinical Outcome: The MDM2 Expression in Tumor Cells of Two Cases.",
       "year": 2019,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29992578",
-      "title": "GPRC5A deficiency leads to dysregulated MDM2 via activated EGFR signaling for lung tumor development.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37736568",
-      "title": "Reinvestigation of Passerini and Ugi scaffolds as multistep apoptotic inducers via dual modulation of caspase 3/7 and P53-MDM2 signaling for halting breast cancer.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39030997",
-      "title": "Phase 1 dose escalation study of the MDM2 inhibitor milademetan as monotherapy and in combination with azacitidine in patients with myeloid malignancies.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39198399",
-      "title": "GRK2-mediated AKT activation controls cell cycle progression and G2 checkpoint in a p53-dependent manner.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38684550",
-      "title": "ARTS and small-molecule ARTS mimetics upregulate p53 levels by promoting the degradation of XIAP.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42640367",
-      "title": "Beyond the Ribosome: The Expanding Role of the Nucleolus in Neurodegenerative Pathways.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30578299",
-      "title": "Hyperglycemia induces vascular smooth muscle cell dedifferentiation by suppressing insulin receptor substrate-1-mediated p53/KLF4 complex stabilization.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30337688",
-      "title": "mTOR kinase leads to PTEN-loss-induced cellular senescence by phosphorylating p53.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T10:12:40+00:00",
+  "crawl": "2027-01-01T10:42:41+00:00",
   "theory": "2027-01-01T10:00:01+00:00",
   "verified": 101,
   "proof": "2027-01-01T10:00:01+00:00",
