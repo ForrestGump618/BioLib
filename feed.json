@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T16:30:29+00:00",
-  "heartbeat": "2027-01-01T16:30:26+00:00",
+  "exported": "2027-01-01T16:45:13+00:00",
+  "heartbeat": "2027-01-01T16:45:10+00:00",
   "state": "idle",
   "blocked": 237,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2038,
+    "done": 2047,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T16:12:48+00:00",
+      "at": "2027-01-01T16:42:50+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28017829",
+      "title": "12-Chloracetyl-PPD, a novel dammarane derivative, shows anti-cancer activity via delay the progression of cell cycle G2/M phase and reactive oxygen species-mediate cell apoptosis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28274247",
+      "title": "Gossypol has anti-cancer effects by dual-targeting MDM2 and VEGF in human breast cancer.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28325293",
+      "title": "A piRNA-like Small RNA Induces Chemoresistance to Cisplatin-Based Therapy by Inhibiting Apoptosis in Lung Squamous Cell Carcinoma.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28265066",
+      "title": "Resistance mechanisms to TP53-MDM2 inhibition identified by in vivo piggyBac transposon mutagenesis screen in an Arf-/- mouse model.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28507478",
+      "title": "Melatonin regulates the aging mouse hippocampal homeostasis via the sirtuin1-FOXO1 pathway.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27965283",
+      "title": "ZEB1-induced tumourigenesis requires senescence inhibition via activation of DKK1/mutant p53/Mdm2/CtBP and repression of macroH2A1.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28100501",
+      "title": "MDM2 mediates fibroblast activation and renal tubulointerstitial fibrosis via a p53-independent pathway.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28260096",
+      "title": "Increased Δ133p53 mRNA in lung carcinoma corresponds with reduction of p21 expression.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "28415963",
       "title": "Impact of the MDM2 splice-variants MDM2-A, MDM2-B and MDM2-C on cytotoxic stress response in breast cancer cells.",
@@ -1198,57 +1246,9 @@
       "title": "Hey1- and p53-dependent TrkC proapoptotic activity controls neuroblastoma growth.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29278686",
-      "title": "LQFM030 reduced Ehrlich ascites tumor cell proliferation and VEGF levels.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29490944",
-      "title": "Predictive Gene Signatures Determine Tumor Sensitivity to MDM2 Inhibition.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35760783",
-      "title": "IDO1 plays a tumor-promoting role via MDM2-mediated suppression of the p53 pathway in diffuse large B-cell lymphoma.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32595984",
-      "title": "The role of MDM2-p53 axis dysfunction in the hepatocellular carcinoma transformation.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40247376",
-      "title": "SAP30 promotes clear cell renal cell carcinoma proliferation and inhibits apoptosis through the MT1G axis.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34589387",
-      "title": "Design of ultrahigh-affinity and dual-specificity peptide antagonists of MDM2 and MDMX for P53 activation and tumor suppression.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37257061",
-      "title": "Association of rs1570360 and rs2010963 in VEGF and rs2279744 in the MDM2 gene with Recurrent Implantation Failure in Iranian Women.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "29665672",
-      "title": "Regulatory Network of ARF in Cancer Development.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T16:12:53+00:00",
+  "crawl": "2027-01-01T16:42:54+00:00",
   "theory": "2027-01-01T16:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-01T16:00:02+00:00",
