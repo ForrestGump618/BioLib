@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T17:30:23+00:00",
-  "heartbeat": "2027-01-01T17:30:23+00:00",
+  "exported": "2027-01-01T17:45:20+00:00",
+  "heartbeat": "2027-01-01T17:45:18+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2068,
+    "done": 2077,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T17:12:50+00:00",
+      "at": "2027-01-01T17:42:52+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "28096293",
+      "title": "The role of MDM2 and MDM4 in breast cancer development and prevention.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28096294",
+      "title": "Mouse modelling of the MDM2/MDMX-p53 signalling axis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28048940",
+      "title": "Toward Understanding the Molecular Recognition of Albumin by p53-Activating Stapled Peptide ATSP-7041.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28196907",
+      "title": "Acetylation-dependent regulation of MDM2 E3 ligase activity dictates its oncogenic function.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27550999",
+      "title": "Therapeutic Inhibition of the MDM2-p53 Interaction Prevents Recurrence of Adenoid Cystic Carcinomas.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27813088",
+      "title": "Nutlin-3a selects for cells harbouring TP53 mutations.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28108249",
+      "title": "Synthesis and biological evaluation of thiazole derivatives as novel USP7 inhibitors.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28099941",
+      "title": "The roles of RRP15 in nucleolar formation, ribosome biogenesis and checkpoint control in human cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "28233861",
       "title": "Ubiquitin-specific peptidase 48 regulates Mdm2 protein levels independent of its deubiquitinase activity.",
@@ -1198,57 +1246,9 @@
       "title": "YY1 suppresses proliferation and migration of pancreatic ductal adenocarcinoma by regulating the CDKN3/MdM2/P53/P21 signaling pathway.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29343584",
-      "title": "Human Herpesvirus 8 Interferon Regulatory Factors 1 and 3 Mediate Replication and Latency Activities via Interactions with USP7 Deubiquitinase.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29484412",
-      "title": "Melatonin induces the apoptosis and inhibits the proliferation of human gastric cancer cells via blockade of the AKT/MDM2 pathway.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35008477",
-      "title": "A Quantitative Systems Approach to Define Novel Effects of Tumour p53 Mutations on Binding Oncoprotein MDM2.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36777618",
-      "title": "Decoding the Role of MDM2 as a Potential Ubiquitin E3 Ligase and Identifying the Therapeutic Efficiency of Alkaloids against MDM2 in Combating Glioblastoma.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36355491",
-      "title": "Identification of a Novel p53 Modulator Endowed with Antitumoural and Antibacterial Activity through a Scaffold Repurposing Approach.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36675264",
-      "title": "Scd1 Deficiency in Early Embryos Affects Blastocyst ICM Formation through RPs-Mdm2-p53 Pathway.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37132262",
-      "title": "MicroRNA-215-5p promotes proliferation, invasion, and inhibits apoptosis in liposarcoma cells by targeting MDM2.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38650632",
-      "title": "Activation of p53 signaling and regression of breast and prostate carcinoma cells by spirooxindole-benzimidazole small molecules.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T17:12:55+00:00",
+  "crawl": "2027-01-01T17:42:57+00:00",
   "theory": "2027-01-01T17:12:55+00:00",
   "verified": 101,
   "proof": "2027-01-01T17:12:55+00:00",
