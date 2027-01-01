@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T15:30:24+00:00",
-  "heartbeat": "2027-01-01T15:30:23+00:00",
+  "exported": "2027-01-01T15:45:08+00:00",
+  "heartbeat": "2027-01-01T15:45:07+00:00",
   "state": "idle",
-  "blocked": 231,
+  "blocked": 237,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2009,
+    "done": 2019,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T15:12:46+00:00",
+      "at": "2027-01-01T15:42:47+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29404458",
+      "title": "Interferon-alpha-induced hepatitis C virus clearance restores p53 tumor suppressor more than direct-acting antivirals.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28219709",
+      "title": "Cordycepin diminishes thymic stromal lymphopoietin-induced interleukin-13 production.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28441013",
+      "title": "Cytotoxicity of Pyrazine-Based Cyclometalated (C^Npz^C)Au(III) Carbene Complexes: Impact of the Nature of the Ancillary Ligand on the Biological Properties.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28406729",
+      "title": "Stabilization of the p53-DNA Complex by the Nuclear Protein Dmp1α.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28240680",
+      "title": "Inhibition of WNT signaling reduces differentiation and induces sensitivity to doxorubicin in human malignant neuroblastoma SH-SY5Y cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28296148",
+      "title": "DIMP53-1: a novel small-molecule dual inhibitor of p53-MDM2/X interactions with multifunctional p53-dependent anticancer properties.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28366825",
+      "title": "Novel quinuclidinone derivatives induced apoptosis in human breast cancer via targeting p53.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28407576",
+      "title": "HOTAIR may regulate proliferation, apoptosis, migration and invasion of MCF-7 cells through regulating the P53/Akt/JNK signaling pathway.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "28440085",
       "title": "Actinomycin D synergistically enhances the cytotoxicity of CDDP on KB cells by activating P53 via decreasing P53-MDM2 complex.",
@@ -1198,60 +1246,12 @@
       "title": "Abnormal nuclear morphology is independent of longevity in a zmpste24-deficient fish model of Hutchinson-Gilford progeria syndrome (HGPS).",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29691476",
-      "title": "Lymphomas driven by Epstein-Barr virus nuclear antigen-1 (EBNA1) are dependant upon Mdm2.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29696695",
-      "title": "Mimicking a p53-MDM2 interaction based on a stable immunoglobulin-like domain scaffold.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29737431",
-      "title": "Mycoplasma hyorhinis reduces sensitivity of human lung carcinoma cells to Nutlin-3 and promotes their malignant phenotype.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42145907",
-      "title": "Erratum: [Corrigendum] Proliferation, migration and invasion of triple negative breast cancer cells are suppressed by berbamine via the PI3K/Akt/MDM2/p53 and PI3K/Akt/mTOR signaling pathways.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36865087",
-      "title": "The SWIB/MDM2 motif of UBE4B activates the p53 pathway.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42145873",
-      "title": "A methylome-based score to predict survival after regorafenib in recurrent glioblastoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33790647",
-      "title": "High Expression of MDM2 and the p53 Protein is Predictive Biomarkers for Poor Prognosis of Oesophageal Squamous Cell Carcinoma.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30254823",
-      "title": "Re-expression of the p53 Gene by Inhibiting the Mdm-2 Receptor in Wild-type p53 Tumors for the Treatment of Glioblastoma: A Mini Review.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T15:12:50+00:00",
-  "theory": "2027-01-01T15:00:00+00:00",
+  "crawl": "2027-01-01T15:42:51+00:00",
+  "theory": "2027-01-01T15:42:51+00:00",
   "verified": 101,
-  "proof": "2027-01-01T15:00:00+00:00",
+  "proof": "2027-01-01T15:42:51+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
