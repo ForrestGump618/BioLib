@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-01T00:00:29+00:00",
-  "heartbeat": "2027-01-01T00:00:17+00:00",
-  "state": "running",
+  "exported": "2027-01-01T00:15:16+00:00",
+  "heartbeat": "2027-01-01T00:15:16+00:00",
+  "state": "idle",
   "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1564,
-    "pending": 1,
-    "running": 1,
+    "done": 1581,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2026-12-31T23:42:17+00:00",
+      "at": "2027-01-01T00:12:17+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2026-12-31T23:11:14+00:00",
+      "at": "2027-01-01T00:11:16+00:00",
       "status": "ok"
     },
     "signor": {
@@ -28,7 +28,7 @@
       "status": "ok"
     },
     "rhea": {
-      "at": "2026-12-31T18:01:56+00:00",
+      "at": "2027-01-01T00:00:58+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30867411",
+      "title": "The LXR-623-induced long non-coding RNA LINC01125 suppresses the proliferation of breast cancer cells via PTEN/AKT/p53 signaling pathway.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29687302",
+      "title": "The Neuronal Ischemic Tolerance Is Conditioned by the Tp53 Arg72Pro Polymorphism.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30320919",
+      "title": "Retinoic acid-induced survival effects in SH-SY5Y neuroblastoma cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30532073",
+      "title": "MDM2-mediated degradation of WRN promotes cellular senescence in a p53-independent manner.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30674627",
+      "title": "Expression of MDM2 in Macrophages Promotes the Early Postentry Steps of HIV-1 Infection through Inhibition of p53.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30715803",
+      "title": "A fluorinated indole-based MDM2 antagonist selectively inhibits the growth of p53wt osteosarcoma cells.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30790589",
+      "title": "p53 plays a crucial role in endothelial dysfunction associated with hyperglycemia and ischemia.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30906432",
+      "title": "Changes in expression of p53 and inflammatory factors in patients with ulcerative colitis.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "37049742",
+      "title": "Study of MDM2 as Prognostic Biomarker in Brain-LGG Cancer and Bioactive Phytochemicals Inhibit the p53-MDM2 Pathway: A Computational Drug Development Approach.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39911252",
+      "title": "Dual EMCV-IRES-integrated dengue virus can express an exogenous gene and cellular Mdm2 integration suppresses the dengue viral replication.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39715281",
+      "title": "Multicellular model of neuroblastoma proposes unconventional therapy based on multiple roles of p53.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "30936423",
       "title": "Increased expression of NAF1 contributes to malignant phenotypes of glioma cells through promoting protein synthesis and associates with poor patient survival.",
@@ -1180,78 +1246,12 @@
       "title": "RPL22L1 is a novel biomarker for prognosis and immune infiltration in lung adenocarcinoma, promoting the growth and metastasis of LUAD cells by inhibiting the MDM2/P53 signaling pathway.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "32169890",
-      "title": "Stromal-MDM2 Promotes Lung Cancer Cell Invasion through Tumor-Host Feedback Signaling.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32236588",
-      "title": "Triptolide interrupts rRNA synthesis and induces the RPL23‑MDM2‑p53 pathway to repress lung cancer cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32347017",
-      "title": "Triptolide prevents bone loss via suppressing osteoclastogenesis through inhibiting PI3K-AKT-NFATc1 pathway.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32497081",
-      "title": "S100A1 blocks the interaction between p53 and mdm2 and decreases cell proliferation activity.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32560270",
-      "title": "Inhibition of Transglutaminase 2 but Not of MDM2 Has a Significant Therapeutic Effect on Renal Cell Carcinoma.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32636834",
-      "title": "Mouse Double Minute 2 Homolog-Mediated Ubiquitination Facilitates Forkhead Box P3 Stability and Positively Modulates Human Regulatory T Cell Function.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32571254",
-      "title": "Tumor suppressor OTUD3 induces growth inhibition and apoptosis by directly deubiquitinating and stabilizing p53 in invasive breast carcinoma cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32629830",
-      "title": "Chemopreventive Agent 3,3'-Diindolylmethane Inhibits MDM2 in Colorectal Cancer Cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32437695",
-      "title": "Antiangiogenic and antitumoral activity of LQFM126 prototype against B16F10 melanoma cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32555331",
-      "title": "Inhibition of p53 DNA binding by a small molecule protects mice from radiation toxicity.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32630235",
-      "title": "Targeted Brain Tumor Therapy by Inhibiting the MDM2 Oncogene: In Vitro and In Vivo Antitumor Activity and Mechanism of Action.",
-      "year": 2020,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2026-12-31T23:42:21+00:00",
-  "theory": "2026-12-31T23:42:21+00:00",
+  "crawl": "2027-01-01T00:12:21+00:00",
+  "theory": "2027-01-01T00:00:58+00:00",
   "verified": 101,
-  "proof": "2026-12-31T23:42:21+00:00",
+  "proof": "2027-01-01T00:00:58+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
