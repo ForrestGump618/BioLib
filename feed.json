@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T22:30:09+00:00",
-  "heartbeat": "2027-01-01T22:30:08+00:00",
+  "exported": "2027-01-01T22:45:32+00:00",
+  "heartbeat": "2027-01-01T22:45:31+00:00",
   "state": "idle",
-  "blocked": 249,
+  "blocked": 255,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2209,
+    "done": 2219,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T22:13:03+00:00",
+      "at": "2027-01-01T22:43:04+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27402081",
+      "title": "RPL23 Links Oncogenic RAS Signaling to p53-Mediated Tumor Suppression.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27432230",
+      "title": "Platycodin D, a metabolite of Platycodin grandiflorum, inhibits highly metastatic MDA-MB-231 breast cancer growth in vitro and in vivo by targeting the MDM2 oncogene.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28050229",
+      "title": "Dual function of MDM2 and MDMX toward the tumor suppressors p53 and RB.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27568562",
+      "title": "Mdm2 Phosphorylation Regulates Its Stability and Has Contrasting Effects on Oncogene and Radiation-Induced Tumorigenesis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27608041",
+      "title": "miR-541 Contributes to Microcystin-LR-Induced Reproductive Toxicity through Regulating the Expression of p15 in Mice.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26876197",
+      "title": "Heterozygous p53(V172F) mutation in cisplatin-resistant human tumor cells promotes MDM4 recruitment and decreases stability and transactivity of p53.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27660672",
+      "title": "Inhibition of apoptosis by oncogenic hepatitis B virus X protein: Implications for the treatment of hepatocellular carcinoma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27524244",
+      "title": "Genome-scale functional analysis of the human genes modulating p53 activity by regulating MDM2 expression in a p53-independent manner.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "27557515",
       "title": "Therapeutic dosages of aspirin counteract the IL-6 induced pro-tumorigenic effects by slowing down the ribosome biogenesis rate.",
@@ -1198,60 +1246,12 @@
       "title": "A novel chalcone derivative, LQFM064, induces breast cancer cells death via p53, p21, KIT and PDGFRA.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28544069",
-      "title": "CD38 enhances the proliferation and inhibits the apoptosis of cervical cancer cells by affecting the mitochondria functions.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28582730",
-      "title": "RITA plus 3-MA overcomes chemoresistance of head and neck cancer cells via dual inhibition of autophagy and antioxidant systems.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28798142",
-      "title": "Accumulation of Smooth Muscle 22α Protein Accelerates Senescence of Vascular Smooth Muscle Cells via Stabilization of p53 In Vitro and In Vivo.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29030058",
-      "title": "MDM2 Antagonists Counteract Drug-Induced DNA Damage.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29049737",
-      "title": "Introduction of the MDM2 T309G Mutation in Primary Human Retinal Epithelial Cells Enhances Experimental Proliferative Vitreoretinopathy.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36582523",
-      "title": "Cell cycle block by p53 activation reduces SARS-CoV-2 release in infected alveolar basal epithelial A549-hACE2 cells.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42122166",
-      "title": "The Path Forward in MF: Small Molecules in the Limelight.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "29085443",
-      "title": "The involvement of E6, p53, p16, MDM2 and Gal-3 in the clinical outcome of patients with cervical cancer.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T22:13:07+00:00",
-  "theory": "2027-01-01T22:00:00+00:00",
+  "crawl": "2027-01-01T22:43:09+00:00",
+  "theory": "2027-01-01T22:43:09+00:00",
   "verified": 101,
-  "proof": "2027-01-01T22:00:00+00:00",
+  "proof": "2027-01-01T22:43:09+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
