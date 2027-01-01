@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T12:30:08+00:00",
-  "heartbeat": "2027-01-01T12:30:08+00:00",
+  "exported": "2027-01-01T12:45:25+00:00",
+  "heartbeat": "2027-01-01T12:45:24+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1922,
+    "done": 1931,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T12:12:41+00:00",
+      "at": "2027-01-01T12:42:43+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29085443",
+      "title": "The involvement of E6, p53, p16, MDM2 and Gal-3 in the clinical outcome of patients with cervical cancer.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28619518",
+      "title": "In vitro cytotoxic potential of friedelin in human MCF-7 breast cancer cell: Regulate early expression of Cdkn2a and pRb1, neutralize mdm2-p53 amalgamation and functional stabilization of p53.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28846075",
+      "title": "Dysfunction of the MDM2/p53 axis is linked to premature aging.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28984199",
+      "title": "Roles of alternative splicing in modulating transcriptional regulation.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28993697",
+      "title": "N-terminal gelsolin fragment potentiates TRAIL mediated death in resistant hepatoma cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29156743",
+      "title": "Hepatitis C virus Core overcomes all-trans retinoic acid-induced apoptosis in human hepatoma cells by inhibiting p14 expression via DNA methylation.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29156828",
+      "title": "The β-glucan from Lentinus edodes suppresses cell proliferation and promotes apoptosis in estrogen receptor positive breast cancers.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29057323",
+      "title": "Identification of XBP1-u as a novel regulator of the MDM2/p53 axis using an shRNA library.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "29065514",
       "title": "The Role of MDM2 in Promoting Genome Stability versus Instability.",
@@ -1198,57 +1246,9 @@
       "title": "Reactivation of TAp73 tumor suppressor by protoporphyrin IX, a metabolite of aminolevulinic acid, induces apoptosis in TP53-deficient cancer cells.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "30224541",
-      "title": "p53 Function Is Compromised by Inhibitor 2 of Phosphatase 2A in Sonic Hedgehog Medulloblastoma.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "42201242",
-      "title": "Adenosine Receptor Functionality and Desensitization Machinery in a Neuronal Cell Model of Angelman Syndrome.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38481290",
-      "title": "p53 biology and reactivation for improved therapy in MDS and AML.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35008180",
-      "title": "Tipping Growth Inhibition into Apoptosis by Combining Treatment with MDM2 and WIP1 Inhibitors in p53 WT Uterine Leiomyosarcoma.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37304923",
-      "title": "Role of p53 suppression in the pathogenesis of hepatocellular carcinoma.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38600316",
-      "title": "Combination p53 activation and BCL-x<sub>L</sub>/BCL-2 inhibition as a therapeutic strategy in high-risk and relapsed acute lymphoblastic leukemia.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34298892",
-      "title": "Preconditioning-Activated AKT Controls Neuronal Tolerance to Ischemia through the MDM2-p53 Pathway.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30274984",
-      "title": "Targeting Resistance against the MDM2 Inhibitor RG7388 in Glioblastoma Cells by the MEK Inhibitor Trametinib.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T12:12:46+00:00",
+  "crawl": "2027-01-01T12:42:48+00:00",
   "theory": "2027-01-01T12:01:39+00:00",
   "verified": 101,
   "proof": "2027-01-01T12:01:39+00:00",
