@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T00:30:29+00:00",
-  "heartbeat": "2027-01-01T00:30:28+00:00",
+  "exported": "2027-01-01T00:45:23+00:00",
+  "heartbeat": "2027-01-01T00:45:22+00:00",
   "state": "idle",
   "blocked": 171,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1581,
+    "done": 1590,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T00:12:17+00:00",
+      "at": "2027-01-01T00:42:18+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "30578299",
+      "title": "Hyperglycemia induces vascular smooth muscle cell dedifferentiation by suppressing insulin receptor substrate-1-mediated p53/KLF4 complex stabilization.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30337688",
+      "title": "mTOR kinase leads to PTEN-loss-induced cellular senescence by phosphorylating p53.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30338379",
+      "title": "Leptin protects placental cells from apoptosis induced by acidic stress.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30498096",
+      "title": "Ablation of Cancer Stem Cells by Therapeutic Inhibition of the MDM2-p53 Interaction in Mucoepidermoid Carcinoma.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30624728",
+      "title": "The role of p53 in developmental syndromes.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30689920",
+      "title": "The long and the short of it: the MDM4 tail so far.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30842655",
+      "title": "p53 regulation of ammonia metabolism through urea cycle controls polyamine biosynthesis.",
+      "year": 2019,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30832340",
+      "title": "p53 Phosphomimetics Preserve Transient Secondary Structure but Reduce Binding to Mdm2 and MdmX.",
+      "year": 2019,
+      "source": "pubmed"
+    },
     {
       "pmid": "30867411",
       "title": "The LXR-623-induced long non-coding RNA LINC01125 suppresses the proliferation of breast cancer cells via PTEN/AKT/p53 signaling pathway.",
@@ -1198,57 +1246,9 @@
       "title": "Urolithin A induces prostate cancer cell death in p53-dependent and in p53-independent manner.",
       "year": 2020,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31240514",
-      "title": "Tetra-substituted pyrrole derivatives act as potent activators of p53 in melanoma cells.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31359240",
-      "title": "Phase 1 study of the MDM2 inhibitor AMG 232 in patients with advanced P53 wild-type solid tumors or multiple myeloma.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31734308",
-      "title": "Acute alcohol consumption-induced let-7a inhibition exacerbates hepatic apoptosis by regulating Rb1 in mice.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32066565",
-      "title": "Hypomethylation-Linked Activation of PLCE1 Impedes Autophagy and Promotes Tumorigenesis through MDM2-Mediated Ubiquitination and Destabilization of p53.",
-      "year": 2020,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34502494",
-      "title": "Impact of Reactive Oxygen and Nitrogen Species Produced by Plasma on Mdm2-p53 Complex.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39667498",
-      "title": "Dynamic O-GlcNAcylation coordinates etoposide-triggered tumor cell pyroptosis by regulating p53 stability.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37764441",
-      "title": "Molecular Docking and Molecular Dynamics Studies Reveal the Anticancer Potential of Medicinal-Plant-Derived Lignans as MDM2-P53 Interaction Inhibitors.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39207452",
-      "title": "RPL22L1 is a novel biomarker for prognosis and immune infiltration in lung adenocarcinoma, promoting the growth and metastasis of LUAD cells by inhibiting the MDM2/P53 signaling pathway.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-01T00:12:21+00:00",
+  "crawl": "2027-01-01T00:42:31+00:00",
   "theory": "2027-01-01T00:00:58+00:00",
   "verified": 101,
   "proof": "2027-01-01T00:00:58+00:00",
