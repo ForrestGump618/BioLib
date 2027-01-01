@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T07:30:23+00:00",
-  "heartbeat": "2027-01-01T07:30:20+00:00",
+  "exported": "2027-01-01T07:45:30+00:00",
+  "heartbeat": "2027-01-01T07:45:29+00:00",
   "state": "idle",
   "blocked": 213,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 1779,
+    "done": 1788,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T07:12:30+00:00",
+      "at": "2027-01-01T07:42:31+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "29532999",
+      "title": "Nutlin-3a as a novel anticancer agent for adrenocortical carcinoma with CTNNB1 mutation.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29581288",
+      "title": "Small proline-rich protein 2B drives stress-dependent p53 degradation and fibroblast proliferation in heart failure.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29581299",
+      "title": "MDMX acidic domain inhibits p53 DNA binding in vivo and regulates tumorigenesis.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29643228",
+      "title": "Dual inhibition of MDMX and MDM2 as a therapeutic strategy in leukemia.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28938844",
+      "title": "MCUR1-Mediated Mitochondrial Calcium Signaling Facilitates Cell Survival of Hepatocellular Carcinoma via Reactive Oxygen Species-Dependent P53 Degradation.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29616245",
+      "title": "Octahydrocurcumin, a final hydrogenated metabolite of curcumin, possesses superior anti-tumor activity through induction of cellular apoptosis.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29637949",
+      "title": "Sensitive and simultaneous surface plasmon resonance detection of free and p53-bound MDM2 proteins from human sarcomas.",
+      "year": 2018,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29706626",
+      "title": "Long non-coding RNA Lnc-Tim3 exacerbates CD8 T cell exhaustion via binding to Tim-3 and inducing nuclear translocation of Bat3 in HCC.",
+      "year": 2018,
+      "source": "pubmed"
+    },
     {
       "pmid": "29708431",
       "title": "Synthesis and evaluation of thiazolidinone-pyrazole conjugates as anticancer and antimicrobial agents.",
@@ -1198,57 +1246,9 @@
       "title": "LncRNA-HMG incites colorectal cancer cells to chemoresistance via repressing p53-mediated ferroptosis.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "35429966",
-      "title": "Therapeutic synergy of Triptolide and MDM2 inhibitor against acute myeloid leukemia through modulation of p53-dependent and -independent pathways.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41656296",
-      "title": "Development of a lactate metabolism signature for predicting homologous recombination repair status in breast cancer.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40455647",
-      "title": "APG-115 synergizes with bortezomib to induce apoptosis in cervical cancer cells.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39062022",
-      "title": "The Strong Activation of p53 Tumor Suppressor Drives the Synthesis of the Enigmatic Isoform of DUSP13 Protein.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36903622",
-      "title": "Ganoderic Acid A and Its Amide Derivatives as Potential Anti-Cancer Agents by Regulating the p53-MDM2 Pathway: Synthesis and Biological Evaluation.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "31110156",
-      "title": "Identification of TP53RK-Binding Protein (TPRKB) Dependency in TP53-Deficient Cancers.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31128101",
-      "title": "Age-related distribution and potential role of SNCB in topographically different retinal areas of the common marmoset Callithrix jacchus, including the macula.",
-      "year": 2019,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31183995",
-      "title": "Modulated electro-hyperthermia induced p53 driven apoptosis and cell cycle arrest additively support doxorubicin chemotherapy of colorectal cancer in vitro.",
-      "year": 2019,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T07:12:35+00:00",
+  "crawl": "2027-01-01T07:42:35+00:00",
   "theory": "2027-01-01T07:00:01+00:00",
   "verified": 101,
   "proof": "2027-01-01T07:00:01+00:00",
