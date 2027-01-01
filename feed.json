@@ -1,52 +1,112 @@
 {
   "version": 1,
-  "exported": "2027-01-01T18:00:24+00:00",
-  "heartbeat": "2027-01-01T18:00:15+00:00",
-  "state": "running",
+  "exported": "2027-01-01T18:15:27+00:00",
+  "heartbeat": "2027-01-01T18:15:27+00:00",
+  "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2077,
-    "pending": 1,
-    "running": 1,
+    "done": 2097,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T17:42:52+00:00",
+      "at": "2027-01-01T18:12:52+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T17:11:33+00:00",
+      "at": "2027-01-01T18:11:33+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2027-01-01T12:00:50+00:00",
-      "success": "2027-01-01T12:00:50+00:00",
+      "at": "2027-01-01T18:01:14+00:00",
+      "success": "2027-01-01T18:01:14+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2027-01-01T12:01:39+00:00",
+      "at": "2027-01-01T18:02:28+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2027-01-01T12:00:48+00:00",
-      "success": "2027-01-01T12:00:48+00:00",
+      "at": "2027-01-01T18:01:11+00:00",
+      "success": "2027-01-01T18:01:11+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2027-01-01T12:00:51+00:00",
-      "success": "2027-01-01T12:00:51+00:00",
+      "at": "2027-01-01T18:01:16+00:00",
+      "success": "2027-01-01T18:01:16+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "27387714",
+      "title": "Polyvinyl pyrrolidone-coated silver nanoparticles in a human lung cancer cells: time- and dose-dependent influence over p53 and caspase-3 protein expression and epigenetic effects.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27894957",
+      "title": "DNA methylation profiling identifies PTRF/Cavin-1 as a novel tumor suppressor in Ewing sarcoma when co-expressed with caveolin-1.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27912078",
+      "title": "Mouse Double Minute 2 Actively Suppresses p53 Activity in Oocytes during Mouse Folliculogenesis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27927750",
+      "title": "Mdm2 as a chromatin modifier.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27932484",
+      "title": "Role of Mdm2 and Mdmx in DNA repair.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28063307",
+      "title": "SHARPIN Facilitates p53 Degradation in Breast Cancer Cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28077607",
+      "title": "Anatomy of Mdm2 and Mdm4 in evolution.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28096292",
+      "title": "Regulation of kidney development by the Mdm2/Mdm4-p53 axis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36726409",
+      "title": "MDM2 antagonists promote CRISPR/Cas9-mediated precise genome editing in sheep primary cells.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41226789",
+      "title": "Expanding Horizons in Cholangiocarcinoma: Emerging Targets Beyond FGFR2 and IDH1.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "28096293",
       "title": "The role of MDM2 and MDM4 in breast cancer development and prevention.",
@@ -1186,72 +1246,12 @@
       "title": "O-GlcNAcylation of the Tumor Suppressor FOXO3 Triggers Aberrant Cancer Cell Growth.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29323264",
-      "title": "Orai3 calcium channel and resistance to chemotherapy in breast cancer cells: the p53 connection.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29393340",
-      "title": "Characterisation of the p53 pathway in cell lines established from TH-MYCN transgenic mouse tumours.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29421308",
-      "title": "HMGB1-mediated DNA bending: Distinct roles in increasing p53 binding to DNA and the transactivation of p53-responsive gene promoters.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29565482",
-      "title": "The expression of TP53 pathway-related proteins in ovarian carcinoma transplanted subcutaneously in nude mice.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29600984",
-      "title": "Clinical implications of p53 alterations in oral cancer progression: a review from India.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29547122",
-      "title": "SPIN1 promotes tumorigenesis by blocking the uL18 (universal large ribosomal subunit protein 18)-MDM2-p53 pathway in human cancer.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29568233",
-      "title": "The long non-coding RNA AK001796 contributes to tumor growth via regulating expression of p53 in esophageal squamous cell carcinoma.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29540569",
-      "title": "An EZH2-mediated epigenetic mechanism behind p53-dependent tissue sensitivity to DNA damage.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29584707",
-      "title": "MDM2-p53 Interactions in Human Hepatocellular Carcinoma: What Is the Role of Nutlins and New Therapeutic Options?",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29168185",
-      "title": "YY1 suppresses proliferation and migration of pancreatic ductal adenocarcinoma by regulating the CDKN3/MdM2/P53/P21 signaling pathway.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T17:42:57+00:00",
-  "theory": "2027-01-01T17:12:55+00:00",
+  "crawl": "2027-01-01T18:12:56+00:00",
+  "theory": "2027-01-01T18:02:28+00:00",
   "verified": 101,
-  "proof": "2027-01-01T17:12:55+00:00",
+  "proof": "2027-01-01T18:02:28+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
