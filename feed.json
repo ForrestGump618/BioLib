@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-01T19:30:28+00:00",
-  "heartbeat": "2027-01-01T19:30:27+00:00",
+  "exported": "2027-01-01T19:45:03+00:00",
+  "heartbeat": "2027-01-01T19:45:02+00:00",
   "state": "idle",
   "blocked": 249,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2126,
+    "done": 2135,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T19:12:54+00:00",
+      "at": "2027-01-01T19:42:56+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27721021",
+      "title": "Targeting NF-κB RelA/p65 phosphorylation overcomes RITA resistance.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27216701",
+      "title": "MicroRNA Control of p53.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27256803",
+      "title": "Induction of the 5S RNP-Mdm2-p53 ribosomal stress pathway delays the initiation but fails to eradicate established murine acute myeloid leukemia.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27856536",
+      "title": "GRWD1 negatively regulates p53 via the RPL11-MDM2 pathway and promotes tumorigenesis.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27959389",
+      "title": "Matrine‑induced apoptosis in Hep3B cells via the inhibition of MDM2.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28031111",
+      "title": "[Cucurbitacin I (JSI-124)-induced apoptosis of HepG2 cells via p53 signaling pathway].",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28231749",
+      "title": "Flavonoids and Tannins from Smilax china L. Rhizome Induce Apoptosis Via Mitochondrial Pathway and MDM2-p53 Signaling in Human Lung Adenocarcinoma Cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28240161",
+      "title": "Dihydromyricetin Reduces TGF-β Via P53 Activation-dependent Mechanism in Hepatocellular Carcinoma HepG2 Cells.",
+      "year": 2017,
+      "source": "pubmed"
+    },
     {
       "pmid": "28477117",
       "title": "Studies of ATM Kinase Activity Using Engineered ATM Sensitive to ATP Analogues (ATM-AS).",
@@ -1198,57 +1246,9 @@
       "title": "Nutlin sensitizes lung carcinoma cells to interferon-alpha treatment in MDM2-dependent but p53-independent manner.",
       "year": 2018,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29192902",
-      "title": "Relevance of the p53-MDM2 axis to aging.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29614506",
-      "title": "Inhibition of SIRT2 Alleviates Fibroblast Activation and Renal Tubulointerstitial Fibrosis via MDM2.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29616860",
-      "title": "Targeting HAUSP in both p53 wildtype and p53-mutant tumors.",
-      "year": 2018,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33889298",
-      "title": "Prognostic and therapeutic value of the Hippo pathway, RABL6A, and p53-MDM2 axes in sarcomas.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35859155",
-      "title": "Amplification of CDK4 and MDM2: a detailed study of a high-risk neuroblastoma subgroup.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33579943",
-      "title": "EGCG binds intrinsically disordered N-terminal domain of p53 and disrupts p53-MDM2 interaction.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42958372",
-      "title": "Synergistic efficacy of the EGFR inhibitor osimertinib with the XPO1 inhibitor selinexor in T-cell acute lymphoblastic leukemia.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "29866007",
-      "title": "An Update on MDMX and Dual MDM2/X Inhibitors.",
-      "year": 2018,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T19:12:59+00:00",
+  "crawl": "2027-01-01T19:43:02+00:00",
   "theory": "2027-01-01T19:12:59+00:00",
   "verified": 101,
   "proof": "2027-01-01T19:12:59+00:00",
