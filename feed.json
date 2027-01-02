@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T17:30:15+00:00",
-  "heartbeat": "2027-01-02T17:30:12+00:00",
+  "exported": "2027-01-02T17:45:15+00:00",
+  "heartbeat": "2027-01-02T17:45:14+00:00",
   "state": "idle",
   "blocked": 438,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2760,
+    "done": 2769,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T17:13:40+00:00",
+      "at": "2027-01-02T17:43:41+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "24869939",
+      "title": "The orally bioavailable MDM2 antagonist RG7112 and pegylated interferon α 2a target JAK2V617F-positive progenitor and stem cells.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25082860",
+      "title": "p53 at the crossroads of MPN treatment.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24747123",
+      "title": "Fulvestrant treatment alters MDM2 protein turnover and sensitivity of human breast carcinoma cells to chemotherapeutic drugs.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24789767",
+      "title": "Tissue-specific and age-dependent effects of global Mdm2 loss.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24799378",
+      "title": "Oligosaccharide G19 inhibits U-87 MG human glioma cells growth in vitro and in vivo by targeting epidermal growth factor (EGF) and activating p53/p21 signaling.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24830845",
+      "title": "Design of p53-derived peptides with cytotoxicity on breast cancer.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24850740",
+      "title": "Genus beta human papillomavirus E6 proteins vary in their effects on the transactivation of p53 target genes.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24916697",
+      "title": "Cisplatin-induced renal injury is independently mediated by OCT2 and p53.",
+      "year": 2014,
+      "source": "pubmed"
+    },
     {
       "pmid": "25099390",
       "title": "Nitric oxide enhances Th9 cell differentiation and airway inflammation.",
@@ -1198,57 +1246,9 @@
       "title": "Evidence for anti-apoptotic roles of proteasome activator 28γ via inhibiting caspase activity.",
       "year": 2015,
       "source": "pubmed"
-    },
-    {
-      "pmid": "26251031",
-      "title": "Expression of p53 synergistically augments caspases-mediated apoptosis induced by replication-competent adenoviruses in pancreatic carcinoma cells.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35233509",
-      "title": "Targeting Apoptosis Pathways With BCL2 and MDM2 Inhibitors in Adult B-cell Acute Lymphoblastic Leukemia.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38321787",
-      "title": "Bioinformatics analysis proposes a possible role for long noncoding RNA MIR17HG in retinoblastoma.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34230007",
-      "title": "Pharmacologic Activation of p53 Triggers Viral Mimicry Response Thereby Abolishing Tumor Immune Evasion and Promoting Antitumor Immunity.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37116145",
-      "title": "Association of Interactions between Metabolic 'Caretaker' Genes, p53, MDM2, and Tobacco Use with the Risk of Oral Cancer: A Multifactor Dimensionality Reduction Approach.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37407632",
-      "title": "P53 status, and G2/M cell cycle arrest, are determining factors in cell-death induction mediated by ELF-EMF in glioblastoma.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36225257",
-      "title": "Recent findings on the role of wild-type and mutant p53 in cancer development and therapy.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40596589",
-      "title": "Long-term resident adipose-derived stromal stem cells in the microenvironment remodeling BLCA cell stemness and EMT promotes bladder cancer progression.",
-      "year": 2025,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T17:13:44+00:00",
+  "crawl": "2027-01-02T17:43:46+00:00",
   "theory": "2027-01-02T17:13:44+00:00",
   "verified": 101,
   "proof": "2027-01-02T17:13:44+00:00",
