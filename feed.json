@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T00:00:07+00:00",
-  "heartbeat": "2027-01-02T00:00:00+00:00",
-  "state": "running",
-  "blocked": 268,
+  "exported": "2027-01-02T00:15:10+00:00",
+  "heartbeat": "2027-01-02T00:15:08+00:00",
+  "state": "idle",
+  "blocked": 280,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2247,
-    "pending": 1,
-    "running": 1,
+    "done": 2268,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-01T23:43:06+00:00",
+      "at": "2027-01-02T00:13:06+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-01T23:11:39+00:00",
+      "at": "2027-01-02T00:11:40+00:00",
       "status": "ok"
     },
     "signor": {
@@ -28,7 +28,7 @@
       "status": "ok"
     },
     "rhea": {
-      "at": "2027-01-01T18:02:28+00:00",
+      "at": "2027-01-02T00:00:56+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
@@ -40,13 +40,79 @@
       "status": "ok"
     },
     "go_cam": {
-      "at": "2027-01-01T18:01:16+00:00",
-      "success": "2027-01-01T18:01:16+00:00",
+      "at": "2027-01-02T00:00:07+00:00",
+      "success": "2027-01-02T00:00:07+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "27353420",
+      "title": "Superior anti-tumor activity of the MDM2 antagonist idasanutlin and the Bcl-2 inhibitor venetoclax in p53 wild-type acute myeloid leukemia models.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26802432",
+      "title": "Aberrant splicing of the DMP1-ARF-MDM2-p53 pathway in cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26991817",
+      "title": "Low-dose radiation prevents type 1 diabetes-induced cardiomyopathy via activation of AKT mediated anti-apoptotic and anti-oxidant effects.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27177208",
+      "title": "A novel all-trans retinoic acid derivative 4-amino‑2‑trifluoromethyl-phenyl retinate inhibits the proliferation of human hepatocellular carcinoma HepG2 cells by inducing G0/G1 cell cycle arrest and apoptosis via upregulation of p53 and ASPP1 and downregulation of iASPP.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27533941",
+      "title": "Identification of lineariifolianoid A as a novel dual NFAT1 and MDM2 inhibitor for human cancer therapy.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27445491",
+      "title": "Histone deacetylase inhibitor sodium butyrate suppresses proliferation and promotes apoptosis in osteosarcoma cells by regulation of the MDM2-p53 signaling.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26936915",
+      "title": "Targeting MDM2 for Treatment of Adenoid Cystic Carcinoma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27340782",
+      "title": "A p53-independent apoptotic mechanism of adenoviral mutant E1A was involved in its selective antitumor activity for human cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33710818",
+      "title": "FGFR/RACK1 interacts with MDM2, promotes P53 degradation, and inhibits cell senescence in lung squamous cell carcinoma.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40917497",
+      "title": "Proteogenomic Analysis Identifies Clinically Relevant Subgroups of Collecting Duct Carcinoma.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33425912",
+      "title": "EGCG Enhanced the Anti-tumor Effect of Doxorubicine in Bladder Cancer via NF-κB/MDM2/p53 Pathway.",
+      "year": 2020,
+      "source": "europepmc"
+    },
     {
       "pmid": "27246850",
       "title": "The Clustered, Regularly Interspaced, Short Palindromic Repeats-associated Endonuclease 9 (CRISPR/Cas9)-created MDM2 T309G Mutation Enhances Vitreous-induced Expression of MDM2 and Proliferation and Survival of Cells.",
@@ -1180,78 +1246,12 @@
       "title": "Isoliquiritigenin inhibits the proliferation of human renal carcinoma Caki cells through the ROS-mediated regulation of the Jak2/STAT3 pathway.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28605833",
-      "title": "PIG3 Regulates p53 Stability by Suppressing Its MDM2-Mediated Ubiquitination.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28562336",
-      "title": "Synergistic targeting of malignant pleural mesothelioma cells by MDM2 inhibitors and TRAIL agonists.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28468838",
-      "title": "HIV-1 Tat potently stabilises Mdm2 and enhances viral replication.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28652370",
-      "title": "Small mitochondrial Arf (smArf) protein corrects p53-independent developmental defects of Arf tumor suppressor-deficient mice.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28576884",
-      "title": "Mdm2 Is Required for Survival and Growth of p53-Deficient Cancer Cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28775961",
-      "title": "An Integrative Analysis Reveals a Central Role of P53 Activation via MDM2 in Zika Virus Infection Induced Cell Death.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28746345",
-      "title": "Cisplatin resistance in non-small cell lung cancer cells is associated with an abrogation of cisplatin-induced G2/M cell cycle arrest.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28577302",
-      "title": "IP6K1 Reduces Mesenchymal Stem/Stromal Cell Fitness and Potentiates High Fat Diet-Induced Skeletal Involution.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28611469",
-      "title": "Antimicrobial sulfonamides clear latent Kaposi sarcoma herpesvirus infection and impair MDM2-p53 complex formation.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28640363",
-      "title": "Small-molecule stabilization of the p53 - 14-3-3 protein-protein interaction.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28652394",
-      "title": "Lack of Both Nucleotide-Binding Oligomerization Domain-Containing Proteins 1 and 2 Primes T Cells for Activation-Induced Cell Death.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-01T23:43:11+00:00",
-  "theory": "2027-01-01T23:13:09+00:00",
+  "crawl": "2027-01-02T00:13:11+00:00",
+  "theory": "2027-01-02T00:13:11+00:00",
   "verified": 101,
-  "proof": "2027-01-01T23:13:09+00:00",
+  "proof": "2027-01-02T00:13:11+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
