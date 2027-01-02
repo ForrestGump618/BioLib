@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T11:00:31+00:00",
-  "heartbeat": "2027-01-02T11:00:30+00:00",
+  "exported": "2027-01-02T11:15:18+00:00",
+  "heartbeat": "2027-01-02T11:15:15+00:00",
   "state": "idle",
-  "blocked": 339,
+  "blocked": 340,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2568,
+    "done": 2586,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T10:43:25+00:00",
+      "at": "2027-01-02T11:13:25+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T10:11:48+00:00",
+      "at": "2027-01-02T11:11:50+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,96 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25732823",
+      "title": "DBC1 functions as a tumor suppressor by regulating p53 stability.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25573381",
+      "title": "Effective targeting of the P53-MDM2 axis in preclinical models of infant MLL-rearranged acute lymphoblastic leukemia.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25888903",
+      "title": "Inhibition of MDM2 homodimerization by XIAP IRES stabilizes MDM2, influencing cancer cell survival.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25480405",
+      "title": "Helicobacter pylori Infection Activates the Akt-Mdm2-p53 Signaling Pathway in Gastric Epithelial Cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25535325",
+      "title": "Hepatitis C virus core protein overcomes H2O2-induced apoptosis by downregulating p14 expression via DNA methylation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25651840",
+      "title": "Fra-1 is downregulated in cervical cancer tissues and promotes cervical cancer cell apoptosis by p53 signaling pathway in vitro.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25670031",
+      "title": "Regulation of P21 during diabetes-associated stress of the endoplasmic reticulum.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25742798",
+      "title": "Augmented BMP signaling in the neural crest inhibits nasal cartilage morphogenesis by inducing p53-mediated apoptosis.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36039053",
+      "title": "Impact on breast cancer susceptibility and clinicopathological traits of common genetic polymorphisms in TP53, MDM2 and ATM genes in Sardinian women.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "30910997",
+      "title": "Inhibition of DYRK1A-EGFR axis by p53-MDM2 cascade mediates the induction of cellular senescence.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40650173",
+      "title": "Transcription Factors and Methods for the Pharmacological Correction of Their Activity.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36430341",
+      "title": "Improving Reporter Gene Assay Methodology for Evaluating the Ability of Compounds to Restore P53 Activity.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33262524",
+      "title": "miR-10a as a therapeutic target and predictive biomarker for MDM2 inhibition in acute myeloid leukemia.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38110432",
+      "title": "Novel 3-(pyrazol-4-yl)-2-(1H-indole-3-carbonyl)acrylonitrile derivatives induce intrinsic and extrinsic apoptotic death mediated P53 in HCT116 colon carcinoma.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39582546",
+      "title": "Mechanism of luteolin against non-small-cell lung cancer: a study based on network pharmacology, molecular docking, molecular dynamics simulation, and in vitro experiments.",
+      "year": 2024,
+      "source": "europepmc"
+    },
     {
       "pmid": "25789029",
       "title": "A preliminary study of the effect of curcumin on the expression of p53 protein in a human multiple myeloma cell line.",
@@ -1156,102 +1246,12 @@
       "title": "Sertoli cells promote proliferation of bone marrow-derived mesenchymal stem cells in co-culture.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "35030630",
-      "title": "Single-cell analysis reveals selection of TP53-mutated clones after MDM2 inhibition.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40686354",
-      "title": "Molecular docking and in vitro anticancer evaluation of potential compounds derived from Indonesian sponge Agelas nakamurai.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33401765",
-      "title": "Binding Ensembles of p53 -MDM2 Peptide Inhibitors by Combining Bayesian Inference and Atomistic Simulations.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40084198",
-      "title": "Mechanisms of cisplatin sensitivity and resistance in testicular germ cell tumors and potential therapeutic agents (Review).",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32806555",
-      "title": "MDM2 Antagonists Induce a Paradoxical Activation of Erk1/2 through a P53-Dependent Mechanism in Dedifferentiated Liposarcomas: Implications for Combinatorial Strategies.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39435002",
-      "title": "Identification of new leads against ubiquitin specific protease-7 (USP7): a step towards the potential treatment of cancers.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34974536",
-      "title": "Ddx20, an Olig2 binding factor, governs the survival of neural and oligodendrocyte progenitor cells via proper Mdm2 splicing and p53 suppression.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "27017265",
-      "title": "Design, synthesis and biological evaluation of novel benzimidazole-2-substituted phenyl or pyridine propyl ketene derivatives as antitumour agents.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27022975",
-      "title": "The Roles of MDM2 and MDMX in Cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27050782",
-      "title": "Lead Optimization of 2-Phenylindolylglyoxylyldipeptide Murine Double Minute (MDM)2/Translocator Protein (TSPO) Dual Inhibitors for the Treatment of Gliomas.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26926424",
-      "title": "RNF12 promotes p53-dependent cell growth suppression and apoptosis by targeting MDM2 for destruction.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26959882",
-      "title": "P53 activation inhibits all types of hematopoietic progenitors and all stages of megakaryopoiesis.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27105525",
-      "title": "Inulanolide A as a new dual inhibitor of NFAT1-MDM2 pathway for breast cancer therapy.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "24447820",
-      "title": "Polymorphism of P53-Ets/AP1 transactivation region of MDM2 oncogene and its immunohistochemical analysis in canine tumours.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26152521",
-      "title": "Carnosic acid inhibits STAT3 signaling and induces apoptosis through generation of ROS in human colon cancer HCT116 cells.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T10:43:29+00:00",
-  "theory": "2027-01-02T11:00:00+00:00",
+  "crawl": "2027-01-02T11:13:30+00:00",
+  "theory": "2027-01-02T11:13:30+00:00",
   "verified": 101,
-  "proof": "2027-01-02T11:00:00+00:00",
+  "proof": "2027-01-02T11:13:30+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
