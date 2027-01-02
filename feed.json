@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T14:00:21+00:00",
-  "heartbeat": "2027-01-02T14:00:19+00:00",
+  "exported": "2027-01-02T14:15:18+00:00",
+  "heartbeat": "2027-01-02T14:15:16+00:00",
   "state": "idle",
-  "blocked": 360,
+  "blocked": 378,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2655,
+    "done": 2674,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T13:43:31+00:00",
+      "at": "2027-01-02T14:13:32+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T13:11:50+00:00",
+      "at": "2027-01-02T14:11:51+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25477334",
+      "title": "MDM2-p53 pathway in hepatocellular carcinoma.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25512388",
+      "title": "FL118 induces p53-dependent senescence in colorectal cancer cells by promoting degradation of MdmX.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25384157",
+      "title": "Discovery of AM-7209, a potent and selective 4-amidobenzoic acid inhibitor of the MDM2-p53 interaction.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25496041",
+      "title": "Design of chemically stable, potent, and efficacious MDM2 inhibitors that exploit the retro-mannich ring-opening-cyclization reaction mechanism in spiro-oxindoles.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25453499",
+      "title": "Efficient reactivation of p53 in cancer cells by a dual MdmX/Mdm2 inhibitor.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24986024",
+      "title": "ROS and p53 in regulation of UVB-induced HDM2 alternative splicing.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25168242",
+      "title": "L-GILZ binds p53 and MDM2 and suppresses tumor growth through p53 activation in human cancer cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25172547",
+      "title": "Lipopolysaccharide downregulates the expression of p53 through activation of MDM2 and enhances activation of nuclear factor-kappa B.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30464405",
+      "title": "Identification of new inhibitors of Mdm2-p53 interaction via pharmacophore and structure-based virtual screening.",
+      "year": 2018,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34266953",
+      "title": "Inactivation of the tumor suppressor p53 by long noncoding RNA RMRP.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33664578",
+      "title": "Small Proline-Rich Protein 2B Facilitates Gastric Adenocarcinoma Proliferation via MDM2-p53/p21 Signaling Pathway.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36518138",
+      "title": "Insights from the p53 induced TIGAR protein 2 in the glycolytic pathway model.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34832966",
+      "title": "In Vitro Assessment of the Role of p53 on Chemotherapy Treatments in Neuroblastoma Cell Lines.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "25217104",
       "title": "The p53/mouse double minute 2 homolog complex deregulation in merlin-deficient tumours.",
@@ -1168,90 +1246,12 @@
       "title": "Insight Into the Binding Mechanism of p53/pDIQ-MDMX/MDM2 With the Interaction Entropy Method.",
       "year": 2019,
       "source": "europepmc"
-    },
-    {
-      "pmid": "35667548",
-      "title": "Turning chiral peptides into a racemic supraparticle to induce the self-degradation of MDM2.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "25915849",
-      "title": "Mdm2 overexpression and p73 loss exacerbate genomic instability and dampen apoptosis, resulting in B-cell lymphoma.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26456660",
-      "title": "Identification of a p53-based portable degron based on the MDM2-p53 binding region.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25867069",
-      "title": "The NEDD8 inhibitor MLN4924 increases the size of the nucleolus and activates p53 through the ribosomal-Mdm2 pathway.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26546875",
-      "title": "Dual inhibition of nuclear factor kappa-B and Mdm2 enhance the antitumor effect of radiation therapy for pancreatic cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26598601",
-      "title": "p53 Restoration in Induction and Maintenance of Senescence: Differential Effects in Premalignant and Malignant Tumor Cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26718483",
-      "title": "MicroRNA-340 inhibits prostate cancer cell proliferation and metastasis by targeting the MDM2-p53 pathway.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26798135",
-      "title": "The p53-Mdm2 interaction and the E3 ligase activity of Mdm2/Mdm4 are conserved from lampreys to humans.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26840447",
-      "title": "Inhibition of cell proliferation, migration and invasion by a glioma-targeted fusion protein combining the p53 C terminus and MDM2-binding domain.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26761214",
-      "title": "Long lasting MDM2/Translocator protein modulator: a new strategy for irreversible apoptosis of human glioblastoma cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26799187",
-      "title": "p38 MAPK-induced MDM2 degradation confers paclitaxel resistance through p53-mediated regulation of EGFR in human lung cancer cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26883797",
-      "title": "Extraembryonic but not embryonic SUMO-specific protease 2 is required for heart development.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26901182",
-      "title": "New 3-Cyano-2-Substituted Pyridines Induce Apoptosis in MCF 7 Breast Cancer Cells.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T13:43:36+00:00",
-  "theory": "2027-01-02T14:00:01+00:00",
+  "crawl": "2027-01-02T14:13:36+00:00",
+  "theory": "2027-01-02T14:13:36+00:00",
   "verified": 101,
-  "proof": "2027-01-02T14:00:01+00:00",
+  "proof": "2027-01-02T14:13:36+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
