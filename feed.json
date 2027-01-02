@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T17:00:27+00:00",
-  "heartbeat": "2027-01-02T17:00:26+00:00",
+  "exported": "2027-01-02T17:15:24+00:00",
+  "heartbeat": "2027-01-02T17:15:24+00:00",
   "state": "idle",
-  "blocked": 416,
+  "blocked": 438,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2741,
+    "done": 2760,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T16:43:38+00:00",
+      "at": "2027-01-02T17:13:40+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T16:11:55+00:00",
+      "at": "2027-01-02T17:11:56+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25099390",
+      "title": "Nitric oxide enhances Th9 cell differentiation and airway inflammation.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25117711",
+      "title": "Regulation of p53 by Mdm2 E3 ligase function is dispensable in embryogenesis and development, but essential in response to DNA damage.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24921920",
+      "title": "Structurally diverse MDM2-p53 antagonists act as modulators of MDR-1 function in neuroblastoma.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24967612",
+      "title": "Discovery of a small molecule MDM2 inhibitor (AMG 232) for treating cancer.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25147610",
+      "title": "Discovery of Potent and Simplified Piperidinone-Based Inhibitors of the MDM2-p53 Interaction.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25042256",
+      "title": "Optimization beyond AMG 232: discovery and SAR of sulfonamides on a piperidinone scaffold as potent inhibitors of the MDM2-p53 protein-protein interaction.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25071014",
+      "title": "AKT regulates NPM dependent ARF localization and p53mut stability in tumors.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25128494",
+      "title": "Limiting the power of p53 through the ubiquitin proteasome pathway.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41236225",
+      "title": "GRWD1 Drives Melanoma Growth Through NF-κB Signaling Pathway.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33425720",
+      "title": "Reciprocal Induction of MDM2 and MYCN in Neural and Neuroendocrine Cancers.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36164647",
+      "title": "Comparative computational and experimental analyses of some natural small molecules to restore transcriptional activation function of p53 in cancer cells harbouring wild type and p53 Ser46 mutant.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39741636",
+      "title": "Quantitative study on hepatic genotoxicity of neodymium and its molecular mechanisms based on Benchmark Dose method.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33955525",
+      "title": "MDM2 induces EMT via the B‑Raf signaling pathway through 14‑3‑3.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "24726725",
       "title": "Wild type p53 reactivation: from lab bench to clinic.",
@@ -1168,90 +1246,12 @@
       "title": "Long-term resident adipose-derived stromal stem cells in the microenvironment remodeling BLCA cell stemness and EMT promotes bladder cancer progression.",
       "year": 2025,
       "source": "europepmc"
-    },
-    {
-      "pmid": "26229107",
-      "title": "The oncoprotein HBXIP modulates the feedback loop of MDM2/p53 to enhance the growth of breast cancer.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26294215",
-      "title": "Small-Molecule NSC59984 Restores p53 Pathway Signaling and Antitumor Effects against Colorectal Cancer via p73 Activation and Degradation of Mutant p53.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26815194",
-      "title": "[p14ARF enhances cisplatin-induced apoptosis in human osteosarcoma cells in p53-independent pathway].",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26320861",
-      "title": "Small-Molecule Reactivation of Mutant p53 to Wild-Type-like p53 through the p53-Hsp40 Regulatory Axis.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26379189",
-      "title": "BAC transgenic mice provide evidence that p53 expression is highly regulated in vivo.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25488805",
-      "title": "Exposure to High-Dose Diesel Exhaust Particles Induces Intracellular Oxidative Stress and Causes Endothelial Apoptosis in Cultured In Vitro Capillary Tube Cells.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26055223",
-      "title": "Carbendazim has the potential to induce oxidative stress, apoptosis, immunotoxicity and endocrine disruption during zebrafish larvae development.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26151241",
-      "title": "Overexpression of microRNA‑125a‑3p effectively inhibits the cell growth and invasion of lung cancer cells by regulating the mouse double minute 2 homolog/p53 signaling pathway.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26250624",
-      "title": "The tumor suppressor p53 guides GluA1 homeostasis through Nedd4-2 during chronic elevation of neuronal activity.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26427060",
-      "title": "Design, Synthesis and Evaluation of 2,5-Diketopiperazines as Inhibitors of the MDM2-p53 Interaction.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26440941",
-      "title": "MDM2 Inhibitor, Nutlin 3a, Induces p53 Dependent Autophagy in Acute Leukemia by AMP Kinase Activation.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26450685",
-      "title": "Expression screening using a Medaka cDNA library identifies evolutionarily conserved regulators of the p53/Mdm2 pathway.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25703327",
-      "title": "MDMX exerts its oncogenic activity via suppression of retinoblastoma protein.",
-      "year": 2015,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T16:43:44+00:00",
-  "theory": "2027-01-02T17:00:02+00:00",
+  "crawl": "2027-01-02T17:13:44+00:00",
+  "theory": "2027-01-02T17:13:44+00:00",
   "verified": 101,
-  "proof": "2027-01-02T17:00:02+00:00",
+  "proof": "2027-01-02T17:13:44+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
