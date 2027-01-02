@@ -1,52 +1,112 @@
 {
   "version": 1,
-  "exported": "2027-01-02T06:00:23+00:00",
-  "heartbeat": "2027-01-02T06:00:17+00:00",
-  "state": "running",
-  "blocked": 299,
+  "exported": "2027-01-02T06:15:13+00:00",
+  "heartbeat": "2027-01-02T06:15:12+00:00",
+  "state": "idle",
+  "blocked": 306,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2422,
-    "pending": 1,
-    "running": 1,
+    "done": 2442,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T05:43:15+00:00",
+      "at": "2027-01-02T06:13:15+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T05:11:43+00:00",
+      "at": "2027-01-02T06:11:43+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2027-01-02T00:00:06+00:00",
-      "success": "2027-01-02T00:00:06+00:00",
+      "at": "2027-01-02T06:01:58+00:00",
+      "success": "2027-01-02T06:01:58+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2027-01-02T00:00:56+00:00",
+      "at": "2027-01-02T06:02:48+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2027-01-02T00:00:04+00:00",
-      "success": "2027-01-02T00:00:04+00:00",
+      "at": "2027-01-02T06:01:56+00:00",
+      "success": "2027-01-02T06:01:56+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2027-01-02T00:00:07+00:00",
-      "success": "2027-01-02T00:00:07+00:00",
+      "at": "2027-01-02T06:02:00+00:00",
+      "success": "2027-01-02T06:02:00+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "26494859",
+      "title": "Potentiation of Carboplatin-Mediated DNA Damage by the Mdm2 Modulator Nutlin-3a in a Humanized Orthotopic Breast-to-Lung Metastatic Model.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25915850",
+      "title": "ELAS1-mediated inhibition of the cyclin G1-B'γ interaction promotes cancer cell apoptosis via stabilization and activation of p53.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26468294",
+      "title": "Human MageB2 Protein Expression Enhances E2F Transcriptional Activity, Cell Proliferation, and Resistance to Ribotoxic Stress.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26690408",
+      "title": "Silica Nanoparticles Induce Oxidative Stress and Autophagy but Not Apoptosis in the MRC-5 Cell Line.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26656605",
+      "title": "A Novel Interaction between TFII-I and Mdm2 with a Negative Effect on TFII-I Transcriptional Activity.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26734569",
+      "title": "Regulation of Mutant p53 Protein Expression.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26720344",
+      "title": "Targeting RING domains of Mdm2-MdmX E3 complex activates apoptotic arm of the p53 pathway in leukemia/lymphoma cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25408419",
+      "title": "The proto-oncogene PBF binds p53 and is associated with prognostic features in colorectal cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33125146",
+      "title": "Long non‑coding RNA PCAT6 promotes the development of osteosarcoma by increasing MDM2 expression.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "30206211",
+      "title": "CDK4 inhibition diminishes p53 activation by MDM2 antagonists.",
+      "year": 2018,
+      "source": "europepmc"
+    },
     {
       "pmid": "26358421",
       "title": "Critical review about MDM2 in cancer: Possible role in malignant mesothelioma and implications for treatment.",
@@ -1186,72 +1246,12 @@
       "title": "Molecular Mechanisms of p53 Deregulation in Cancer: An Overview in Multiple Myeloma.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27041565",
-      "title": "MDM2 oligomers: antagonizers of the guardian of the genome.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27778235",
-      "title": "The long non-coding RNA maternally expressed gene 3 activates p53 and is downregulated in esophageal squamous cell cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27792410",
-      "title": "Regulation of expression of the p21CIP1 gene by the transcription factor ZNF217 and MDM2.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27993876",
-      "title": "Emerging Role of MDM2 as Target for Anti-Cancer Therapy: A Review.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27741518",
-      "title": "Acrolein preferentially damages nucleolus eliciting ribosomal stress and apoptosis in human cancer cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27929429",
-      "title": "The Regulation of Tumor Suppressor p63 by the Ubiquitin-Proteasome System.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27994519",
-      "title": "Anticancer Effects of a New SIRT Inhibitor, MHY2256, against Human Breast Cancer MCF-7 Cells via Regulation of MDM2-p53 Binding.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27924072",
-      "title": "P53 and Murine Double Mimute 2 (MDM2) Expression Changes and Significance in Different Types of Endometrial Lesions.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27777309",
-      "title": "Human epidermal growth factor receptor 4 (Her4) Suppresses p53 Protein via Targeting the MDMX-MDM2 Protein Complex: IMPLICATION OF A NOVEL MDMX SER-314 PHOSPHOSITE.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27764791",
-      "title": "Novel MDM2 inhibitor SAR405838 (MI-773) induces p53-mediated apoptosis in neuroblastoma.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T05:43:20+00:00",
-  "theory": "2027-01-02T05:00:02+00:00",
+  "crawl": "2027-01-02T06:13:20+00:00",
+  "theory": "2027-01-02T06:11:45+00:00",
   "verified": 101,
-  "proof": "2027-01-02T05:00:02+00:00",
+  "proof": "2027-01-02T06:11:45+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
