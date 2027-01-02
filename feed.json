@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T15:30:09+00:00",
-  "heartbeat": "2027-01-02T15:30:09+00:00",
+  "exported": "2027-01-02T15:45:29+00:00",
+  "heartbeat": "2027-01-02T15:45:29+00:00",
   "state": "idle",
-  "blocked": 386,
+  "blocked": 400,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2702,
+    "done": 2712,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T15:13:34+00:00",
+      "at": "2027-01-02T15:43:36+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25103245",
+      "title": "The circadian factor Period 2 modulates p53 stability and transcriptional activity in unstressed cells.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25271708",
+      "title": "The pyrido[b]indole MDM2 inhibitor SP-141 exerts potent therapeutic effects in breast cancer models.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25382556",
+      "title": "Human mediator subunit MED15 promotes transcriptional activation.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25145672",
+      "title": "SAR405838: an optimized inhibitor of MDM2-p53 interaction that induces complete and durable tumor regression.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25323535",
+      "title": "LIF negatively regulates tumour-suppressor p53 through Stat3/ID1/MDM2 in colorectal cancers.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25156994",
+      "title": "LincRNA-p21 regulates neointima formation, vascular smooth muscle cell proliferation, apoptosis, and atherosclerosis by enhancing p53 activity.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25332010",
+      "title": "[Reversal of resistance to adriamycin in human breast cancer cell line MCF-7/ADM by silencing AEG-1 gene and its mechanism].",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25347121",
+      "title": "The role of IMP dehydrogenase 2 in Inauhzin-induced ribosomal stress.",
+      "year": 2014,
+      "source": "pubmed"
+    },
     {
       "pmid": "25313037",
       "title": "XAF1 directs apoptotic switch of p53 signaling through activation of HIPK2 and ZNF313.",
@@ -1198,60 +1246,12 @@
       "title": "ELAS1-mediated inhibition of the cyclin G1-B'γ interaction promotes cancer cell apoptosis via stabilization and activation of p53.",
       "year": 2015,
       "source": "pubmed"
-    },
-    {
-      "pmid": "26468294",
-      "title": "Human MageB2 Protein Expression Enhances E2F Transcriptional Activity, Cell Proliferation, and Resistance to Ribotoxic Stress.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26690408",
-      "title": "Silica Nanoparticles Induce Oxidative Stress and Autophagy but Not Apoptosis in the MRC-5 Cell Line.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26656605",
-      "title": "A Novel Interaction between TFII-I and Mdm2 with a Negative Effect on TFII-I Transcriptional Activity.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26734569",
-      "title": "Regulation of Mutant p53 Protein Expression.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26720344",
-      "title": "Targeting RING domains of Mdm2-MdmX E3 complex activates apoptotic arm of the p53 pathway in leukemia/lymphoma cells.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25408419",
-      "title": "The proto-oncogene PBF binds p53 and is associated with prognostic features in colorectal cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "33125146",
-      "title": "Long non‑coding RNA PCAT6 promotes the development of osteosarcoma by increasing MDM2 expression.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30206211",
-      "title": "CDK4 inhibition diminishes p53 activation by MDM2 antagonists.",
-      "year": 2018,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T15:13:39+00:00",
-  "theory": "2027-01-02T15:11:55+00:00",
+  "crawl": "2027-01-02T15:43:40+00:00",
+  "theory": "2027-01-02T15:43:40+00:00",
   "verified": 101,
-  "proof": "2027-01-02T15:11:55+00:00",
+  "proof": "2027-01-02T15:43:40+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
