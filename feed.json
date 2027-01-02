@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T04:00:30+00:00",
-  "heartbeat": "2027-01-02T04:00:27+00:00",
+  "exported": "2027-01-02T04:15:18+00:00",
+  "heartbeat": "2027-01-02T04:15:16+00:00",
   "state": "idle",
   "blocked": 293,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2367,
+    "done": 2384,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T03:43:13+00:00",
+      "at": "2027-01-02T04:13:13+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T03:11:42+00:00",
+      "at": "2027-01-02T04:11:42+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26761214",
+      "title": "Long lasting MDM2/Translocator protein modulator: a new strategy for irreversible apoptosis of human glioblastoma cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26799187",
+      "title": "p38 MAPK-induced MDM2 degradation confers paclitaxel resistance through p53-mediated regulation of EGFR in human lung cancer cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26883797",
+      "title": "Extraembryonic but not embryonic SUMO-specific protease 2 is required for heart development.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26901182",
+      "title": "New 3-Cyano-2-Substituted Pyridines Induce Apoptosis in MCF 7 Breast Cancer Cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26937175",
+      "title": "Synergistic roles of p53 and HIF1α in human renal cell carcinoma-cell apoptosis responding to the inhibition of mTOR and MDM2 signaling pathways.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26840028",
+      "title": "microRNA-1827 represses MDM2 to positively regulate tumor suppressor p53 and suppress tumorigenesis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26840457",
+      "title": "Nogo-B receptor promotes the chemoresistance of human hepatocellular carcinoma via the ubiquitination of p53 protein.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25961931",
+      "title": "Direct relationship between the level of p53 stabilization induced by rRNA synthesis-inhibiting drugs and the cell ribosome biogenesis rate.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34711913",
+      "title": "Pharmacogenomics characterization of the MDM2 inhibitor MI-773 reveals candidate tumours and predictive biomarkers.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35388737",
+      "title": "Preferential translation of p53 target genes.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40487391",
+      "title": "Exploring the anti-gastric cancer mechanisms of Diosgenin through integrated network analysis, bioinformatics, single-cell sequencing, and cell experiments.",
+      "year": 2025,
+      "source": "europepmc"
+    },
     {
       "pmid": "26334721",
       "title": "Jmjd5 functions as a regulator of p53 signaling during mouse embryogenesis.",
@@ -1180,75 +1246,9 @@
       "title": "Cheminformatics-aided discovery of potential allosteric site modulators of ubiquitin-specific protease 7.",
       "year": 2024,
       "source": "europepmc"
-    },
-    {
-      "pmid": "33880579",
-      "title": "Germacrone induces lung cancer cell apoptosis and cell cycle arrest via the Akt/MDM2/p53 signaling pathway.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37781202",
-      "title": "De novo dedifferentiated SDH-deficient gastrointestinal stromal tumor with MDM2 amplification: case report and literature review.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33675124",
-      "title": "RPL34-AS1-induced RPL34 inhibits cervical cancer cell tumorigenesis via the MDM2-P53 pathway.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "28049824",
-      "title": "p53 pathway is involved in cell competition during mouse embryogenesis.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28124991",
-      "title": "mir-660-p53-mir-486 Network: A New Key Regulatory Pathway in Lung Tumorigenesis.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27791982",
-      "title": "ErbB2 inhibition by lapatinib promotes degradation of mutant p53 protein in cancer cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28122227",
-      "title": "Protection against High-Fat-Diet-Induced Obesity in MDM2C305F Mice Due to Reduced p53 Activity and Enhanced Energy Expenditure.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28027532",
-      "title": "Discovery of novel polycyclic spiro-fused carbocyclicoxindole-based anticancer agents.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27888811",
-      "title": "The role of p53 in cancer drug resistance and targeted chemotherapy.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27999193",
-      "title": "The novel anticancer agent JNJ-26854165 is active in chronic myeloid leukemic cells with unmutated BCR/ABL and T315I mutant BCR/ABL through promoting proteosomal degradation of BCR/ABL proteins.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27177180",
-      "title": "Combination therapy in a xenograft model of glioblastoma: enhancement of the antitumor activity of temozolomide by an MDM2 antagonist.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T03:43:17+00:00",
+  "crawl": "2027-01-02T04:13:18+00:00",
   "theory": "2027-01-02T04:00:00+00:00",
   "verified": 101,
   "proof": "2027-01-02T04:00:00+00:00",
