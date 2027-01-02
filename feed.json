@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T07:30:31+00:00",
-  "heartbeat": "2027-01-02T07:30:29+00:00",
+  "exported": "2027-01-02T07:45:28+00:00",
+  "heartbeat": "2027-01-02T07:45:25+00:00",
   "state": "idle",
-  "blocked": 321,
+  "blocked": 327,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2471,
+    "done": 2481,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T07:13:18+00:00",
+      "at": "2027-01-02T07:43:19+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26229107",
+      "title": "The oncoprotein HBXIP modulates the feedback loop of MDM2/p53 to enhance the growth of breast cancer.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26294215",
+      "title": "Small-Molecule NSC59984 Restores p53 Pathway Signaling and Antitumor Effects against Colorectal Cancer via p73 Activation and Degradation of Mutant p53.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26815194",
+      "title": "[p14ARF enhances cisplatin-induced apoptosis in human osteosarcoma cells in p53-independent pathway].",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26320861",
+      "title": "Small-Molecule Reactivation of Mutant p53 to Wild-Type-like p53 through the p53-Hsp40 Regulatory Axis.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26379189",
+      "title": "BAC transgenic mice provide evidence that p53 expression is highly regulated in vivo.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25488805",
+      "title": "Exposure to High-Dose Diesel Exhaust Particles Induces Intracellular Oxidative Stress and Causes Endothelial Apoptosis in Cultured In Vitro Capillary Tube Cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26055223",
+      "title": "Carbendazim has the potential to induce oxidative stress, apoptosis, immunotoxicity and endocrine disruption during zebrafish larvae development.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26151241",
+      "title": "Overexpression of microRNA‑125a‑3p effectively inhibits the cell growth and invasion of lung cancer cells by regulating the mouse double minute 2 homolog/p53 signaling pathway.",
+      "year": 2015,
+      "source": "pubmed"
+    },
     {
       "pmid": "26250624",
       "title": "The tumor suppressor p53 guides GluA1 homeostasis through Nedd4-2 during chronic elevation of neuronal activity.",
@@ -1198,60 +1246,12 @@
       "title": "Long non-coding RNA LOC572558 inhibits bladder cancer cell proliferation and tumor growth by regulating the AKT-MDM2-p53 signaling axis.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27447121",
-      "title": "Polyporus umbellatus inhibited tumor cell proliferation and promoted tumor cell apoptosis by down-regulating AKT in breast cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27499479",
-      "title": "Upregulation of microRNA-370 promotes cell apoptosis and inhibits proliferation by targeting PTEN in human gastric cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27567443",
-      "title": "Zinc enhances CDKN2A, pRb1 expression and regulates functional apoptosis via upregulation of p53 and p21 expression in human breast cancer MCF-7 cell.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "30946310",
-      "title": "A research on the protein expression of p53, p16, and MDM2 in endometriosis.",
-      "year": 2019,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34804982",
-      "title": "MDM2 as a Rational Target for Intervention in CDK4/6 Inhibitor Resistant, Hormone Receptor Positive Breast Cancer.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39843434",
-      "title": "Tp53 determines the spatial dynamics of M1/M2 tumor-associated macrophages and M1-driven tumoricidal effects.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40611205",
-      "title": "The non-metabolic function of 6PGD coordinates CCNA2 and HMGA2 expression to drive colorectal cancer progression and drug response.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36931700",
-      "title": "LIM domain-containing protein Ajuba inhibits chemotherapy-induced apoptosis by negatively regulating p53 stability in colorectal cancer cells.",
-      "year": 2023,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T07:13:22+00:00",
-  "theory": "2027-01-02T07:11:44+00:00",
+  "crawl": "2027-01-02T07:43:24+00:00",
+  "theory": "2027-01-02T07:43:24+00:00",
   "verified": 101,
-  "proof": "2027-01-02T07:11:44+00:00",
+  "proof": "2027-01-02T07:43:24+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
