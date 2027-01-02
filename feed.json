@@ -1,52 +1,124 @@
 {
   "version": 1,
-  "exported": "2027-01-02T18:00:09+00:00",
-  "heartbeat": "2027-01-02T18:00:02+00:00",
-  "state": "running",
+  "exported": "2027-01-02T18:15:15+00:00",
+  "heartbeat": "2027-01-02T18:15:13+00:00",
+  "state": "idle",
   "blocked": 438,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2769,
-    "pending": 1,
-    "running": 1,
-    "failed": 5
+    "done": 2788,
+    "pending": 0,
+    "running": 0,
+    "failed": 6
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T17:43:41+00:00",
+      "at": "2027-01-02T18:13:43+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T17:11:56+00:00",
+      "at": "2027-01-02T18:11:56+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2027-01-02T12:00:46+00:00",
-      "success": "2027-01-02T12:00:46+00:00",
+      "at": "2027-01-02T18:05:38+00:00",
+      "success": "2027-01-02T18:05:38+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2027-01-02T12:01:36+00:00",
+      "at": "2027-01-02T18:06:28+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2027-01-02T12:00:44+00:00",
+      "at": "2027-01-02T18:05:37+00:00",
       "success": "2027-01-02T12:00:44+00:00",
       "checked": null,
-      "status": "ok"
+      "status": "error"
     },
     "go_cam": {
-      "at": "2027-01-02T12:00:48+00:00",
-      "success": "2027-01-02T12:00:48+00:00",
+      "at": "2027-01-02T18:05:38+00:00",
+      "success": "2027-01-02T18:05:38+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "24968304",
+      "title": "Inhibition of MDM2 by nilotinib contributes to cytotoxicity in both Philadelphia-positive and negative acute lymphoblastic leukemia.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "23416769",
+      "title": "A comparison of cell-cycle markers in skull base and sacral chordomas.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24687952",
+      "title": "Mutant p53 accumulation in human breast cancer is not an intrinsic property or dependent on structural or functional disruption but is regulated by exogenous stress and receptor status.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24719353",
+      "title": "Soy protein isolate down-regulates caveolin-1 expression to suppress osteoblastic cell senescence pathways.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24748654",
+      "title": "Ectodomain-specific E-cadherin antibody suppresses skin SCC growth and reduces tumor grade: a multitargeted therapy modulating RTKs and the PTEN-p53-MDM2 axis.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24820418",
+      "title": "TRIM24 is a p53-induced E3-ubiquitin ligase that undergoes ATM-mediated phosphorylation and autodegradation during DNA damage.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24823443",
+      "title": "HAUSP, a novel deubiquitinase for Rb - MDM2 the critical regulator.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25003668",
+      "title": "Stochasticity of intranuclear biochemical reaction processes controls the final decision of cell fate associated with DNA damage.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30886745",
+      "title": "Protoporphyrin IX is a dual inhibitor of p53/MDM2 and p53/MDM4 interactions and induces apoptosis in B-cell chronic lymphocytic leukemia cells.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32350255",
+      "title": "Structural basis for DNA damage-induced phosphoregulation of MDM2 RING domain.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35165289",
+      "title": "Regulation of P53 signaling in breast cancer by the E3 ubiquitin ligase RNF187.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "29290977",
+      "title": "BTK blocks the inhibitory effects of MDM2 on p53 activity.",
+      "year": 2017,
+      "source": "europepmc"
+    },
     {
       "pmid": "24869939",
       "title": "The orally bioavailable MDM2 antagonist RG7112 and pegylated interferon α 2a target JAK2V617F-positive progenitor and stem cells.",
@@ -1174,84 +1246,12 @@
       "title": "Growth inhibitory effect of adenovirus-mediated tissue-targeted expression of ribosomal protein L23 on human colorectal carcinoma cells.",
       "year": 2015,
       "source": "pubmed"
-    },
-    {
-      "pmid": "26050209",
-      "title": "In vitro cytotoxicity and in vivo efficacy, pharmacokinetics, and metabolism of pyrazole-based small molecule inhibitors of Mdm2/4-p53 interaction.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26200271",
-      "title": "Inhibiting MDM2-p53 Interaction Suppresses Tumor Growth in Patient-Derived Non-Small Cell Lung Cancer Xenograft Models.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26349313",
-      "title": "Small concentrations of TGF-β1 promote proliferation of bone marrow-derived mesenchymal stem cells via activation of Wnt/β-catenin pathway.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26309394",
-      "title": "20(S)-ginsenoside Rg3 promotes senescence and apoptosis in gallbladder cancer cells via the p53 pathway.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26271008",
-      "title": "BAG2 promotes tumorigenesis through enhancing mutant p53 protein levels and function.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26041888",
-      "title": "Oral nano-delivery of anticancer ginsenoside 25-OCH3-PPD, a natural inhibitor of the MDM2 oncogene: Nanoparticle preparation, characterization, in vitro and in vivo anti-prostate cancer activity, and mechanisms of action.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26203195",
-      "title": "Nucleolar GTP-binding Protein-1 (NGP-1) Promotes G1 to S Phase Transition by Activating Cyclin-dependent Kinase Inhibitor p21 Cip1/Waf1.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25755006",
-      "title": "Artemisinin Represses Telomerase Subunits and Induces Apoptosis in HPV-39 Infected Human Cervical Cancer Cells.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26003295",
-      "title": "Isolation, characterization and functional analysis of full length p53 cDNA from Bubalus bubalis.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26109723",
-      "title": "A Screen for Extracellular Signal-Regulated Kinase-Primed Glycogen Synthase Kinase 3 Substrates Identifies the p53 Inhibitor iASPP.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26162687",
-      "title": "Small Molecule Inhibition of MDM2-p53 Interaction Augments Radiation Response in Human Tumors.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26201457",
-      "title": "Evidence for anti-apoptotic roles of proteasome activator 28γ via inhibiting caspase activity.",
-      "year": 2015,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T17:43:46+00:00",
-  "theory": "2027-01-02T17:13:44+00:00",
+  "crawl": "2027-01-02T18:13:49+00:00",
+  "theory": "2027-01-02T18:06:28+00:00",
   "verified": 101,
-  "proof": "2027-01-02T17:13:44+00:00",
+  "proof": "2027-01-02T18:06:28+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
