@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T00:30:14+00:00",
-  "heartbeat": "2027-01-02T00:30:11+00:00",
+  "exported": "2027-01-02T00:45:17+00:00",
+  "heartbeat": "2027-01-02T00:45:16+00:00",
   "state": "idle",
   "blocked": 280,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2268,
+    "done": 2278,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T00:13:06+00:00",
+      "at": "2027-01-02T00:43:08+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27147566",
+      "title": "JNK2 downregulation promotes tumorigenesis and chemoresistance by decreasing p53 stability in bladder cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27282385",
+      "title": "Nerve growth factor receptor negates the tumor suppressor p53 as a feedback regulator.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27232757",
+      "title": "The molecular mechanism of G2M cell cycle arrest induced by AFB1 in the jejunum.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27149924",
+      "title": "NML-mediated rRNA base methylation links ribosomal subunit formation to cell proliferation in a p53-dependent manner.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27235710",
+      "title": "Protective effects of lupeol against mancozeb-induced genotoxicity in cultured human lymphocytes.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27264869",
+      "title": "Chromatin-Bound MDM2 Regulates Serine Metabolism and Redox Homeostasis Independently of p53.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27336364",
+      "title": "Efficacy and Mechanism of Action of Low Dose Emetine against Human Cytomegalovirus.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27223080",
+      "title": "Pre-clinical efficacy and synergistic potential of the MDM2-p53 antagonists, Nutlin-3 and RG7388, as single agents and in combined treatment with cisplatin in ovarian cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "27353420",
       "title": "Superior anti-tumor activity of the MDM2 antagonist idasanutlin and the Bcl-2 inhibitor venetoclax in p53 wild-type acute myeloid leukemia models.",
@@ -1198,60 +1246,12 @@
       "title": "p53 Signaling Pathway Polymorphisms Associated With Emphysematous Changes in Patients With COPD.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "37805657",
-      "title": "URI alleviates tyrosine kinase inhibitors-induced ferroptosis by reprogramming lipid metabolism in p53 wild-type liver cancers.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41518587",
-      "title": "CMLPS-N1: a novel preclinical cell line model for canine mammary tumor and its application in therapeutic screening.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32982771",
-      "title": "Pinning Control for the p53-Mdm2 Network Dynamics Regulated by p14ARF.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "42738349",
-      "title": "High Histological Skeletonization as a Measure of Heterogeneity Is Associated with Poor Overall Survival and Death Within 2 Years of Diffuse Large B-Cell Lymphoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "28408319",
-      "title": "Deriving and testing of dysplastic murine hepatocytes: A new platform in liver cancer research.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28436570",
-      "title": "Bre Enhances Osteoblastic Differentiation by Promoting the Mdm2-Mediated Degradation of p53.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28535015",
-      "title": "The circadian clock gene PER2 plays an important role in tumor suppression through regulating tumor-associated genes in human oral squamous cell carcinoma.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28560439",
-      "title": "Isoliquiritigenin inhibits the proliferation of human renal carcinoma Caki cells through the ROS-mediated regulation of the Jak2/STAT3 pathway.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T00:13:11+00:00",
-  "theory": "2027-01-02T00:13:11+00:00",
+  "crawl": "2027-01-02T00:43:13+00:00",
+  "theory": "2027-01-02T00:43:13+00:00",
   "verified": 101,
-  "proof": "2027-01-02T00:13:11+00:00",
+  "proof": "2027-01-02T00:43:13+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
