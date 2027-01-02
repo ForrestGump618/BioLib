@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T06:30:07+00:00",
-  "heartbeat": "2027-01-02T06:30:06+00:00",
+  "exported": "2027-01-02T06:45:11+00:00",
+  "heartbeat": "2027-01-02T06:45:10+00:00",
   "state": "idle",
   "blocked": 306,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2442,
+    "done": 2451,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T06:13:15+00:00",
+      "at": "2027-01-02T06:43:17+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26386653",
+      "title": "Mechanisms involved in p53 downregulation by leptin in trophoblastic cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26451325",
+      "title": "Chimeric antigen receptor T cells targeting HERV-K inhibit breast cancer and its metastasis through downregulation of Ras.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26416355",
+      "title": "Opposite regulation of MDM2 and MDMX expression in acquisition of mesenchymal phenotype in benign and cancer cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25823025",
+      "title": "Oncogenic c-Myc-induced lymphomagenesis is inhibited non-redundantly by the p19Arf-Mdm2-p53 and RP-Mdm2-p53 pathways.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25746004",
+      "title": "Tumor-specific signaling to p53 is mimicked by Mdm2 inactivation in zebrafish: insights from mdm2 and mdm4 mutant zebrafish.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26428461",
+      "title": "A stapled peptide antagonist of MDM2 carried by polymeric micelles sensitizes glioblastoma to temozolomide treatment through p53 activation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26471359",
+      "title": "WDR5 Supports an N-Myc Transcriptional Complex That Drives a Protumorigenic Gene Expression Signature in Neuroblastoma.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26475964",
+      "title": "Enhanced cytotoxicity of prenylated chalcone against tumour cells via disruption of the p53-MDM2 interaction.",
+      "year": 2015,
+      "source": "pubmed"
+    },
     {
       "pmid": "26494859",
       "title": "Potentiation of Carboplatin-Mediated DNA Damage by the Mdm2 Modulator Nutlin-3a in a Humanized Orthotopic Breast-to-Lung Metastatic Model.",
@@ -1198,57 +1246,9 @@
       "title": "p53 Activity Results in DNA Replication Fork Processivity.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "41511301",
-      "title": "Hinokiflavone as a Potential Antitumor Agent: From Pharmacology to Pharmaceutics.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40825567",
-      "title": "Sublytic Activity of a Pore-Forming Protein From Commensal Bacteria Causes Epigenetic Modulation of Tumour-Affiliated Protein Expression.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34050122",
-      "title": "Silencing Ribosomal Protein L22 Promotes Proliferation and Migration, and Inhibits Apoptosis of Gastric Cancer Cells by Regulating the Murine Double Minute 2-Protein 53 (MDM2-p53) Signaling Pathway.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36297369",
-      "title": "Indole-3-Carbinol Stabilizes p53 to Induce miR-34a, Which Targets LDHA to Block Aerobic Glycolysis in Liver Cancer Cells.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "27846394",
-      "title": "Restoring p53 Function in Human Melanoma Cells by Inhibiting MDM2 and Cyclin B1/CDK1-Phosphorylated Nuclear iASPP.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27882940",
-      "title": "MDM2 prevents spontaneous tubular epithelial cell death and acute kidney injury.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27897991",
-      "title": "The Double Role of p53 in Cancer and Autoimmunity and Its Potential as Therapeutic Target.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27916892",
-      "title": "Molecular Mechanisms of p53 Deregulation in Cancer: An Overview in Multiple Myeloma.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T06:13:20+00:00",
+  "crawl": "2027-01-02T06:43:22+00:00",
   "theory": "2027-01-02T06:11:45+00:00",
   "verified": 101,
   "proof": "2027-01-02T06:11:45+00:00",
