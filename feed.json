@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T02:30:19+00:00",
-  "heartbeat": "2027-01-02T02:30:17+00:00",
+  "exported": "2027-01-02T02:45:14+00:00",
+  "heartbeat": "2027-01-02T02:45:13+00:00",
   "state": "idle",
-  "blocked": 280,
+  "blocked": 286,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2326,
+    "done": 2336,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T02:13:10+00:00",
+      "at": "2027-01-02T02:43:11+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27108384",
+      "title": "MDM2 Inhibition Sensitizes Prostate Cancer Cells to Androgen Ablation and Radiotherapy in a p53-Dependent Manner.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27181891",
+      "title": "[Effect and Regulatory Mechanism of Clock Gene Per1 on Biological Behaviors of Human Oral Squamous Carcinoma Cell].",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27042854",
+      "title": "Mice with a Mutation in the Mdm2 Gene That Interferes with MDM2/Ribosomal Protein Binding Develop a Defect in Erythropoiesis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26908453",
+      "title": "An EBV recombinant deleted for residues 130-159 in EBNA3C can deregulate p53/Mdm2 and Cyclin D1/CDK6 which results in apoptosis and reduced cell proliferation.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26239243",
+      "title": "P53 Regulates Rapid Apoptosis in Human Pluripotent Stem Cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26943040",
+      "title": "The clock gene PER1 suppresses expression of tumor-related genes in human oral squamous cell carcinoma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26148235",
+      "title": "RING finger protein 31 promotes p53 degradation in breast cancer cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27010502",
+      "title": "Discovery of new low-molecular-weight p53-Mdmx disruptors and their anti-cancer activities.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "27004407",
       "title": "Triptolide has anticancer and chemosensitization effects by down-regulating Akt activation through the MDM2/REST pathway in human breast cancer.",
@@ -1198,60 +1246,12 @@
       "title": "Functional Activation of Mutant p53 by Platinum Analogues in Cisplatin-Resistant Cells Is Dependent on Phosphorylation.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28068628",
-      "title": "Epoxy clerodane diterpene inhibits MCF-7 human breast cancer cell growth by regulating the expression of the functional apoptotic genes Cdkn2A, Rb1, mdm2 and p53.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28118981",
-      "title": "Monitoring p53 by MDM2 and MDMX is required for endocrine pancreas development and function in a spatio-temporal manner.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35228542",
-      "title": "Leveraging the multivalent p53 peptide-MdmX interaction to guide the improvement of small molecule inhibitors.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37186864",
-      "title": "Activation of P53 pathway contributes to Xenopus hybrid inviability.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39632659",
-      "title": "Cardioprotective effect of <i>Saussurea involucrata</i> injection against Doxorubicin-induced cardiotoxicity by network pharmacology analysis and experimental verification.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "38019903",
-      "title": "Enhanced <i>TP53</i> reactivation disrupts <i>MYC</i> transcriptional program and overcomes venetoclax resistance in acute myeloid leukemias.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33612481",
-      "title": "Overexpression of hsa_circ_0002874 promotes resistance of non-small cell lung cancer to paclitaxel by modulating miR-1273f/MDM2/p53 pathway.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37081989",
-      "title": "Identification of p53-target genes in human papillomavirus-associated head and neck cancer by integrative bioinformatics analysis.",
-      "year": 2023,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T02:13:14+00:00",
-  "theory": "2027-01-02T02:13:14+00:00",
+  "crawl": "2027-01-02T02:43:16+00:00",
+  "theory": "2027-01-02T02:43:16+00:00",
   "verified": 101,
-  "proof": "2027-01-02T02:13:14+00:00",
+  "proof": "2027-01-02T02:43:16+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
