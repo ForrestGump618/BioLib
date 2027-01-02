@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T03:00:16+00:00",
-  "heartbeat": "2027-01-02T03:00:16+00:00",
+  "exported": "2027-01-02T03:15:20+00:00",
+  "heartbeat": "2027-01-02T03:15:20+00:00",
   "state": "idle",
   "blocked": 286,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2337,
+    "done": 2356,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T02:43:11+00:00",
+      "at": "2027-01-02T03:13:11+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T02:11:41+00:00",
+      "at": "2027-01-02T03:11:42+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,102 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27000207",
+      "title": "Feedback modulation of neural network synchrony and seizure susceptibility by Mdm2-p53-Nedd4-2 signaling.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27023610",
+      "title": "NORE1A Regulates MDM2 Via β-TrCP.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26812210",
+      "title": "Monitoring Ligand-Induced Protein Ordering in Drug Discovery.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26909605",
+      "title": "Estrogen receptor alpha (ERα/ESR1) mediates the p53-independent overexpression of MDM4/MDMX and MDM2 in human breast cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26848023",
+      "title": "Piperlongumine exerts cytotoxic effects against cancer cells with mutant p53 proteins at least in part by restoring the biological functions of the tumor suppressor.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27037420",
+      "title": "Genetic Modifiers of the p53 Pathway.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27040927",
+      "title": "p53 expression and relationship with MDM2 amplification in breast carcinomas.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27044814",
+      "title": "Tryptanthrin reduces mast cell proliferation promoted by TSLP through modulation of MDM2 and p53.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35752942",
+      "title": "Activation of p53: How phosphorylated Ser15 triggers sequential phosphorylation of p53 at Thr18 by CK1δ.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40514380",
+      "title": "Resolving spatial subclonal genomic heterogeneity of loss of heterozygosity and extrachromosomal DNA in gliomas.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41514706",
+      "title": "High Doses of Norfloxacin Nicotinate Induce Apoptosis, Developmental Neurotoxicity, and Aberrant DNA Methylation in Zebrafish (<i>Danio rerio</i>) Larvae.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37065475",
+      "title": "The regulatory effects of p53 on the typical and atypical ferroptosis in the pathogenesis of osteosarcoma: A systematic review.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "37936097",
+      "title": "Effect of Oroxylum indicum on hepatocellular carcinoma via the P53 and VEGF pathways based on microfluidic chips.",
+      "year": 2023,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39329907",
+      "title": "Molecular Analysis of High-Grade Serous Ovarian Carcinoma Exhibiting Low-Grade Serous Carcinoma and Serous Borderline Tumor.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36323262",
+      "title": "Nuclear stabilization of p53 requires a functional nucleolar surveillance pathway.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32508473",
+      "title": "Odontogenic keratocyst: Analysis of recurrence by AgNOR, p53 and MDM2 profiling.",
+      "year": 2020,
+      "source": "europepmc"
+    },
     {
       "pmid": "27108384",
       "title": "MDM2 Inhibition Sensitizes Prostate Cancer Cells to Androgen Ablation and Radiotherapy in a p53-Dependent Manner.",
@@ -1150,108 +1246,12 @@
       "title": "Regulation of kidney development by the Mdm2/Mdm4-p53 axis.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "36726409",
-      "title": "MDM2 antagonists promote CRISPR/Cas9-mediated precise genome editing in sheep primary cells.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41226789",
-      "title": "Expanding Horizons in Cholangiocarcinoma: Emerging Targets Beyond FGFR2 and IDH1.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "28096293",
-      "title": "The role of MDM2 and MDM4 in breast cancer development and prevention.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28096294",
-      "title": "Mouse modelling of the MDM2/MDMX-p53 signalling axis.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28048940",
-      "title": "Toward Understanding the Molecular Recognition of Albumin by p53-Activating Stapled Peptide ATSP-7041.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28196907",
-      "title": "Acetylation-dependent regulation of MDM2 E3 ligase activity dictates its oncogenic function.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27550999",
-      "title": "Therapeutic Inhibition of the MDM2-p53 Interaction Prevents Recurrence of Adenoid Cystic Carcinomas.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27813088",
-      "title": "Nutlin-3a selects for cells harbouring TP53 mutations.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28108249",
-      "title": "Synthesis and biological evaluation of thiazole derivatives as novel USP7 inhibitors.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28099941",
-      "title": "The roles of RRP15 in nucleolar formation, ribosome biogenesis and checkpoint control in human cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28233861",
-      "title": "Ubiquitin-specific peptidase 48 regulates Mdm2 protein levels independent of its deubiquitinase activity.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28147328",
-      "title": "Autoantibody to MDM2: A potential serological marker of primary Sjogren's syndrome.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27617574",
-      "title": "Disruption of the RP-MDM2-p53 pathway accelerates APC loss-induced colorectal tumorigenesis.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27750399",
-      "title": "Genomic landscape of retinoblastoma in Rb-/- p130-/- mice resembles human retinoblastoma.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28013216",
-      "title": "Diesel Exhaust Particles Contribute to Endothelia Apoptosis via Autophagy Pathway.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28031409",
-      "title": "Functional Activation of Mutant p53 by Platinum Analogues in Cisplatin-Resistant Cells Is Dependent on Phosphorylation.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T02:43:16+00:00",
-  "theory": "2027-01-02T03:00:01+00:00",
+  "crawl": "2027-01-02T03:13:16+00:00",
+  "theory": "2027-01-02T03:11:44+00:00",
   "verified": 101,
-  "proof": "2027-01-02T03:00:01+00:00",
+  "proof": "2027-01-02T03:11:44+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
