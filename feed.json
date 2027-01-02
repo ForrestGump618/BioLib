@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T16:30:30+00:00",
-  "heartbeat": "2027-01-02T16:30:29+00:00",
+  "exported": "2027-01-02T16:45:17+00:00",
+  "heartbeat": "2027-01-02T16:45:14+00:00",
   "state": "idle",
   "blocked": 416,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2731,
+    "done": 2740,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T16:13:36+00:00",
+      "at": "2027-01-02T16:43:38+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "24726725",
+      "title": "Wild type p53 reactivation: from lab bench to clinic.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24844434",
+      "title": "Restoring the tumour suppressive function of p53 as a parallel strategy in melanoma therapy.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25144937",
+      "title": "Ribosomal protein S27-like is a physiological regulator of p53 that suppresses genomic instability and tumorigenesis.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24531714",
+      "title": "Interleukin 6 downregulates p53 expression and activity by stimulating ribosome biogenesis: a new pathway connecting inflammation to cancer.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24969034",
+      "title": "Identification of differentially expressed genes and their subpathways in recurrent versus primary bone giant cell tumors.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24993114",
+      "title": "Apoptotic potential role of Agave palmeri and Tulbaghia violacea extracts in cervical cancer cells.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25410780",
+      "title": "[The relationship and clinicopathological significance of Numb,MDM2 and p53 expression in human pancreatic cancer].",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25482194",
+      "title": "Nucleolar stress with and without p53.",
+      "year": 2014,
+      "source": "pubmed"
+    },
     {
       "pmid": "25198897",
       "title": "Design, synthesis and biological evaluation of sulfamide and triazole benzodiazepines as novel p53-MDM2 inhibitors.",
@@ -1198,57 +1246,9 @@
       "title": "MDMX exerts its oncogenic activity via suppression of retinoblastoma protein.",
       "year": 2015,
       "source": "pubmed"
-    },
-    {
-      "pmid": "25822339",
-      "title": "Involvement of tumor suppressors PTEN and p53 in the formation of multiple subtypes of liposarcoma.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25987256",
-      "title": "Disruption of the 5S RNP-Mdm2 interaction significantly improves the erythroid defect in a mouse model for Diamond-Blackfan anemia.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26314340",
-      "title": "The potential anti-proliferative effect of β-sitosterol on human mast cell line-1 cells.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "32404984",
-      "title": "SIRT7 activates p53 by enhancing PCAF-mediated MDM2 degradation to arrest the cell cycle.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33924734",
-      "title": "Feasibility of Developing Radiotracers for MDM2: Synthesis and Preliminary Evaluation of an 18 F-Labeled Analogue of the MDM2 Inhibitor SP-141.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32555333",
-      "title": "Mdm2-mediated neddylation of pVHL blocks the induction of antiangiogenic factors.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39747218",
-      "title": "The hybrid lipoplex induces cytoskeletal rearrangement via autophagy/RhoA signaling pathway for enhanced anticancer gene therapy.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36185610",
-      "title": "Design of stapled peptide-based PROTACs for MDM2/MDMX atypical degradation and tumor suppression.",
-      "year": 2022,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T16:13:41+00:00",
+  "crawl": "2027-01-02T16:43:44+00:00",
   "theory": "2027-01-02T16:13:41+00:00",
   "verified": 101,
   "proof": "2027-01-02T16:13:41+00:00",
