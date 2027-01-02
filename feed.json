@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T09:00:09+00:00",
-  "heartbeat": "2027-01-02T09:00:08+00:00",
+  "exported": "2027-01-02T09:15:29+00:00",
+  "heartbeat": "2027-01-02T09:15:27+00:00",
   "state": "idle",
   "blocked": 327,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2511,
+    "done": 2529,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T08:43:22+00:00",
+      "at": "2027-01-02T09:13:22+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T08:11:45+00:00",
+      "at": "2027-01-02T09:11:47+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25526089",
+      "title": "A unique role for p53 in the regulation of M2 macrophage polarization.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25936920",
+      "title": "A novel transcript variant of proteasome activator 28γ: Identification and function in oral cancer cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25958320",
+      "title": "TP53 hot spot mutations in ovarian cancer: selective resistance to microtubule stabilizers in vitro and differential survival outcomes from The Cancer Genome Atlas.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25981963",
+      "title": "The MDM4/MDM2-p53-IGF1 axis controls axonal regeneration, sprouting and functional recovery after CNS injury.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26214777",
+      "title": "Role of Δ133p53 in Tumor Necrosis Factor-induced survival of p53 functions in MKN45 gastric cancer cell line.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26220995",
+      "title": "Structure of human MDM2 complexed with RPL11 reveals the molecular basis of p53 activation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26181202",
+      "title": "Targeting Mdmx to treat breast cancers with wild-type p53.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26255629",
+      "title": "Mutant p53 accumulates in cycling and proliferating cells in the normal tissues of p53 R172H mutant mice.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31181622",
+      "title": "Benzimidazoles Downregulate Mdm2 and MdmX and Activate p53 in MdmX Overexpressing Tumor Cells.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36035640",
+      "title": "Immunohistochemical Detection and Prognostic Significance of p53, Epidermal Growth Factor Receptor, Murine Double Minute 2, and Isocitrate Dehydrogenase 1 in Glioblastoma Multiforme Patients of Pakistan.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34205272",
+      "title": "Chalcones as Promising Antitumor Agents by Targeting the p53 Pathway: An Overview and New Insights in Drug-Likeness.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33410915",
+      "title": "The MDM2 inducible promoter folds into four-tetrad antiparallel G-quadruplexes targetable to fight malignant liposarcoma.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "26198641",
       "title": "STAT3 regulated ARF expression suppresses prostate cancer metastasis.",
@@ -1174,81 +1246,9 @@
       "title": "A p53-independent apoptotic mechanism of adenoviral mutant E1A was involved in its selective antitumor activity for human cancer.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "33710818",
-      "title": "FGFR/RACK1 interacts with MDM2, promotes P53 degradation, and inhibits cell senescence in lung squamous cell carcinoma.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40917497",
-      "title": "Proteogenomic Analysis Identifies Clinically Relevant Subgroups of Collecting Duct Carcinoma.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33425912",
-      "title": "EGCG Enhanced the Anti-tumor Effect of Doxorubicine in Bladder Cancer via NF-κB/MDM2/p53 Pathway.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "27246850",
-      "title": "The Clustered, Regularly Interspaced, Short Palindromic Repeats-associated Endonuclease 9 (CRISPR/Cas9)-created MDM2 T309G Mutation Enhances Vitreous-induced Expression of MDM2 and Proliferation and Survival of Cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26586447",
-      "title": "Investigating the effect of autoinduction in cynomolgus monkeys of a novel anticancer MDM2 antagonist, idasanutlin, and relevance to humans.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26661925",
-      "title": "Genomic aberrations of MDM2, MDM4, FGFR1 and FGFR3 are associated with poor outcome in patients with salivary gland cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27157929",
-      "title": "MDM2 antagonist nutlin-3a sensitizes tumors to V-ATPase inhibition.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27255381",
-      "title": "Mechanisms of Doxorubicin Toxicity in Pancreatic β-Cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27329033",
-      "title": "Attenuating the p53 Pathway in Human Cancers: Many Means to the Same End.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27364741",
-      "title": "Loss of oocytes due to conditional ablation of Murine double minute 2 (Mdm2) gene is p53-dependent and results in female sterility.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27509133",
-      "title": "Integrin-Associated Focal Adhesion Kinase Protects Human Embryonic Stem Cells from Apoptosis, Detachment, and Differentiation.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27509024",
-      "title": "Exercise Activates p53 and Negatively Regulates IGF-1 Pathway in Epidermis within a Skin Cancer Model.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T08:43:26+00:00",
+  "crawl": "2027-01-02T09:13:26+00:00",
   "theory": "2027-01-02T09:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-02T09:00:02+00:00",
