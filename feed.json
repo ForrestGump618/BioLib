@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T07:00:17+00:00",
-  "heartbeat": "2027-01-02T07:00:16+00:00",
+  "exported": "2027-01-02T07:15:30+00:00",
+  "heartbeat": "2027-01-02T07:15:29+00:00",
   "state": "idle",
-  "blocked": 306,
+  "blocked": 321,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2452,
+    "done": 2471,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T06:43:17+00:00",
+      "at": "2027-01-02T07:13:18+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T06:11:43+00:00",
+      "at": "2027-01-02T07:11:43+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,102 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26250624",
+      "title": "The tumor suppressor p53 guides GluA1 homeostasis through Nedd4-2 during chronic elevation of neuronal activity.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26427060",
+      "title": "Design, Synthesis and Evaluation of 2,5-Diketopiperazines as Inhibitors of the MDM2-p53 Interaction.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26440941",
+      "title": "MDM2 Inhibitor, Nutlin 3a, Induces p53 Dependent Autophagy in Acute Leukemia by AMP Kinase Activation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26450685",
+      "title": "Expression screening using a Medaka cDNA library identifies evolutionarily conserved regulators of the p53/Mdm2 pathway.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25703327",
+      "title": "MDMX exerts its oncogenic activity via suppression of retinoblastoma protein.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25822339",
+      "title": "Involvement of tumor suppressors PTEN and p53 in the formation of multiple subtypes of liposarcoma.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25987256",
+      "title": "Disruption of the 5S RNP-Mdm2 interaction significantly improves the erythroid defect in a mouse model for Diamond-Blackfan anemia.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26314340",
+      "title": "The potential anti-proliferative effect of β-sitosterol on human mast cell line-1 cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32404984",
+      "title": "SIRT7 activates p53 by enhancing PCAF-mediated MDM2 degradation to arrest the cell cycle.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33924734",
+      "title": "Feasibility of Developing Radiotracers for MDM2: Synthesis and Preliminary Evaluation of an 18 F-Labeled Analogue of the MDM2 Inhibitor SP-141.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32555333",
+      "title": "Mdm2-mediated neddylation of pVHL blocks the induction of antiangiogenic factors.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39747218",
+      "title": "The hybrid lipoplex induces cytoskeletal rearrangement via autophagy/RhoA signaling pathway for enhanced anticancer gene therapy.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "36185610",
+      "title": "Design of stapled peptide-based PROTACs for MDM2/MDMX atypical degradation and tumor suppression.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35764649",
+      "title": "Senescent cells limit p53 activity via multiple mechanisms to remain viable.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35965531",
+      "title": "p53 as a biomarker and potential target in gastrointestinal stromal tumors.",
+      "year": 2022,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35075200",
+      "title": "Combined MEK/MDM2 inhibition demonstrates antitumor efficacy in TP53 wild-type thyroid and colorectal cancers with MAPK alterations.",
+      "year": 2022,
+      "source": "europepmc"
+    },
     {
       "pmid": "26386653",
       "title": "Mechanisms involved in p53 downregulation by leptin in trophoblastic cells.",
@@ -1150,108 +1246,12 @@
       "title": "LIM domain-containing protein Ajuba inhibits chemotherapy-induced apoptosis by negatively regulating p53 stability in colorectal cancer cells.",
       "year": 2023,
       "source": "europepmc"
-    },
-    {
-      "pmid": "27694836",
-      "title": "The Zn-finger domain of MdmX suppresses cancer progression by promoting genome stability in p53-mutant cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27556187",
-      "title": "p53, a potential predictor of Helicobacter pylori infection-associated gastric carcinogenesis?",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27705786",
-      "title": "Acetylation Is Crucial for p53-Mediated Ferroptosis and Tumor Suppression.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27666947",
-      "title": "Discovery of Dual Inhibitors of MDM2 and XIAP for Cancer Treatment.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27634879",
-      "title": "Large variety in a panel of human colon cancer organoids in response to EZH2 inhibition.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27661115",
-      "title": "Ibrutinib synergizes with MDM-2 inhibitors in promoting cytotoxicity in B chronic lymphocytic leukemia.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27302319",
-      "title": "The liver-specific microRNA-122*, the complementary strand of microRNA-122, acts as a tumor suppressor by modulating the p53/mouse double minute 2 homolog circuitry.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27470213",
-      "title": "Dynamics of ARF regulation that control senescence and cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27543608",
-      "title": "Dual targeting of MDM2 with a novel small-molecule inhibitor overcomes TRAIL resistance in cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27708244",
-      "title": "Hypoxia pathway and hypoxia-mediated extensive extramedullary hematopoiesis are involved in ursolic acid's anti-metastatic effect in 4T1 tumor bearing mice.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27748879",
-      "title": "Quercetin-induced apoptosis of HT-29 colon cancer cells via inhibition of the Akt-CSN6-Myc signaling axis.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27807478",
-      "title": "A novel mutant p53 binding partner BAG5 stabilizes mutant p53 and promotes mutant p53 GOFs in tumorigenesis.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27882102",
-      "title": "Inhibition of antiviral drug cidofovir on proliferation of human papillomavirus-infected cervical cancer cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28741501",
-      "title": "Retinoblastoma Binding Protein 6, Another p53 Monitor.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27065327",
-      "title": "Distinct downstream targets manifest p53-dependent pathologies in mice.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27829155",
-      "title": "p53 Activity Results in DNA Replication Fork Processivity.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T06:43:22+00:00",
-  "theory": "2027-01-02T07:00:01+00:00",
+  "crawl": "2027-01-02T07:13:22+00:00",
+  "theory": "2027-01-02T07:11:44+00:00",
   "verified": 101,
-  "proof": "2027-01-02T07:00:01+00:00",
+  "proof": "2027-01-02T07:11:44+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
