@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T11:30:15+00:00",
-  "heartbeat": "2027-01-02T11:30:12+00:00",
+  "exported": "2027-01-02T11:45:12+00:00",
+  "heartbeat": "2027-01-02T11:45:12+00:00",
   "state": "idle",
-  "blocked": 340,
+  "blocked": 346,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2586,
+    "done": 2596,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T11:13:25+00:00",
+      "at": "2027-01-02T11:43:27+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25396320",
+      "title": "Small-molecule inhibitors of the MDM2-p53 protein-protein interaction (MDM2 Inhibitors) in clinical trials for cancer treatment.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25618595",
+      "title": "Design and synthesis of new bioisosteres of spirooxindoles (MI-63/219) as anti-breast cancer agents.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25739118",
+      "title": "Identification of a new class of natural product MDM2 inhibitor: In vitro and in vivo anti-breast cancer activities and target validation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25638156",
+      "title": "RASSF10 suppresses colorectal cancer growth by activating P53 signaling and sensitizes colorectal cancer cell to docetaxel.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25164622",
+      "title": "Ribosomal proteins and human diseases: pathogenesis, molecular mechanisms, and therapeutic implications.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25382750",
+      "title": "UBTD1 induces cellular senescence through an UBTD1-Mdm2/p53 positive feedback loop.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25482373",
+      "title": "Human mediator MED17 subunit plays essential roles in gene regulation by associating with the transcription and DNA repair machineries.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25567130",
+      "title": "The MDM2 Inhibitor AMG 232 Demonstrates Robust Antitumor Efficacy and Potentiates the Activity of p53-Inducing Cytotoxic Agents.",
+      "year": 2015,
+      "source": "pubmed"
+    },
     {
       "pmid": "25732823",
       "title": "DBC1 functions as a tumor suppressor by regulating p53 stability.",
@@ -1198,60 +1246,12 @@
       "title": "Discovery of new low-molecular-weight p53-Mdmx disruptors and their anti-cancer activities.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27004407",
-      "title": "Triptolide has anticancer and chemosensitization effects by down-regulating Akt activation through the MDM2/REST pathway in human breast cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27122614",
-      "title": "MDM2 inhibition rescues neurogenic and cognitive deficits in a mouse model of fragile X syndrome.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26733232",
-      "title": "AGR2 oncoprotein inhibits p38 MAPK and p53 activation through a DUSP10-mediated regulatory pathway.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26908628",
-      "title": "Long Noncoding RNA PVT1 Promotes Non-Small Cell Lung Cancer Cell Proliferation through Epigenetically Regulating LATS2 Expression.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26936454",
-      "title": "Carnosic acid induces apoptosis through inactivation of Src/STAT3 signaling pathway in human renal carcinoma Caki cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26939786",
-      "title": "New insights into the anticancer activity of carnosol: p53 reactivation in the U87MG human glioblastoma cell line.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27208405",
-      "title": "Macrophage migration inhibitory factor induces phosphorylation of Mdm2 mediated by phosphatidylinositol 3-kinase/Akt kinase: Role of this pathway in decidual cell survival.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27319049",
-      "title": "Sertoli cells promote proliferation of bone marrow-derived mesenchymal stem cells in co-culture.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T11:13:30+00:00",
-  "theory": "2027-01-02T11:13:30+00:00",
+  "crawl": "2027-01-02T11:43:32+00:00",
+  "theory": "2027-01-02T11:43:32+00:00",
   "verified": 101,
-  "proof": "2027-01-02T11:13:30+00:00",
+  "proof": "2027-01-02T11:43:32+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
