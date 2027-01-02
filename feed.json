@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T05:00:31+00:00",
-  "heartbeat": "2027-01-02T05:00:29+00:00",
+  "exported": "2027-01-02T05:15:25+00:00",
+  "heartbeat": "2027-01-02T05:15:22+00:00",
   "state": "idle",
   "blocked": 299,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2395,
+    "done": 2413,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T04:43:13+00:00",
+      "at": "2027-01-02T05:13:15+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T04:11:42+00:00",
+      "at": "2027-01-02T05:11:43+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26967221",
+      "title": "Activation of p53 in Down Syndrome and in the Ts65Dn Mouse Brain is Associated with a Pro-Apoptotic Phenotype.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27509966",
+      "title": "MDM2 Expression in Serous and Mucinous Epithelial Tumours of the Ovary.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27825169",
+      "title": "Inhibition of MDM2 Re-Sensitizes Rapamycin Resistant Renal Cancer Cells via the Activation of p53.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29375730",
+      "title": "Inverse association between MDM2 and HUWE1 protein expression levels in human breast cancer and liposarcoma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26748827",
+      "title": "MDM2 Associates with Polycomb Repressor Complex 2 and Enhances Stemness-Promoting Chromatin Modifications Independent of p53.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25961923",
+      "title": "MDM4/HIPK2/p53 cytoplasmic assembly uncovers coordinated repression of molecules with anti-apoptotic activity during early DNA damage response.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26694802",
+      "title": "Inhibition of MDM2 expression by rosmarinic acid in TSLP-stimulated mast cell.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26746660",
+      "title": "Discovery of novel dual inhibitors against Mdm2 and Mdmx proteins by in silico approaches and binding assay.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34732238",
+      "title": "TP53 wild-type/PPM1D mutant diffuse intrinsic pontine gliomas are sensitive to a MDM2 antagonist.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32901886",
+      "title": "Casein kinase 1α inhibits p53 downstream of MDM2‑mediated autophagy and apoptosis in acute myeloid leukemia.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "30761293",
+      "title": "Insight Into the Binding Mechanism of p53/pDIQ-MDMX/MDM2 With the Interaction Entropy Method.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "35667548",
+      "title": "Turning chiral peptides into a racemic supraparticle to induce the self-degradation of MDM2.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "25915849",
       "title": "Mdm2 overexpression and p73 loss exacerbate genomic instability and dampen apoptosis, resulting in B-cell lymphoma.",
@@ -1174,81 +1246,9 @@
       "title": "Targeting NF-κB RelA/p65 phosphorylation overcomes RITA resistance.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27216701",
-      "title": "MicroRNA Control of p53.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27256803",
-      "title": "Induction of the 5S RNP-Mdm2-p53 ribosomal stress pathway delays the initiation but fails to eradicate established murine acute myeloid leukemia.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27856536",
-      "title": "GRWD1 negatively regulates p53 via the RPL11-MDM2 pathway and promotes tumorigenesis.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27959389",
-      "title": "Matrine‑induced apoptosis in Hep3B cells via the inhibition of MDM2.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28031111",
-      "title": "[Cucurbitacin I (JSI-124)-induced apoptosis of HepG2 cells via p53 signaling pathway].",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28231749",
-      "title": "Flavonoids and Tannins from Smilax china L. Rhizome Induce Apoptosis Via Mitochondrial Pathway and MDM2-p53 Signaling in Human Lung Adenocarcinoma Cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28240161",
-      "title": "Dihydromyricetin Reduces TGF-β Via P53 Activation-dependent Mechanism in Hepatocellular Carcinoma HepG2 Cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28477117",
-      "title": "Studies of ATM Kinase Activity Using Engineered ATM Sensitive to ATP Analogues (ATM-AS).",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28721806",
-      "title": "L-Tetrahydropalmatine Induces Apoptosis in EU-4 Leukemia Cells by Down-Regulating X-Linked Inhibitor of Apoptosis Protein and Increases the Sensitivity Towards Doxorubicin.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28745540",
-      "title": "p53 and Mdm2 act synergistically to maintain cardiac homeostasis and mediate cardiomyocyte cell cycle arrest through a network of microRNAs.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29096894",
-      "title": "Experimental Therapy of Advanced Breast Cancer: Targeting NFAT1-MDM2-p53 Pathway.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "29283338",
-      "title": "Aqueous Extract of Smokeless Tobacco (gutkha) Deregulates Tumor Suppressor and DNA Repair Response in a Murine Model of Smokeless Tobacco Use.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T04:43:18+00:00",
+  "crawl": "2027-01-02T05:13:19+00:00",
   "theory": "2027-01-02T05:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-02T05:00:02+00:00",
