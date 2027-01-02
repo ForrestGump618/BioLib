@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T16:00:29+00:00",
-  "heartbeat": "2027-01-02T16:00:29+00:00",
+  "exported": "2027-01-02T16:15:10+00:00",
+  "heartbeat": "2027-01-02T16:15:08+00:00",
   "state": "idle",
-  "blocked": 400,
+  "blocked": 416,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2713,
+    "done": 2731,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T15:43:36+00:00",
+      "at": "2027-01-02T16:13:36+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T15:11:53+00:00",
+      "at": "2027-01-02T16:11:55+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25198897",
+      "title": "Design, synthesis and biological evaluation of sulfamide and triazole benzodiazepines as novel p53-MDM2 inhibitors.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25209720",
+      "title": "Essential role of the cancer stem/progenitor cell marker nucleostemin for indole-3-carbinol anti-proliferative responsiveness in human breast cancer cells.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24121268",
+      "title": "The degradation of p53 and its major E3 ligase Mdm2 is differentially dependent on the proteasomal ubiquitin receptor S5a.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25081543",
+      "title": "The transcription factor MEF/Elf4 is dually modulated by p53-MDM2 axis and MEF-MDM2 autoregulatory mechanism.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24292333",
+      "title": "Subcellular localization of Mdm2 expression and prognosis of breast cancer.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24831732",
+      "title": "Curcumin modulates miR-19/PTEN/AKT/p53 axis to suppress bisphenol A-induced MCF-7 breast cancer cell proliferation.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25016295",
+      "title": "Identification of a new class of MDM2 inhibitor that inhibits growth of orthotopic pancreatic tumors in mice.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25042889",
+      "title": "A genetically engineered mouse model developing rapid progressive pancreatic ductal adenocarcinoma.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39926371",
+      "title": "Giant dedifferentiated liposarcoma of the neck with osteosarcoma and chondrosarcoma components: A case report.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32453417",
+      "title": "MDM2's dual mRNA binding domains co-ordinate its oncogenic and tumour suppressor activities.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33959694",
+      "title": "The cell cycle regulatory gene polymorphisms TP53 (rs1042522) and MDM2 (rs2279744) in lung cancer: a meta-analysis.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32397368",
+      "title": "Two Birds with One Stone: NFAT1-MDM2 Dual Inhibitors for Cancer Therapy.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "32335977",
+      "title": "Mdm2: Open questions.",
+      "year": 2020,
+      "source": "europepmc"
+    },
     {
       "pmid": "25103245",
       "title": "The circadian factor Period 2 modulates p53 stability and transcriptional activity in unstressed cells.",
@@ -1168,90 +1246,12 @@
       "title": "Design of stapled peptide-based PROTACs for MDM2/MDMX atypical degradation and tumor suppression.",
       "year": 2022,
       "source": "europepmc"
-    },
-    {
-      "pmid": "35764649",
-      "title": "Senescent cells limit p53 activity via multiple mechanisms to remain viable.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35965531",
-      "title": "p53 as a biomarker and potential target in gastrointestinal stromal tumors.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35075200",
-      "title": "Combined MEK/MDM2 inhibition demonstrates antitumor efficacy in TP53 wild-type thyroid and colorectal cancers with MAPK alterations.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "26386653",
-      "title": "Mechanisms involved in p53 downregulation by leptin in trophoblastic cells.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26451325",
-      "title": "Chimeric antigen receptor T cells targeting HERV-K inhibit breast cancer and its metastasis through downregulation of Ras.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26416355",
-      "title": "Opposite regulation of MDM2 and MDMX expression in acquisition of mesenchymal phenotype in benign and cancer cells.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25823025",
-      "title": "Oncogenic c-Myc-induced lymphomagenesis is inhibited non-redundantly by the p19Arf-Mdm2-p53 and RP-Mdm2-p53 pathways.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25746004",
-      "title": "Tumor-specific signaling to p53 is mimicked by Mdm2 inactivation in zebrafish: insights from mdm2 and mdm4 mutant zebrafish.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26428461",
-      "title": "A stapled peptide antagonist of MDM2 carried by polymeric micelles sensitizes glioblastoma to temozolomide treatment through p53 activation.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26471359",
-      "title": "WDR5 Supports an N-Myc Transcriptional Complex That Drives a Protumorigenic Gene Expression Signature in Neuroblastoma.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26475964",
-      "title": "Enhanced cytotoxicity of prenylated chalcone against tumour cells via disruption of the p53-MDM2 interaction.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26494859",
-      "title": "Potentiation of Carboplatin-Mediated DNA Damage by the Mdm2 Modulator Nutlin-3a in a Humanized Orthotopic Breast-to-Lung Metastatic Model.",
-      "year": 2015,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25915850",
-      "title": "ELAS1-mediated inhibition of the cyclin G1-B'γ interaction promotes cancer cell apoptosis via stabilization and activation of p53.",
-      "year": 2015,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T15:43:40+00:00",
-  "theory": "2027-01-02T16:00:02+00:00",
+  "crawl": "2027-01-02T16:13:41+00:00",
+  "theory": "2027-01-02T16:13:41+00:00",
   "verified": 101,
-  "proof": "2027-01-02T16:00:02+00:00",
+  "proof": "2027-01-02T16:13:41+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
