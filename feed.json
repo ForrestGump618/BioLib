@@ -1,52 +1,118 @@
 {
   "version": 1,
-  "exported": "2027-01-02T12:00:22+00:00",
-  "heartbeat": "2027-01-02T12:00:15+00:00",
-  "state": "running",
-  "blocked": 346,
+  "exported": "2027-01-02T12:15:03+00:00",
+  "heartbeat": "2027-01-02T12:15:00+00:00",
+  "state": "idle",
+  "blocked": 352,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2596,
-    "pending": 1,
-    "running": 1,
+    "done": 2616,
+    "pending": 0,
+    "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T11:43:27+00:00",
+      "at": "2027-01-02T12:13:28+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T11:11:50+00:00",
+      "at": "2027-01-02T12:11:50+00:00",
       "status": "ok"
     },
     "signor": {
-      "at": "2027-01-02T06:01:58+00:00",
-      "success": "2027-01-02T06:01:58+00:00",
+      "at": "2027-01-02T12:00:46+00:00",
+      "success": "2027-01-02T12:00:46+00:00",
       "checked": null,
       "status": "ok"
     },
     "rhea": {
-      "at": "2027-01-02T06:02:48+00:00",
+      "at": "2027-01-02T12:01:36+00:00",
       "success": "2026-12-18T08:46:24+00:00",
       "checked": 10,
       "status": "partial"
     },
     "reactome": {
-      "at": "2027-01-02T06:01:56+00:00",
-      "success": "2027-01-02T06:01:56+00:00",
+      "at": "2027-01-02T12:00:44+00:00",
+      "success": "2027-01-02T12:00:44+00:00",
       "checked": null,
       "status": "ok"
     },
     "go_cam": {
-      "at": "2027-01-02T06:02:00+00:00",
-      "success": "2027-01-02T06:02:00+00:00",
+      "at": "2027-01-02T12:00:48+00:00",
+      "success": "2027-01-02T12:00:48+00:00",
       "checked": null,
       "status": "ok"
     }
   },
   "papers": [
+    {
+      "pmid": "25444910",
+      "title": "Arsenic trioxide amplifies cisplatin toxicity in human tubular cells transformed by HPV-16 E6/E7 for further therapeutic directions in renal cell carcinoma.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25449438",
+      "title": "Enhanced anticancer activity of a protein phosphatase 2A inhibitor on chemotherapy and radiation in head and neck squamous cell carcinoma.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25629974",
+      "title": "Modulation of intracellular calcium levels by calcium lactate affects colon cancer cell motility through calcium-dependent calpain.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25505178",
+      "title": "p53 degradation by a coronavirus papain-like protease suppresses type I interferon signaling.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25377899",
+      "title": "Identification of antipsychotic drug fluspirilene as a potential p53-MDM2 inhibitor: a combined computational and experimental study.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25495071",
+      "title": "Pharmacological reactivation of p53 as a strategy to treat cancer.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24469044",
+      "title": "The von Hippel-Lindau tumor suppressor regulates programmed cell death 5-mediated degradation of Mdm2.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24608433",
+      "title": "Mdmx promotes genomic instability independent of p53 and Mdm2.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41510083",
+      "title": "Transfer RNA-derived fragment tRF-28-P4R8YP9LOND5 as a novel serum biomarker for gastric cancer: diagnostic efficacy and clinicopathological correlations.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "30873235",
+      "title": "Design of indole- and MCR-based macrocycles as p53-MDM2 antagonists.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34384473",
+      "title": "Kidney cancer biomarkers and targets for therapeutics: survivin (BIRC5), XIAP, MCL-1, HIF1α, HIF2α, NRF2, MDM2, MDM4, p53, KRAS and AKT in renal cell carcinoma.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "25396320",
       "title": "Small-molecule inhibitors of the MDM2-p53 protein-protein interaction (MDM2 Inhibitors) in clinical trials for cancer treatment.",
@@ -1180,78 +1246,12 @@
       "title": "Effect of Oroxylum indicum on hepatocellular carcinoma via the P53 and VEGF pathways based on microfluidic chips.",
       "year": 2023,
       "source": "europepmc"
-    },
-    {
-      "pmid": "39329907",
-      "title": "Molecular Analysis of High-Grade Serous Ovarian Carcinoma Exhibiting Low-Grade Serous Carcinoma and Serous Borderline Tumor.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "36323262",
-      "title": "Nuclear stabilization of p53 requires a functional nucleolar surveillance pathway.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32508473",
-      "title": "Odontogenic keratocyst: Analysis of recurrence by AgNOR, p53 and MDM2 profiling.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "27108384",
-      "title": "MDM2 Inhibition Sensitizes Prostate Cancer Cells to Androgen Ablation and Radiotherapy in a p53-Dependent Manner.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27181891",
-      "title": "[Effect and Regulatory Mechanism of Clock Gene Per1 on Biological Behaviors of Human Oral Squamous Carcinoma Cell].",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27042854",
-      "title": "Mice with a Mutation in the Mdm2 Gene That Interferes with MDM2/Ribosomal Protein Binding Develop a Defect in Erythropoiesis.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26908453",
-      "title": "An EBV recombinant deleted for residues 130-159 in EBNA3C can deregulate p53/Mdm2 and Cyclin D1/CDK6 which results in apoptosis and reduced cell proliferation.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26239243",
-      "title": "P53 Regulates Rapid Apoptosis in Human Pluripotent Stem Cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26943040",
-      "title": "The clock gene PER1 suppresses expression of tumor-related genes in human oral squamous cell carcinoma.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26148235",
-      "title": "RING finger protein 31 promotes p53 degradation in breast cancer cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27010502",
-      "title": "Discovery of new low-molecular-weight p53-Mdmx disruptors and their anti-cancer activities.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T11:43:32+00:00",
-  "theory": "2027-01-02T11:43:32+00:00",
+  "crawl": "2027-01-02T12:13:32+00:00",
+  "theory": "2027-01-02T12:13:32+00:00",
   "verified": 101,
-  "proof": "2027-01-02T11:43:32+00:00",
+  "proof": "2027-01-02T12:13:32+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
