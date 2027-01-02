@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T01:30:15+00:00",
-  "heartbeat": "2027-01-02T01:30:13+00:00",
+  "exported": "2027-01-02T01:45:25+00:00",
+  "heartbeat": "2027-01-02T01:45:23+00:00",
   "state": "idle",
   "blocked": 280,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2296,
+    "done": 2306,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T01:13:08+00:00",
+      "at": "2027-01-02T01:43:09+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "27017265",
+      "title": "Design, synthesis and biological evaluation of novel benzimidazole-2-substituted phenyl or pyridine propyl ketene derivatives as antitumour agents.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27022975",
+      "title": "The Roles of MDM2 and MDMX in Cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27050782",
+      "title": "Lead Optimization of 2-Phenylindolylglyoxylyldipeptide Murine Double Minute (MDM)2/Translocator Protein (TSPO) Dual Inhibitors for the Treatment of Gliomas.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26926424",
+      "title": "RNF12 promotes p53-dependent cell growth suppression and apoptosis by targeting MDM2 for destruction.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26959882",
+      "title": "P53 activation inhibits all types of hematopoietic progenitors and all stages of megakaryopoiesis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27105525",
+      "title": "Inulanolide A as a new dual inhibitor of NFAT1-MDM2 pathway for breast cancer therapy.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24447820",
+      "title": "Polymorphism of P53-Ets/AP1 transactivation region of MDM2 oncogene and its immunohistochemical analysis in canine tumours.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26152521",
+      "title": "Carnosic acid inhibits STAT3 signaling and induces apoptosis through generation of ROS in human colon cancer HCT116 cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "26688517",
       "title": "Selective dysfunction of p53 for mitochondrial biogenesis induces cellular proliferation in bronchial smooth muscle from asthmatic patients.",
@@ -1198,60 +1246,12 @@
       "title": "A phase I study of SAR405838, a novel human double minute 2 (HDM2) antagonist, in patients with solid tumours.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28667027",
-      "title": "Synergy between Paclitaxel and Anti-Cancer Peptide PNC-27 in the Treatment of Ovarian Cancer.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35082997",
-      "title": "p53 p.Pro72Arg (rs1042522) and Mouse Double Minute 2 (MDM2) Single-Nucleotide Polymorphism (SNP) 309 Variants and Their Interaction in Chronic Lymphocytic Leukemia(CLL): A Survey in CLL Patients from Western Iran.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35745671",
-      "title": "Application of In Silico Filtering and Isothermal Titration Calorimetry for the Discovery of Small Molecule Inhibitors of MDM2.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32651397",
-      "title": "Structure-based designing efficient peptides based on p53 binding site residues to disrupt p53-MDM2/X interaction.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35992773",
-      "title": "Discovery of spirooxindole-derived small-molecule compounds as novel HDAC/MDM2 dual inhibitors and investigation of their anticancer activity.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "29404458",
-      "title": "Interferon-alpha-induced hepatitis C virus clearance restores p53 tumor suppressor more than direct-acting antivirals.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28219709",
-      "title": "Cordycepin diminishes thymic stromal lymphopoietin-induced interleukin-13 production.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28441013",
-      "title": "Cytotoxicity of Pyrazine-Based Cyclometalated (C^Npz^C)Au(III) Carbene Complexes: Impact of the Nature of the Ancillary Ligand on the Biological Properties.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T01:13:12+00:00",
-  "theory": "2027-01-02T01:00:01+00:00",
+  "crawl": "2027-01-02T01:43:14+00:00",
+  "theory": "2027-01-02T01:43:14+00:00",
   "verified": 101,
-  "proof": "2027-01-02T01:00:01+00:00",
+  "proof": "2027-01-02T01:43:14+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
