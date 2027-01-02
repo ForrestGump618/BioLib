@@ -25,17 +25,19 @@
 :root {
   color-scheme: light;
   --bg: #fff;
-  --ink: #090909;
-  --surface: #f5f5f5;
-  --muted: #606060;
-  --line: #dedede;
-  --signal: #ef3154;
-  --action: #bc143c;
-  --data: #006856;
-  --mint: #37dbb8;
-  --sun: #ffcf36;
+  --ink: #171e2c;
+  --surface: #f2f5f8;
+  --muted: #5c687a;
+  --line: #dce2ea;
+  --signal: #eb405c;
+  --action: #bb2343;
+  --data: #006f66;
+  --mint: #4bdabe;
+  --sun: #ffcc65;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --duration: 480ms;
+  --duration: 440ms;
+  --control: 0;
+  --panel: 0;
   font:
     16px/1.65 "Helvetica Neue",
     Arial,
@@ -47,14 +49,14 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #111;
-  --ink: #fafafa;
-  --surface: #202020;
-  --muted: #bebebe;
-  --line: #383838;
-  --signal: #ff5373;
-  --action: #ff8399;
-  --data: #61e7ca;
+  --bg: #101620;
+  --ink: #f4f7fc;
+  --surface: #202b39;
+  --muted: #aebcd1;
+  --line: #324053;
+  --signal: #ff7289;
+  --action: #ff92a4;
+  --data: #6ce1cb;
 }
 * {
   box-sizing: border-box;
@@ -76,7 +78,7 @@ body {
 }
 ::selection {
   background: var(--sun);
-  color: #090909;
+  color: #171e2c;
 }
 a,
 button,
@@ -140,7 +142,7 @@ svg {
   top: 0;
 }
 .mast {
-  border-bottom: 2px solid;
+  border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 3;
   background: var(--bg);
@@ -187,10 +189,11 @@ svg {
   height: 0.38rem;
   background: var(--signal);
   margin-left: 0.13em;
+  border-radius: 0;
   transition: transform 0.32s var(--ease);
 }
 .wordmark:hover span {
-  transform: rotate(90deg) scale(1.3);
+  transform: translateY(-.35em) scale(1.3);
 }
 .tools {
   gap: clamp(0.5rem, 1.5vw, 1.4rem);
@@ -255,10 +258,9 @@ body[data-mode="error"] #origin:before {
 }
 .tabs {
   display: flex;
-  overflow-x: auto;
-  scrollbar-width: none;
+  flex-wrap: wrap;
   position: relative;
-  gap: clamp(1rem, 4.8vw, 4rem);
+  gap: 0 clamp(1rem, 4.8vw, 4rem);
 }
 .tabs a {
   white-space: nowrap;
@@ -306,6 +308,7 @@ body[data-mode="error"] #origin:before {
 }
 main {
   min-height: 72vh;
+  display: flow-root;
   outline: none;
 }
 h1,
@@ -362,7 +365,8 @@ em {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 2px solid var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: var(--control);
   padding: 0.6rem 1.1rem;
   min-height: 2.85rem;
   font-weight: 700;
@@ -375,15 +379,18 @@ em {
   background: var(--ink);
 }
 .solid:is(:hover, :focus-visible) {
-  background: var(--bg);
-  color: var(--ink);
+  background: var(--action);
+  border-color: var(--action);
+  color: var(--bg);
 }
 :is(.solid, .outline):active {
   background: var(--signal);
-  color: #090909;
+  color: #171e2c;
 }
 .example {
-  border: 2px solid;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: var(--panel);
   padding: clamp(1rem, 2vw, 1.75rem);
   animation: rise var(--duration) var(--ease) 0.12s backwards;
 }
@@ -429,7 +436,9 @@ em {
   gap: 0.5rem;
   min-width: 0;
   min-height: 7rem;
-  border: 1px solid var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--control);
   padding: 0.9rem;
 }
 .step strong {
@@ -441,7 +450,8 @@ em {
   color: var(--data);
 }
 .step:nth-child(3) a {
-  background: var(--surface);
+  background: color-mix(in srgb, var(--data) 7%,var(--bg));
+  border-color: color-mix(in srgb, var(--data) 30%,var(--line));
 }
 .step a:is(:hover, :focus-visible, .chosen) {
   background: var(--ink);
@@ -456,14 +466,17 @@ em {
 }
 .chain i {
   height: 2px;
-  background: var(--ink);
+  background: var(--line);
+  container-type: inline-size;
   position: relative;
 }
 .chain i:after {
   content: "";
   position: absolute;
-  width: 0.54rem;
-  height: 0.54rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 0;
+  left: 0;
   top: 50%;
   background: var(--signal);
   animation: trace 2.4s var(--ease) infinite;
@@ -516,11 +529,14 @@ em {
 .metrics {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  border: 2px solid;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: var(--panel);
+  overflow: hidden;
 }
 .metrics a {
   padding: clamp(0.8rem, 1.5vw, 1.3rem);
-  border-left: 1px solid var(--ink);
+  border-left: 1px solid var(--line);
   position: relative;
   font-weight: 700;
   white-space: nowrap;
@@ -781,7 +797,7 @@ dialog::backdrop {
   box-shadow: inset 3px 0 var(--signal);
 }
 .foot {
-  border-top: 2px solid;
+  border-top: 1px solid var(--line);
   margin-top: 4rem;
   padding: 2rem 0 3rem;
   flex-wrap: wrap;
@@ -799,26 +815,27 @@ dialog::backdrop {
   padding: 4rem 2rem;
   background: linear-gradient(100deg, var(--surface) 25%, var(--bg), var(--surface) 75%);
   background-size: 250%;
+  border-radius: var(--panel);
   animation: shimmer 1.5s linear infinite;
 }
-main > *,
+/* 首次载入与分片切换时，页脚保留在视口以下。 */
+main:has(> .skeleton) { min-height: 100vh; }
+main > :not(.skeleton,.hero),
 .in {
   animation: rise var(--duration) var(--ease) var(--delay, 0ms) backwards;
 }
 @keyframes rise {
   from {
-    opacity: 0;
+    opacity: .55;
     transform: translateY(10px);
   }
 }
 @keyframes trace {
   from {
-    left: 0;
     transform: translate(-50%, -50%);
   }
   to {
-    left: 100%;
-    transform: translate(-50%, -50%);
+    transform: translate(calc(100cqi - 50%), -50%);
   }
 }
 @keyframes spin {
@@ -855,14 +872,14 @@ main > *,
     font-size: 0.76rem;
   }
   .tabs {
-    gap: 2rem;
+    gap: 0 2rem;
   }
 }
 @media (max-width: 800px) {
-  /* 八个视图均完整显示，切换时不再露出半个汉字。 */
+  /* 窄屏分行显示，切换时不截断中文。 */
   .tabs {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0;
     text-align: center;
   }
@@ -970,7 +987,7 @@ main > *,
   }
   .metrics a:nth-child(n + 4) {
     grid-column: span 3;
-    border-top: 1px solid var(--ink);
+    border-top: 1px solid var(--line);
   }
   .metrics a:nth-child(4) {
     border-left: none;
@@ -1056,3 +1073,27 @@ main > *,
 [data-service="brief"]{color:var(--data);font-size:.85rem}
 [data-service="warning"]{color:var(--action)}
 .feed-papers{max-height:420px;overflow:auto}
+
+/* 与 Echo 一致的控件和正文层次。原题是检索与溯源依据。 */
+:where(.tools kbd, #filters input, #filters select, .chips a, .chips button, .sources div, .spokes div, .hub, #hits a, #network a) { border-radius: var(--control); }
+#network nav, dialog { border: 1px solid var(--line); border-radius: var(--panel); box-shadow: 4px 4px 0 var(--line); }
+:is(input, select, .ref, #saved-notice) { border-radius: var(--control); }
+.stamp { min-height: 1.6rem; }
+.metrics span { color: var(--muted); }
+.metrics a:is(:hover,:focus-visible) span { color: var(--bg); }
+.paper-translation { display: block; margin-block: .35rem .5rem; font-weight: 650; line-height: 1.6; color: var(--data); }
+.paper-translation small { color: var(--muted); margin-right: .65rem; font-weight: 500; }
+@media(max-width: 610px) {
+  .stamp { min-height: 3.1rem; align-content: center; }
+  .hero-chain .step a { gap: .22rem; }
+  .example .switch { gap: .25rem; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .hero > div:first-child { animation: rise var(--duration) var(--ease); }
+  .metrics span, .record h3 { transition: color .18s, transform .25s var(--ease); }
+  .metrics a:is(:hover,:focus-visible) span { transform: translate(3px,-3px); }
+  .record:is(:hover,:focus-visible) h3 { transform: translateX(3px); }
+  .example .step a:active { transform: scale(.985); }
+  .tabs a[aria-current]::after { animation: select-tab .3s var(--ease); }
+  @keyframes select-tab { from { transform:scaleX(0) } }
+}

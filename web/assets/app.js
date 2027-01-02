@@ -650,6 +650,11 @@ function subtitle(k, r) {
       return [date(r.ts), text(r.kind)];
   }
 }
+function translation(k, row) {
+  return k === "papers" && row.title_zh
+    ? `<span class="paper-translation"><small>AI 译名</small>${esc(row.title_zh)}</span>`
+    : "";
+}
 function recordRow(k, r) {
   const description = {
     papers: r.abstract,
@@ -661,7 +666,7 @@ function recordRow(k, r) {
   }[k];
   return `<a class="record" href="${esc(href(k, { id: id(r) }))}">
     <small>${subtitle(k, r).join(" · ")}</small>
-    <h3>${esc(title(k, r))}</h3>
+    <h3>${esc(title(k, r))}</h3>${translation(k, r)}
     ${description && description !== title(k, r) ? `<p>${esc(description)}</p>` : ""}
     ${k === "candidates" ? status(r) : ""}</a>`;
 }
@@ -1063,7 +1068,7 @@ function detail(k, r) {
     <div class="save-actions"><button class="outline" data-action="save" data-record="${esc(key)}" aria-pressed="${saved.has(key)}">${saved.has(key) ? "已收藏" : "收藏"}</button>
     <button class="outline" data-action="copy">复制记录链接</button></div></div>
     <p class="tag">${subtitle(k, r).join(" · ")} · ${esc(id(r))}</p>
-    <h1>${esc(title(k, r))}</h1>${chainLink(k, r)}${recordInfo(k, r)}</article>`;
+    <h1>${esc(title(k, r))}</h1>${translation(k, r)}${chainLink(k, r)}${recordInfo(k, r)}</article>`;
 }
 
 async function draw() {
@@ -1079,7 +1084,6 @@ async function draw() {
   selected?.removeAttribute("aria-current");
   const tab = $(`#tabs a[href="${href(k === "claims" ? "papers" : k)}"]`);
   tab?.setAttribute("aria-current", "page");
-  if (tab) $("#tabs").scrollLeft = tab.offsetLeft - $("#tabs").offsetLeft - 20;
   if (!db) return;
   try {
     network.open = false;

@@ -1,6 +1,7 @@
 """Build a versioned static explorer. Serve web/ directly for a single-file data fallback."""
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import re
@@ -60,9 +61,30 @@ def verify_records(data: dict, root: Path = ROOT) -> None:
             raise ValueError(f"Missing evidence chain: {source}")
 
 
-def build(out: Path, site: Path = SITE) -> None:
+def attach_titles(papers: list[dict], titles: dict) -> int:
+    """仅按公开原题精确匹配；译名只用于阅读和检索，不改变证据或审核字段。"""
+    count = 0
+    for paper in papers:
+        # 与 Echo 同步，仅去除物种拉丁名的斜体标签，原始题名与证据保持原样。
+        value = titles.get(re.sub(r"</?i>", "", paper.get("title") or "", flags=re.I))
+        if (isinstance(value, str) and 1 <= len(value) <= 250
+                and re.search(r"[\u3400-\u9fff]", value)
+                and not re.search(r"[<>\x60@]|https?:|sk-|ghp_", value, re.I)):
+            paper["title_zh"] = value
+            count += 1
+    return count
+
+
+def build(out: Path, site: Path = SITE, titles_file: Path | None = None, assets: Path | None = None) -> None:
     data = json.loads((site / "data/snapshot.json").read_text(encoding="utf-8"))
     verify_records(data)
+    if titles_file is not None and titles_file.is_file():
+        try:
+            titles = json.loads(titles_file.read_text(encoding="utf-8"))
+            if isinstance(titles, dict):
+                print("BioLib static translations:", attach_titles(data["papers"]["items"], titles))
+        except (OSError, ValueError):
+            print("Title index unavailable, keeping original paper titles")
     (out / "data").mkdir(parents=True, exist_ok=True)
     (out / "assets").mkdir(exist_ok=True)
 
@@ -104,10 +126,15 @@ def build(out: Path, site: Path = SITE) -> None:
     html = html.replace("./data/snapshot.json", path)
     html = html.replace("</title>", f'</title>\n    <link rel="preload" as="fetch" crossorigin="anonymous" href="{path}">')
     for filename in ("assets/app.js", "assets/style.css", "assets/logo.svg"):
-        html = html.replace("./" + filename, asset(filename, (site / filename).read_bytes()))
+        source = assets / Path(filename).name if assets and not filename.endswith(".svg") else site / filename
+        html = html.replace("./" + filename, asset(filename, source.read_bytes()))
     (out / "index.html").write_text(html, encoding="utf-8")
     print(f"BioLib | {index['fetched_at']} | {index['sizes']}")
 
 
 if __name__ == "__main__":
-    build(ROOT / "dist")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--titles", type=Path)
+    parser.add_argument("--assets", type=Path)
+    args = parser.parse_args()
+    build(ROOT / "dist", titles_file=args.titles, assets=args.assets)

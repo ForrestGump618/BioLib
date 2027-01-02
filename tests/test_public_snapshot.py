@@ -14,7 +14,7 @@ from conftest import minimal_claim_dict
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_site import build, verify_records  # noqa: E402
+from build_site import attach_titles, build, verify_records  # noqa: E402
 
 
 def snapshot():
@@ -128,3 +128,15 @@ def test_reconciled_papers_have_unique_identifiers_and_provenance():
     papers["items"][-1]["title"] = "modified"
     with pytest.raises(ValueError, match="invalid paper hash"):
         validate_listing(papers, versions)
+
+def test_only_exact_public_titles_receive_display_translations():
+    rows = [{"title": "A", "status": "original"}, {"title": "B"}, {"title": "C"}]
+    assert attach_titles(rows, {"A": "公开题名", "B extra": "不同版本", "C": "<b>标签</b>"}) == 1
+    assert rows == [{"title": "A", "title_zh": "公开题名", "status": "original"},
+                    {"title": "B"}, {"title": "C"}]
+
+
+def test_italic_species_in_original_title():
+    rows = [{"title": "A <i>species</i>"}]
+    assert attach_titles(rows, {"A species": "某物种"}) == 1
+    assert rows[0]["title"] == "A <i>species</i>"
