@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T08:30:32+00:00",
-  "heartbeat": "2027-01-02T08:30:31+00:00",
+  "exported": "2027-01-02T08:45:22+00:00",
+  "heartbeat": "2027-01-02T08:45:20+00:00",
   "state": "idle",
   "blocked": 327,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2500,
+    "done": 2510,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T08:13:20+00:00",
+      "at": "2027-01-02T08:43:22+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26198641",
+      "title": "STAT3 regulated ARF expression suppresses prostate cancer metastasis.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25964101",
+      "title": "Pharmacologically Increasing Mdm2 Inhibits DNA Repair and Cooperates with Genotoxic Agents to Kill p53-Inactivated Ovarian Cancer Cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26044651",
+      "title": "Growth inhibitory effect of adenovirus-mediated tissue-targeted expression of ribosomal protein L23 on human colorectal carcinoma cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26050209",
+      "title": "In vitro cytotoxicity and in vivo efficacy, pharmacokinetics, and metabolism of pyrazole-based small molecule inhibitors of Mdm2/4-p53 interaction.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26200271",
+      "title": "Inhibiting MDM2-p53 Interaction Suppresses Tumor Growth in Patient-Derived Non-Small Cell Lung Cancer Xenograft Models.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26349313",
+      "title": "Small concentrations of TGF-β1 promote proliferation of bone marrow-derived mesenchymal stem cells via activation of Wnt/β-catenin pathway.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26309394",
+      "title": "20(S)-ginsenoside Rg3 promotes senescence and apoptosis in gallbladder cancer cells via the p53 pathway.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26271008",
+      "title": "BAG2 promotes tumorigenesis through enhancing mutant p53 protein levels and function.",
+      "year": 2015,
+      "source": "pubmed"
+    },
     {
       "pmid": "26041888",
       "title": "Oral nano-delivery of anticancer ginsenoside 25-OCH3-PPD, a natural inhibitor of the MDM2 oncogene: Nanoparticle preparation, characterization, in vitro and in vivo anti-prostate cancer activity, and mechanisms of action.",
@@ -1198,60 +1246,12 @@
       "title": "Exercise Activates p53 and Negatively Regulates IGF-1 Pathway in Epidermis within a Skin Cancer Model.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27528756",
-      "title": "The importance of ribosome production, and the 5S RNP-MDM2 pathway, in health and disease.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27527552",
-      "title": "Structurally novel steroidal spirooxindole by241 potently inhibits tumor growth mainly through ROS-mediated mechanisms.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27528230",
-      "title": "The HERC2 ubiquitin ligase is essential for embryonic development and regulates motor coordination.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27576846",
-      "title": "TP53 mutations emerge with HDM2 inhibitor SAR405838 treatment in de-differentiated liposarcoma.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27630565",
-      "title": "Flavonoid C-glucosides Derived from Flax Straw Extracts Reduce Human Breast Cancer Cell Growth In vitro and Induce Apoptosis.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27302609",
-      "title": "Medicinal Chemistry Strategies to Disrupt the p53-MDM2/MDMX Interaction.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27327543",
-      "title": "Pharmacological activation of wild-type p53 in the therapy of leukemia.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "36139642",
-      "title": "MDMX Regulates Transcriptional Activity of p53 and FOXO Proteins to Stimulate Proliferation of Melanoma Cells.",
-      "year": 2022,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T08:13:25+00:00",
-  "theory": "2027-01-02T08:00:01+00:00",
+  "crawl": "2027-01-02T08:43:26+00:00",
+  "theory": "2027-01-02T08:43:26+00:00",
   "verified": 101,
-  "proof": "2027-01-02T08:00:01+00:00",
+  "proof": "2027-01-02T08:43:26+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
