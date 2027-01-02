@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T10:30:04+00:00",
-  "heartbeat": "2027-01-02T10:30:01+00:00",
+  "exported": "2027-01-02T10:45:24+00:00",
+  "heartbeat": "2027-01-02T10:45:24+00:00",
   "state": "idle",
-  "blocked": 327,
+  "blocked": 339,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2557,
+    "done": 2567,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T10:13:23+00:00",
+      "at": "2027-01-02T10:43:25+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25789029",
+      "title": "A preliminary study of the effect of curcumin on the expression of p53 protein in a human multiple myeloma cell line.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25809501",
+      "title": "Phlda3, a urine-detectable protein, causes p53 accumulation in renal tubular cells injured by cisplatin.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27308427",
+      "title": "The novel partnership of L-GILZ and p53: a new affair in cancer?",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25799988",
+      "title": "Ferroptosis as a p53-mediated activity during tumour suppression.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24882579",
+      "title": "miR-339-5p regulates the p53 tumor-suppressor pathway by targeting MDM2.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25713322",
+      "title": "p53 protects against LPS-induced lung endothelial barrier dysfunction.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25826083",
+      "title": "PTPRO-mediated autophagy prevents hepatosteatosis and tumorigenesis.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25902914",
+      "title": "Oroxylin A promotes PTEN-mediated negative regulation of MDM2 transcription via SIRT3-mediated deacetylation to stabilize p53 and inhibit glycolysis in wt-p53 cancer cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
     {
       "pmid": "25543083",
       "title": "Phosphomimetic mutation of the N-terminal lid of MDM2 enhances the polyubiquitination of p53 through stimulation of E2-ubiquitin thioester hydrolysis.",
@@ -1198,60 +1246,12 @@
       "title": "Carnosic acid inhibits STAT3 signaling and induces apoptosis through generation of ROS in human colon cancer HCT116 cells.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "26688517",
-      "title": "Selective dysfunction of p53 for mitochondrial biogenesis induces cellular proliferation in bronchial smooth muscle from asthmatic patients.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26984736",
-      "title": "Downregulation of LRRC8A protects human ovarian and alveolar carcinoma cells against Cisplatin-induced expression of p53, MDM2, p21Waf1/Cip1, and Caspase-9/-3 activation.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27102769",
-      "title": "Murine Double Minute-2 Inhibition Ameliorates Established Crescentic Glomerulonephritis.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27234536",
-      "title": "Alterations in PTEN, MDM2, TP53 and AR protein and gene expression are associated with canine prostate carcinogenesis.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27238720",
-      "title": "Leptin reduces apoptosis triggered by high temperature in human placental villous explants: The role of the p53 pathway.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27249653",
-      "title": "Establishment of a Wheat Cell-Free Synthesized Protein Array Containing 250 Human and Mouse E3 Ubiquitin Ligases to Identify Novel Interaction between E3 Ligases and Substrate Proteins.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27195521",
-      "title": "Selective effects of a fiber chimeric conditionally replicative adenovirus armed with hep27 gene on renal cancer cell.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27265727",
-      "title": "The MDM2-p53-pyruvate carboxylase signalling axis couples mitochondrial metabolism to glucose-stimulated insulin secretion in pancreatic β-cells.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T10:13:28+00:00",
-  "theory": "2027-01-02T10:00:00+00:00",
+  "crawl": "2027-01-02T10:43:29+00:00",
+  "theory": "2027-01-02T10:43:29+00:00",
   "verified": 101,
-  "proof": "2027-01-02T10:00:00+00:00",
+  "proof": "2027-01-02T10:43:29+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
