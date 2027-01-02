@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T12:30:19+00:00",
-  "heartbeat": "2027-01-02T12:30:18+00:00",
+  "exported": "2027-01-02T12:45:20+00:00",
+  "heartbeat": "2027-01-02T12:45:17+00:00",
   "state": "idle",
   "blocked": 352,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2616,
+    "done": 2625,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T12:13:28+00:00",
+      "at": "2027-01-02T12:43:30+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26995961",
+      "title": "[NEGATIVE REGULATORS OF TUMOR SUPPRESSOR P53 IN THE CONTEXT OF ANTICANCER THERAPY].",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26998348",
+      "title": "The MDM2 small-molecule inhibitor RG7388 leads to potent tumor inhibition in p53 wild-type neuroblastoma.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25422906",
+      "title": "New small molecules, ISA27 and SM13, inhibit tumour growth inducing mitochondrial effects of p53.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24413081",
+      "title": "Regulation of Mdm2 protein stability and the p53 response by NEDD4-1 E3 ligase.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25524737",
+      "title": "PI3K/AKT and Mdm2 activation are associated with inhibitory effect of cAMP increasing agents on DNA damage-induced cell death in human pre-B NALM-6 cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25600590",
+      "title": "Intracellular CD24 disrupts the ARF-NPM interaction and enables mutational and viral oncogene-mediated p53 inactivation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25312347",
+      "title": "Oxazoloisoindolinones with in vitro antitumor activity selectively activate a p53-pathway through potential inhibition of the p53-MDM2 interaction.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25461314",
+      "title": "In vitro and in vivo anti-glioma activity of a chalcone-quinoxaline hybrid.",
+      "year": 2015,
+      "source": "pubmed"
+    },
     {
       "pmid": "25444910",
       "title": "Arsenic trioxide amplifies cisplatin toxicity in human tubular cells transformed by HPV-16 E6/E7 for further therapeutic directions in renal cell carcinoma.",
@@ -1198,57 +1246,9 @@
       "title": "Piperlongumine exerts cytotoxic effects against cancer cells with mutant p53 proteins at least in part by restoring the biological functions of the tumor suppressor.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27037420",
-      "title": "Genetic Modifiers of the p53 Pathway.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27040927",
-      "title": "p53 expression and relationship with MDM2 amplification in breast carcinomas.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27044814",
-      "title": "Tryptanthrin reduces mast cell proliferation promoted by TSLP through modulation of MDM2 and p53.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "35752942",
-      "title": "Activation of p53: How phosphorylated Ser15 triggers sequential phosphorylation of p53 at Thr18 by CK1δ.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "40514380",
-      "title": "Resolving spatial subclonal genomic heterogeneity of loss of heterozygosity and extrachromosomal DNA in gliomas.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41514706",
-      "title": "High Doses of Norfloxacin Nicotinate Induce Apoptosis, Developmental Neurotoxicity, and Aberrant DNA Methylation in Zebrafish (<i>Danio rerio</i>) Larvae.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37065475",
-      "title": "The regulatory effects of p53 on the typical and atypical ferroptosis in the pathogenesis of osteosarcoma: A systematic review.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37936097",
-      "title": "Effect of Oroxylum indicum on hepatocellular carcinoma via the P53 and VEGF pathways based on microfluidic chips.",
-      "year": 2023,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T12:13:32+00:00",
+  "crawl": "2027-01-02T12:43:35+00:00",
   "theory": "2027-01-02T12:13:32+00:00",
   "verified": 101,
   "proof": "2027-01-02T12:13:32+00:00",
