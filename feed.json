@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T09:30:29+00:00",
-  "heartbeat": "2027-01-02T09:30:27+00:00",
+  "exported": "2027-01-02T09:45:23+00:00",
+  "heartbeat": "2027-01-02T09:45:21+00:00",
   "state": "idle",
   "blocked": 327,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2529,
+    "done": 2539,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T09:13:22+00:00",
+      "at": "2027-01-02T09:43:22+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25809483",
+      "title": "The MDM2 RING domain and central acidic domain play distinct roles in MDM2 protein homodimerization and MDM2-MDMX protein heterodimerization.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25088193",
+      "title": "Mice engineered for an obligatory Mdm4 exon skipping express higher levels of the Mdm4-S isoform but exhibit increased p53 activity.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26056062",
+      "title": "Regulation of p53 in NIH3T3 mouse fibroblasts following hyperosmotic stress.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24582757",
+      "title": "Implementing Toxicity Testing in the 21st Century (TT21C): Making safety decisions using toxicity pathways, and progress in a prototype risk assessment.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26070072",
+      "title": "Significant Differences in the Development of Acquired Resistance to the MDM2 Inhibitor SAR405838 between In Vitro and In Vivo Drug Treatment.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26103161",
+      "title": "The Antitumor Activity of the Novel Compound Jesridonin on Human Esophageal Carcinoma Cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25827071",
+      "title": "All-trans retinoic acid induces p53-depenent apoptosis in human hepatocytes by activating p14 expression via promoter hypomethylation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26121334",
+      "title": "Inactivation of p53 Is Sufficient to Induce Development of Pulmonary Hypertension in Rats.",
+      "year": 2015,
+      "source": "pubmed"
+    },
     {
       "pmid": "25526089",
       "title": "A unique role for p53 in the regulation of M2 macrophage polarization.",
@@ -1198,60 +1246,12 @@
       "title": "Pre-clinical efficacy and synergistic potential of the MDM2-p53 antagonists, Nutlin-3 and RG7388, as single agents and in combined treatment with cisplatin in ovarian cancer.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27353420",
-      "title": "Superior anti-tumor activity of the MDM2 antagonist idasanutlin and the Bcl-2 inhibitor venetoclax in p53 wild-type acute myeloid leukemia models.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26802432",
-      "title": "Aberrant splicing of the DMP1-ARF-MDM2-p53 pathway in cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26991817",
-      "title": "Low-dose radiation prevents type 1 diabetes-induced cardiomyopathy via activation of AKT mediated anti-apoptotic and anti-oxidant effects.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27177208",
-      "title": "A novel all-trans retinoic acid derivative 4-amino‑2‑trifluoromethyl-phenyl retinate inhibits the proliferation of human hepatocellular carcinoma HepG2 cells by inducing G0/G1 cell cycle arrest and apoptosis via upregulation of p53 and ASPP1 and downregulation of iASPP.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27533941",
-      "title": "Identification of lineariifolianoid A as a novel dual NFAT1 and MDM2 inhibitor for human cancer therapy.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27445491",
-      "title": "Histone deacetylase inhibitor sodium butyrate suppresses proliferation and promotes apoptosis in osteosarcoma cells by regulation of the MDM2-p53 signaling.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26936915",
-      "title": "Targeting MDM2 for Treatment of Adenoid Cystic Carcinoma.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27340782",
-      "title": "A p53-independent apoptotic mechanism of adenoviral mutant E1A was involved in its selective antitumor activity for human cancer.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T09:13:26+00:00",
-  "theory": "2027-01-02T09:00:02+00:00",
+  "crawl": "2027-01-02T09:43:27+00:00",
+  "theory": "2027-01-02T09:43:27+00:00",
   "verified": 101,
-  "proof": "2027-01-02T09:00:02+00:00",
+  "proof": "2027-01-02T09:43:27+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
