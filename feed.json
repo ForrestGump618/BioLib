@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T01:00:14+00:00",
-  "heartbeat": "2027-01-02T01:00:13+00:00",
+  "exported": "2027-01-02T01:15:02+00:00",
+  "heartbeat": "2027-01-02T01:15:01+00:00",
   "state": "idle",
   "blocked": 280,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2279,
+    "done": 2296,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T00:43:08+00:00",
+      "at": "2027-01-02T01:13:08+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T00:11:40+00:00",
+      "at": "2027-01-02T01:11:40+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26688517",
+      "title": "Selective dysfunction of p53 for mitochondrial biogenesis induces cellular proliferation in bronchial smooth muscle from asthmatic patients.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26984736",
+      "title": "Downregulation of LRRC8A protects human ovarian and alveolar carcinoma cells against Cisplatin-induced expression of p53, MDM2, p21Waf1/Cip1, and Caspase-9/-3 activation.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27102769",
+      "title": "Murine Double Minute-2 Inhibition Ameliorates Established Crescentic Glomerulonephritis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27234536",
+      "title": "Alterations in PTEN, MDM2, TP53 and AR protein and gene expression are associated with canine prostate carcinogenesis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27238720",
+      "title": "Leptin reduces apoptosis triggered by high temperature in human placental villous explants: The role of the p53 pathway.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27249653",
+      "title": "Establishment of a Wheat Cell-Free Synthesized Protein Array Containing 250 Human and Mouse E3 Ubiquitin Ligases to Identify Novel Interaction between E3 Ligases and Substrate Proteins.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27195521",
+      "title": "Selective effects of a fiber chimeric conditionally replicative adenovirus armed with hep27 gene on renal cancer cell.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27265727",
+      "title": "The MDM2-p53-pyruvate carboxylase signalling axis couples mitochondrial metabolism to glucose-stimulated insulin secretion in pancreatic β-cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31339234",
+      "title": "Oridonin induces Mdm2-p60 to promote p53-mediated apoptosis and cell cycle arrest in neuroblastoma.",
+      "year": 2019,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39827292",
+      "title": "A novel approach for target deconvolution from phenotype-based screening using knowledge graph.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34413896",
+      "title": "Ligand-Based and Docking-Based Virtual Screening of MDM2 Inhibitors as Potent Anticancer Agents.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "39475053",
+      "title": "Targeting BRIX1 via Engineered Exosomes Induces Nucleolar Stress to Suppress Cancer Progression.",
+      "year": 2024,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41297313",
+      "title": "Clinical and molecular variations in Burkitt lymphoma.",
+      "year": 2026,
+      "source": "europepmc"
+    },
     {
       "pmid": "27147566",
       "title": "JNK2 downregulation promotes tumorigenesis and chemoresistance by decreasing p53 stability in bladder cancer.",
@@ -1168,87 +1246,9 @@
       "title": "Cytotoxicity of Pyrazine-Based Cyclometalated (C^Npz^C)Au(III) Carbene Complexes: Impact of the Nature of the Ancillary Ligand on the Biological Properties.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28406729",
-      "title": "Stabilization of the p53-DNA Complex by the Nuclear Protein Dmp1α.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28240680",
-      "title": "Inhibition of WNT signaling reduces differentiation and induces sensitivity to doxorubicin in human malignant neuroblastoma SH-SY5Y cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28296148",
-      "title": "DIMP53-1: a novel small-molecule dual inhibitor of p53-MDM2/X interactions with multifunctional p53-dependent anticancer properties.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28366825",
-      "title": "Novel quinuclidinone derivatives induced apoptosis in human breast cancer via targeting p53.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28407576",
-      "title": "HOTAIR may regulate proliferation, apoptosis, migration and invasion of MCF-7 cells through regulating the P53/Akt/JNK signaling pathway.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28440085",
-      "title": "Actinomycin D synergistically enhances the cytotoxicity of CDDP on KB cells by activating P53 via decreasing P53-MDM2 complex.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28618923",
-      "title": "Serum autoantibodies against a panel of 15 tumor-associated antigens in the detection of ovarian cancer.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28322991",
-      "title": "Thyroid hormone induce a p53-dependent DNA damage through PI3K/Akt activation in sperm.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28092675",
-      "title": "Unbalancing p53/Mdm2/IGF-1R axis by Mdm2 activation restrains the IGF-1-dependent invasive phenotype of skin melanoma.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28533414",
-      "title": "Manipulating DNA damage-response signaling for the treatment of immune-mediated diseases.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28483982",
-      "title": "Akt3 is responsible for the survival and proliferation of embryonic stem cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28498808",
-      "title": "Restoration of p53 using the novel MDM2-p53 antagonist APG115 suppresses dedifferentiated papillary thyroid cancer cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28315337",
-      "title": "p53 Signaling Pathway Polymorphisms Associated With Emphysematous Changes in Patients With COPD.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T00:43:13+00:00",
+  "crawl": "2027-01-02T01:13:12+00:00",
   "theory": "2027-01-02T01:00:01+00:00",
   "verified": 101,
   "proof": "2027-01-02T01:00:01+00:00",
