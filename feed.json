@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "exported": "2027-01-02T11:45:12+00:00",
-  "heartbeat": "2027-01-02T11:45:12+00:00",
-  "state": "idle",
+  "exported": "2027-01-02T12:00:22+00:00",
+  "heartbeat": "2027-01-02T12:00:15+00:00",
+  "state": "running",
   "blocked": 346,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
     "done": 2596,
-    "pending": 0,
-    "running": 0,
+    "pending": 1,
+    "running": 1,
     "failed": 5
   },
   "sources": {
