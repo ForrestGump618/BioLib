@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T04:30:24+00:00",
-  "heartbeat": "2027-01-02T04:30:22+00:00",
+  "exported": "2027-01-02T04:45:05+00:00",
+  "heartbeat": "2027-01-02T04:45:03+00:00",
   "state": "idle",
-  "blocked": 293,
+  "blocked": 299,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2384,
+    "done": 2394,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T04:13:13+00:00",
+      "at": "2027-01-02T04:43:13+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25915849",
+      "title": "Mdm2 overexpression and p73 loss exacerbate genomic instability and dampen apoptosis, resulting in B-cell lymphoma.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26456660",
+      "title": "Identification of a p53-based portable degron based on the MDM2-p53 binding region.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25867069",
+      "title": "The NEDD8 inhibitor MLN4924 increases the size of the nucleolus and activates p53 through the ribosomal-Mdm2 pathway.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26546875",
+      "title": "Dual inhibition of nuclear factor kappa-B and Mdm2 enhance the antitumor effect of radiation therapy for pancreatic cancer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26598601",
+      "title": "p53 Restoration in Induction and Maintenance of Senescence: Differential Effects in Premalignant and Malignant Tumor Cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26718483",
+      "title": "MicroRNA-340 inhibits prostate cancer cell proliferation and metastasis by targeting the MDM2-p53 pathway.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26798135",
+      "title": "The p53-Mdm2 interaction and the E3 ligase activity of Mdm2/Mdm4 are conserved from lampreys to humans.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26840447",
+      "title": "Inhibition of cell proliferation, migration and invasion by a glioma-targeted fusion protein combining the p53 C terminus and MDM2-binding domain.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "26761214",
       "title": "Long lasting MDM2/Translocator protein modulator: a new strategy for irreversible apoptosis of human glioblastoma cells.",
@@ -1198,60 +1246,12 @@
       "title": "Aqueous Extract of Smokeless Tobacco (gutkha) Deregulates Tumor Suppressor and DNA Repair Response in a Murine Model of Smokeless Tobacco Use.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28052121",
-      "title": "Molecular Characteristics of High-Dose Melphalan Associated Oral Mucositis in Patients with Multiple Myeloma: A Gene Expression Study on Human Mucosa.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28071670",
-      "title": "Benzyl Isothiocyanate potentiates p53 signaling and antitumor effects against breast cancer through activation of p53-LKB1 and p73-LKB1 axes.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28085118",
-      "title": "Ribosomal Proteins Control or Bypass p53 during Nucleolar Stress.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "37454155",
-      "title": "miR-221/222 induce instability of p53 By downregulating deubiquitinase YOD1 in acute myeloid leukemia.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34040386",
-      "title": "Urolithin A Inhibits Epithelial-Mesenchymal Transition in Lung Cancer Cells via P53-Mdm2-Snail Pathway.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34977581",
-      "title": "Discovery, X-ray structure and CPP-conjugation enabled uptake of p53/MDM2 macrocyclic peptide inhibitors.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41463019",
-      "title": "Pandora's Box of AML: How <i>TP53</i> Mutations Defy Therapy and Hint at New Hope.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39443474",
-      "title": "Cheminformatics-aided discovery of potential allosteric site modulators of ubiquitin-specific protease 7.",
-      "year": 2024,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T04:13:18+00:00",
-  "theory": "2027-01-02T04:00:00+00:00",
+  "crawl": "2027-01-02T04:43:18+00:00",
+  "theory": "2027-01-02T04:43:18+00:00",
   "verified": 101,
-  "proof": "2027-01-02T04:00:00+00:00",
+  "proof": "2027-01-02T04:43:18+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
