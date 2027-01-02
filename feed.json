@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T05:30:19+00:00",
-  "heartbeat": "2027-01-02T05:30:16+00:00",
+  "exported": "2027-01-02T05:45:13+00:00",
+  "heartbeat": "2027-01-02T05:45:11+00:00",
   "state": "idle",
   "blocked": 299,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2413,
+    "done": 2422,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T05:13:15+00:00",
+      "at": "2027-01-02T05:43:15+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26358421",
+      "title": "Critical review about MDM2 in cancer: Possible role in malignant mesothelioma and implications for treatment.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26521020",
+      "title": "Violacein induces apoptosis in human breast cancer cells through up regulation of BAX, p53 and down regulation of MDM2.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26549752",
+      "title": "p53-dependent apoptosis contributes to di-(2-ethylhexyl) phthalate-induced hepatotoxicity.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26585176",
+      "title": "An anthraquinone derivative from Luffa acutangula induces apoptosis in human lung cancer cell line NCI-H460 through p53-dependent pathway.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26599530",
+      "title": "Design and synthesis of a C7-aryl piperlongumine derivative with potent antimicrotubule and mutant p53-reactivating properties.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26636733",
+      "title": "Regulatory role of rpL3 in cell response to nucleolar stress induced by Act D in tumor cells lacking functional p53.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26647875",
+      "title": "The mechanism of adenosine-mediated activation of lncRNA MEG3 and its antitumor effects in human hepatoma cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26726742",
+      "title": "Synthesis and Optimization of New 3,6-Disubstitutedindole Derivatives and Their Evaluation as Anticancer Agents Targeting the MDM2/MDMx Complex.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "26967221",
       "title": "Activation of p53 in Down Syndrome and in the Ts65Dn Mouse Brain is Associated with a Pro-Apoptotic Phenotype.",
@@ -1198,57 +1246,9 @@
       "title": "Novel MDM2 inhibitor SAR405838 (MI-773) induces p53-mediated apoptosis in neuroblastoma.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "28008906",
-      "title": "Pleckstrin homology domain-containing protein PHLDB3 supports cancer growth via a negative feedback loop involving p53.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27956626",
-      "title": "Phosphorylation of the Mdm2 oncoprotein by the c-Abl tyrosine kinase regulates p53 tumor suppression and the radiosensitivity of mice.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "31971801",
-      "title": "α-Helix-Mimicking Sulfono-γ-AApeptide Inhibitors for p53-MDM2/MDMX Protein-Protein Interactions.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35158979",
-      "title": "Early-Stage Lung Adenocarcinoma MDM2 Genomic Amplification Predicts Clinical Outcome and Response to Targeted Therapy.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "33799733",
-      "title": "MDM2 Amplified Sarcomas: A Literature Review.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "37345045",
-      "title": "Sex-Specific Associations of <i>MDM2</i> and <i>MDM4</i> Variants with Risk of Multiple Primary Melanomas and Melanoma Survival in Non-Hispanic Whites.",
-      "year": 2023,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "35888186",
-      "title": "Role of p53 in Regulating Radiation Responses.",
-      "year": 2022,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "27721021",
-      "title": "Targeting NF-κB RelA/p65 phosphorylation overcomes RITA resistance.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T05:13:19+00:00",
+  "crawl": "2027-01-02T05:43:20+00:00",
   "theory": "2027-01-02T05:00:02+00:00",
   "verified": 101,
   "proof": "2027-01-02T05:00:02+00:00",
