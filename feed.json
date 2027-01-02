@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T14:30:02+00:00",
-  "heartbeat": "2027-01-02T14:30:00+00:00",
+  "exported": "2027-01-02T14:45:02+00:00",
+  "heartbeat": "2027-01-02T14:44:59+00:00",
   "state": "idle",
   "blocked": 378,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2674,
+    "done": 2683,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T14:13:32+00:00",
+      "at": "2027-01-02T14:43:33+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25431954",
+      "title": "Suppression of p53 by Notch3 is mediated by Cyclin G1 and sustained by MDM2 and miR-221 axis in hepatocellular carcinoma.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25133668",
+      "title": "p53-Dependent apoptosis induced in human bronchial epithelial (16-HBE) cells by PM(2.5) sampled from air in Guangzhou, China.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25263199",
+      "title": "Aberrant activation of p53 due to loss of MDM2 or MDMX causes early lens dysmorphogenesis.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25304545",
+      "title": "Embryonic exposure to carbendazim induces the transcription of genes related to apoptosis, immunotoxicity and endocrine disruption in zebrafish (Danio rerio).",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25455730",
+      "title": "p53 as a target for the treatment of cancer.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25501825",
+      "title": "Mir-660 is downregulated in lung cancer patients and its replacement inhibits lung tumorigenesis by targeting MDM2-p53 interaction.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25501832",
+      "title": "BMPR2 inhibition induced apoptosis and autophagy via destabilization of XIAP in human chondrosarcoma cells.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25504419",
+      "title": "The pharmacodynamics of the p53-Mdm2 targeting drug Nutlin: the role of gene-switching noise.",
+      "year": 2014,
+      "source": "pubmed"
+    },
     {
       "pmid": "25477334",
       "title": "MDM2-p53 pathway in hepatocellular carcinoma.",
@@ -1198,57 +1246,9 @@
       "title": "Inhibition of MDM2 Re-Sensitizes Rapamycin Resistant Renal Cancer Cells via the Activation of p53.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "29375730",
-      "title": "Inverse association between MDM2 and HUWE1 protein expression levels in human breast cancer and liposarcoma.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26748827",
-      "title": "MDM2 Associates with Polycomb Repressor Complex 2 and Enhances Stemness-Promoting Chromatin Modifications Independent of p53.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "25961923",
-      "title": "MDM4/HIPK2/p53 cytoplasmic assembly uncovers coordinated repression of molecules with anti-apoptotic activity during early DNA damage response.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26694802",
-      "title": "Inhibition of MDM2 expression by rosmarinic acid in TSLP-stimulated mast cell.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26746660",
-      "title": "Discovery of novel dual inhibitors against Mdm2 and Mdmx proteins by in silico approaches and binding assay.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "34732238",
-      "title": "TP53 wild-type/PPM1D mutant diffuse intrinsic pontine gliomas are sensitive to a MDM2 antagonist.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "32901886",
-      "title": "Casein kinase 1α inhibits p53 downstream of MDM2‑mediated autophagy and apoptosis in acute myeloid leukemia.",
-      "year": 2020,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "30761293",
-      "title": "Insight Into the Binding Mechanism of p53/pDIQ-MDMX/MDM2 With the Interaction Entropy Method.",
-      "year": 2019,
-      "source": "europepmc"
     }
   ],
-  "crawl": "2027-01-02T14:13:36+00:00",
+  "crawl": "2027-01-02T14:43:38+00:00",
   "theory": "2027-01-02T14:13:36+00:00",
   "verified": 101,
   "proof": "2027-01-02T14:13:36+00:00",
