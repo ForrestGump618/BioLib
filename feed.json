@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T10:00:27+00:00",
-  "heartbeat": "2027-01-02T10:00:24+00:00",
+  "exported": "2027-01-02T10:15:04+00:00",
+  "heartbeat": "2027-01-02T10:15:01+00:00",
   "state": "idle",
   "blocked": 327,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2540,
+    "done": 2557,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T09:43:22+00:00",
+      "at": "2027-01-02T10:13:23+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T09:11:47+00:00",
+      "at": "2027-01-02T10:11:48+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,84 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25543083",
+      "title": "Phosphomimetic mutation of the N-terminal lid of MDM2 enhances the polyubiquitination of p53 through stimulation of E2-ubiquitin thioester hydrolysis.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25744307",
+      "title": "Cadmium at nanomolar concentrations activates Raf-MEK-ERK1/2 MAPKs signaling via EGFR in human cancer cell lines.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25301067",
+      "title": "Caspase-2 impacts lung tumorigenesis and chemotherapy response in vivo.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25773666",
+      "title": "Acteoside attenuates TSLP-induced mast cell proliferation via down-regulating MDM2.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25814188",
+      "title": "A tryptophanol-derived oxazolopiperidone lactam is cytotoxic against tumors via inhibition of p53 interaction with murine double minute proteins.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25942495",
+      "title": "Next-Generation Sequencing Analysis Reveals Differential Expression Profiles of MiRNA-mRNA Target Pairs in KSHV-Infected Cells.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25955646",
+      "title": "The Drosophila retinoblastoma binding protein 6 family member has two isoforms and is potentially involved in embryonic patterning.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25795707",
+      "title": "Oncogenic HRAS Activates Epithelial-to-Mesenchymal Transition and Confers Stemness to p53-Deficient Urothelial Cells to Drive Muscle Invasion of Basal Subtype Carcinomas.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41645242",
+      "title": "Early recurrence of left atrial myxofibrosarcoma: A case report of a clinical and histopathologic challenge.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40721648",
+      "title": "Transcriptomic landscape of CD8+ and CD4 + T-LGL leukemia revealed the distinct impact of STAT3 and STAT5B activating mutations.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34084225",
+      "title": "Enhanced G1 arrest and apoptosis via MDM4/MDM2 double knockdown and MEK inhibition in wild-type TP53 colon and gastric cancer cells with aberrant KRAS signaling.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "41754969",
+      "title": "Nanoencapsulation of Tomentosin-Rich <i>Pulicaria crispa</i> Fraction in MIL-53(Fe) Improves the Release Profile and <i>In Vitro</i> Anti-Colorectal Cancer Activity.",
+      "year": 2026,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "38019254",
+      "title": "Characteristic Mutational Damages in Gastric and Colorectal Adenocarcinomas.",
+      "year": 2023,
+      "source": "europepmc"
+    },
     {
       "pmid": "25809483",
       "title": "The MDM2 RING domain and central acidic domain play distinct roles in MDM2 protein homodimerization and MDM2-MDMX protein heterodimerization.",
@@ -1168,87 +1246,9 @@
       "title": "The MDM2-p53-pyruvate carboxylase signalling axis couples mitochondrial metabolism to glucose-stimulated insulin secretion in pancreatic β-cells.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "31339234",
-      "title": "Oridonin induces Mdm2-p60 to promote p53-mediated apoptosis and cell cycle arrest in neuroblastoma.",
-      "year": 2019,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39827292",
-      "title": "A novel approach for target deconvolution from phenotype-based screening using knowledge graph.",
-      "year": 2025,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "34413896",
-      "title": "Ligand-Based and Docking-Based Virtual Screening of MDM2 Inhibitors as Potent Anticancer Agents.",
-      "year": 2021,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "39475053",
-      "title": "Targeting BRIX1 via Engineered Exosomes Induces Nucleolar Stress to Suppress Cancer Progression.",
-      "year": 2024,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "41297313",
-      "title": "Clinical and molecular variations in Burkitt lymphoma.",
-      "year": 2026,
-      "source": "europepmc"
-    },
-    {
-      "pmid": "27147566",
-      "title": "JNK2 downregulation promotes tumorigenesis and chemoresistance by decreasing p53 stability in bladder cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27282385",
-      "title": "Nerve growth factor receptor negates the tumor suppressor p53 as a feedback regulator.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27232757",
-      "title": "The molecular mechanism of G2M cell cycle arrest induced by AFB1 in the jejunum.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27149924",
-      "title": "NML-mediated rRNA base methylation links ribosomal subunit formation to cell proliferation in a p53-dependent manner.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27235710",
-      "title": "Protective effects of lupeol against mancozeb-induced genotoxicity in cultured human lymphocytes.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27264869",
-      "title": "Chromatin-Bound MDM2 Regulates Serine Metabolism and Redox Homeostasis Independently of p53.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27336364",
-      "title": "Efficacy and Mechanism of Action of Low Dose Emetine against Human Cytomegalovirus.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27223080",
-      "title": "Pre-clinical efficacy and synergistic potential of the MDM2-p53 antagonists, Nutlin-3 and RG7388, as single agents and in combined treatment with cisplatin in ovarian cancer.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T09:43:27+00:00",
+  "crawl": "2027-01-02T10:13:28+00:00",
   "theory": "2027-01-02T10:00:00+00:00",
   "verified": 101,
   "proof": "2027-01-02T10:00:00+00:00",
