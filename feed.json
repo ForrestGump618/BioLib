@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T13:00:23+00:00",
-  "heartbeat": "2027-01-02T13:00:21+00:00",
+  "exported": "2027-01-02T13:15:11+00:00",
+  "heartbeat": "2027-01-02T13:15:10+00:00",
   "state": "idle",
-  "blocked": 352,
+  "blocked": 360,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2626,
+    "done": 2645,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T12:43:30+00:00",
+      "at": "2027-01-02T13:13:31+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T12:11:50+00:00",
+      "at": "2027-01-02T13:11:50+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,78 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25859977",
+      "title": "Case Study: discovery of inhibitors of the MDM2-p53 protein-protein interaction.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25871776",
+      "title": "SI113, a specific inhibitor of the Sgk1 kinase activity that counteracts cancer cell proliferation.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26090506",
+      "title": "Autoantibody to MDM2: A Potential Serological Marker of Systemic Lupus Erythematosus.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26103464",
+      "title": "Np9, a cellular protein of retroviral ancestry restricted to human, chimpanzee and gorilla, binds and regulates ubiquitin ligase MDM2.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26161442",
+      "title": "LIF is a new p53 negative regulator.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26558945",
+      "title": "Genes Associated with Human Cancers: Their Expressions, Features, Functions, and Significance.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26581688",
+      "title": "The clinical and therapeutic uses of MDM2 and PSMA and their potential interaction in aggressive cancers.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26625772",
+      "title": "Down Regulation of miR-34a and miR-143 May Indirectly Inhibit p53 in Oral Squamous Cell Carcinoma: a Pilot Study.",
+      "year": 2015,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "32079652",
+      "title": "MDM2 and MDMX promote ferroptosis by PPARα-mediated lipid remodeling.",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "34307167",
+      "title": "Role of Sex in the Therapeutic Targeting of p53 Circuitry.",
+      "year": 2021,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "30577494",
+      "title": "ATM Dependent DUSP6 Modulation of p53 Involved in Synergistic Targeting of MAPK and p53 Pathways with Trametinib and MDM2 Inhibitors in Cutaneous Melanoma.",
+      "year": 2018,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33262829",
+      "title": "Expression levels of FBXW7 and MDM2 E3 ubiquitin ligases and their c-Myc and p53 substrates in patients with dysplastic nevi or melanoma.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "26995961",
       "title": "[NEGATIVE REGULATORS OF TUMOR SUPPRESSOR P53 IN THE CONTEXT OF ANTICANCER THERAPY].",
@@ -1174,84 +1246,12 @@
       "title": "Jmjd5 functions as a regulator of p53 signaling during mouse embryogenesis.",
       "year": 2016,
       "source": "pubmed"
-    },
-    {
-      "pmid": "26470726",
-      "title": "Apoptosis of Sertoli cells after conditional ablation of murine double minute 2 (Mdm2) gene is p53-dependent and results in male sterility.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26576483",
-      "title": "Enhanced expression of c-myc in hepatocytes promotes initiation and progression of alcoholic liver disease.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26882543",
-      "title": "NAT10 regulates p53 activation through acetylating p53 at K120 and ubiquitinating Mdm2.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26904937",
-      "title": "Therapeutic Response to Non-genotoxic Activation of p53 by Nutlin3a Is Driven by PUMA-Mediated Apoptosis in Lymphoma Cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26915821",
-      "title": "Mice deficient in poly(C)-binding protein 4 are susceptible to spontaneous tumors through increased expression of ZFP871 that targets p53 for degradation.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27308591",
-      "title": "Novel insights about the MDM2/MDM4 heterodimer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27308631",
-      "title": "MDM2/MDMX: Master negative regulators for p53 and RB.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27000207",
-      "title": "Feedback modulation of neural network synchrony and seizure susceptibility by Mdm2-p53-Nedd4-2 signaling.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27023610",
-      "title": "NORE1A Regulates MDM2 Via β-TrCP.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26812210",
-      "title": "Monitoring Ligand-Induced Protein Ordering in Drug Discovery.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26909605",
-      "title": "Estrogen receptor alpha (ERα/ESR1) mediates the p53-independent overexpression of MDM4/MDMX and MDM2 in human breast cancer.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26848023",
-      "title": "Piperlongumine exerts cytotoxic effects against cancer cells with mutant p53 proteins at least in part by restoring the biological functions of the tumor suppressor.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T12:43:35+00:00",
-  "theory": "2027-01-02T13:00:03+00:00",
+  "crawl": "2027-01-02T13:13:36+00:00",
+  "theory": "2027-01-02T13:13:36+00:00",
   "verified": 101,
-  "proof": "2027-01-02T13:00:03+00:00",
+  "proof": "2027-01-02T13:13:36+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
