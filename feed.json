@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "exported": "2027-01-02T03:30:17+00:00",
-  "heartbeat": "2027-01-02T03:30:16+00:00",
+  "exported": "2027-01-02T03:45:27+00:00",
+  "heartbeat": "2027-01-02T03:45:24+00:00",
   "state": "idle",
-  "blocked": 286,
+  "blocked": 293,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2356,
+    "done": 2366,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T03:13:11+00:00",
+      "at": "2027-01-02T03:43:13+00:00",
       "status": "ok"
     },
     "europepmc": {
@@ -47,6 +47,54 @@
     }
   },
   "papers": [
+    {
+      "pmid": "26334721",
+      "title": "Jmjd5 functions as a regulator of p53 signaling during mouse embryogenesis.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26470726",
+      "title": "Apoptosis of Sertoli cells after conditional ablation of murine double minute 2 (Mdm2) gene is p53-dependent and results in male sterility.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26576483",
+      "title": "Enhanced expression of c-myc in hepatocytes promotes initiation and progression of alcoholic liver disease.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26882543",
+      "title": "NAT10 regulates p53 activation through acetylating p53 at K120 and ubiquitinating Mdm2.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26904937",
+      "title": "Therapeutic Response to Non-genotoxic Activation of p53 by Nutlin3a Is Driven by PUMA-Mediated Apoptosis in Lymphoma Cells.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "26915821",
+      "title": "Mice deficient in poly(C)-binding protein 4 are susceptible to spontaneous tumors through increased expression of ZFP871 that targets p53 for degradation.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27308591",
+      "title": "Novel insights about the MDM2/MDM4 heterodimer.",
+      "year": 2016,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27308631",
+      "title": "MDM2/MDMX: Master negative regulators for p53 and RB.",
+      "year": 2016,
+      "source": "pubmed"
+    },
     {
       "pmid": "27000207",
       "title": "Feedback modulation of neural network synchrony and seizure susceptibility by Mdm2-p53-Nedd4-2 signaling.",
@@ -1198,60 +1246,12 @@
       "title": "Combination therapy in a xenograft model of glioblastoma: enhancement of the antitumor activity of temozolomide by an MDM2 antagonist.",
       "year": 2017,
       "source": "pubmed"
-    },
-    {
-      "pmid": "27387714",
-      "title": "Polyvinyl pyrrolidone-coated silver nanoparticles in a human lung cancer cells: time- and dose-dependent influence over p53 and caspase-3 protein expression and epigenetic effects.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27894957",
-      "title": "DNA methylation profiling identifies PTRF/Cavin-1 as a novel tumor suppressor in Ewing sarcoma when co-expressed with caveolin-1.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27912078",
-      "title": "Mouse Double Minute 2 Actively Suppresses p53 Activity in Oocytes during Mouse Folliculogenesis.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27927750",
-      "title": "Mdm2 as a chromatin modifier.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27932484",
-      "title": "Role of Mdm2 and Mdmx in DNA repair.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28063307",
-      "title": "SHARPIN Facilitates p53 Degradation in Breast Cancer Cells.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28077607",
-      "title": "Anatomy of Mdm2 and Mdm4 in evolution.",
-      "year": 2017,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "28096292",
-      "title": "Regulation of kidney development by the Mdm2/Mdm4-p53 axis.",
-      "year": 2017,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T03:13:16+00:00",
-  "theory": "2027-01-02T03:11:44+00:00",
+  "crawl": "2027-01-02T03:43:17+00:00",
+  "theory": "2027-01-02T03:43:17+00:00",
   "verified": 101,
-  "proof": "2027-01-02T03:11:44+00:00",
+  "proof": "2027-01-02T03:43:17+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
