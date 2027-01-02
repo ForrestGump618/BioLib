@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "exported": "2027-01-02T15:00:19+00:00",
-  "heartbeat": "2027-01-02T15:00:17+00:00",
+  "exported": "2027-01-02T15:15:03+00:00",
+  "heartbeat": "2027-01-02T15:15:00+00:00",
   "state": "idle",
-  "blocked": 378,
+  "blocked": 386,
   "conflicts": 0,
   "benchmark_active": true,
   "jobs": {
-    "done": 2684,
+    "done": 2702,
     "pending": 0,
     "running": 0,
     "failed": 5
   },
   "sources": {
     "pubmed": {
-      "at": "2027-01-02T14:43:33+00:00",
+      "at": "2027-01-02T15:13:34+00:00",
       "status": "ok"
     },
     "europepmc": {
-      "at": "2027-01-02T14:11:51+00:00",
+      "at": "2027-01-02T15:11:53+00:00",
       "status": "ok"
     },
     "signor": {
@@ -47,6 +47,72 @@
     }
   },
   "papers": [
+    {
+      "pmid": "25313037",
+      "title": "XAF1 directs apoptotic switch of p53 signaling through activation of HIPK2 and ZNF313.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24965442",
+      "title": "Autoantibodies response to MDM2 and p53 in the immunodiagnosis of esophageal squamous cell carcinoma.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25113507",
+      "title": "XI-011 enhances cisplatin-induced apoptosis by functional restoration of p53 in head and neck cancer.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25172633",
+      "title": "Curcumin homing to the nucleolus: mechanism for initiation of an apoptotic program.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25369051",
+      "title": "RETRACTED: Phospho-aspirin-2 (MDC-22) inhibits estrogen receptor positive breast cancer growth both in vitro and in vivo by a redox-dependent effect.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25426415",
+      "title": "Differential expression of microRNA501-5p affects the aggressiveness of clear cell renal carcinoma.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25392082",
+      "title": "Chlamydia infection depends on a functional MDM2-p53 axis.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25350970",
+      "title": "A novel drug discovery strategy: mechanistic investigation of an enantiomeric antitumor agent targeting dual p53 and NF-κB pathways.",
+      "year": 2014,
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33384900",
+      "title": "The p53 signaling pathway of the large yellow croaker ( Larimichthys crocea ) responds to acute cold stress: evidence via spatiotemporal expression analysis of p53 , p21 , MDM2 , IGF-1 , Gadd45 , Fas , and Akt .",
+      "year": 2020,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "40443719",
+      "title": "Cell Death and Senescence-Based Molecular Classification and an Individualized Prediction Model for Lung Adenocarcinoma.",
+      "year": 2025,
+      "source": "europepmc"
+    },
+    {
+      "pmid": "33889569",
+      "title": "The Nuclear Farnesoid X Receptor Reduces p53 Ubiquitination and Inhibits Cervical Cancer Cell Proliferation.",
+      "year": 2021,
+      "source": "europepmc"
+    },
     {
       "pmid": "25431954",
       "title": "Suppression of p53 by Notch3 is mediated by Cyclin G1 and sustained by MDM2 and miR-221 axis in hepatocellular carcinoma.",
@@ -1180,78 +1246,12 @@
       "title": "CDK4 inhibition diminishes p53 activation by MDM2 antagonists.",
       "year": 2018,
       "source": "europepmc"
-    },
-    {
-      "pmid": "26358421",
-      "title": "Critical review about MDM2 in cancer: Possible role in malignant mesothelioma and implications for treatment.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26521020",
-      "title": "Violacein induces apoptosis in human breast cancer cells through up regulation of BAX, p53 and down regulation of MDM2.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26549752",
-      "title": "p53-dependent apoptosis contributes to di-(2-ethylhexyl) phthalate-induced hepatotoxicity.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26585176",
-      "title": "An anthraquinone derivative from Luffa acutangula induces apoptosis in human lung cancer cell line NCI-H460 through p53-dependent pathway.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26599530",
-      "title": "Design and synthesis of a C7-aryl piperlongumine derivative with potent antimicrotubule and mutant p53-reactivating properties.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26636733",
-      "title": "Regulatory role of rpL3 in cell response to nucleolar stress induced by Act D in tumor cells lacking functional p53.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26647875",
-      "title": "The mechanism of adenosine-mediated activation of lncRNA MEG3 and its antitumor effects in human hepatoma cells.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26726742",
-      "title": "Synthesis and Optimization of New 3,6-Disubstitutedindole Derivatives and Their Evaluation as Anticancer Agents Targeting the MDM2/MDMx Complex.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "26967221",
-      "title": "Activation of p53 in Down Syndrome and in the Ts65Dn Mouse Brain is Associated with a Pro-Apoptotic Phenotype.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27509966",
-      "title": "MDM2 Expression in Serous and Mucinous Epithelial Tumours of the Ovary.",
-      "year": 2016,
-      "source": "pubmed"
-    },
-    {
-      "pmid": "27825169",
-      "title": "Inhibition of MDM2 Re-Sensitizes Rapamycin Resistant Renal Cancer Cells via the Activation of p53.",
-      "year": 2016,
-      "source": "pubmed"
     }
   ],
-  "crawl": "2027-01-02T14:43:38+00:00",
-  "theory": "2027-01-02T15:00:02+00:00",
+  "crawl": "2027-01-02T15:13:39+00:00",
+  "theory": "2027-01-02T15:11:55+00:00",
   "verified": 101,
-  "proof": "2027-01-02T15:00:02+00:00",
+  "proof": "2027-01-02T15:11:55+00:00",
   "audit": "2026-12-29T18:02:39+00:00",
   "invalidated": "2026-12-29T18:13:03+00:00",
   "withdrawn": 0,
